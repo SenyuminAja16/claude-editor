@@ -16,7 +16,7 @@ python3 tools/new_video.py <pilar> <seri> <slug> --bahasa id|en|id,en   # contoh
 | `script.id.md`, `script.en.md` | naskah final per bahasa (hook, beat, CTA) | naskah |
 | `storyboard.md` | adegan, durasi, visual, teks layar, SFX; dipakai bersama oleh kedua bahasa | storyboard |
 | `composition/` | proyek HyperFrames (index.html, compositions/, assets/) | produksi |
-| `audio/id/`, `audio/en/` | narasi, timing kata (whisper), mix | produksi |
+| `audio/id/`, `audio/en/` | narasi, timing kata (dari TTS), mix | produksi |
 | `renders/` | draft dan hasil QA (`*.qa.png`) | qa |
 | `final/<channel>/` | `video.mp4`, `thumbnail.png`, `captions.srt`, `upload.md` | siap-upload |
 | `feedback.md` | permintaan revisi, temuan, dan ke lapisan mana aturan itu dinaikkan | kapan saja |

@@ -13,7 +13,8 @@
 - **Level & tempo narasi:** `tts.py` menyamakan setiap klip ke **−17 LUFS** (acuan musik 0.16) karena kerasnya suara ElevenLabs berbeda jauh
   (Pratama mentah −31 LUFS). Tempo diatur lewat `speed` di `channel.json` dan diukur ulang (`voice.wps`, kata/dtk termasuk jeda) untuk perkiraan
   durasi di `cek_naskah.py`. Ganti suara/speed → ukur ulang wps (contoh: `projects/tes-suara-elevenlabs/`).
-- **Timing kata:** faster-whisper (`~/.local/bin/whisper`, GPU).
+- **Timing kata:** langsung dari mesin TTS (ElevenLabs `with-timestamps` / Edge WordBoundary) → `words.json`. Whisper **tidak dipakai** di produksi;
+  baru perlu bila narasi direkam sendiri (pakai `large-v3-turbo`, sudah ada di laptop).
 - **Musik & SFX:** orisinal atau berlisensi komersial (Openverse CC0, Kenney). Catat di `CREDITS.md`.
   Musik dimainkan di bawah narasi, jangan sampai menutupi suara.
 - **Loudness:** -14 LUFS, true peak -1 dBTP (diperiksa oleh `tools/qa_render.py`).
@@ -35,6 +36,7 @@ Setelah render HyperFrames, normalkan ke −14 LUFS: `ffmpeg -i in.mp4 -c:v copy
 - Bila kena klaim Content ID atas trek CC0: ajukan sengketa dengan tautan halaman Freesound + lisensi CC0.
 
 ## Riwayat perubahan
+- 2026-11-08 — timing kata dari TTS, Whisper tidak dipakai (pertanyaan pemilik "untuk model whisper jadinya pakai apa").
 - 2026-11-08 — normalisasi narasi −17 LUFS + tempo per channel (uji pipeline sebelum produksi percobaan).
 - 2026-11-07 — dibuat.
 - 2026-11-07 — langkah normalisasi loudness setelah render (QA video 001).
