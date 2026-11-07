@@ -47,7 +47,7 @@ Semua [U]. Kunci palet setelah mengambil warna channel pembanding dengan color p
   Tak ada teks < 36 px. Kontras ≥ 4.5:1 (≥ 3:1 untuk teks besar). [B: WCAG; ukuran U]
 
 ## 4. Karakter
-- Satu pustaka saja: **Open Peeps** (sementara: video 001 memakai Humaaans karena composer Open Peeps belum ada) (garisnya cocok dengan doodle), proporsi ~6 kepala, tanpa stereotip karikatural. [U]
+- Satu pustaka saja: **Open Peeps** (sementara Humaaans dipakai bila composer Open Peeps belum ada) (garisnya cocok dengan doodle), proporsi ~6 kepala, tanpa stereotip karikatural. [U]
 - Tokoh pemandu **si Pelancong**: topi bucket mustard + ransel, cameo maks. ~3 kemunculan/video. Harus punya
   kepribadian (tokoh tanpa karakter tidak menolong. [B] studi Kok Bisa?). Jangan mirip Dora, Carmen Sandiego,
   Tintin, atau bebek Kurzgesagt. [U]

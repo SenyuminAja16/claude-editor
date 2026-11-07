@@ -44,8 +44,12 @@ Setelah itu, kalau hal tersebut berlaku untuk video berikutnya, **naikkan ke lap
 - berlaku untuk pasangan ID+EN (semua seri) → `channels/<pilar>/pilar.md` / `style-bible.md`
 - berlaku untuk satu seri → `channels/<pilar>/series/<seri>.md`
 - berlaku untuk satu channel → `channels/<pilar>/<channel>/`
+- mengubah **cara kerja** (langkah, urutan, cek, format, kebiasaan yang harus diulang) → **skill terkait** di `.claude/skills/`
+  dan, bila bisa dicek mesin, alatnya di `tools/` (permintaan pemilik 2026-11-07: skill terus diperbarui dari masukan & evaluasi)
 
-Lalu tambahkan satu baris di bagian "Riwayat perubahan" file yang diubah (tanggal + asal permintaan).
+Lalu tambahkan satu baris di bagian "Riwayat perubahan" file yang diubah (tanggal + asal permintaan), termasuk di SKILL.md.
+Cara melakukannya: skill `/feedback`. Setiap selesai satu tahap produksi, tanyakan pada diri sendiri apakah ada pelajaran
+(kesalahan, langkah yang terlewat, hal yang diulang manual) yang harus masuk skill agar tidak terulang — catat walau pemilik tidak memintanya.
 Keputusan besar juga dicatat di log keputusan `docs/PRD.md`.
 
 ## Konvensi

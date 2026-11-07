@@ -4,7 +4,7 @@ Prinsip umum ada di `guidelines/naskah-dan-hook.md`. File ini memuat pola hook *
 Status: **draf v1 (2026-11-07)**. Semua baris di bank hook adalah **[U] usulan**. Setiap klaim wajib dicek faktanya sebelum dipakai.
 
 ## Bank hook v2 (dari riset 2026-11-07, `reports/Hook menarik Selayang Bumi dan Passport Doodle.md`)
-Menggantikan bank usulan v1. ✓001 = fakta dari research.md video 001; ⚠️ = cek fakta dulu.
+Menggantikan bank usulan v1. ✓001 = fakta terverifikasi di riset pilot Jepang (`channels/_template/contoh/research.md`; pilot dihapus, cek ulang bila dipakai); ⚠️ = cek fakta dulu.
 
 | # | Pola · dasar | Template | Contoh | Teks layar 0–1 dtk | Aksi visual 0–3 dtk |
 |---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Checklist ini adalah turunan desain dari temuan di atas, bukan hasil pengukuran:
 |---|---|---|---|
 | Frame 0 (0,00 dtk) | Frame "jadi", bukan blank, fade, atau logo. Subjek sudah terlihat dan sudah bergerak. Kicker seri boleh ada, tetapi kecil. | Pelancong sudah di tengah reaksi (memegang botol, menoleh) di halaman jurnal krem, atau dua panel "di sini / di sana" | Pena sedang menggambar objek di halaman bergaris; garis sudah setengah jadi |
 | 0,0–0,3 dtk | Narasi mulai, tanpa jeda sunyi. Kata pertama atau kedua adalah kata benda atau negara spesifik. | "Kalau di sini **botol kosong**…" | "The **number one complaint**…" |
-| 0,3–1,0 dtk | Teks hook ≤6 kata di safe zone (caption maks. x 150–920 px sesuai `feedback.md` 001), terbaca tanpa suara, satu kata kunci kapital/berwarna | Pill kuning, Plus Jakarta Sans 800, kata kunci oranye | Tulisan tangan di atas stabilo, kata kunci dilingkari spidol |
+| 0,3–1,0 dtk | Teks hook ≤6 kata di safe zone (caption maks. x 150–920 px, `guidelines/visual.md`), terbaca tanpa suara, satu kata kunci kapital/berwarna | Pill kuning, Plus Jakarta Sans 800, kata kunci oranye | Tulisan tangan di atas stabilo, kata kunci dilingkari spidol |
 | 0,5–1,3 dtk | Satu "pop" kata kunci atau angka besar + SFX | "thunk" stempel / "plop" | Coretan pena + "scribble" SFX |
 | ~1,3 dtk | Potongan atau perubahan gerak pertama | Punch-in zoom 3% atau potong ke panel kedua | Snap stop-motion (`steps()`) ke gambar kedua |
 | 1,5–3,0 dtk | Kalimat 2 = twist atau taruhan; nama negara dan bendera sudah terlihat | Bendera Jepang bulat di sudut jurnal | Bendera doodle ber-rough.js |

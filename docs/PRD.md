@@ -14,7 +14,7 @@ TikTok, YouTube, Instagram, Facebook. Satu orang + agen. Kualitas & akurasi di a
 | Nama & handle 6 channel | ✅ diklaim |
 | Struktur proyek & panduan | ✅ kerangka dibuat 2026-11-07 |
 | Style bible & hook Dunia & Negara | 🟡 draf v1 terisi (label [U] belum diuji) — `reports/Style bible dan hook Selayang Bumi.md` |
-| Pilot `dunia-negara/videos/001-jepang-tanpa-tempat-sampah` | 🟡 riset fakta selesai (21 klaim) → naskah |
+| Video | ⬜ mulai dari nol (pilot Jepang dihapus 2026-11-07; contoh format di `channels/_template/contoh/`) |
 | Style bible & hook Tubuh & Sains, Kisah & Sejarah | 🟡 v1 + bank hook v2 terisi + tema mesin jalan (lab 7 seri × 2 bahasa lolos `check`) — `reports/Style bible pilar Sains dan Sejarah.md` |
 | Branding akun (logo, banner, bio) | ⬜ setelah style bible |
 | Suara final (kloning / ElevenLabs) | ⬜ terakhir |
@@ -40,6 +40,8 @@ TikTok, YouTube, Instagram, Facebook. Satu orang + agen. Kualitas & akurasi di a
 | 2026-11-07 | File musik `.mp3` tidak masuk git (±67 MB); hanya `library/music/tracks.json` + README yang di-commit (keputusan pemilik). |
 | 2026-11-07 | Musik latar: pustaka 23 trek CC0 (Freesound) di `library/music/`, `music_pool` per seri, rotasi otomatis per episode, −12 LUFS. |
 | 2026-11-07 | Hook ID & EN wajib beda pola (bukan terjemahan); bank hook v2 di `hooks.md` tiap channel. (`reports/Hook menarik Selayang Bumi dan Passport Doodle.md`) |
+| 2026-11-07 | Pilot 001 Jepang dihapus; produksi dimulai dari nol (permintaan pemilik). Pelajarannya tetap di panduan; arsip lengkap di git `e150061`. |
+| 2026-11-07 | Skill hidup: setiap masukan/evaluasi pemilik dan pelajaran agen selama produksi memperbarui skill terkait di `.claude/skills/` (lewat `/feedback`), bukan hanya panduan. |
 | 2026-11-07 | Topik sebaiknya menambah wawasan, tapi **tanpa aturan ketat** (pemilik: "jangan terlalu ketat dan pastikan saja isinya menarik"): tiap episode punya momen "oh, ternyata"; kolom "Sudut menarik (opsional)" di antrean. |
 | 2026-11-07 | Alur kerja berbasis skill (`/cari-topik` → `/riset-topik` → `/naskah` → `/reviu-ustaz` → `/evaluasi`, `/batch`, `/feedback`) + gerbang otomatis naskah/kepatuhan/sumber di `produce.sh`. Naskah wajib merujuk nomor klaim per adegan. |
 | 2026-11-07 | Bank hook v2 untuk Ngeh Sains, Secretly Why, Lembar Zaman, Kronika Tales (8 baris/seri + rencana pasangan ID/EN antrean 001–009). |
@@ -49,7 +51,7 @@ TikTok, YouTube, Instagram, Facebook. Satu orang + agen. Kualitas & akurasi di a
 - [x] Deep research style bible + hook Dunia & Negara → draf v1 di `style-bible.md`, `series/*.md`, `profile.md`, `hooks.md`
 - [ ] Verifikasi manual pemilik: hook nyata + view, tes dengar TTS ID (Gadis/Ardi) & EN, color picker pembanding, safe zone di app, lisensi font Caveat/Space Mono
 - [ ] Putuskan warna aksen per channel (oranye DNA vs aksen kontras)
-- [ ] Pilot 001 Jepang: riset → naskah ID+EN → storyboard → produksi → QA → review
+- [ ] Video pertama (dari nol): riset → naskah ID+EN → storyboard → produksi → QA → review → unggah
 - [ ] Perbaiki Antarctica di tekstur globe (`projects/test-globe`)
 - [ ] Branding Selayang Bumi & Passport Doodle
 - [x] Deep research tahap 2 & 3 → style bible, seri, profil, hook, bank topik, tema mesin, 41 trek musik

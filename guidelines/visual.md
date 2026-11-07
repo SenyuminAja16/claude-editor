@@ -32,7 +32,7 @@ Penonton harus merasa tiap episode baru, bukan template yang diganti teksnya. Di
   Cari dengan `python3 tools/hf/icons.py cari <kata> --html /tmp/ikon.html`. Pakai ikon yang **spesifik** ke cerita
   (beruang kutub, peti, pesawat), bukan ikon umum (centang, bintang) yang cocok di semua episode.
   ID dan EN boleh beda ikon: `{"id": "fluent:...", "en": "tabler:..."}`.
-- Setiap episode punya minimal satu **momen visual khas** yang hanya cocok untuk topik itu (mis. tong sampah di 001).
+- Setiap episode punya minimal satu **momen visual khas** yang hanya cocok untuk topik itu (mis. tong sampah yang memudar untuk topik tempat sampah Jepang).
 
 ## Catatan teknis HyperFrames/GSAP
 - Jangan animasikan `x`/`y` langsung pada `<g transform="translate(...)">`: GSAP menimpa posisinya. Bungkus dengan

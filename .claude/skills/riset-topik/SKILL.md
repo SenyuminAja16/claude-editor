@@ -14,7 +14,7 @@ Pesan ke pemilik dalam Bahasa Indonesia.
 1. `guidelines/riset-fakta.md` (format research.md, urutan kepercayaan sumber) dan `guidelines/kepatuhan.md` (tak bisa dilonggarkan).
 2. `guidelines/pemilihan-topik.md` (rubrik, gerbang, topik ulang).
 3. `channels/<pilar>/pilar.md`, `series/<seri>.md` (aturan sumber & sensitivitas seri), baris topik di `bank-topik.md` (skor + catatan).
-4. Contoh hasil yang baik: `channels/dunia-negara/videos/001-jepang-tanpa-tempat-sampah/research.md`.
+4. Contoh hasil yang baik: `channels/_template/contoh/research.md`.
 
 ## 1. Gerbang sebelum riset
 ```bash

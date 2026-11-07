@@ -20,6 +20,7 @@ satu baris di tabel yang sudah ada: `| YYYY-MM-DD | pemilik | <permintaan, kutip
 | satu seri | `channels/<pilar>/series/<seri>.md` |
 | satu channel (kulit, brand, hook, nada) | `channels/<pilar>/<channel>/profile.md` / `hooks.md` |
 | mesin/tema | `tools/…`, `channels/<pilar>/assets/<seri>/theme.py` + dokumentasi di `guidelines/produksi.md` |
+| **cara kerja agen** (langkah, urutan, cek, format laporan, kiat teknis) | **skill terkait** di `.claude/skills/<skill>/SKILL.md`: cari-topik, riset-topik, naskah, reviu-ustaz, evaluasi, batch, feedback |
 Ragu antara dua lapisan → tanyakan ke pemilik dengan satu pertanyaan, atau pilih yang lebih sempit dan sebutkan.
 Konflik dengan lapisan lain → sesuaikan juga file yang bertentangan (jangan biarkan dua aturan bertabrakan).
 
@@ -29,8 +30,18 @@ Konflik dengan lapisan lain → sesuaikan juga file yang bertentangan (jangan bi
 - Keputusan besar (arah channel, gaya, ritme, aturan baru yang mengubah produksi) → baris di log keputusan `docs/PRD.md`.
 - Kalau aturannya bisa dicek mesin, usulkan/terapkan cek di `cek_naskah.py`, `cek_kepatuhan.py`, atau `variasi.py`.
 
+## 3b. Perbarui skill (wajib bila menyentuh cara kerja)
+Permintaan pemilik 2026-11-07: setiap masukan & evaluasi selama produksi membuat skill terkait makin baik.
+- Petakan masukan ke skill tahapnya (topik → `/cari-topik`, sumber/fakta → `/riset-topik`, hook/nada/durasi → `/naskah`,
+  angka/pola menang → `/evaluasi`, reviu → `/reviu-ustaz`, ritme batch → `/batch`). Satu masukan bisa menyentuh panduan **dan** skill.
+- Ubah langkahnya di tempat (bukan menumpuk catatan di bawah), jaga SKILL.md tetap ringkas; hapus langkah yang terbukti tak berguna.
+- Pelajaran yang ditemukan agen sendiri (kesalahan, langkah terlewat, kerja manual berulang) juga masuk, walau pemilik tidak memintanya.
+- Bila aturan bisa dicek mesin → tambahkan ke `cek_naskah.py` / `cek_kepatuhan.py` (+ `kepatuhan-cek.json`) / `cek_sumber.py`.
+- Baris "Riwayat perubahan" di SKILL.md: tanggal + asal (kutip masukan pemilik / video NNN).
+
 ## 4. Lapor
-Satu-dua kalimat: dicatat di mana, dinaikkan ke mana, dan apa yang berubah untuk video berikutnya.
+Satu-dua kalimat: dicatat di mana, dinaikkan ke mana (panduan **dan** skill), dan apa yang berubah untuk video berikutnya.
 
 ## Riwayat perubahan
+- 2026-11-07 — langkah 3b "Perbarui skill" + lapisan cara kerja agen (pemilik: skill terkait terus di-update dari masukan/evaluasi).
 - 2026-11-07 — dibuat (permintaan pemilik: optimasi skill).

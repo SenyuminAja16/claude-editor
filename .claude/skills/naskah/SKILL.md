@@ -12,7 +12,7 @@ Argumen: folder video (`channels/<pilar>/videos/<NNN-slug>`) atau `<pilar> <NNN>
 `guidelines/naskah-dan-hook.md` → `guidelines/kepatuhan.md` → `channels/<pilar>/pilar.md` → `series/<seri>.md` (durasi, beat, aturan)
 → `profile.md` + `hooks.md` **kedua** channel (nada, kata terlarang, bank hook, "Rencana pasangan antrean") → `research.md` video
 (terutama "Bahan naskah", "Hook terpilih", "Dibuang", "Sensitivitas") → `feedback.md` video.
-Contoh lengkap: `channels/dunia-negara/videos/001-jepang-tanpa-tempat-sampah/composition/script.json`.
+Contoh format: `channels/_template/contoh/script.json`.
 
 ## 1. Kerangka
 - Beat mengikuti `series/<seri>.md` (mis. Mitos atau Fakta: mitos → jeda "menurutmu?" → bukti → **vonis ≤ dtk 5** → alasan → kartu sumber).

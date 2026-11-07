@@ -7,7 +7,7 @@ import json, pathlib, re
 REPO = pathlib.Path(__file__).resolve().parents[1]
 CH = REPO / "channels"
 STATUSES = ["riset", "naskah", "storyboard", "produksi", "qa", "review", "siap-upload", "tayang"]
-# kata/detik terukur dari TTS 001 Dunia & Negara (termasuk jeda antar-adegan)
+# kata/detik terukur dari TTS pilot Jepang (Ardi +18% / Andrew +8%, termasuk jeda antar-adegan)
 WPS = {"id": 2.37, "en": 2.91}
 DUR_DEFAULT, DUR_MAX = (60, 90), 120
 

@@ -1,11 +1,7 @@
 # Status studio — 2026-11-07
 
 ## dunia-negara
-Stok siap-upload: **0** 🔴 (target 6–9) · review 1
-
-| Video | Seri | Status | Judul ID | Cek GAGAL |
-|---|---|---|---|---|
-| 001-jepang-tanpa-tempat-sampah | cuma-di-negara-ini | review | Cuma di Jepang: Sampahmu Harus Dibawa Pulang | — |
+Stok siap-upload: **0** 🔴 (target 6–9) · 
 
 Antrean berikutnya: 002 Norwegia: dilarang meninggal di Longyearbyen 20 · 003 Darvaza, "Gerbang Neraka" Turkmenistan 21 · 004 Swiss: bunker nuklir untuk semua penduduk 22
 
@@ -19,7 +15,7 @@ Stok siap-upload: **0** 🔴 (target 6–9) · naskah 1
 
 | Video | Seri | Status | Judul ID | Cek GAGAL |
 |---|---|---|---|---|
-| 001-merinding-dengar-lagu | tubuhmu-ternyata | naskah | Kenapa Kita Merinding Dengar Lagu? | — |
+| 001-merinding-dengar-lagu | tubuhmu-ternyata | naskah | Kenapa Kita Merinding Dengar Lagu? | naskah:8✗ |
 
 Antrean berikutnya: 002 KM1 Mobil masuk air: ±60 dtk, pintu bukan jalan k · 003 MF1 Bunyi jari bikin radang sendi? Dokter Unger 6 · 004 TT9 11 hari tanpa tidur (Randy Gardner)
 
