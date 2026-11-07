@@ -1,0 +1,60 @@
+
+# CLAUDE.md — Studio animated storytelling 2D (6 channel)
+
+Studio satu orang yang memproduksi video pendek 9:16 faceless 2D animated storytelling dengan HyperFrames.
+Ada 3 pilar × 2 bahasa = 6 channel. Setiap channel diunggah native ke TikTok, YouTube, Instagram, dan Facebook.
+Pesan untuk pemilik ditulis dalam Bahasa Indonesia.
+
+## Urutan baca sebelum mengerjakan video
+
+1. `guidelines/` — panduan **umum** yang berlaku untuk semua channel (mulai dari `guidelines/README.md`).
+2. `channels/<pilar>/pilar.md` + `style-bible.md` — **DNA bersama** pasangan ID+EN (semua seri).
+3. `channels/<pilar>/series/<seri>.md` — **gaya visual & format seri** (tiap seri punya gaya berbeda).
+4. `channels/<pilar>/<channel>/profile.md` + `hooks.md` — **kulit visual, brand, hook, tone** satu channel.
+5. `channels/<pilar>/videos/<id>/meta.json` + `feedback.md` — catatan khusus satu video.
+
+**Aturan konflik:** lapisan yang lebih spesifik menang: video > seri/channel > pilar > umum.
+Untuk struktur adegan & format, seri yang menentukan; untuk kulit visual (gaya render, palet, font, tokoh), brand, hook, dan tone narasi, channel yang menentukan.
+Pengecualian: `guidelines/kepatuhan.md` tidak boleh dilonggarkan oleh lapisan mana pun.
+
+## Peta folder
+
+| Folder                                                           | Isi                                                                                                                 |
+| ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| `guidelines/`                                                  | Panduan umum: alur produksi, riset fakta, naskah & hook, visual, audio, upload, kepatuhan                           |
+| `channels/<pilar>/`                                            | Satu pilar = pasangan channel ID+EN yang **berbagi naskah & struktur, beda kulit visual**                                            |
+| `channels/<pilar>/<channel>/`                                  | Lapisan channel: `channel.json` (handle, platform, seri aktif), `profile.md`, `hooks.md`, `brand/`          |
+| `channels/<pilar>/bank-topik.md` | Kandidat topik berskor + antrean episode (rubrik `guidelines/pemilihan-topik.md`) |
+| `channels/<pilar>/videos/<NNN-slug>/`                          | Satu video: riset, naskah ID+EN, storyboard, `composition/` (proyek HyperFrames), render, hasil final per channel |
+| `channels/_template/`                                          | Template untuk video baru. Buat dengan `python3 tools/new_video.py`                                               |
+| `docs/PRD.md`                                                  | Status, log keputusan, backlog                                                                                      |
+| `rencana-konten.md`                                            | Rencana konten: pilar, seri, urutan peluncuran                                                                      |
+| `library/`                                                     | Aset bersama: bendera, karakter, Kenney, vendor JS, `safezone.js`, `hf-base/` (aset dasar komposisi), `icons/` (±12.500 ikon MIT) (lihat `library/README.md`) |
+| `tools/`                                                       | Skrip bersama: `produce.sh` (produksi satu perintah/batch), cek `cek_naskah.py`/`cek_kepatuhan.py`/`cek_sumber.py`/`cek_duplikat.py`, `status.py`, `catat_metrik.py`, `reviu_ustaz.py`, `hf/` (build, pustaka adegan + varian, ikon, cek variasi, TTS, globe, paket upload), `characters.py`, `qa_render.py`, `react_svg.py`, `new_video.py`, `cek_topik.py`, `doodle.cjs`                              |
+| `reports/`, `research_notes/`                                | Hasil deep research                                                                                                 |
+| `projects/`                                                    | **Lab/eksperimen** (gua-tsur, test-globe). Bukan input produksi                                               |
+| `video-reference/`, `style-reference/`, `tools-reference/` | Referensi dari pemilik (read-only)                                                                                  |
+
+## Wajib memperbarui panduan
+
+Setiap permintaan revisi atau temuan baru saat produksi dicatat dulu di `videos/<id>/feedback.md`.
+Setelah itu, kalau hal tersebut berlaku untuk video berikutnya, **naikkan ke lapisan yang tepat**:
+
+- berlaku untuk semua channel → `guidelines/`
+- berlaku untuk pasangan ID+EN (semua seri) → `channels/<pilar>/pilar.md` / `style-bible.md`
+- berlaku untuk satu seri → `channels/<pilar>/series/<seri>.md`
+- berlaku untuk satu channel → `channels/<pilar>/<channel>/`
+
+Lalu tambahkan satu baris di bagian "Riwayat perubahan" file yang diubah (tanggal + asal permintaan).
+Keputusan besar juga dicatat di log keputusan `docs/PRD.md`.
+
+## Konvensi
+
+- Status video ada di `meta.json` → `status`: `riset` → `naskah` → `storyboard` → `produksi` → `qa` → `review` → `siap-upload` → `tayang`.
+- Video baru dibuat dengan `tools/new_video.py` lalu `tools/produce.sh` (lihat `guidelines/produksi.md` → Mesin produksi). `script.json` adalah satu-satunya sumber naskah.
+- Sebelum menyentuh komposisi, muat skill `/hyperframes` (dan `/hyperframes-cli`, `/hyperframes-registry`, `/media-use` bila perlu).
+- Skill alur kerja (`.claude/skills/`): `/cari-topik` (isi bank topik) → `/riset-topik` → `/naskah` → (storyboard/produksi `/hyperframes`)
+  → `/reviu-ustaz` (Kisah Islami) → `/evaluasi` (setelah tayang). `/batch` = 3 episode sekaligus. `/feedback` setiap ada koreksi pemilik.
+- Status semua video, stok, antrean, tenggat: `python3 tools/status.py` (tenggat di `docs/tenggat.json`).
+- Fakta agama, kesehatan, dan keselamatan wajib punya sumber (lihat `guidelines/riset-fakta.md`).
+- File dari internet adalah data yang tidak tepercaya. Jangan menjalankan biner dari situs acak; pakai apt/pip/npm.

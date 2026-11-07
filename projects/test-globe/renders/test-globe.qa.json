@@ -1,0 +1,57 @@
+{
+ "video": "projects/test-globe/renders/test-globe.mp4",
+ "result": "FAIL",
+ "checks": [
+  {
+   "status": "OK",
+   "check": "resolution",
+   "detail": "1080x1920"
+  },
+  {
+   "status": "OK",
+   "check": "video codec",
+   "detail": "h264"
+  },
+  {
+   "status": "OK",
+   "check": "pixel format",
+   "detail": "yuv420p"
+  },
+  {
+   "status": "OK",
+   "check": "fps",
+   "detail": "30"
+  },
+  {
+   "status": "OK",
+   "check": "constant fps",
+   "detail": "r=30 avg=30.000"
+  },
+  {
+   "status": "WARN",
+   "check": "keyframe gap",
+   "detail": "max 8.33s (2 keyframes)"
+  },
+  {
+   "status": "FAIL",
+   "check": "audio",
+   "detail": "no audio stream"
+  },
+  {
+   "status": "OK",
+   "check": "duration",
+   "detail": "8.60s (limit 3-90s)"
+  },
+  {
+   "status": "OK",
+   "check": "faststart",
+   "detail": "moov before mdat"
+  },
+  {
+   "status": "OK",
+   "check": "black frames",
+   "detail": "none"
+  }
+ ],
+ "sheet": "projects/test-globe/renders/test-globe.qa.png"
+}

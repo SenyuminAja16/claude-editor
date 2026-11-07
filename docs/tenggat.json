@@ -1,0 +1,8 @@
+{
+  "_info": "Tenggat untuk tools/status.py. tanggal = YYYY-MM-DD. Tambah/hapus sesuai rencana-konten.md.",
+  "tenggat": [
+    {"tanggal": "2026-12-15", "apa": "Isra Mi'raj: riset + naskah + reviu ustaz (naskah & visual) selesai", "pilar": "kisah-sejarah", "seri": "kisah-islami"},
+    {"tanggal": "2027-01-05", "apa": "Isra Mi'raj tayang (Lembar Zaman)", "pilar": "kisah-sejarah", "seri": "kisah-islami"}
+  ],
+  "stok_target": [6, 9]
+}

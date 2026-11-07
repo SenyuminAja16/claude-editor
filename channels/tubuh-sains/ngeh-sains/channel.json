@@ -1,0 +1,40 @@
+{
+  "slug": "ngeh-sains",
+  "name": "Ngeh Sains",
+  "handle": "@ngehsains",
+  "language": "id",
+  "pillar": "tubuh-sains",
+  "sister_channel": "secretly-why",
+  "platforms": {
+    "youtube": {
+      "handle": "ngehsains",
+      "url": null,
+      "status": "diklaim"
+    },
+    "tiktok": {
+      "handle": "ngehsains",
+      "url": null,
+      "status": "diklaim"
+    },
+    "instagram": {
+      "handle": "ngehsains",
+      "url": null,
+      "status": "diklaim"
+    },
+    "facebook": {
+      "handle": "ngehsains",
+      "url": null,
+      "status": "diklaim"
+    }
+  },
+  "active_series": [
+    "tubuhmu-ternyata",
+    "kalau-kamu-mengalami-ini",
+    "mitos-atau-fakta"
+  ],
+  "voice": {
+    "draft_tts": "id-ID-ArdiNeural",
+    "final": "suara sendiri / kloning (belum)"
+  },
+  "created": "2026-11-07"
+}

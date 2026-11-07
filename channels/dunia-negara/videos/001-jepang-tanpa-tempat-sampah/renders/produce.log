@@ -1,0 +1,32 @@
+=== 001-jepang-tanpa-tempat-sampah (full, id en)
+id-ardi id-ID-ArdiNeural speech 98.1s
+en en-US-AndrewNeural speech 85.9s
+  check id: 0 error, 2 warning
+  sheet renders/001-id.sheet.jpg
+  check en: 0 error, 3 warning
+  sheet renders/001-en.sheet.jpg
+  Lint: 0 error(s), 2 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+  ⚠️  duration        107.50s (limit 3-120s; >90 s may not post as a Facebook Reel via API)
+  ✅ loudness        -14.1 LUFS (target -14)
+  ✅ true peak       -2.2 dBTP (max -1)
+  ✅ loudness range  2.7 LU
+  PASS: 0 fail, 2 warn  ·  safe-zone sheet: /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/001-jepang-tanpa-tempat-sampah/renders/001-id.qa.png
+  Lint: 0 error(s), 2 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+  ⚠️  duration        95.30s (limit 3-120s; >90 s may not post as a Facebook Reel via API)
+  ✅ loudness        -14.7 LUFS (target -14)
+  ✅ true peak       -2.0 dBTP (max -1)
+  ✅ loudness range  2.9 LU
+  PASS: 0 fail, 2 warn  ·  safe-zone sheet: /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/001-jepang-tanpa-tempat-sampah/renders/001-en.qa.png
+  final/selayang-bumi: video.mp4 13.0 MB, 91 caption, thumbnail @ 8.69s
+  final/passport-doodle: video.mp4 21.4 MB, 96 caption, thumbnail @ 5.84s
+=== 001-jepang-tanpa-tempat-sampah (animatic, id en)
+  naskah: - **PERINGATAN** ID: durasi 107 dtk di luar format seri 60–90 dtk (terukur (build)).
+  naskah: - **PERINGATAN** pola hook ID dan EN sama (1); wajib beda pola, bukan terjemahan.
+  check id: 0 error, 2 warning
+  sheet renders/001-id.sheet.jpg
+  check en: 0 error, 3 warning
+  sheet renders/001-en.sheet.jpg
+  variasi: - **PERINGATAN** hanya 0 ikon berbeda. Tambah ikon (cari: `python3 tools/hf/icons.py cari <kata>`).
+  variasi: - **PERINGATAN** hanya 0 ikon berbeda. Tambah ikon (cari: `python3 tools/hf/icons.py cari <kata>`).

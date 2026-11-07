@@ -1,0 +1,409 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"globe\"> is a timeline element that contains nested <canvas id=\"globe-canvas\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#globe",
+        "dataAttributes": {},
+        "sourceFile": "/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/001-jepang-tanpa-tempat-sampah/composition/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"globe\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 1480 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/001-jepang-tanpa-tempat-sampah/composition/compositions/captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      }
+    ],
+    "filesScanned": 17
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 6,
+    "findings": [
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.966,
+        "selector": "#h00-zoom > text:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -249.6,
+          "top": 511.2,
+          "right": -130.72,
+          "bottom": 585.12,
+          "width": 118.88,
+          "height": 73.92
+        },
+        "containerSelector": "#root",
+        "text": "di sini",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 249.6
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/h00.html",
+        "bbox": {
+          "x": -249.6,
+          "y": 511.2,
+          "width": 118.88,
+          "height": 73.92
+        },
+        "firstSeen": 5.966,
+        "lastSeen": 5.966,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.966
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 5.966,
+        "selector": "#h00-zoom",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -294.4,
+          "top": 488.8,
+          "right": 803.2,
+          "bottom": 1071.2,
+          "width": 1097.6,
+          "height": 582.4
+        },
+        "containerSelector": "#h00-stage > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 294.4
+        },
+        "dataAttributes": {
+          "data-svg-origin": "795 780"
+        },
+        "sourceFile": "compositions/h00.html",
+        "bbox": {
+          "x": -294.4,
+          "y": 488.8,
+          "width": 1097.6,
+          "height": 582.4
+        },
+        "firstSeen": 5.966,
+        "lastSeen": 5.966,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.966
+        ]
+      },
+      {
+        "code": "canvas_content_at_edge",
+        "severity": "info",
+        "time": 17.898,
+        "selector": "#globe-canvas",
+        "message": "Canvas content touches the frame edge (left, right).",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "containerSelector": "#root",
+        "fixHint": "Keep drawn text inside the visible part of the canvas, or mark intentional full-bleed art with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "dataAttributes": {
+          "data-engine": "three.js r184"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "firstSeen": 17.898,
+        "lastSeen": 17.898,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.898
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 53.695,
+        "selector": "#s05-tm > text:nth-of-type(1)",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": 774.63,
+          "top": 975.32,
+          "right": 1083.89,
+          "bottom": 1041.82,
+          "width": 309.26,
+          "height": 66.5
+        },
+        "containerSelector": "#s05-stage > svg:nth-of-type(1)",
+        "text": "Tokyo Metro",
+        "fixHint": "Text is 309px x 67px inside 1080px x 1920px and overflows by up to 4px; widen the container to at least ~1084px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 3.89
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s05.html",
+        "bbox": {
+          "x": 774.63,
+          "y": 975.32,
+          "width": 309.26,
+          "height": 66.5
+        },
+        "firstSeen": 53.695,
+        "lastSeen": 53.695,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          53.695
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 53.695,
+        "selector": "#s05-tm > text:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": 774.63,
+          "top": 957.03,
+          "right": 1083.89,
+          "bottom": 1041.82,
+          "width": 309.26,
+          "height": 84.79
+        },
+        "containerSelector": "#root",
+        "text": "Tokyo Metro",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 3.89
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/s05.html",
+        "bbox": {
+          "x": 774.63,
+          "y": 957.03,
+          "width": 309.26,
+          "height": 84.79
+        },
+        "firstSeen": 53.695,
+        "lastSeen": 53.695,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          53.695
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 53.695,
+        "selector": "#s05-tm",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 739.83,
+          "top": 947.16,
+          "right": 1119.29,
+          "bottom": 1060.39,
+          "width": 379.46,
+          "height": 113.23
+        },
+        "containerSelector": "#s05-stage > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 39.29
+        },
+        "dataAttributes": {
+          "data-svg-origin": "-1.1368683772161603e-13 0"
+        },
+        "sourceFile": "compositions/s05.html",
+        "bbox": {
+          "x": 739.83,
+          "y": 947.16,
+          "width": 379.46,
+          "height": 113.23
+        },
+        "firstSeen": 53.695,
+        "lastSeen": 53.695,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          53.695
+        ]
+      }
+    ],
+    "duration": 107.39,
+    "samples": [
+      5.966,
+      17.898,
+      29.831,
+      41.763,
+      53.695,
+      65.627,
+      77.559,
+      89.492,
+      101.424
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 6,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      5.966,
+      29.831,
+      53.695,
+      77.559,
+      101.424
+    ],
+    "checked": 45,
+    "passed": 45
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.17900000000000205,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "53944dc9-a66c-4c5d-9573-403367fbd357",
+    "revision": "8f8f5f97-f54b-4611-a99b-b4fe7753bdb5",
+    "report": "/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/001-jepang-tanpa-tempat-sampah/composition/.hyperframes/artifacts/checks/53944dc9-a66c-4c5d-9573-403367fbd357.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.19",
+    "latestVersion": "0.9.19",
+    "updateAvailable": false,
+    "checkedAt": "2026-11-07T09:38:03.170Z",
+    "skillsOutdated": 0,
+    "skillsMissing": 0
+  }
+}

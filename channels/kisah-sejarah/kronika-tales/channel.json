@@ -1,0 +1,40 @@
+{
+  "slug": "kronika-tales",
+  "name": "Kronika Tales",
+  "handle": "@kronikatales",
+  "language": "en",
+  "pillar": "kisah-sejarah",
+  "sister_channel": "lembar-zaman",
+  "platforms": {
+    "youtube": {
+      "handle": "kronikatales",
+      "url": null,
+      "status": "diklaim"
+    },
+    "tiktok": {
+      "handle": "kronikatales",
+      "url": null,
+      "status": "diklaim"
+    },
+    "instagram": {
+      "handle": "kronikatales",
+      "url": null,
+      "status": "diklaim"
+    },
+    "facebook": {
+      "handle": "kronikatales",
+      "url": null,
+      "status": "diklaim"
+    }
+  },
+  "active_series": [
+    "kisah-nyata-luar-biasa",
+    "asal-usul-merek",
+    "sejarah-jarang-diceritakan"
+  ],
+  "voice": {
+    "draft_tts": null,
+    "final": "suara sendiri / kloning (belum)"
+  },
+  "created": "2026-11-07"
+}

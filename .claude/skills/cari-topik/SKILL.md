@@ -1,0 +1,42 @@
+---
+name: cari-topik
+description: Isi dan rawat bank topik satu pilar — cari kandidat baru, cek duplikat, cek permintaan YouTube sekaligus (cek_topik --batch), skor rubrik 23 poin, susun antrean rotasi seri. Pakai saat pemilik minta "cari topik", "tambah kandidat", "antrean tipis", "/cari-topik <pilar> [seri] [jumlah]", atau status.py menunjukkan antrean < 6.
+---
+
+# Cari topik → bank-topik.md
+
+Argumen: `<pilar> [kode-seri] [jumlah, default 8]`. Pesan ke pemilik dalam Bahasa Indonesia.
+
+## 0. Baca
+`guidelines/pemilihan-topik.md` (rubrik A–G, gerbang, topik ulang) → `guidelines/kepatuhan.md` → `channels/<pilar>/pilar.md`
+→ `series/*.md` → `channels/<pilar>/bank-topik.md` (antrean, skor lengkap, "Ditahan", "Jenuh", catatan celah).
+`python3 tools/status.py <pilar>` untuk melihat stok & antrean.
+
+## 1. Kandidat
+- Fokus seri yang stoknya paling tipis (catatan "Celah" di bank-topik). Target per putaran: `jumlah` kandidat lolos skor ≥ 18.
+- Sumber ide: pertanyaan nyata (YouTube/Google "kenapa…", "apa jadinya kalau…"), kalender (peringatan, musim), berita
+  ilmiah/sejarah terbaru yang sudah mapan, topik yang ditanyakan di komentar (kalau ada data), sudut baru dari topik jenuh.
+- Tulis tiap kandidat sebagai **satu kalimat janji** + kode baru (lanjutkan nomor seri, mis. MF12).
+- Buang di awal: yang masuk "Ditahan", sejarah sensitif/politik aktif (`kepatuhan.md`), tragedi baru, tanpa taruhan.
+
+## 2. Cek
+```bash
+python3 tools/cek_duplikat.py --topik "<kalimat janji>" [--negara iso2]   # per kandidat
+python3 tools/cek_topik.py --batch <scratchpad>/kandidat.txt --json <scratchpad>/hasil.json
+#   kandidat.txt: KODE | kueri EN | kueri ID
+```
+Skor C diambil dari hasil batch. Lihat judul teratas untuk menilai G (sudut sudah dipakai?).
+Gerbang fakta: cari cepat 2 sumber kredibel untuk inti cerita (cukup tautan kandidat; riset penuh nanti di `/riset-topik`).
+
+## 3. Skor & tulis
+- Isi tabel "Skor lengkap" di `bank-topik.md` dengan format baris yang sudah ada: kalimat janji, data permintaan, sumber kandidat,
+  A B C D E F G, **total**, catatan risiko. Skor dari data, bukan selera; jelaskan angka yang dipertanyakan.
+- ≥ 18 → kandidat antrean · 15–17 → perkuat sudut (B/G) atau jadikan kompilasi · < 15 → buang (catat alasannya singkat).
+- Susun ulang "Antrean" mengikuti rotasi seri pilar; aturan jarak (negara/tema sama ≥ 3 episode; topik ulang ≥ 30).
+- Baris Riwayat di bank-topik.md.
+
+## 4. Lapor
+Tabel ringkas kandidat baru (kode, janji, skor, alasan), perubahan antrean, dan stok per seri setelahnya.
+
+## Riwayat perubahan
+- 2026-11-07 — dibuat (permintaan pemilik: optimasi skill).

@@ -1,0 +1,41 @@
+{
+  "slug": "lembar-zaman",
+  "name": "Lembar Zaman",
+  "handle": "@lembarzaman",
+  "language": "id",
+  "pillar": "kisah-sejarah",
+  "sister_channel": "kronika-tales",
+  "platforms": {
+    "youtube": {
+      "handle": "lembarzaman",
+      "url": null,
+      "status": "diklaim"
+    },
+    "tiktok": {
+      "handle": "lembarzaman",
+      "url": null,
+      "status": "diklaim"
+    },
+    "instagram": {
+      "handle": "lembarzaman",
+      "url": null,
+      "status": "diklaim"
+    },
+    "facebook": {
+      "handle": "lembarzaman",
+      "url": null,
+      "status": "diklaim"
+    }
+  },
+  "active_series": [
+    "kisah-nyata-luar-biasa",
+    "asal-usul-merek",
+    "sejarah-jarang-diceritakan",
+    "kisah-islami"
+  ],
+  "voice": {
+    "draft_tts": "id-ID-ArdiNeural",
+    "final": "suara sendiri / kloning (belum)"
+  },
+  "created": "2026-11-07"
+}

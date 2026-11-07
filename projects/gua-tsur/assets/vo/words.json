@@ -1,0 +1,317 @@
+{
+ "s1": [
+  {
+   "text": "Malam",
+   "start": 0.1,
+   "end": 0.499
+  },
+  {
+   "text": "hijrah.",
+   "start": 0.499,
+   "end": 1.204
+  },
+  {
+   "text": "Rasulullah",
+   "start": 2.098,
+   "end": 2.843
+  },
+  {
+   "text": "dan",
+   "start": 2.843,
+   "end": 3.015
+  },
+  {
+   "text": "Abu",
+   "start": 3.015,
+   "end": 3.228
+  },
+  {
+   "text": "Bakar",
+   "start": 3.228,
+   "end": 3.587
+  },
+  {
+   "text": "bersembunyi",
+   "start": 3.587,
+   "end": 4.199
+  },
+  {
+   "text": "di",
+   "start": 4.199,
+   "end": 4.332
+  },
+  {
+   "text": "Gua",
+   "start": 4.332,
+   "end": 4.531
+  },
+  {
+   "text": "Tsur.",
+   "start": 4.531,
+   "end": 4.983
+  }
+ ],
+ "s2": [
+  {
+   "text": "Langkah",
+   "start": 0.117,
+   "end": 0.462
+  },
+  {
+   "text": "kaki",
+   "start": 0.462,
+   "end": 0.728
+  },
+  {
+   "text": "kaum",
+   "start": 0.728,
+   "end": 0.981
+  },
+  {
+   "text": "Quraisy",
+   "start": 0.981,
+   "end": 1.34
+  },
+  {
+   "text": "berhenti,",
+   "start": 1.34,
+   "end": 2.018
+  },
+  {
+   "text": "tepat",
+   "start": 2.311,
+   "end": 2.63
+  },
+  {
+   "text": "di",
+   "start": 2.63,
+   "end": 2.723
+  },
+  {
+   "text": "mulut",
+   "start": 2.723,
+   "end": 2.976
+  },
+  {
+   "text": "gua.",
+   "start": 2.976,
+   "end": 3.441
+  }
+ ],
+ "s3": [
+  {
+   "text": "Abu",
+   "start": 0.102,
+   "end": 0.421
+  },
+  {
+   "text": "Bakar",
+   "start": 0.421,
+   "end": 0.673
+  },
+  {
+   "text": "berbisik,",
+   "start": 0.673,
+   "end": 1.365
+  },
+  {
+   "text": "seandainya",
+   "start": 1.644,
+   "end": 2.243
+  },
+  {
+   "text": "mereka",
+   "start": 2.243,
+   "end": 2.495
+  },
+  {
+   "text": "melihat",
+   "start": 2.495,
+   "end": 2.801
+  },
+  {
+   "text": "ke",
+   "start": 2.801,
+   "end": 2.868
+  },
+  {
+   "text": "bawah",
+   "start": 2.868,
+   "end": 3.107
+  },
+  {
+   "text": "kaki",
+   "start": 3.107,
+   "end": 3.306
+  },
+  {
+   "text": "mereka,",
+   "start": 3.306,
+   "end": 3.892
+  },
+  {
+   "text": "kita",
+   "start": 4.171,
+   "end": 4.437
+  },
+  {
+   "text": "pasti",
+   "start": 4.437,
+   "end": 4.743
+  },
+  {
+   "text": "terlihat.",
+   "start": 4.743,
+   "end": 5.407
+  }
+ ],
+ "s4": [
+  {
+   "text": "Rasulullah",
+   "start": 0.1,
+   "end": 0.712
+  },
+  {
+   "text": "menjawab,",
+   "start": 0.712,
+   "end": 1.416
+  },
+  {
+   "text": "jangan",
+   "start": 1.656,
+   "end": 2.041
+  },
+  {
+   "text": "bersedih.",
+   "start": 2.042,
+   "end": 2.706
+  },
+  {
+   "text": "Sesungguhnya,",
+   "start": 3.602,
+   "end": 4.533
+  },
+  {
+   "text": "Allah",
+   "start": 4.826,
+   "end": 5.131
+  },
+  {
+   "text": "bersama",
+   "start": 5.131,
+   "end": 5.49
+  },
+  {
+   "text": "kita.",
+   "start": 5.49,
+   "end": 6.022
+  }
+ ],
+ "s5": [
+  {
+   "text": "Menurut",
+   "start": 0.102,
+   "end": 0.474
+  },
+  {
+   "text": "kamu,",
+   "start": 0.474,
+   "end": 1.019
+  },
+  {
+   "text": "apa",
+   "start": 1.325,
+   "end": 1.551
+  },
+  {
+   "text": "yang",
+   "start": 1.551,
+   "end": 1.671
+  },
+  {
+   "text": "membuat",
+   "start": 1.671,
+   "end": 1.95
+  },
+  {
+   "text": "hati",
+   "start": 1.95,
+   "end": 2.189
+  },
+  {
+   "text": "tetap",
+   "start": 2.189,
+   "end": 2.442
+  },
+  {
+   "text": "tenang,",
+   "start": 2.442,
+   "end": 2.921
+  },
+  {
+   "text": "saat",
+   "start": 3.16,
+   "end": 3.439
+  },
+  {
+   "text": "keadaan",
+   "start": 3.439,
+   "end": 3.838
+  },
+  {
+   "text": "paling",
+   "start": 3.838,
+   "end": 4.038
+  },
+  {
+   "text": "genting?",
+   "start": 4.038,
+   "end": 4.53
+  },
+  {
+   "text": "Tulis",
+   "start": 5.423,
+   "end": 5.849
+  },
+  {
+   "text": "di",
+   "start": 5.849,
+   "end": 5.942
+  },
+  {
+   "text": "komentar.",
+   "start": 5.942,
+   "end": 6.66
+  },
+  {
+   "text": "Follow,",
+   "start": 7.552,
+   "end": 8.15
+  },
+  {
+   "text": "kita",
+   "start": 8.429,
+   "end": 8.682
+  },
+  {
+   "text": "lanjut",
+   "start": 8.682,
+   "end": 9.041
+  },
+  {
+   "text": "di",
+   "start": 9.041,
+   "end": 9.147
+  },
+  {
+   "text": "part",
+   "start": 9.147,
+   "end": 9.36
+  },
+  {
+   "text": "dua.",
+   "start": 9.36,
+   "end": 9.826
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+# Profil channel — Secretly Why (`@secretlywhy`)
+
+Bahasa: **Inggris** · Pilar: Tubuh & Sains · Channel saudara: Ngeh Sains (berbagi struktur, beda kulit).
+Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md`. [T] bersumber · [U] usulan.
+
+## Identitas
+- **Makna nama:** apa yang *diam-diam* terjadi di dalam tubuhmu — metafora "pemindai" yang menyingkap. [U]
+- **Janji:** "The hidden reason behind what your body does — and what to do when things go wrong." [U]
+- **Penulisan:** "Secretly Why". Handle `@secretlywhy`.
+
+## Penonton
+- Global English: AS/UK + India/Filipina (penutur L2 → kalimat pendek, caption 1–3 kata, ditahan sedikit lebih lama). [U]
+- [T] Zack D. Films (29,3 jt) dan SciShow membuktikan permintaan: "How To Get Water Out Of Your Ear 🤔" 50 jt, "What To Do If Your Car Sinks? 😨" 22 jt.
+
+## Tone & suara narasi
+- "you / your body", kalimat pendek, kata kerja tubuh yang konkret, satu kata pembalik "secretly/actually". Tenang, presisi, sedikit kering. [U]
+- Sumber: dua lembaga dari negara berbeda (mis. NHS + CDC) supaya tidak bertentangan dengan otoritas lokal penonton mana pun.
+- Tempo: ±130–145 kata/50 dtk. TTS draf: en-US-AndrewNeural (sama dengan Passport Doodle; pertimbangkan suara EN lain agar beda channel).
+
+## Gaya visual channel — kulit "Night Scan"
+Lihat `../style-bible.md` §0. Malam #0B1020 + grid, magenta #FF5FA2 (brand), lime #B6FF5C (kata aktif caption), cyan hanya garis pindai,
+Bricolage Grotesque / Lexend, **tanpa maskot**, organ tanpa wajah, gerak presisi tanpa pantul, ikon Tabler.
+
+## Brand
+- Logo: reticle magenta dengan titik lime di tengah (`brand/final/`, belum dibuat).
+- Kicker: label HUD mono dengan titik status lime. CTA: "Send this to someone who…", "Save this — you might need it."
+
+## Aturan khusus channel
+- Frame akhir survival: "call your local emergency number" — **jangan** hardcode 911.
+- `#shorts #science` di deskripsi, bukan di judul.
+
+## Riwayat perubahan
+- 2026-11-07 — v1 dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
+- 2026-11-07 — dibuat.

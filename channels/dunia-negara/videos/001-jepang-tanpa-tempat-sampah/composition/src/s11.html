@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .ttl { position: absolute; left: 80px; right: 80px; top: 316px; font: 800 78px/1.05 var(--font); color: var(--navy); letter-spacing: -0.02em; }
+  </style>
+  <div id="root" data-composition-id="s11" data-width="1080" data-height="1920">
+    <div class="stage" id="s11-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+        <g stroke="#14213D" stroke-width="5" stroke-linejoin="round">
+          <rect x="20" y="540" width="250" height="490" fill="#D9CBB3"/><rect x="50" y="580" width="190" height="130" rx="8" fill="#E4572E"/>
+          <rect x="290" y="600" width="200" height="430" fill="#bfe3ec"/><rect x="315" y="630" width="150" height="100" rx="8" fill="#FFC93C"/>
+          <rect x="510" y="560" width="260" height="470" fill="#F4A261"/><rect x="540" y="590" width="200" height="150" rx="8" fill="#2A9D8F"/>
+          <rect x="790" y="620" width="270" height="410" fill="#D9CBB3"/><rect x="820" y="650" width="210" height="110" rx="8" fill="#9ED8E6"/>
+        </g>
+        <rect x="0" y="1030" width="1080" height="890" fill="#4b5263"/>
+        <g fill="#F6EFE3" opacity="0.9"><path d="M60 1110 L150 1110 L120 1300 L20 1300 Z M220 1110 L310 1110 L300 1300 L200 1300 Z M380 1110 L470 1110 L480 1300 L380 1300 Z M540 1110 L630 1110 L660 1300 L560 1300 Z M700 1110 L790 1110 L840 1300 L740 1300 Z M860 1110 L950 1110 L1020 1300 L920 1300 Z"/></g>
+        <rect x="0" y="1024" width="1080" height="12" fill="#14213D"/>
+        <g class="nbin" transform="translate(150 1030)"><g stroke="#14213D" stroke-width="5" stroke-linejoin="round"><path d="M-40 -130 H40 L34 0 H-34 Z" fill="#F6EFE3"/><rect x="-48" y="-150" width="96" height="24" rx="8" fill="#2A9D8F"/></g></g> <g class="nbin" transform="translate(400 1030)"><g stroke="#14213D" stroke-width="5" stroke-linejoin="round"><path d="M-40 -130 H40 L34 0 H-34 Z" fill="#F6EFE3"/><rect x="-48" y="-150" width="96" height="24" rx="8" fill="#2A9D8F"/></g></g> <g class="nbin" transform="translate(940 1030)"><g stroke="#14213D" stroke-width="5" stroke-linejoin="round"><path d="M-40 -130 H40 L34 0 H-34 Z" fill="#F6EFE3"/><rect x="-48" y="-150" width="96" height="24" rx="8" fill="#2A9D8F"/></g></g>
+        <g id="s11-walker" transform="translate(660 1062)"><g id="s11-p">{{PELANCONG "s11-pel", 0, 0, 420, True, "stand"}}</g></g>
+        <g transform="translate(300 830) rotate(-8)"><g id="s11-ticket">
+          <rect x="-150" y="-110" width="300" height="220" rx="14" fill="#fffaf1" stroke="#14213D" stroke-width="6"/>
+          <rect x="-150" y="-110" width="300" height="60" rx="14" fill="#D62828" stroke="#14213D" stroke-width="6"/>
+          <text x="0" y="-66" text-anchor="middle" font-family="Noto Sans JP" font-weight="700" font-size="38" fill="#F6EFE3">過料</text>
+          <text x="0" y="40" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="64" fill="#14213D">¥2,000</text>
+        </g></g>
+        <text id="s11-wow" x="770" y="560" font-family="Jakarta" font-weight="800" font-size="120" fill="#E4572E" stroke="#14213D" stroke-width="6" paint-order="stroke">!</text>
+      </svg>
+      <div class="ttl" id="s11-t">{{T}}</div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s11-stage svg > g:first-of-type rect", { scaleY: 0.5, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.45, ease: "back.out(1.6)", stagger: 0.02 }, 0);
+      tl.fromTo("#s11-walker", { x: 1200 }, { x: 660, duration: 0.8, ease: "power2.out" }, 0.1);
+      tl.fromTo(".nbin", { scale: 0, transformOrigin: "50% 100%" }, { scale: 1, duration: 0.35, ease: "back.out(3)", stagger: 0.35 }, D * 0.35);
+      tl.fromTo("#s11-ticket", { y: -260, rotation: 28, opacity: 0 }, { y: 0, rotation: 0, opacity: 1, duration: 0.5, ease: "back.out(1.4)", transformOrigin: "50% 50%" }, D * 0.68);
+      tl.fromTo("#s11-t", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(2)" }, D * 0.68);
+      tl.fromTo("#s11-p", { y: 0 }, { y: -50, duration: 0.18, yoyo: true, repeat: 1, ease: "power2.out" }, D * 0.7);
+      tl.fromTo("#s11-wow", { scale: 0, svgOrigin: "800 520" }, { scale: 1, duration: 0.25, ease: "back.out(3)" }, D * 0.7);
+      tl.to("#s11-stage", { opacity: 0, duration: 0.25, ease: "power2.in" }, D - 0.25);
+      window.__timelines["s11"] = tl;
+    })();
+  </script>
+</template>

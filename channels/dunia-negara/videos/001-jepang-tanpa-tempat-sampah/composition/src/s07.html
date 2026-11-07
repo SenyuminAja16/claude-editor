@@ -1,0 +1,35 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .ttl { position: absolute; left: 80px; right: 80px; top: 316px; font: 800 78px/1.05 var(--font); color: var(--navy); letter-spacing: -0.02em; }
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920">
+    <div class="stage" id="s07-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+        <rect x="0" y="1030" width="1080" height="890" fill="#E9E1D2"/><rect x="0" y="1024" width="1080" height="12" fill="#14213D"/>
+        <g id="s07-walker" transform="translate(470 1062)"><g id="s07-p">{{PELANCONG "s07-pel", 0, 0, 520, False, "stand"}}</g></g>
+        <text id="s07-q" x="700" y="820" font-family="Jakarta" font-weight="800" font-size="300" fill="#E4572E" stroke="#14213D" stroke-width="8" paint-order="stroke">?</text>
+        <g fill="#FFC93C" stroke="#14213D" stroke-width="4" stroke-linejoin="round">
+          <path id="s07-k1" d="M180 760 l10 26 26 10 -26 10 -10 26 -10 -26 -26 -10 26 -10 Z"/>
+          <path id="s07-k2" d="M260 960 l8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8 Z"/>
+          <path id="s07-k3" d="M900 960 l8 20 20 8 -20 8 -8 20 -8 -20 -20 -8 20 -8 Z"/>
+        </g>
+      </svg>
+      <div class="ttl" id="s07-t">{{T}}</div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s07-t", { opacity: 0, scale: 0.8, transformOrigin: "0% 50%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.0);
+      tl.fromTo("#s07-q", { scale: 0, rotation: -30, svgOrigin: "780 820" }, { scale: 1, rotation: 0, duration: 0.4, ease: "back.out(3)" }, 0.15);
+      tl.fromTo("#s07-p", { rotation: 0, svgOrigin: "0 0" }, { rotation: -4, duration: 0.25, yoyo: true, repeat: 3, ease: "sine.inOut" }, 0.3);
+      ["#s07-k1", "#s07-k2", "#s07-k3"].forEach((k, i) => tl.fromTo(k, { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, rotation: 45, duration: 0.4, ease: "back.out(3)" }, 0.4 + i * 0.2));
+      tl.to("#s07-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>

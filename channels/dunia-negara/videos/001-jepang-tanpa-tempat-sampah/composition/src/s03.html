@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .ttl { position: absolute; left: 80px; right: 80px; top: 316px; font: 800 78px/1.05 var(--font); color: var(--navy); letter-spacing: -0.02em; }
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1080" data-height="1920">
+    <div class="stage" id="s03-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+        <g id="s03-plat" opacity="0"><g stroke="#14213D" stroke-width="5" stroke-linejoin="round">
+          <rect x="0" y="520" width="1080" height="510" fill="#d8d2c6"/>
+          <path d="M140 1030 V700 C140 600 380 600 380 700 V1030 Z" fill="#3a4560"/>
+          <path d="M700 1030 V700 C700 600 940 600 940 700 V1030 Z" fill="#3a4560"/>
+          <rect x="480" y="560" width="120" height="470" fill="#c9c1b2"/>
+          <rect x="430" y="600" width="220" height="70" rx="10" fill="#F6EFE3"/>
+          <rect x="0" y="1030" width="1080" height="70" fill="#b9b2a5"/>
+          <rect x="0" y="1030" width="1080" height="16" fill="#FFC93C"/>
+        </g></g>
+        <g id="s03-cal">
+          <rect x="300" y="540" width="480" height="460" rx="26" fill="#F6EFE3" stroke="#14213D" stroke-width="6"/>
+          <path d="M300 566 a26 26 0 0 1 26 -26 h428 a26 26 0 0 1 26 26 v84 h-480 Z" fill="#E4572E" stroke="#14213D" stroke-width="6"/>
+          <g fill="#F6EFE3" stroke="#14213D" stroke-width="5"><rect x="380" y="510" width="24" height="64" rx="12"/><rect x="676" y="510" width="24" height="64" rx="12"/></g>
+          <text x="540" y="880" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="150" fill="#14213D">{{T}}</text>
+          <g stroke="#14213D" stroke-width="4" opacity="0.25"><line x1="340" y1="930" x2="740" y2="930"/><line x1="340" y1="960" x2="640" y2="960"/></g>
+        </g>
+      </svg>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s03-cal", { y: 80, opacity: 0, rotation: -6, svgOrigin: "540 770" }, { y: 0, opacity: 1, rotation: 0, duration: 0.5, ease: "back.out(1.7)" }, 0.05);
+      tl.to("#s03-cal", { y: -12, duration: 1.4, ease: "sine.inOut" }, 0.6);
+      // page flips away, the empty platform remains (symbolic only)
+      tl.to("#s03-stage", { opacity: 0, duration: 0.25, ease: "power2.in" }, D - 0.25);
+      window.__timelines["s03"] = tl;
+    })();
+  </script>
+</template>

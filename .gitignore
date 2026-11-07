@@ -1,0 +1,25 @@
+# lingkungan & cache
+tools/.cache/
+tools/.venv/
+node_modules/
+__pycache__/
+.hyperframes/
+# hasil build (dibuat ulang oleh tools/hf/build.py)
+channels/**/composition/index.html
+channels/**/composition/compositions/
+channels/**/composition/build-*.json
+# video besar (render & final); simpan di luar git
+*.mp4
+*.mov
+*.raw.mp4
+# rahasia
+.env
+.env.*
+
+# musik latar (±67 MB) — file audio tidak di-commit; daftar + tautan sumber tetap di tracks.json & README.md
+library/music/*.mp3
+library/music/audisi/
+library/hf-base/assets/music/*.mp3
+channels/*/videos/*/composition/assets/music/*.mp3
+# salinan PDF sumber riset (hak cipta pihak lain)
+channels/*/videos/*/sumber/

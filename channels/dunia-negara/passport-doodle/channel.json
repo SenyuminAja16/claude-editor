@@ -1,0 +1,40 @@
+{
+  "slug": "passport-doodle",
+  "name": "Passport Doodle",
+  "handle": "@passportdoodle",
+  "language": "en",
+  "pillar": "dunia-negara",
+  "sister_channel": "selayang-bumi",
+  "platforms": {
+    "youtube": {
+      "handle": "passportdoodle",
+      "url": null,
+      "status": "diklaim"
+    },
+    "tiktok": {
+      "handle": "passportdoodle",
+      "url": null,
+      "status": "diklaim"
+    },
+    "instagram": {
+      "handle": "passportdoodle",
+      "url": null,
+      "status": "diklaim"
+    },
+    "facebook": {
+      "handle": "passportdoodle",
+      "url": null,
+      "status": "diklaim"
+    }
+  },
+  "active_series": [
+    "cuma-di-negara-ini",
+    "aturan-teraneh",
+    "tempat-misterius"
+  ],
+  "voice": {
+    "draft_tts": null,
+    "final": "suara sendiri / kloning (belum)"
+  },
+  "created": "2026-11-07"
+}

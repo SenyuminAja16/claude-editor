@@ -1,0 +1,40 @@
+# Seri: Cuma di Negara Ini / Only in This Country
+
+Peran: **rotasi ke-1 (pembuka)** · No. di rencana: #1
+
+## Konsep
+Keunikan sebuah negara diceritakan lewat tokoh. Elemen visual: cap paspor ("Selayang Jepang" / "Passport Stamp: Japan") muncul saat globe zoom ke negara.
+
+## Contoh episode
+Jepang tanpa tempat sampah · Kosta Rika tanpa tentara · Kenapa orang Belanda tinggi
+
+Kandidat bertingkat skor & antrean: `../bank-topik.md` (rubrik `guidelines/pemilihan-topik.md`).
+
+## Gaya visual seri
+Draf v1 (2026-11-07) dari `reports/Style bible dan hook Selayang Bumi.md`. DNA 1–8 (`../style-bible.md` §0) tampil di detik pertama; seri hanya mengganti latar, palet sekunder, bentuk stempel, font aksen, dan easing. Sonic logo: "thunk" yang sama + motif seri 0,5–0,8 dtk dari rekaman sendiri/CC0. Semua nilai [U].
+- **Gaya gambar & tekstur:** Jurnal perjalanan hangat: flat + doodle di atas kertas paspor, Polaroid ilustrasi, washi tape; grain 4–6%.
+- **Palet seri:** kertas #F6EFE3 · laut #9ED8E6 · negara fokus #2A9D8F · washi #F4A261 · pill kicker #E4572E · pill sorot caption #FFC93C
+- **Aksen tipografi:** Caveat (anotasi tulisan tangan) — cek lisensi di fonts.google.com
+- **Rasa gerak:** Memantul: `back.out(1.7)`, `power3.out`; beat 1,5–2,5 dtk.
+- **Perangkat khas seri:** Stempel lingkaran ganda (kode ISO-3 + bendera) dengan **nomor episode** (No. 001 / #001). Penutup: halaman paspor yang koleksi stempelnya terus bertambah.
+- **Kartu judul / pembuka-penutup:** Globe → zoom ke negara → stempel "SELAYANG [NEGARA]" / "PASSPORT STAMP · [COUNTRY]".
+- **Musik & SFX:** "thunk" stempel + motif seri (belum dibuat).
+- **Aset:** `../assets/cuma-di-negara-ini/` `theme.py` dipakai `tools/hf/build.py` (palet, kertas, stempel, caption, kicker, kulit EN).
+
+## Format (diisi setelah pilot)
+- Durasi:
+- Struktur beat:
+- Elemen pengenal seri (pembuka/penutup/cap visual):
+- Pola judul ID / EN:
+
+## Daftar episode
+| No | Slug | Judul ID | Judul EN | Status |
+|---|---|---|---|---|
+| 001 | jepang-tanpa-tempat-sampah | Cuma di Jepang: Sampahmu Harus Dibawa Pulang | In Japan, You Take Your Trash Home | review |
+
+## Riwayat perubahan
+- 2026-11-07 — tema seri dipindah dari build video 001 ke `assets/cuma-di-negara-ini/theme.py`.
+- 2026-11-07 — tautan ke bank topik berskor (permintaan pemilik).
+- 2026-11-07 — gaya visual seri diisi draf v1 dari deep research.
+- 2026-11-07 — tambah bagian gaya visual per seri (permintaan pemilik).
+- 2026-11-07 — dibuat.

@@ -1,0 +1,207 @@
+{
+  "voice": "id-ID-ArdiNeural",
+  "rate": "-6%",
+  "scenes": [
+    {
+      "id": "s1",
+      "kicker": "SIRAH · HIJRAH",
+      "title": [
+        "Bersembunyi di ",
+        {
+          "hl": "Gua Tsur",
+          "color": "blue"
+        }
+      ],
+      "tag": "NABI ﷺ TIDAK DIGAMBAR",
+      "vo": "Malam hijrah. Rasulullah dan Abu Bakar bersembunyi di Gua Tsur."
+    },
+    {
+      "id": "s2",
+      "kicker": "HR. BUKHARI NO. 3653",
+      "title": [
+        "Pengejar di ",
+        {
+          "hl": "mulut gua",
+          "color": "red"
+        }
+      ],
+      "vo": "Langkah kaki kaum Quraisy berhenti, tepat di mulut gua."
+    },
+    {
+      "id": "s3",
+      "kicker": "HR. BUKHARI NO. 3653",
+      "title": [
+        "Bisikan ",
+        {
+          "hl": "Abu Bakar",
+          "color": "yellow"
+        }
+      ],
+      "card": {
+        "head": "ABU BAKAR · HR. BUKHARI NO. 3653 · SAHIH",
+        "body": "“Seandainya salah seorang dari mereka melihat ke bawah kakinya, niscaya ia <hl>melihat kita</hl>.”",
+        "foot": "sunnah.com/bukhari:3653 · terjemahan bebas"
+      },
+      "vo": "Abu Bakar berbisik, seandainya mereka melihat ke bawah kaki mereka, kita pasti terlihat."
+    },
+    {
+      "id": "s4",
+      "kicker": "QS AT-TAUBAH 9:40",
+      "title": [
+        "Allah ",
+        {
+          "hl": "bersama kita",
+          "color": "yellow"
+        }
+      ],
+      "card": {
+        "head": "QS AT-TAUBAH 9:40",
+        "arabic": "لَا تَحْزَنْ إِنَّ ٱللَّهَ مَعَنَا",
+        "body": "“Janganlah engkau bersedih, sesungguhnya <hl>Allah bersama kita</hl>.”",
+        "foot": "Terjemahan Kemenag"
+      },
+      "vo": "Rasulullah menjawab, jangan bersedih. Sesungguhnya, Allah bersama kita.",
+      "hold": 1.6
+    },
+    {
+      "id": "s5",
+      "kicker": "RENUNGAN",
+      "title": [
+        "Tenang saat ",
+        {
+          "hl": "genting",
+          "color": "yellow"
+        }
+      ],
+      "vo": "Menurut kamu, apa yang membuat hati tetap tenang, saat keadaan paling genting? Tulis di komentar. Follow, kita lanjut di part dua."
+    }
+  ],
+  "_music": {
+    "src": "assets/audio/raw/drone010.mp3",
+    "offset": 2,
+    "volume": 0.24
+  },
+  "_sfx": [
+    {
+      "id": "sfx-crickets-a",
+      "src": "assets/audio/raw/night_crickets.mp3",
+      "scene": "s1",
+      "at": 0,
+      "media_start": 10,
+      "dur": 6.0,
+      "volume": 2.2,
+      "fade_in": 0.3,
+      "fade_out": 0.8
+    },
+    {
+      "id": "sfx-pop-gua",
+      "src": "assets/audio/raw/pop_mouth.mp3",
+      "scene": "s1",
+      "at": 4.62,
+      "dur": 0.5,
+      "volume": 0.55,
+      "fade_out": 0.05
+    },
+    {
+      "id": "sfx-whoosh-a",
+      "src": "assets/audio/raw/whoosh1.mp3",
+      "scene": "s2",
+      "at": -0.78,
+      "media_start": 2.3,
+      "dur": 1.3,
+      "volume": 0.45,
+      "fade_out": 0.3
+    },
+    {
+      "id": "sfx-steps",
+      "src": "assets/audio/raw/steps_gravel02.mp3",
+      "scene": "s2",
+      "at": 0.27,
+      "media_start": 4.0,
+      "dur": 1.6,
+      "volume": 1.6,
+      "fade_in": 0.15,
+      "fade_out": 0.25
+    },
+    {
+      "id": "sfx-fire",
+      "src": "assets/audio/raw/fire.mp3",
+      "scene": "s2",
+      "at": 0.12,
+      "media_start": 15,
+      "dur": 16.4,
+      "volume": 0.35,
+      "fade_in": 0.4,
+      "fade_out": 1.5
+    },
+    {
+      "id": "sfx-pop-quraisy",
+      "src": "assets/audio/raw/pop_bubble.mp3",
+      "scene": "s2",
+      "at": 1.63,
+      "dur": 0.4,
+      "volume": 0.3,
+      "fade_out": 0.05
+    },
+    {
+      "id": "sfx-whoosh-b",
+      "src": "assets/audio/raw/whoosh3.mp3",
+      "scene": "s3",
+      "at": -0.76,
+      "media_start": 1.9,
+      "dur": 1.3,
+      "volume": 0.4,
+      "fade_out": 0.3
+    },
+    {
+      "id": "sfx-riser",
+      "src": "assets/audio/raw/revcym_splash.mp3",
+      "scene": "s4",
+      "at": 2.93,
+      "media_start": 4.6,
+      "dur": 2.5,
+      "volume": 0.5,
+      "fade_in": 0.3,
+      "fade_out": 0.35
+    },
+    {
+      "id": "sfx-whoosh-c",
+      "src": "assets/audio/raw/whoosh4.mp3",
+      "scene": "s5",
+      "at": -0.78,
+      "media_start": 1.9,
+      "dur": 1.2,
+      "volume": 0.55,
+      "fade_out": 0.3
+    },
+    {
+      "id": "sfx-crickets-b",
+      "src": "assets/audio/raw/night_crickets.mp3",
+      "scene": "s5",
+      "at": 0.1,
+      "media_start": 40,
+      "to_end": true,
+      "volume": 2.2,
+      "fade_in": 0.8,
+      "fade_out": 1.5
+    },
+    {
+      "id": "sfx-pop-comment",
+      "src": "assets/audio/raw/pop_mouth.mp3",
+      "scene": "s5",
+      "at": 5.7,
+      "dur": 0.5,
+      "volume": 0.55,
+      "fade_out": 0.05
+    },
+    {
+      "id": "sfx-pop-follow",
+      "src": "assets/audio/raw/pop_bubble.mp3",
+      "scene": "s5",
+      "at": 7.83,
+      "dur": 0.4,
+      "volume": 0.3,
+      "fade_out": 0.05
+    }
+  ]
+}

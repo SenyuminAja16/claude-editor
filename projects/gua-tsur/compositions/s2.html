@@ -1,0 +1,175 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .topfade { position: absolute; left: 0; top: 0; width: 100%; height: 470px; background: linear-gradient(180deg, rgba(9,12,22,0.96) 0%, rgba(9,12,22,0.82) 52%, rgba(9,12,22,0) 100%); }
+    #s2-stage { position: absolute; inset: 0; }
+    #s2-cam { position: absolute; inset: 0; }
+    #s2-cam svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+    #s2-fade { position: absolute; left: 0; top: 1500px; width: 100%; height: 420px;
+      background: linear-gradient(180deg, rgba(9,12,22,0) 0%, rgba(9,12,22,0.9) 60%, #090c16 100%); }
+  </style>
+  <div id="root" data-composition-id="s2" data-width="1080" data-height="1920">
+    <div id="s2-stage">
+      <div id="s2-cam">
+        <svg viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="s2-sky" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0.3" stop-color="#0d1531" />
+              <stop offset="0.62" stop-color="#25315b" />
+            </linearGradient>
+            <radialGradient id="s2-torch">
+              <stop offset="0" stop-color="#ffc062" stop-opacity="0.85" />
+              <stop offset="0.35" stop-color="#ff9a3c" stop-opacity="0.32" />
+              <stop offset="1" stop-color="#ff8a30" stop-opacity="0" />
+            </radialGradient>
+            <radialGradient id="s2-spill" cx="0.5" cy="0.45">
+              <stop offset="0" stop-color="#ff9a3c" stop-opacity="0.28" />
+              <stop offset="0.6" stop-color="#ff9a3c" stop-opacity="0.08" />
+              <stop offset="1" stop-color="#ff9a3c" stop-opacity="0" />
+            </radialGradient>
+            <linearGradient id="s2-shadow" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#030408" stop-opacity="0.85" />
+              <stop offset="1" stop-color="#030408" stop-opacity="0" />
+            </linearGradient>
+            <clipPath id="s2-arch">
+              <path d="M240 1440 C232 1150 290 880 410 735 C470 664 606 650 676 712 C808 830 856 1120 846 1440 Z" />
+            </clipPath>
+            <g id="s2-man">
+              <path d="M-40 0 C-44 -92 -48 -182 -36 -242 C-28 -276 28 -276 36 -242 C48 -182 44 -92 40 0 Z" fill="#05060b" stroke="#ff9a3c" stroke-opacity="0.45" stroke-width="3" />
+              <path d="M-38 -262 C-42 -330 42 -330 38 -262 L46 -232 L-46 -232 Z" fill="#05060b" stroke="#ff9a3c" stroke-opacity="0.45" stroke-width="3" />
+              <line x1="34" y1="-150" x2="66" y2="-300" stroke="#3b2713" stroke-width="8" stroke-linecap="round" />
+            </g>
+          </defs>
+
+          <!-- the world outside, seen through the cave mouth -->
+          <g clip-path="url(#s2-arch)">
+            <rect x="200" y="600" width="700" height="900" fill="url(#s2-sky)" />
+            <g fill="#e9eeff">
+              <circle cx="380" cy="820" r="2.4" opacity="0.7" /><circle cx="470" cy="760" r="1.8" opacity="0.6" />
+              <circle cx="590" cy="800" r="2.2" opacity="0.8" /><circle cx="760" cy="900" r="2" opacity="0.6" />
+              <circle cx="330" cy="960" r="1.6" opacity="0.5" /><circle cx="690" cy="760" r="1.6" opacity="0.5" />
+            </g>
+            <path d="M200 1200 L330 1150 L460 1180 L600 1130 L740 1170 L900 1140 L900 1500 L200 1500 Z"
+                  fill="#19213e" stroke="#0a0f1e" stroke-width="5" stroke-linejoin="round" />
+            <path d="M200 1300 C380 1280 600 1296 900 1284 L900 1500 L200 1500 Z" fill="#262d4a" stroke="#0a0f1e" stroke-width="5" />
+            <g fill="#1c2240" stroke="#0a0f1e" stroke-width="3">
+              <path d="M300 1318 C306 1302 336 1300 344 1316 Z" /><path d="M770 1312 C778 1296 812 1296 818 1310 Z" />
+            </g>
+
+            <g id="s2-crowd">
+              <g transform="translate(420 1330) scale(0.92)"><g id="s2-m1">
+                <circle id="s2-g1" cx="66" cy="-318" r="120" fill="url(#s2-torch)" />
+                <use href="#s2-man" />
+                <ellipse id="s2-f1" cx="66" cy="-318" rx="14" ry="24" fill="#ffad48" />
+                <ellipse cx="66" cy="-312" rx="6" ry="11" fill="#fff0b8" />
+              </g></g>
+              <g transform="translate(560 1342)"><g id="s2-m2">
+                <use href="#s2-man" />
+              </g></g>
+              <g transform="translate(700 1326) scale(0.88)"><g id="s2-m3">
+                <circle id="s2-g3" cx="66" cy="-318" r="120" fill="url(#s2-torch)" />
+                <use href="#s2-man" />
+                <ellipse id="s2-f3" cx="66" cy="-318" rx="14" ry="24" fill="#ffad48" />
+                <ellipse cx="66" cy="-312" rx="6" ry="11" fill="#fff0b8" />
+              </g></g>
+              <g id="s2-embers" fill="#ffc46a"></g>
+            </g>
+          </g>
+
+          <!-- cave interior: organic walls around the mouth -->
+          <path fill-rule="evenodd" fill="#11121b"
+                d="M0 0 H1080 V1920 H0 Z M240 1440 C232 1150 290 880 410 735 C470 664 606 650 676 712 C808 830 856 1120 846 1440 Z" />
+          <g fill="#161722" stroke="#07080d" stroke-width="5" stroke-linejoin="round">
+            <path d="M0 560 C80 600 150 590 210 660 C250 720 236 820 262 900 C244 1000 210 1060 230 1180 C224 1280 236 1360 240 1440 L0 1440 Z" />
+            <path d="M1080 560 C990 610 900 620 800 700 C840 780 856 880 850 980 C866 1080 840 1180 852 1300 C850 1360 846 1400 846 1440 L1080 1440 Z" />
+          </g>
+          <g fill="#1b1c29" stroke="#07080d" stroke-width="4" stroke-linejoin="round">
+            <path d="M0 760 C60 740 120 770 150 840 C130 900 60 910 0 900 Z" />
+            <path d="M1080 820 C1010 800 950 840 930 900 C960 960 1030 970 1080 960 Z" />
+            <path d="M0 1080 C70 1060 140 1090 170 1170 C120 1220 50 1220 0 1210 Z" />
+            <path d="M1080 1140 C1000 1120 940 1170 930 1240 C990 1280 1050 1280 1080 1270 Z" />
+          </g>
+          <g fill="none" stroke="#0b0c12" stroke-width="4" stroke-linecap="round">
+            <path d="M90 640 L120 700 L104 760" /><path d="M960 700 L930 760" /><path d="M60 980 L100 1030" /><path d="M1000 1040 L970 1100 L990 1140" />
+          </g>
+          <!-- torch light catching the inner rim of the mouth -->
+          <path id="s2-rim" d="M244 1430 C236 1150 292 884 412 740 C472 670 604 656 672 716 C804 834 852 1120 842 1430"
+                fill="none" stroke="#ff9a3c" stroke-opacity="0.35" stroke-width="7" />
+          <g fill="#13141e" stroke="#07080d" stroke-width="4" stroke-linejoin="round">
+            <path d="M400 750 C410 790 424 810 432 846 C444 806 452 780 470 712 Z" />
+            <path d="M510 676 C520 720 528 750 536 790 C548 744 556 720 572 680 Z" />
+            <path d="M636 700 C648 738 660 760 664 792 C676 760 688 740 702 724 Z" />
+          </g>
+          <circle id="s2-spillc" cx="545" cy="1120" r="620" fill="url(#s2-spill)" />
+
+          <!-- cave floor + the pursuers' long shadows crawling in -->
+          <path d="M0 1430 C260 1400 520 1450 800 1420 C920 1408 1000 1418 1080 1410 L1080 1920 L0 1920 Z"
+                fill="#14151e" stroke="#07080d" stroke-width="6" />
+          <g id="s2-shadows" fill="url(#s2-shadow)">
+            <path d="M400 1436 L470 1436 L420 1800 L240 1800 Z" />
+            <path d="M530 1440 L600 1440 L640 1820 L470 1820 Z" />
+            <path d="M660 1434 L730 1434 L880 1790 L720 1790 Z" />
+          </g>
+          <g fill="#191a26" stroke="#07080d" stroke-width="4">
+            <path d="M110 1520 C130 1494 190 1494 206 1520 Z" /><path d="M880 1540 C896 1516 950 1516 962 1540 Z" />
+          </g>
+
+          <!-- label -->
+          <g id="s2-label">
+            <path id="s2-leader" d="M560 952 L560 1010" stroke="#f7d548" stroke-width="4" stroke-linecap="round" />
+            <circle id="s2-dot" cx="560" cy="1012" r="9" fill="#f7d548" stroke="#151408" stroke-width="3" />
+            <g id="s2-pill">
+              <rect x="408" y="892" width="304" height="58" rx="29" fill="#f7d548" stroke="#151408" stroke-width="4" />
+              <text x="560" y="931" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="27" fill="#151408" letter-spacing="1">KAUM QURAISY</text>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <div id="s2-fade"></div>
+      <div class="topfade"></div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      const D = 4.24;
+      let seed = 5;
+      const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s2-stage", { opacity: 0.25, filter: "blur(14px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "power2.out" }, 0);
+      tl.fromTo("#s2-cam", { scale: 1.0, transformOrigin: "545px 1080px" }, { scale: 1.06, duration: D, ease: "power1.inOut" }, 0);
+      // footsteps: the crowd walks in from the right and stops on "berhenti"
+      tl.fromTo("#s2-crowd", { x: 430 }, { x: 0, duration: 1.3, ease: "power2.out" }, 0.28);
+      ["#s2-m1", "#s2-m2", "#s2-m3"].forEach((m, i) => {
+        tl.fromTo(m, { y: 0 }, { y: -10, duration: 0.17, ease: "sine.inOut", yoyo: true, repeat: 5 }, 0.3 + i * 0.06);
+      });
+      // their shadows crawl into the cave as they arrive
+      tl.fromTo("#s2-shadows", { opacity: 0, scaleY: 0.2, x: 120, svgOrigin: "545 1436" }, { opacity: 1, scaleY: 1, x: 0, duration: 1.3, ease: "power2.out" }, 0.28);
+      // torch flicker (finite)
+      ["#s2-f1", "#s2-f3"].forEach((f, i) => {
+        tl.fromTo(f, { scaleY: 1, svgOrigin: "66 -300" }, { scaleY: 1.18, duration: 0.13 + i * 0.03, ease: "sine.inOut", yoyo: true, repeat: 27 }, 0);
+      });
+      ["#s2-g1", "#s2-g3", "#s2-spillc", "#s2-rim"].forEach((g, i) => {
+        tl.fromTo(g, { opacity: 1 }, { opacity: 0.7, duration: 0.19 + i * 0.04, ease: "sine.inOut", yoyo: true, repeat: 15 }, 0);
+      });
+      // embers drifting up from the torches
+      const eg = document.getElementById("s2-embers");
+      for (let i = 0; i < 14; i++) {
+        const c = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+        const left = i % 2 === 0;
+        c.setAttribute("cx", (left ? 481 : 758) + (rnd() - 0.5) * 16);
+        c.setAttribute("cy", (left ? 1035 : 1046));
+        c.setAttribute("r", (1.6 + rnd() * 2).toFixed(1));
+        c.id = "s2-e" + i; eg.appendChild(c);
+        const t0 = 0.2 + rnd() * 3.2;
+        tl.fromTo(c, { x: 0, y: 0, opacity: 0 }, { x: (rnd() - 0.5) * 60, y: -(90 + rnd() * 120), opacity: 0.9, duration: 0.5, ease: "power1.out" }, t0);
+        tl.to(c, { opacity: 0, duration: 0.4 }, t0 + 0.5);
+      }
+      // label on "Quraisy"
+      tl.fromTo("#s2-leader", { strokeDasharray: 60, strokeDashoffset: 60 }, { strokeDashoffset: 0, duration: 0.25, ease: "power2.out" }, 1.55);
+      tl.fromTo("#s2-dot", { scale: 0, svgOrigin: "560 1012" }, { scale: 1, duration: 0.3, ease: "back.out(2)" }, 1.55);
+      tl.fromTo("#s2-pill", { opacity: 0, scale: 0.7, svgOrigin: "560 921" }, { opacity: 1, scale: 1, duration: 0.35, ease: "back.out(1.7)" }, 1.6);
+      tl.to("#s2-stage", { opacity: 0, filter: "blur(14px)", duration: 0.4, ease: "power2.in" }, D - 0.4);
+      window.__timelines["s2"] = tl;
+    })();
+  </script>
+</template>

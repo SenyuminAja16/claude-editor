@@ -1,0 +1,1353 @@
+{
+ "parts": {
+  "accessory/Eyepatch": {
+   "viewBox": "0 0 392 198",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "accessory/Glasses": {
+   "viewBox": "0 0 425 138",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "accessory/GlassesFive": {
+   "viewBox": "0 0 399 138",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "accessory/GlassesFour": {
+   "viewBox": "0 0 415 138",
+   "colors": {
+    "outlineColor": "#000",
+    "frameColor": "purple"
+   }
+  },
+  "accessory/GlassesSix": {
+   "viewBox": "0 0 396 138",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "accessory/GlassesThree": {
+   "viewBox": "0 0 418 138",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "accessory/GlassesTwo": {
+   "viewBox": "0 0 405 138",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "accessory/Sunglasses": {
+   "viewBox": "0 0 392 138",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "accessory/SunglassesTwo": {
+   "viewBox": "0 0 418 138",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "beard/Chin": {
+   "viewBox": "0 0 283 245",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "beard/Full": {
+   "viewBox": "0 0 280 230",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "beard/FullColor": {
+   "viewBox": "0 0 309 260",
+   "colors": {
+    "outlineColor": "#000",
+    "beardColor": "brown"
+   }
+  },
+  "beard/FullMax": {
+   "viewBox": "0 0 312 275",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "beard/FullMedium": {
+   "viewBox": "0 0 296 247",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "beard/Goatee": {
+   "viewBox": "0 0 280 230",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "beard/GoateeFull": {
+   "viewBox": "0 0 280 230",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "beard/MustacheBull": {
+   "viewBox": "0 0 372 249",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "beard/MustacheEight": {
+   "viewBox": "0 0 817 297",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "beard/MustacheFive": {
+   "viewBox": "0 0 297 230",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "beard/MustacheNine": {
+   "viewBox": "0 0 293 230",
+   "colors": {
+    "outlineColor": "#000",
+    "beardColor": "brown"
+   }
+  },
+  "beard/MustacheSeven": {
+   "viewBox": "0 0 285 230",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "beard/MustacheSix": {
+   "viewBox": "0 0 286 230",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "beard/MustacheThin": {
+   "viewBox": "0 0 286 230",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "beard/MustacheThinBull": {
+   "viewBox": "0 0 312 230",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "beard/MustacheYosemite": {
+   "viewBox": "0 0 299 230",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/BlazerBlackTee": {
+   "viewBox": "0 0 830 780",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "blazerColor": "#8FA7DF",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/ButtonPocketShirt": {
+   "viewBox": "0 0 818 765",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/ButtonShirt": {
+   "viewBox": "0 0 818 784",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/Coffee": {
+   "viewBox": "0 0 818 749",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "cupColor": "brown",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/Computer": {
+   "viewBox": "0 0 1021 757",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "computerColor": "silver",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/Dress": {
+   "viewBox": "0 0 818 763",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/Explaining": {
+   "viewBox": "0 0 818 782",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/Gaming": {
+   "viewBox": "0 0 818 778",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/GymShirt": {
+   "viewBox": "0 0 818 769",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/Hoodie": {
+   "viewBox": "0 0 818 770",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/Jacket": {
+   "viewBox": "0 0 818 774",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "jacketColor": "#BA98DE",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/Killer": {
+   "viewBox": "0 0 818 789",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "knifeColor": "silver",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/Paper": {
+   "viewBox": "0 0 818 764",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "paperColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/PointingUp": {
+   "viewBox": "0 0 904 800",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/PolkadotJacket": {
+   "viewBox": "0 0 971 772",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "jacketColor": "#BA98DE",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/PoloSweater": {
+   "viewBox": "0 0 818 787",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/ShirtCoat": {
+   "viewBox": "0 0 818 775",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "jacketColor": "#BA98DE",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/SportyTee": {
+   "viewBox": "0 0 820 765",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/StripedTee": {
+   "viewBox": "0 0 818 758",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/StrippedPocketTee": {
+   "viewBox": "0 0 1171 763",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "pocketColor": "yellow",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/SweaterDots": {
+   "viewBox": "0 0 818 748",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/Tee": {
+   "viewBox": "0 0 818 765",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/TeeArmsCrossed": {
+   "viewBox": "0 0 842 774",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/TeeSelena": {
+   "viewBox": "0 0 829 765",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/ThunderTee": {
+   "viewBox": "0 0 818 788",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/Turtleneck": {
+   "viewBox": "0 0 831 765",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "outlineColor": "#000"
+   }
+  },
+  "body/effigy/Whatever": {
+   "viewBox": "0 0 1165 755",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "outlineColor": "#000"
+   }
+  },
+  "body/sitting/Bike": {
+   "viewBox": "0 0 3323 2775",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "shoesColor": "white",
+    "bikeIronColor": "white",
+    "bikeFrameColor": "#EC7495",
+    "jacketColor": "#BA98DE",
+    "outlineColor": "#000"
+   }
+  },
+  "body/sitting/ClosedLegsColorPants": {
+   "viewBox": "0 0 1534 1910",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "shoesColor": "white",
+    "pantsColor": "#9DDADB",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/sitting/ClosedLegsColorTee": {
+   "viewBox": "0 0 1534 1910",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "shoesColor": "white",
+    "jacketColor": "#BA98DE",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/sitting/CrossedLegs": {
+   "viewBox": "0 0 1696 1886",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/sitting/HandsBackColorPants": {
+   "viewBox": "0 0 1534 1934",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "shoesColor": "white",
+    "pantsColor": "#9DDADB",
+    "outlineColor": "#000"
+   }
+  },
+  "body/sitting/HandsBackColorTee": {
+   "viewBox": "0 0 1534 1934",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/sitting/MidColorPants": {
+   "viewBox": "0 0 1650 1921",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "pantsColor": "#9DDADB",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/sitting/MidColorTee": {
+   "viewBox": "0 0 1650 1921",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/sitting/OneLegColorPants": {
+   "viewBox": "0 0 1534 1934",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "pantsColor": "#9DDADB",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/sitting/OneLegColorTee": {
+   "viewBox": "0 0 1534 1934",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/sitting/Wheelchair": {
+   "viewBox": "0 0 1802 2010",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "shoesColor": "white",
+    "wheelchairColor": "white",
+    "pantsColor": "#9DDADB",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/BlazerColorPants": {
+   "viewBox": "0 0 1645 2561",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "pantsColor": "#9DDADB",
+    "shoesColor": "white",
+    "jacketColor": "#BA98DE",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/BlazerColorTee": {
+   "viewBox": "0 0 1645 2561",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "shoesColor": "white",
+    "jacketColor": "#BA98DE",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/CrossArmColorPants": {
+   "viewBox": "0 0 1645 2548",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "pantsColor": "#9DDADB",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/CrossArmColorTee": {
+   "viewBox": "0 0 1645 2507",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/Dancer": {
+   "viewBox": "0 0 1645 2529",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "pantsColor": "#9DDADB",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/Doc": {
+   "viewBox": "0 0 1645 2550",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "pantsColor": "#9DDADB",
+    "coatColor": "#1D2D52",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/DocHazardous": {
+   "viewBox": "0 0 1645 2528",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/DocStethoscope": {
+   "viewBox": "0 0 1645 2557",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "coatColor": "#1D2D52",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/EasingColorPants": {
+   "viewBox": "0 0 1645 2535",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "pantsColor": "#9DDADB",
+    "jacketColor": "#BA98DE",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/EasingColorTee": {
+   "viewBox": "0 0 1645 2535",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "jacketColor": "#BA98DE",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/PointingFingerColorPants": {
+   "viewBox": "0 0 1645 2522",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "shoesColor": "white",
+    "pantsColor": "#9DDADB",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/PointingFingerColorTee": {
+   "viewBox": "0 0 1645 2520",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "shoesColor": "white",
+    "topColor": "#FFCF77",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/Polkadots": {
+   "viewBox": "0 0 1645 2521",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "shoesColor": "white",
+    "pantsColor": "#9DDADB",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/ProthesisColorPants": {
+   "viewBox": "0 0 1645 2555",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "pantsColor": "#9DDADB",
+    "shoesColor": "white",
+    "jacketColor": "#BA98DE",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/ProthesisColorTee": {
+   "viewBox": "0 0 1645 2555",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "shoesColor": "white",
+    "jacketColor": "#BA98DE",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/RestingColorPants": {
+   "viewBox": "0 0 1645 2532",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/RestingColorTee": {
+   "viewBox": "0 0 1645 2532",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "pantsColor": "#9DDADB",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/ShirtColorPants": {
+   "viewBox": "0 0 1645 2580",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "pantsColor": "#9DDADB",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/ShirtColorTee": {
+   "viewBox": "0 0 1645 2580",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/ShirtProthesisColorPants": {
+   "viewBox": "0 0 1645 2562",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "pantsColor": "#9DDADB",
+    "shoesColor": "white",
+    "prothesisColor": "#9DDADB",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/ShirtProthesisColorTee": {
+   "viewBox": "0 0 1645 2564",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "shoesColor": "white",
+    "prothesisColor": "#9DDADB",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/WalkingColorPants": {
+   "viewBox": "0 0 1645 2536",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "pantsColor": "#9DDADB",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "body/standing/WalkingColorTee": {
+   "viewBox": "0 0 1645 2536",
+   "colors": {
+    "skinColor": "#D08B5B",
+    "topColor": "#FFCF77",
+    "shoesColor": "white",
+    "outlineColor": "#000"
+   }
+  },
+  "face/Angry": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/AngryFang": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Awe": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/BigSmile": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Blank": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Calm": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/CalmWithMask": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Cheeky": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/CheersWithMask": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Concerned": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/ConcernedFear": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Contempt": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Cute": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Cyclops": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Driven": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/EatingHappy": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Explaining": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/EyesClosed": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Fear": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Hectic": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/LoveGrinTeeth": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/LoveGrinTongue": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Monster": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Old": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Rage": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Serious": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Smile": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/SmileLOL": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/SmileTeeth": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/SmileWithMask": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Solemn": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Suspicious": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "face/Tired": {
+   "viewBox": "0 0 289 293",
+   "colors": {
+    "outlineColor": "#000"
+   }
+  },
+  "head/Afro": {
+   "viewBox": "0 0 507 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/Bald": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/Bangs": {
+   "viewBox": "0 0 516 567",
+   "colors": {
+    "outlineColor": "#000",
+    "hairColor": "#E5E5E5",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/BangsTwo": {
+   "viewBox": "0 0 523 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/BantuKnots": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/Beanie": {
+   "viewBox": "0 0 489 567",
+   "colors": {
+    "outlineColor": "#000",
+    "beanieColor": "#C93305",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/Bear": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/Bun": {
+   "viewBox": "0 0 540 601",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/BunClip": {
+   "viewBox": "0 0 504 633",
+   "colors": {
+    "outlineColor": "#000",
+    "clipColor": "#C93305",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/BunKnots": {
+   "viewBox": "0 0 507 595",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/BunTwo": {
+   "viewBox": "0 0 574 664",
+   "colors": {
+    "outlineColor": "#000",
+    "clipColor": "#C93305",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/ColorBun": {
+   "viewBox": "0 0 499 567",
+   "colors": {
+    "outlineColor": "#000",
+    "hairColor": "#E5E5E5",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/ColorMedium": {
+   "viewBox": "0 0 487 567",
+   "colors": {
+    "outlineColor": "#000",
+    "hairColor": "#E5E5E5",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/Cornrows": {
+   "viewBox": "0 0 498 606",
+   "colors": {
+    "outlineColor": "#000",
+    "hairColor": "#E5E5E5",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/CornrowsLight": {
+   "viewBox": "0 0 523 580",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/DocOne": {
+   "viewBox": "0 0 490 567",
+   "colors": {
+    "outlineColor": "#000",
+    "capColor": "#8FA7DF",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/DocThree": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "capColor": "#8FA7DF",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/DocTwo": {
+   "viewBox": "0 0 484 567",
+   "colors": {
+    "outlineColor": "#000",
+    "capColor": "#8FA7DF",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/DreadsOne": {
+   "viewBox": "0 0 542 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/DreadsTwo": {
+   "viewBox": "0 0 517 581",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/FlatTop": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/FlatTopLong": {
+   "viewBox": "0 0 474 570",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/GrayShort": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "hairColor": "#E5E5E5",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/HatHip": {
+   "viewBox": "0 0 583 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/Hijab": {
+   "viewBox": "0 0 474 664",
+   "colors": {
+    "outlineColor": "#000",
+    "hijabColor": "silver",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/LongAfro": {
+   "viewBox": "0 0 734 687",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/LongBangs": {
+   "viewBox": "0 0 548 802",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/LongCurly": {
+   "viewBox": "0 0 662 609",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/LongHair": {
+   "viewBox": "0 0 599 702",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/MediumBangs": {
+   "viewBox": "0 0 579 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/MediumBangsColor": {
+   "viewBox": "0 0 531 567",
+   "colors": {
+    "outlineColor": "#000",
+    "hairColor": "#E5E5E5",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/MediumBangsOne": {
+   "viewBox": "0 0 476 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/MediumOne": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/MediumStraight": {
+   "viewBox": "0 0 482 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/MediumThree": {
+   "viewBox": "0 0 606 573",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/MediumTwo": {
+   "viewBox": "0 0 550 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/Mohawk": {
+   "viewBox": "0 0 474 580",
+   "colors": {
+    "outlineColor": "#000",
+    "hairColor": "#E5E5E5",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/MohawkKnots": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "hairColor": "#E5E5E5",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/NoHairThree": {
+   "viewBox": "0 0 494 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/NoHairTwo": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/Pomp": {
+   "viewBox": "0 0 495 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/Shaved": {
+   "viewBox": "0 0 474 582",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/ShavedOne": {
+   "viewBox": "0 0 478 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/ShavedThree": {
+   "viewBox": "0 0 504 598",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/ShortFive": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/ShortFour": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "hairColor": "#E5E5E5",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/ShortOne": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/ShortThree": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/ShortTwo": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/Turban": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "turbanColor": "#9DDADB",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/Twists": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/TwistsTwo": {
+   "viewBox": "0 0 480 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  },
+  "head/Wavy": {
+   "viewBox": "0 0 474 567",
+   "colors": {
+    "outlineColor": "#000",
+    "skinColor": "#D08B5B"
+   }
+  }
+ },
+ "effigy_offsets": {
+  "head": {
+   "Bald": "translate(50 20)",
+   "BangsTwo": "translate(20 0)",
+   "BantuKnots": "translate(30 0)",
+   "Bear": "translate(20 0)",
+   "Bun": "translate(-20 -30)",
+   "Beanie": "translate(20 0)",
+   "BunClip": "translate(20 -70)",
+   "BunKnots": "translate(10 -30)",
+   "BunTwo": "translate(-50 -90)",
+   "ColorMedium": "translate(30 0)",
+   "CornrowsLight": "translate(-15 0)",
+   "DreadsTwo": "translate(0 -15)",
+   "FlatTop": "translate(50 0)",
+   "FlatTopLong": "translate(50 0)",
+   "GrayShort": "translate(40 0)",
+   "HatHip": "translate(-30 0)",
+   "Hijab": "translate(50 20)",
+   "LongAfro": "translate(-100 -130)",
+   "LongBangs": "translate(-25 0)",
+   "LongCurly": "translate(-50 -40)",
+   "LongHair": "translate(-50 0)",
+   "MediumBangs": "translate(-50 0)",
+   "MediumBangsColor": "translate(-20 0)",
+   "MediumBangsOne": "translate(40 10)",
+   "MediumOne": "translate(40 10)",
+   "MediumStraight": "translate(40 0)",
+   "MediumTwo": "translate(-20 0)",
+   "Mohawk": "translate(40 0)",
+   "MohawkKnots": "translate(40 0)",
+   "NoHairThree": "translate(30 0)",
+   "NoHairTwo": "translate(30 0)",
+   "Pomp": "translate(40 0)",
+   "Shaved": "translate(40 0)",
+   "ShavedOne": "translate(40 0)",
+   "ShavedThree": "translate(10 -20)",
+   "ShortFive": "translate(40 -10)",
+   "ShortFour": "translate(40 -10)",
+   "ShortOne": "translate(40 -10)",
+   "ShortThree": "translate(40 0)",
+   "ShortTwo": "translate(40 0)",
+   "Turban": "translate(40 0)",
+   "Twists": "translate(40 0)",
+   "TwistsTwo": "translate(40 0)",
+   "Wavy": "translate(40 0)"
+  },
+  "body": {
+   "Explaining": "translate(0 30)",
+   "PointingUp": "translate(0 30)",
+   "PolkadotJacket": "translate(0 20)",
+   "Killer": "translate(0 10)",
+   "StrippedPocketTee": "translate(250 0)",
+   "Whatever": "translate(90 0)"
+  },
+  "beard": {
+   "FullColor": "translate(0 -20) scale(0.94 0.97)",
+   "FullMax": "translate(0 -20) scale(0.98 1)",
+   "FullMedium": "translate(0 -10) scale(0.98 1)",
+   "MustacheBull": "translate(0 -20)",
+   "MustacheEight": "translate(-240 -75)"
+  },
+  "accessory": {
+   "Eyepatch": "translate(0 -60)",
+   "SunglassesTwo": "translate(-10 0)"
+  }
+ }
+}

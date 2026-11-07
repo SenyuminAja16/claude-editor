@@ -1,0 +1,40 @@
+{
+  "slug": "secretly-why",
+  "name": "Secretly Why",
+  "handle": "@secretlywhy",
+  "language": "en",
+  "pillar": "tubuh-sains",
+  "sister_channel": "ngeh-sains",
+  "platforms": {
+    "youtube": {
+      "handle": "secretlywhy",
+      "url": null,
+      "status": "diklaim"
+    },
+    "tiktok": {
+      "handle": "secretlywhy",
+      "url": null,
+      "status": "diklaim"
+    },
+    "instagram": {
+      "handle": "secretlywhy",
+      "url": null,
+      "status": "diklaim"
+    },
+    "facebook": {
+      "handle": "secretlywhy",
+      "url": null,
+      "status": "diklaim"
+    }
+  },
+  "active_series": [
+    "tubuhmu-ternyata",
+    "kalau-kamu-mengalami-ini",
+    "mitos-atau-fakta"
+  ],
+  "voice": {
+    "draft_tts": null,
+    "final": "suara sendiri / kloning (belum)"
+  },
+  "created": "2026-11-07"
+}

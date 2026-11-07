@@ -1,0 +1,94 @@
+{
+ "episode": "001",
+ "pillar": "tubuh-sains",
+ "series": "tubuhmu-ternyata",
+ "country": {
+  "iso2": "",
+  "num": "",
+  "lat": 0,
+  "lon": 0,
+  "name_id": "",
+  "name_en": ""
+ },
+ "default_voice": {
+  "id": "id-ardi"
+ },
+ "voices": {
+  "id-ardi": {
+   "voice": "id-ID-ArdiNeural",
+   "rate": "+18%"
+  },
+  "en": {
+   "voice": "en-US-AndrewNeural",
+   "rate": "+8%"
+  }
+ },
+ "order": {
+  "id": [
+   "h00",
+   "g01",
+   "x01"
+  ],
+  "en": [
+   "h0e",
+   "g01",
+   "x01"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "h00",
+   "lang": "id",
+   "type": "title",
+   "p": {
+    "sub": "..."
+   },
+   "vo": {
+    "id": "Hook ID (beda pola dengan EN)."
+   },
+   "text": {
+    "id": "Hook ID"
+   }
+  },
+  {
+   "id": "h0e",
+   "lang": "en",
+   "type": "title",
+   "p": {
+    "sub": "..."
+   },
+   "vo": {
+    "en": "EN hook (different pattern)."
+   },
+   "text": {
+    "en": "EN hook"
+   }
+  },
+  {
+   "id": "g01",
+   "type": "globe",
+   "vo": {
+    "id": "...",
+    "en": "..."
+   },
+   "text": {
+    "id": "Judul globe",
+    "en": "Globe title",
+    "src_id": "Sumber",
+    "src_en": "Source"
+   }
+  },
+  {
+   "id": "x01",
+   "type": "outro",
+   "vo": {
+    "id": "CTA ID.",
+    "en": "EN CTA."
+   },
+   "text": {
+    "id": "Negara mana berikutnya?",
+    "en": "Which country next?"
+   }
+  }
+ ]
+}

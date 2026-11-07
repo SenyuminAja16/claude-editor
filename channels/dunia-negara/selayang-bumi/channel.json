@@ -1,0 +1,40 @@
+{
+  "slug": "selayang-bumi",
+  "name": "Selayang Bumi",
+  "handle": "@selayangbumi",
+  "language": "id",
+  "pillar": "dunia-negara",
+  "sister_channel": "passport-doodle",
+  "platforms": {
+    "youtube": {
+      "handle": "selayangbumi",
+      "url": null,
+      "status": "diklaim"
+    },
+    "tiktok": {
+      "handle": "selayangbumi",
+      "url": null,
+      "status": "diklaim"
+    },
+    "instagram": {
+      "handle": "selayangbumi",
+      "url": null,
+      "status": "diklaim"
+    },
+    "facebook": {
+      "handle": "selayangbumi",
+      "url": null,
+      "status": "diklaim"
+    }
+  },
+  "active_series": [
+    "cuma-di-negara-ini",
+    "aturan-teraneh",
+    "tempat-misterius"
+  ],
+  "voice": {
+    "draft_tts": "id-ID-ArdiNeural",
+    "final": "suara sendiri / kloning (belum)"
+  },
+  "created": "2026-11-07"
+}

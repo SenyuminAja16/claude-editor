@@ -1,0 +1,53 @@
+# Profil channel — Selayang Bumi (`@selayangbumi`)
+
+Bahasa: **Indonesia** · Pilar: Dunia & Negara · Channel saudara: Passport Doodle (berbagi master visual).
+Status: **draf v1 (2026-11-07)** dari `reports/Style bible dan hook Selayang Bumi.md`. [B] bersumber · [U] usulan.
+
+## Identitas
+- **Arti nama:** "selayang pandang" dunia, yaitu melihat sekilas keunikan negara lain. [U]
+- **Janji channel:** "Tiap hari satu negara, diceritakan lewat tokoh dan dijelaskan 'kok bisa'-nya." [U]
+- **Penulisan:** "Selayang Bumi" (dua kata, kapital di awal kata). Handle `@selayangbumi`.
+
+## Penonton
+- Usia 16–34 (PP 17/2025 melarang media sosial untuk anak < 16 tahun mulai 28 Mar 2026), mobile. [B]
+- **Prioritas platform:** TikTok → YouTube Shorts → FB Reels → IG Reels. [B: data; U: urutan]
+  TikTok 180 jt pengguna 18+, app paling banyak dipakai (APJII 2025). YouTube condong ke usia lebih tua.
+  Penonton FB lebih tua dan lebih banyak laki-laki, jadi caption FB dibuat sedikit lebih menjelaskan. [B]
+
+## Tone & suara narasi
+- Persona **"kakak yang suka jalan-jalan"**: santai tapi rapi. Kata ringan seperti "nggak", "banget", "kok" boleh.
+  Pakai "kamu" di narasi, "kalian" di CTA. **Tanpa "lo/gue".** [U]
+- Humor understatement. Tidak pernah mengejek negara lain. Perbandingan dengan Indonesia dipakai sebagai bahan
+  renungan, bukan "kita kalah jauh" atau "kita paling hebat". [U]
+- Topik yang perlu hati-hati: SARA, Malaysia, Israel/Palestina, LGBT, Papua, Aceh. [U]
+- **TTS draf:** uji Gadis vs Ardi pada pilot (rate 0 / +5 / +10%), lalu pilih satu sebagai suara brand.
+  Nama asing ditulis fonetis, angka ditulis dalam kata. Ikuti label AI platform bila diminta. [U]
+- Tempo: ±110–125 kata untuk 45 dtk. [U]
+
+## Gaya visual channel (kulit "jurnal paspor hangat")
+- Flat vector rapi, outline navy #14213D, kertas krem #F6EFE3 + guilloche, aksen oranye #E4572E + kuning #FFC93C.
+- Plus Jakarta Sans 800; caption karaoke putih ber-stroke navy, kata aktif di pill kuning.
+- Tokoh: si Pelancong (Humaaans, topi mustard, ransel oranye). Rencana: kulit sawo matang & berpakaian sopan.
+- Gerak mulus `back.out`, beat 1,5–2,5 dtk. Bingkai "Kalau di Indonesia…/di sini" sebagai pembeda.
+- Build: `tools/build.py id` (kulit default).
+
+## Brand (lapisan di atas master visual)
+- **Avatar:** ikon cincin stempel + globe ("pandang"), berwarna hangat. Wordmark hanya di banner & kartu penutup. [U]
+- **Warna aksen channel:** hangat (usulan: oranye DNA #E4572E). → **Perlu diputuskan**, lihat catatan di bawah. [U]
+- **Teks stempel:** "SELAYANG [NEGARA]" (mis. "SELAYANG JEPANG"). [U]
+- **Sting:** ≤ 1 dtk, "thunk" stempel + motif khas ID. [U]
+- **Bio TikTok (≤ 80):** "Selayang pandang keunikan dunia 🌏 Cerita negara tiap hari. EN: @passportdoodle" (hitung ulang; emoji = 2). [U]
+
+## Aturan khusus channel
+- Jadwal unggah tidak bersamaan dengan Passport Doodle. Ekspor master bersih per platform. [U]
+- Tanpa #fyp / #viral. [U]
+- Caption, teks stempel, sting, dan CTA harus berbeda dari Passport Doodle (pelindung dari deteksi duplikat). [B: inferensi kebijakan]
+
+## Catatan terbuka
+- Laporan menyebut warna aksen channel = warna tinta stempel. Padahal DNA juga memakai oranye #E4572E untuk stempel.
+  Usulan: Selayang Bumi memakai oranye DNA, Passport Doodle memakai aksen kontras. Diputuskan setelah tes visual pilot.
+
+## Riwayat perubahan
+- 2026-11-07 — dibuat.
+- 2026-11-07 — diisi draf v1 dari deep research.
+- 2026-11-07 — tambah "Gaya visual channel" (kulit visual per channel, permintaan pemilik).

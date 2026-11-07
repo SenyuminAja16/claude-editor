@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .ttl { position: absolute; left: 80px; right: 80px; top: 316px; font: 800 78px/1.05 var(--font); color: var(--navy); letter-spacing: -0.02em; }
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920">
+    <div class="stage" id="s04-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+        <g stroke="#14213D" stroke-width="5" stroke-linejoin="round">
+          <rect x="0" y="520" width="1080" height="510" fill="#d8d2c6"/>
+          <path d="M140 1030 V700 C140 600 380 600 380 700 V1030 Z" fill="#3a4560"/>
+          <path d="M700 1030 V700 C700 600 940 600 940 700 V1030 Z" fill="#3a4560"/>
+          <rect x="480" y="560" width="120" height="470" fill="#c9c1b2"/>
+          <rect x="430" y="600" width="220" height="70" rx="10" fill="#F6EFE3"/>
+          <rect x="0" y="1030" width="1080" height="70" fill="#b9b2a5"/>
+          <rect x="0" y="1030" width="1080" height="16" fill="#FFC93C"/>
+        </g>
+        <g id="s04-b1" transform="translate(110 1030)"><g class="solid" stroke="#14213D" stroke-width="5" stroke-linejoin="round"><path d="M-46 -150 H46 L38 0 H-38 Z" fill="#9AA5B1"/><rect x="-54" y="-172" width="108" height="26" rx="8" fill="#6f7b8a"/><rect x="-22" y="-162" width="44" height="8" rx="4" fill="#14213D"/></g><g class="ghost" opacity="0" fill="none" stroke="#14213D" stroke-width="4" stroke-dasharray="12 10"><path d="M-46 -150 H46 L38 0 H-38 Z"/><rect x="-54" y="-172" width="108" height="26" rx="8"/></g></g> <g id="s04-b2" transform="translate(420 1030)"><g class="solid" stroke="#14213D" stroke-width="5" stroke-linejoin="round"><path d="M-46 -150 H46 L38 0 H-38 Z" fill="#9AA5B1"/><rect x="-54" y="-172" width="108" height="26" rx="8" fill="#6f7b8a"/><rect x="-22" y="-162" width="44" height="8" rx="4" fill="#14213D"/></g><g class="ghost" opacity="0" fill="none" stroke="#14213D" stroke-width="4" stroke-dasharray="12 10"><path d="M-46 -150 H46 L38 0 H-38 Z"/><rect x="-54" y="-172" width="108" height="26" rx="8"/></g></g> <g id="s04-b3" transform="translate(660 1030)"><g class="solid" stroke="#14213D" stroke-width="5" stroke-linejoin="round"><path d="M-46 -150 H46 L38 0 H-38 Z" fill="#9AA5B1"/><rect x="-54" y="-172" width="108" height="26" rx="8" fill="#6f7b8a"/><rect x="-22" y="-162" width="44" height="8" rx="4" fill="#14213D"/></g><g class="ghost" opacity="0" fill="none" stroke="#14213D" stroke-width="4" stroke-dasharray="12 10"><path d="M-46 -150 H46 L38 0 H-38 Z"/><rect x="-54" y="-172" width="108" height="26" rx="8"/></g></g> <g id="s04-b4" transform="translate(980 1030)"><g class="solid" stroke="#14213D" stroke-width="5" stroke-linejoin="round"><path d="M-46 -150 H46 L38 0 H-38 Z" fill="#9AA5B1"/><rect x="-54" y="-172" width="108" height="26" rx="8" fill="#6f7b8a"/><rect x="-22" y="-162" width="44" height="8" rx="4" fill="#14213D"/></g><g class="ghost" opacity="0" fill="none" stroke="#14213D" stroke-width="4" stroke-dasharray="12 10"><path d="M-46 -150 H46 L38 0 H-38 Z"/><rect x="-54" y="-172" width="108" height="26" rx="8"/></g></g>
+        <g id="s04-lock" transform="translate(880 400)" stroke="#14213D" stroke-width="6" stroke-linejoin="round">
+          <path d="M-40 -20 V-50 a40 40 0 0 1 80 0 V-20" fill="none"/>
+          <rect x="-60" y="-24" width="120" height="96" rx="16" fill="#E4572E"/>
+          <circle cx="0" cy="22" r="12" fill="#F6EFE3"/>
+        </g>
+      </svg>
+      <div class="ttl" id="s04-t">{{T}}</div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s04-t", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(2)" }, 0.05);
+      tl.fromTo("#s04-lock", { scale: 0, svgOrigin: "880 400" }, { scale: 1, duration: 0.4, ease: "back.out(3)" }, 0.3);
+      ["#s04-b1", "#s04-b2", "#s04-b3", "#s04-b4"].forEach((b, i) => {
+        const t0 = D * 0.45 + i * 0.5;
+        tl.to(b + " .solid", { opacity: 0, y: 30, duration: 0.3, ease: "power2.in" }, t0);
+        tl.to(b + " .ghost", { opacity: 0.55, duration: 0.25 }, t0 + 0.15);
+      });
+      tl.to("#s04-stage", { opacity: 0, duration: 0.25, ease: "power2.in" }, D - 0.25);
+      window.__timelines["s04"] = tl;
+    })();
+  </script>
+</template>
