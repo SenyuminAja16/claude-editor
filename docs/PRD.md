@@ -40,6 +40,7 @@ TikTok, YouTube, Instagram, Facebook. Satu orang + agen. Kualitas & akurasi di a
 | 2026-11-07 | File musik `.mp3` tidak masuk git (±67 MB); hanya `library/music/tracks.json` + README yang di-commit (keputusan pemilik). |
 | 2026-11-07 | Musik latar: pustaka 23 trek CC0 (Freesound) di `library/music/`, `music_pool` per seri, rotasi otomatis per episode, −12 LUFS. |
 | 2026-11-07 | Hook ID & EN wajib beda pola (bukan terjemahan); bank hook v2 di `hooks.md` tiap channel. (`reports/Hook menarik Selayang Bumi dan Passport Doodle.md`) |
+| 2026-11-07 | Topik sebaiknya menambah wawasan, tapi **tanpa aturan ketat** (pemilik: "jangan terlalu ketat dan pastikan saja isinya menarik"): tiap episode punya momen "oh, ternyata"; kolom "Sudut menarik (opsional)" di antrean. |
 | 2026-11-07 | Alur kerja berbasis skill (`/cari-topik` → `/riset-topik` → `/naskah` → `/reviu-ustaz` → `/evaluasi`, `/batch`, `/feedback`) + gerbang otomatis naskah/kepatuhan/sumber di `produce.sh`. Naskah wajib merujuk nomor klaim per adegan. |
 | 2026-11-07 | Bank hook v2 untuk Ngeh Sains, Secretly Why, Lembar Zaman, Kronika Tales (8 baris/seri + rencana pasangan ID/EN antrean 001–009). |
 | 2026-11-07 | Pemilik menyerahkan penilaian ke agen ("saya percaya anda"): Kisah Islami **tetap** sebagai seri musiman Lembar Zaman (target Isra Mi'raj 5 Jan 2027); 41 trek musik baru dipertahankan semua, penyaringan dilakukan saat review video pertama tiap seri; kulit 6 channel disetujui sebagai v1, diuji ulang di ponsel. |

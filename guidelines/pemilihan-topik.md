@@ -35,6 +35,13 @@ jadi episode kompilasi ("3 aturan hewan teraneh").
 3. **Jarak**: negara yang sama tidak muncul di dua episode berurutan; ≥ 3 episode jarak untuk satu negara.
 4. **Belum pernah dibuat**: `python3 tools/cek_duplikat.py --topik "<topik>" --negara <iso2>`. Kalau sudah ada → ikuti "Topik ulang".
 
+## Isi harus menarik (panduan, bukan gerbang)
+Permintaan pemilik 2026-11-07: topik sebaiknya tidak sekadar trivia yang sudah beredar di kompilasi "fakta unik", tapi
+**jangan terlalu ketat — yang penting isinya menarik**. Pegangan praktis:
+- Tiap episode punya minimal satu momen **"oh, ternyata…"** (mekanisme, konteks, atau twist yang jarang dijelaskan), dibayar di naskah.
+- Topik populer tetap boleh; cari sudut yang lebih dalam dari video teratas (kriteria G), jangan sekadar mengulang mereka.
+- Tidak ada skor wajib: kalau ragu, pilih yang lebih seru diceritakan.
+
 ## Topik ulang
 Topik yang sudah tayang **boleh dibuat lagi** (mis. karena performanya bagus), asal bukan konten daur ulang:
 - Isi di `meta.json`: `"ulang_dari": "<NNN-slug lama>"`, `"sudut_baru": "<apa yang beda: sudut, fakta baru, format>"`.
@@ -44,7 +51,8 @@ Topik yang sudah tayang **boleh dibuat lagi** (mis. karena performanya bagus), a
 - `tools/produce.sh` menjalankan `tools/cek_duplikat.py` otomatis; GAGAL memblokir render penuh (laporan: `renders/duplikat.md`).
 
 ## Proses
-1. Tulis kandidat sebagai **satu kalimat janji** ("Swiss punya bunker nuklir untuk seluruh penduduknya. Kenapa?").
+1. Tulis kandidat sebagai **satu kalimat janji** ("Swiss punya bunker nuklir untuk seluruh penduduknya. Kenapa?")
+   + (opsional) momen "oh, ternyata" yang akan dibayar di naskah.
 2. Jalankan `python3 tools/cek_topik.py "<kueri EN>" "<kueri ID>"`. Catat median dan jumlah video ≥ 1 jt.
    Lihat judul teratas: kalau satu sudut sudah dipakai video ≥ 1 jt, cari sudut lain (G).
 3. Beri skor di `bank-topik.md` pilar. Skor dari data, bukan selera.
@@ -52,6 +60,7 @@ Topik yang sudah tayang **boleh dibuat lagi** (mis. karena performanya bagus), a
 5. Setelah tayang, bandingkan views & retensi dengan skor. Sesuaikan bobot rubrik tiap evaluasi 1–2 bulan.
 
 ## Riwayat perubahan
+- 2026-11-07 — panduan "Isi harus menarik" (pemilik: topik menambah wawasan; lalu dilonggarkan: "jangan terlalu ketat dan pastikan saja isinya menarik").
 - 2026-11-07 — gerbang 4 + "Topik ulang" + `tools/cek_duplikat.py` (pemilik: cek short sudah pernah dibuat; boleh diulang dengan narasi & visual beda).
 - 2026-11-07 — langkah 4 mengikuti pola tayang seri per pilar (permintaan pemilik).
 - 2026-11-07 — dibuat: rubrik + data cek permintaan (permintaan pemilik: "pastikan topik menarik").

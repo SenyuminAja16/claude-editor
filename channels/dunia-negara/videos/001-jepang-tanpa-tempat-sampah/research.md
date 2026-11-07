@@ -35,6 +35,11 @@ Format & aturan: `guidelines/riset-fakta.md`.
 20. Di Piala Dunia Qatar 2022, suporter Jepang tinggal setelah laga untuk memunguti sampah di tribun — termasuk di laga pembuka Qatar vs Ekuador (20 Nov 2022, Al Bayt Stadium) yang bukan laga Jepang, dan setelah Jepang menang 2–1 atas Jerman (23 Nov 2022, Khalifa International Stadium). Hal serupa terjadi di Piala Dunia 2018 setelah Jepang kalah dari Belgia — Al Jazeera, 24 Nov 2022 (https://www.aljazeera.com/sports/2022/11/24/japanese-fans-win-praise-for-stadium-cleaning-at-world-cup-2022, diakses 2026-11-07) — kuat
 21. Setelah menang atas Jerman, tim Jepang meninggalkan ruang ganti dalam keadaan bersih plus origami bangau; akun resmi FIFA mengunggah foto dengan kata "Spotless" dan "Domo Arigato" — FourFourTwo (https://fourfourtwo.com/features/world-cup-2022-japan-didnt-just-clean-up-the-stadium-after-beating-germany-they-left-a-gift-in-the-dressing-room, diakses 2026-11-07); Arab News (https://arabnews.pk/node/2205221, diakses 2026-11-07) — kuat
 
+## Yang bikin menarik
+(Ditambahkan retrospektif.) Setelah nonton, penonton jadi tahu bahwa jalanan Jepang bersih **bukan karena tempat
+sampahnya banyak**, tapi karena tempat sampah sengaja dicabut demi keamanan (sejak 1995) dan kebersihan dipikul sistem
+kebiasaan: piket sekolah dalam kurikulum, pemilahan di rumah, norma "bawa pulang". → klaim 1–3, 7–12, 14.
+
 ## Dibuang
 - "Sarin disembunyikan di dalam tempat sampah" — salah. Menurut NPA, wadah sarin dibungkus koran dan ditinggalkan di dalam gerbong kereta. Tempat sampah disingkirkan karena *potensi* disalahgunakan, bukan karena dipakai dalam serangan itu.
 - "Jepang menyingkirkan semua tempat sampah sejak 1995 dan tak pernah kembali" — dilebihkan. Tempat sampah sempat kembali (1997, lalu model transparan), dicabut lagi 2004–2005, kembali lagi, lalu dicabut besar-besaran 2020–2022. Sejarahnya bolak-balik; sarin hanya salah satu titik awal.

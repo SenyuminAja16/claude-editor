@@ -51,7 +51,7 @@ Seri: `ls channels/<pilar>/series/`. Kode seri di bank: TT/KK(KM)/MF, KN/AM/SJ, 
 Format seperti 001: `# Riset — <judul>` → `## Klaim` (bagian A/B/C, nomor urut global) → `## Dibuang` →
 `## Pertanyaan terbuka` → `## Sensitivitas (kepatuhan)` (visual yang dilarang, nada, aturan seri) →
 `## Permintaan & sudut` (hasil cek_topik: median, ≥ 1 jt, sudut pesaing, sudut kita) →
-`## Hook terpilih` (lihat langkah 5) → `## Bahan naskah` (5–8 butir alur 45–60 dtk, tiap butir merujuk nomor klaim).
+`## Yang bikin menarik` (opsional: momen "oh, ternyata" + nomor klaim; kalau ternyata datar, sebutkan ke pemilik) → `## Hook terpilih` (lihat langkah 5) → `## Bahan naskah` (5–8 butir alur 45–60 dtk, tiap butir merujuk nomor klaim).
 
 ## 5. Pilih hook
 - Ambil baris dari "Rencana pasangan antrean" di `hooks.md` kedua channel pilar. Ganti angka contoh dengan angka
@@ -74,5 +74,6 @@ Format seperti 001: `# Riset — <judul>` → `## Klaim` (bagian A/B/C, nomor ur
 - Rumusan hook dari bank sering lebih "berani" dari studinya → cocokkan kata per kata dengan metode (mis. "reff" vs musik instrumental).
 
 ## Riwayat perubahan
+- 2026-11-07 — bagian opsional `## Yang bikin menarik` di research.md (permintaan pemilik).
 - 2026-11-07 — folder `sumber/`, `kode_topik`, `cek_sumber.py`, rujukan `/batch` (optimasi skill).
 - 2026-11-07 — dibuat + diuji pada `tubuh-sains/videos/001-merinding-dengar-lagu` (permintaan pemilik: skill riset topik sendiri).

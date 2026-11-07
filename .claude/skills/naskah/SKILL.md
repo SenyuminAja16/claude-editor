@@ -18,6 +18,7 @@ Contoh lengkap: `channels/dunia-negara/videos/001-jepang-tanpa-tempat-sampah/com
 - Beat mengikuti `series/<seri>.md` (mis. Mitos atau Fakta: mitos → jeda "menurutmu?" → bukti → **vonis ≤ dtk 5** → alasan → kartu sumber).
 - Target durasi = format seri (kata ÷ 2,37 ID / 2,91 EN ≈ detik). Kejelasan > singkat, maks. 120 dtk.
 - Satu adegan ≈ satu kalimat/caption, kalimat ≤ 15 kata. Re-hook di ±40–60% durasi ("Tapi tunggu…").
+- Momen "oh, ternyata" (bila ada di research.md) disampaikan jelas di payoff; isi harus terasa menarik, bukan daftar fakta.
 - Payoff hook wajib terjadi; CTA satu kalimat dari `profile.md` (bukan tumpukan like-komen-share).
 
 ## 2. Tulis script.json (lapisan narasi)
@@ -46,4 +47,5 @@ Perbaiki sampai tidak ada GAGAL. PERINGATAN boleh tersisa bila beralasan → tul
 - Laporan ke pemilik: hook ID & EN + teks layar, durasi perkiraan per bahasa, sisa PERINGATAN, tautan ke `script.id.md`/`script.en.md`.
 
 ## Riwayat perubahan
+- 2026-11-07 — payoff membawa momen "oh, ternyata" (permintaan pemilik).
 - 2026-11-07 — dibuat (permintaan pemilik: optimasi skill).

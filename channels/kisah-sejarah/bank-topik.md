@@ -7,17 +7,17 @@ Sumber bertanda [kandidat] **belum dibuka**; semua klaim wajib dicek saat tahap 
 Seri: **KN** = Kisah Nyata Luar Biasa · **AM** = Asal-Usul Merek · **SJ** = Sejarah yang Jarang Diceritakan · Kisah Islami: jadwal musiman di `series/kisah-islami.md`.
 
 ## Antrean (rotasi KN → AM → SJ, 1 video/hari setelah tahap 3 dimulai)
-| No | Seri | Kode | Topik | Skor | Alasan / catatan |
-|---|---|---|---|---|---|
-| 001 | KN | KN1 | Aldi Novel Adilang, 49 hari hanyut di rompong | 23 | ID 6/10 video > 1 jt, EN hampir kosong; warga biasa masih hidup → hormat; usia/jarak beda antar-sumber |
-| 002 | AM | AM1 | Indomie: penciptanya kehilangan mereknya (EN: sudut Nigeria) | 20 | tanpa logo/kemasan asli; netral tanpa tuduhan; tanggal bertentangan, status Djajadi Djaja dicek |
-| 003 | SJ | SJ1 | Tambora 1815 → tahun tanpa musim panas → *Frankenstein* | 23 | sudut Frankenstein segar (18 rb); kaitan sepeda = "diduga" |
-| 004 | KN | KN4 | Teruo Nakamura, tentara Jepang terakhir, ditemukan di Morotai 1974 | 22 | sumber masih kandidat; pendudukan Jepang sensitif |
-| 005 | AM | AM9 | Pepsi & "angkatan laut ke-6" (episode MITOS) | 19 | kisah aslinya lebih aneh; label MITOS wajib |
-| 006 | SJ | SJ4 | Wabah menari 1518 | 20 | jangan kaitkan langsung dengan kesurupan lokal |
-| 007 | KN | KN2 | Tsutomu Yamaguchi, selamat dari dua bom atom | 21 | jembatan ID: Agustus 1945; tanpa gambaran luka |
-| 008 | AM | AM6 | Kolonel Sanders sukses di usia 60-an; mitos "ditolak 1.009 kali" | 19 | Sanders = siluet berjas putih generik, bukan maskot |
-| 009 | SJ | SJ2 | Krakatau, suara terkeras yang tercatat | 22 | ≥ 3 episode dari Tambora; video "suara asli 1883" butuh sumber bantahan |
+| No | Seri | Kode | Topik | Skor | Alasan / catatan | Sudut menarik (opsional) |
+|---|---|---|---|---|---|---|
+| 001 | KN | KN1 | Aldi Novel Adilang, 49 hari hanyut di rompong | 23 | ID 6/10 video > 1 jt, EN hampir kosong; warga biasa masih hidup → hormat; usia/jarak beda antar-sumber | ekonomi rompong (penjaga rumpon hidup sendirian di laut berbulan-bulan) + cara bertahan 49 hari ⚠️ |
+| 002 | AM | AM1 | Indomie: penciptanya kehilangan mereknya (EN: sudut Nigeria) | 20 | tanpa logo/kemasan asli; netral tanpa tuduhan; tanggal bertentangan, status Djajadi Djaja dicek | ID: merek bisa lepas dari penciptanya lewat lisensi; EN: kenapa mi Indonesia jadi makanan nasional Nigeria ⚠️ |
+| 003 | SJ | SJ1 | Tambora 1815 → tahun tanpa musim panas → *Frankenstein* | 23 | sudut Frankenstein segar (18 rb); kaitan sepeda = "diduga" | satu letusan di Sumbawa → gagal panen Eropa → lahirnya *Frankenstein* (rantai sebab-akibat lintas benua) |
+| 004 | KN | KN4 | Teruo Nakamura, tentara Jepang terakhir, ditemukan di Morotai 1974 | 22 | sumber masih kandidat; pendudukan Jepang sensitif | tentara "Jepang" terakhir ternyata orang Amis dari Taiwan; dipulangkan ke negeri yang sudah berganti ⚠️ |
+| 005 | AM | AM9 | Pepsi & "angkatan laut ke-6" (episode MITOS) | 19 | kisah aslinya lebih aneh; label MITOS wajib | cara barter Soviet–Pepsi bekerja dan kenapa mitos "angkatan laut ke-6" lahir ⚠️ |
+| 006 | SJ | SJ4 | Wabah menari 1518 | 20 | jangan kaitkan langsung dengan kesurupan lokal | debat ilmuwan (keracunan jamur ergot vs penyakit psikogenik massal) dan kenapa teori kedua lebih kuat ⚠️ |
+| 007 | KN | KN2 | Tsutomu Yamaguchi, selamat dari dua bom atom | 21 | jembatan ID: Agustus 1945; tanpa gambaran luka | Yamaguchi satu-satunya yang diakui resmi, padahal ada puluhan–ratusan penyintas ganda lain ⚠️ |
+| 008 | AM | AM6 | Kolonel Sanders sukses di usia 60-an; mitos "ditolak 1.009 kali" | 19 | Sanders = siluet berjas putih generik, bukan maskot | kisah motivasi yang sangat umum; bisa diperdalam: sudut waralaba (Sanders menjual resep per ekor ayam, bukan restoran ⚠️) |
+| 009 | SJ | SJ2 | Krakatau, suara terkeras yang tercatat | 22 | ≥ 3 episode dari Tambora; video "suara asli 1883" butuh sumber bantahan | gelombang tekanan Krakatau tercatat barometer di seluruh dunia, mengelilingi bumi beberapa kali ⚠️ |
 
 **Ditahan:** AM14 Gojek (pendiri divonis 10 th 30 Jun 2026, banding berjalan) · KN10 Aron Ralston (amputasi diri) · KN9 Mauro Prosperi (percobaan bunuh diri) · SJ13 "Majapahit ditutup-tutupi" (konspirasi/SARA).
 **Jenuh (hanya dengan sudut baru):** Juliane Koepcke (KN5), Perang Emu (SJ7), Coca-Cola & kokain (AM7).
@@ -68,4 +68,5 @@ Seri: **KN** = Kisah Nyata Luar Biasa · **AM** = Asal-Usul Merek · **SJ** = Se
 | SJ13 | SJ | Majapahit "ditutup-tutupi"? / Sejarah "kekejian yang disembunyikan". | ID 2,03 jt; 1,64 jt; 1,14 jt |  | – | – | – | – | – | – | – | — | **Ditahan**: framing konspirasi/nasionalisme/SARA; hanya dengan sumber akademik dan sudut netral |
 
 ## Riwayat perubahan
+- 2026-11-07 — kolom "Sudut menarik (opsional)" di antrean (pemilik: isi harus menarik, tanpa aturan ketat).
 - 2026-11-07 — dibuat dari deep research `research_notes/Style bible pilar Sains dan Sejarah/kandidat_topik.md` (permintaan pemilik).

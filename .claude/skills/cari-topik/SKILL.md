@@ -16,7 +16,8 @@ Argumen: `<pilar> [kode-seri] [jumlah, default 8]`. Pesan ke pemilik dalam Bahas
 - Fokus seri yang stoknya paling tipis (catatan "Celah" di bank-topik). Target per putaran: `jumlah` kandidat lolos skor ≥ 18.
 - Sumber ide: pertanyaan nyata (YouTube/Google "kenapa…", "apa jadinya kalau…"), kalender (peringatan, musim), berita
   ilmiah/sejarah terbaru yang sudah mapan, topik yang ditanyakan di komentar (kalau ada data), sudut baru dari topik jenuh.
-- Tulis tiap kandidat sebagai **satu kalimat janji** + kode baru (lanjutkan nomor seri, mis. MF12).
+- Tulis tiap kandidat sebagai **satu kalimat janji** + kode baru (lanjutkan nomor seri, mis. MF12), plus momen
+  "oh, ternyata" bila ada. Topik populer boleh, asal sudutnya lebih dalam dari video teratas ("Isi harus menarik", `pemilihan-topik.md`).
 - Buang di awal: yang masuk "Ditahan", sejarah sensitif/politik aktif (`kepatuhan.md`), tragedi baru, tanpa taruhan.
 
 ## 2. Cek
@@ -39,4 +40,5 @@ Gerbang fakta: cari cepat 2 sumber kredibel untuk inti cerita (cukup tautan kand
 Tabel ringkas kandidat baru (kode, janji, skor, alasan), perubahan antrean, dan stok per seri setelahnya.
 
 ## Riwayat perubahan
+- 2026-11-07 — momen "oh, ternyata" sebagai panduan, bukan gerbang (permintaan pemilik).
 - 2026-11-07 — dibuat (permintaan pemilik: optimasi skill).

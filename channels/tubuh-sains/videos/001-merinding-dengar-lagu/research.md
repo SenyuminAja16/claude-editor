@@ -59,6 +59,12 @@ Topik bank: **TT1** (`../../bank-topik.md`), seri Tubuhmu Ternyata / Your Body I
 - Sudut kita (G): **dua dopamin, dua tempat, dua waktu**: otak menebak puncak lagu dan "membayar di muka" hingga ±15 detik sebelumnya. Belum dipakai video teratas.
 - Skor ulang: A3 B1 C2 D2 E2 F2 G2 → 3·2+1·2+2+2+2+2+2 = **18** (tetap lolos).
 
+## Yang bikin menarik
+Setelah nonton, penonton jadi tahu bahwa otak melepas dopamin **dua kali di dua tempat**: saat *menunggu* bagian
+puncak lagu (caudate, hingga ±15 dtk sebelumnya) dan saat merinding (nucleus accumbens), dan bahwa dopamin benar-benar
+mengatur seberapa nikmat musik terasa (uji obat buta-ganda). Bukan sekadar "musik bikin bahagia". → klaim 3, 4, 8, 10.
+Pembeda dari video teratas (AsapSCIENCE "goosebumps", SciShow "why chills"): fase antisipasi + bukti sebab-akibat.
+
 ## Hook terpilih
 - **Ngeh Sains (P3, TT-1 direvisi):** "Pernah gak, lagi dengerin lagu, tiba-tiba merinding pas bagian favoritmu mau datang? Itu bukan hantu. Itu otakmu curi start." Teks layar: **MERINDING = HANTU?** → klaim 3, 4.
 - **Secretly Why (S1, TT-1 direvisi):** "Your brain starts paying you in dopamine up to 15 seconds before the big moment even hits." Teks layar: **BEFORE THE DROP** → klaim 3, 4.
