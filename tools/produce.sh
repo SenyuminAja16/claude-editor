@@ -31,7 +31,7 @@ while [ $# -gt 0 ]; do
 done
 [ ${#VIDS[@]} -gt 0 ] || { sed -n 2,16p "$0"; exit 1; }
 LANGS_ARG="$LANGS"
-[ -x "$PY" ] || { python3 -m venv "$REPO/tools/.venv" && "$PY" -m pip -q install edge-tts; }
+[ -x "$PY" ] || { python3 -m venv "$REPO/tools/.venv" && "$PY" -m pip -q install edge-tts pillow; }
 
 produce_one() {
   local V="$1" C="$1/composition"
@@ -59,7 +59,7 @@ print(' '.join(s))")
     "$PY" "$REPO/tools/hf/tts.py" "$C" $SETS || return 1
   fi
   if grep -q '"type": *"globe"' "$C/script.json" && [ ! -f "$C/assets/globe-texture.png" -o "$C/script.json" -nt "$C/assets/globe-texture.png" ]; then
-    python3 "$REPO/tools/hf/globe_texture.py" "$C" >/dev/null || return 1
+    "$PY" "$REPO/tools/hf/globe_texture.py" "$C" >/dev/null || return 1
   fi
   for L in $LANGS; do
     python3 "$REPO/tools/hf/build.py" "$C" "$L" --quiet || return 1

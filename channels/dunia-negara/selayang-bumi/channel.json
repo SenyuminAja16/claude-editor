@@ -37,10 +37,11 @@
     "name": "Pratama",
     "voice_id": "q8qwd1jY2jS3AWOBeq25",
     "model": "eleven_multilingual_v2",
-    "speed": 1.05,
+    "speed": 1.1,
     "chosen": "2026-11-07",
     "fallback_edge": "id-ID-ArdiNeural",
-    "final": "suara sendiri / kloning (belum)"
+    "final": "suara sendiri / kloning (belum)",
+    "wps": 2.52
   },
   "created": "2026-11-07"
 }

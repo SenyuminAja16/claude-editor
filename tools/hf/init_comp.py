@@ -14,6 +14,21 @@ BASE = REPO / "library/hf-base/assets"
 HFV = "0.9.19"
 
 
+OUTRO = {"dunia-negara": ("Negara mana berikutnya?", "Which country next?"),
+         "tubuh-sains": ("Bagian tubuh mana berikutnya?", "Which body secret next?"),
+         "kisah-sejarah": ("Kisah apa berikutnya?", "Which story next?"),
+         "_": ("Topik apa berikutnya?", "What should we cover next?")}
+
+
+def mid_scene(pillar):
+    """Adegan tengah kerangka: globe hanya untuk Dunia & Negara; pilar lain mulai dari kartu dokumen netral."""
+    if pillar == "dunia-negara":
+        return {"id": "g01", "type": "globe", "vo": {"id": "...", "en": "..."},
+                "text": {"id": "Judul globe", "en": "Globe title", "src_id": "Sumber", "src_en": "Source"}}
+    return {"id": "g01", "type": "doc", "vo": {"id": "...", "en": "..."},
+            "text": {"id": "Judul adegan", "en": "Scene title", "src_id": "Sumber", "src_en": "Source"}}
+
+
 def channel_voices(pillar):
     """Suara brand tiap channel dari channels/<pilar>/<channel>/channel.json → "voice" (ElevenLabs).
     ID → set "id-<nama>", EN → set "en". Tanpa channel.json bersuara → Edge (Ardi/Andrew) seperti dulu."""
@@ -51,14 +66,14 @@ def main():
     w("sfx.json", [])
     w("script.json", {
         "episode": a.episode, "pillar": a.pillar, "series": a.series,
-        "country": {"iso2": "", "num": "", "lat": 0, "lon": 0, "name_id": "", "name_en": ""},
+        **({"country": {"iso2": "", "num": "", "lat": 0, "lon": 0, "name_id": "", "name_en": ""}} if a.pillar == "dunia-negara" else {}),
         **channel_voices(a.pillar),
         "order": {"id": ["h00", "g01", "x01"], "en": ["h0e", "g01", "x01"]},
         "scenes": [
             {"id": "h00", "lang": "id", "type": "title", "p": {"sub": "..."}, "vo": {"id": "Hook ID (beda pola dengan EN)."}, "text": {"id": "Hook ID"}},
             {"id": "h0e", "lang": "en", "type": "title", "p": {"sub": "..."}, "vo": {"en": "EN hook (different pattern)."}, "text": {"en": "EN hook"}},
-            {"id": "g01", "type": "globe", "vo": {"id": "...", "en": "..."}, "text": {"id": "Judul globe", "en": "Globe title", "src_id": "Sumber", "src_en": "Source"}},
-            {"id": "x01", "type": "outro", "vo": {"id": "CTA ID.", "en": "EN CTA."}, "text": {"id": "Negara mana berikutnya?", "en": "Which country next?"}},
+            mid_scene(a.pillar),
+            {"id": "x01", "type": "outro", "vo": {"id": "CTA ID.", "en": "EN CTA."}, "text": dict(zip(("id", "en"), OUTRO.get(a.pillar, OUTRO["_"])))},
         ],
     })
     print(comp)

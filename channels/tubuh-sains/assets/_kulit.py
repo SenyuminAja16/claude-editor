@@ -63,7 +63,7 @@ def theme(code, kicker, stamp, stamp_text, bg, focus, focus_en, scan=False):
                 "cap_on": {"color": SUN, "webkitTextStroke": f"9px {GRAPE}", "scale": 1.08, "rotation": -3},
                 "cap_off": {"color": "#FFFFFF", "webkitTextStroke": f"9px {GRAPE}", "scale": 1, "rotation": 0},
                 "chrome_css": f"""    #kick {{ position: absolute; left: 80px; top: 210px; }}
-    .tape {{ display: flex; align-items: center; gap: 12px; padding: 12px 24px 14px; background: {CORAL}; border: 6px solid {GRAPE};
+    .tape {{ display: flex; align-items: center; gap: 12px; padding: 12px 24px 14px; background: #E63E58; border: 6px solid {GRAPE};  /* coral lebih gelap: kontras teks putih 4,0:1 (CORAL 2,97 gagal check) */
       border-radius: 22px; font: 400 34px/1 var(--font); letter-spacing: 0.06em; color: #FFFFFF; -webkit-text-stroke: 0;
       box-shadow: 7px 7px 0 {GRAPE}; transform: rotate(-3deg); }}
     .tape img {{ display: none; }}

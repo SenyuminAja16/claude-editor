@@ -15,7 +15,7 @@ Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md
 ## Tone & suara narasi
 - "you / your body", kalimat pendek, kata kerja tubuh yang konkret, satu kata pembalik "secretly/actually". Tenang, presisi, sedikit kering. [U]
 - Sumber: dua lembaga dari negara berbeda (mis. NHS + CDC) supaya tidak bertentangan dengan otoritas lokal penonton mana pun.
-- Tempo: ±130–145 kata/50 dtk. **Suara brand: ElevenLabs Max** (`Gfpl8Yo74Is0W6cPUWWT`, `eleven_multilingual_v2`, speed 1.0) — pilihan pemilik 2026-11-07, dipakai otomatis oleh `init_comp.py` dari `channel.json`. Cadangan: Edge en-US-AndrewNeural.
+- Tempo: ±130–145 kata/50 dtk. **Suara brand: ElevenLabs Max** (`Gfpl8Yo74Is0W6cPUWWT`, `eleven_multilingual_v2`, speed 1.08) — pilihan pemilik 2026-11-07, dipakai otomatis oleh `init_comp.py` dari `channel.json`. Cadangan: Edge en-US-AndrewNeural.
 
 ## Gaya visual channel — kulit "Night Scan"
 Lihat `../style-bible.md` §0. Malam #0B1020 + grid, magenta #FF5FA2 (brand), lime #B6FF5C (kata aktif caption), cyan hanya garis pindai,
@@ -30,6 +30,7 @@ Bricolage Grotesque / Lexend, **tanpa maskot**, organ tanpa wajah, gerak presisi
 - `#shorts #science` di deskripsi, bukan di judul.
 
 ## Riwayat perubahan
+- 2026-11-07 — speed suara 1.0 → 1.08 (≈2.49 kata/dtk termasuk jeda) agar tempo sesuai target; diukur sebelum produksi percobaan.
 - 2026-11-07 — suara ElevenLabs dipilih pemilik dari tes 24 suara ("scretlywhyy: max"); ditulis juga di `channel.json` → `voice`.
 - 2026-11-07 — v1 dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
 - 2026-11-07 — dibuat.

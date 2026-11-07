@@ -17,7 +17,7 @@ Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md
 - Lima bentuk hook (lihat `hooks.md`). Narator tenang, sedikit misterius; past tense; kalimat pendek.
 - Judul: "How [person] [impossible result]", "The [object] That [consequence]", "What Happened to [X]?" + 1 emoji; tanpa hashtag di judul YouTube.
 - **Sudut misteri** (usulan pemilik 2026-11-07): tiap episode dibingkai sebagai teka-teki: pertanyaan terbuka di hook, petunjuk bertahap, jawaban (atau "no one knows" yang jujur) di akhir. Fakta tetap bersumber; teori ditandai sebagai teori.
-- **Suara brand: ElevenLabs Ian** (`e5WNhrdI30aXpS2RSGm1`, `eleven_multilingual_v2`, speed 0.95) — pilihan pemilik 2026-11-07, dipakai otomatis oleh `init_comp.py` dari `channel.json`. Cadangan: Edge en-GB-RyanNeural. Ian Cartwell = suara khusus suspense & mystery.
+- **Suara brand: ElevenLabs Ian** (`e5WNhrdI30aXpS2RSGm1`, `eleven_multilingual_v2`, speed 1.0) — pilihan pemilik 2026-11-07, dipakai otomatis oleh `init_comp.py` dari `channel.json`. Cadangan: Edge en-GB-RyanNeural. Ian Cartwell = suara khusus suspense & mystery.
 
 ## Gaya visual channel — kulit "Engraved Storybook"
 `../style-bible.md` §0: perkamen + vinyet + arsiran, tinta #1C1A17, aksen per seri, IM Fell English / Courier Prime / Libre Baskerville, ikon Phosphor duotone, gerak tenang, iris-in.
@@ -27,6 +27,7 @@ Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md
 - CTA: "Follow for the next chapter."
 
 ## Riwayat perubahan
+- 2026-11-07 — speed suara 0.95 → 1.0 (≈1.86 kata/dtk termasuk jeda) agar tempo sesuai target; diukur sebelum produksi percobaan.
 - 2026-11-07 — Kronika Tales: Asal-Usul Merek diganti seri Misteri Sejarah (pemilik: "… bagus jika memang membahas misteri" → "gass b").
 - 2026-11-07 — sudut misteri + suara ElevenLabs Ian (pemilik: "yang paling oke memang ian, namun saya rasa channelnya akan bagus jika memang membahas misteri").
 - 2026-11-07 — v1 dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").

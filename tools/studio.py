@@ -54,6 +54,12 @@ def channels_of(pilar):
     return out
 
 
+def wps(pilar, lang):
+    """Kata/detik (termasuk jeda antar-adegan) untuk perkiraan durasi: channel.json → voice.wps, bila tidak ada → WPS (Edge)."""
+    c = channels_of(pilar).get(lang, (None, {}))[1]
+    return (c.get("voice") or {}).get("wps") or WPS[lang]
+
+
 def series_duration(pilar, seri):
     """Rentang durasi (min, max) dari baris 'Durasi a–b dtk' di series/<seri>.md; cadangan 60–90."""
     f = CH / pilar / "series" / f"{seri}.md"

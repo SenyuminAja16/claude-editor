@@ -16,7 +16,7 @@ Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md
 ## Tone & suara narasi
 - Persona **"teman yang penasaran"**, bukan dokter. "kamu" untuk sapaan, "kita" untuk tubuh bersama; partikel "tuh/loh/kok/sih", "gak". **Tanpa "gue"** (tidak muncul di contoh sukses; Jakarta-sentris). [U]
 - Tidak ada dosis, merek obat/suplemen, diagnosis. Selalu satu kalimat batas: kapan wajar, kapan ke dokter.
-- Tempo: ±120–135 kata untuk 50 dtk. **Suara brand: ElevenLabs Bian** (`1k39YpzqXZn52BgyLyGO`, `eleven_multilingual_v2`, speed 1.05) — pilihan pemilik 2026-11-07, dipakai otomatis oleh `init_comp.py` dari `channel.json`. Cadangan: Edge id-ID-ArdiNeural.
+- Tempo: ±120–135 kata untuk 50 dtk. **Suara brand: ElevenLabs Bian** (`1k39YpzqXZn52BgyLyGO`, `eleven_multilingual_v2`, speed 1.15) — pilihan pemilik 2026-11-07, dipakai otomatis oleh `init_comp.py` dari `channel.json`. Cadangan: Edge id-ID-ArdiNeural.
 
 ## Gaya visual channel — kulit "Stiker Kartun Pop"
 Lihat `../style-bible.md` §0. Pastel jenuh + garis anggur #2B1A4A, koral #FF5D73, kata aktif kuning #FFD23F (tanpa pill),
@@ -32,6 +32,7 @@ Lilita One / Baloo 2, organ berwajah, maskot **Si Ngeh**, gerak memantul, ikon F
 - Kepercayaan lokal (masuk angin, kerokan, ketindihan, kedutan) dibahas hormat.
 
 ## Riwayat perubahan
+- 2026-11-07 — speed suara 1.05 → 1.15 (≈2.37 kata/dtk termasuk jeda) agar tempo sesuai target; diukur sebelum produksi percobaan.
 - 2026-11-07 — suara ElevenLabs dipilih pemilik dari tes 24 suara ("ngeh sains: Bian"); ditulis juga di `channel.json` → `voice`.
 - 2026-11-07 — v1 dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
 - 2026-11-07 — dibuat.

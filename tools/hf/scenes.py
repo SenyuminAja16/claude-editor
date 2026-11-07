@@ -502,12 +502,13 @@ def t_outro_shelf(cx, sid, p, T, stamp_txt=("", "")):
     cards = []
     for i in range(5):
         x = 150 + i * 195
-        y = 760 + (i % 2) * 26
+        y = 700 + (i % 2) * 26  # kartu 580–846: di bawah judul (top 316)
         cards.append(f'<g transform="translate({x} {y}) rotate({(-3, 2, -1, 3, -2)[i]})"><g class="slot"><rect x="-80" y="-120" width="160" height="240" rx="18" '
                      f'fill="{c["card"] if i == 0 else "none"}" stroke="{c["ink"] if i == 0 else c["muted"]}" stroke-width="5" '
                      f'{"" if i == 0 else 'stroke-dasharray="14 10"'}/><text y="22" text-anchor="middle" font-family="Jakarta" font-weight="800" '
                      f'font-size="{48 if i == 0 else 64}" fill="{c["card_ink"] if i == 0 else c["muted_text"]}">{"✓" if i == 0 else "?"}</text></g></g>')
-    st = stamp(cx, f"{sid}-st", 540, 1080, 120, stamp_txt[0], stamp_txt[1], -4)
+    # lencana 880–1070: di atas pita caption (build.py, top 1090) agar CTA terbaca
+    st = stamp(cx, f"{sid}-st", 540, 975, 100, stamp_txt[0], stamp_txt[1], -4)
     svg = f'''        <g id="{sid}-row">{"".join(cards)}</g>
         {st}'''
     js = "\n".join([

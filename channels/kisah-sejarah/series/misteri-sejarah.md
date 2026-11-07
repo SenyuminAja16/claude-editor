@@ -34,7 +34,7 @@ DNA bersama: `../style-bible.md`. Tema: `../assets/misteri-sejarah/theme.py`.
   Teori supranatural/alien/konspirasi boleh disebut hanya sebagai "what people claimed", tidak pernah sebagai jawaban.
 - Tidak masuk: kasus kriminal dengan korban/keluarga yang masih hidup dan belum selesai (mis. orang hilang modern), tragedi < 25 tahun,
   MH370 (sensitif & masih berjalan), framing "pemerintah menutupi" tanpa bukti.
-- Suara: Putra (ID) · Ian (EN, speed 0.95); jeda singkat sebelum tiap petunjuk.
+- Suara: Putra (ID) · Ian (EN, speed 1.0); jeda singkat sebelum tiap petunjuk.
 
 ## Daftar episode
 | No | Channel | Slug | Judul | Status |

@@ -40,7 +40,8 @@
     "speed": 1.0,
     "chosen": "2026-11-07",
     "fallback_edge": "en-US-AndrewNeural",
-    "final": "suara sendiri / kloning (belum)"
+    "final": "suara sendiri / kloning (belum)",
+    "wps": 2.6
   },
   "created": "2026-11-07"
 }

@@ -103,11 +103,30 @@ def el_quota():
         return f"kuota ElevenLabs: tidak terbaca ({e})"
 
 
+VO_LUFS = -17.0  # level narasi Edge (acuan saat music_vol 0.16 disetel); semua suara disamakan ke sini
+
+
+def normalize(mp3):
+    """Samakan kerasnya narasi ke VO_LUFS (gain + limiter -1.5 dBTP). Durasi & timing kata tidak berubah."""
+    import subprocess
+    o = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(mp3), "-af", "loudnorm=print_format=json", "-f", "null", "-"],
+                       capture_output=True, text=True).stderr
+    try:
+        i = float(json.loads(o[o.rfind("{"):o.rfind("}") + 1])["input_i"])
+    except (ValueError, KeyError):
+        return
+    if i == float("-inf") or abs(i - VO_LUFS) < 0.5: return
+    tmp = mp3.with_suffix(".norm.mp3")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(mp3), "-af", f"volume={VO_LUFS - i:.2f}dB,alimiter=limit=0.84:level=false",
+                    "-c:a", "libmp3lame", "-b:a", "128k", "-ar", "44100", str(tmp)], check=True)
+    tmp.replace(mp3)
+
+
 def voice_key(v):
     if v.get("engine") == "elevenlabs":
         return ["elevenlabs", v["voice_id"], v.get("model", "eleven_multilingual_v2"), v.get("speed", 1.0),
-                v.get("stability", 0.5), v.get("similarity", 0.75), v.get("style", 0.0)]
-    return [v["voice"], v.get("rate")]  # unchanged shape → existing Edge caches stay valid
+                v.get("stability", 0.5), v.get("similarity", 0.75), v.get("style", 0.0), f"norm{VO_LUFS:g}"]
+    return [v["voice"], v.get("rate"), f"norm{VO_LUFS:g}"]
 
 
 async def main():
@@ -132,6 +151,7 @@ async def main():
             else:
                 print(f"  tts {vs}/{s['id']}" + (" (elevenlabs)" if el else ""))
                 raw = el_one(text, v, lang, mp3, say) if el else await edge_one(text, v, mp3, say)
+                normalize(mp3)
                 chars += len(say or text)
                 res[s["id"]], spread = caption_words(text, raw)
                 if spread: print(f"  note {mp3.name}: say-text differs, caption tokens spread")

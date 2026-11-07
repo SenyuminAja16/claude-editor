@@ -11,7 +11,7 @@ meta.json "legacy": true → aturan sumber & hook bank hanya PERINGATAN (video l
 """
 import re, sys
 sys.path.insert(0, __import__("os").path.dirname(__file__))
-from studio import (L, WPS, DUR_MAX, hook_rows, hooks_file, ordered, report, research_claims,
+from studio import (L, wps, DUR_MAX, hook_rows, hooks_file, ordered, report, research_claims,
                     series_duration, video, videos, vo_scenes, words)
 
 OPENERS_BAN = [r"^(halo|hai|hallo)\b", r"^assalamu", r"^(hi|hello|hey) (guys|everyone)", r"^welcome back",
@@ -73,8 +73,9 @@ def main(a):
         # --- durasi
         n = sum(len(words(L(s["vo"], lang))) for s in sc)
         b = v["build"][lang]
-        est = b.get("total") if b.get("total") else n / WPS[lang]
-        how = "terukur (build)" if b.get("total") else f"perkiraan {n} kata ÷ {WPS[lang]}"
+        rate = wps(v["pilar"], lang)
+        est = b.get("total") if b.get("total") else n / rate
+        how = "terukur (build)" if b.get("total") else f"perkiraan {n} kata ÷ {rate} kata/dtk"
         if est > DUR_MAX:
             add("GAGAL", f"{H}: durasi {est:.0f} dtk > batas {DUR_MAX} dtk ({how}).")
         elif est < lo * 0.85 or est > hi * 1.15:

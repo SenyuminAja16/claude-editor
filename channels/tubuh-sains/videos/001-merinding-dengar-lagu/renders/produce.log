@@ -1,0 +1,63 @@
+=== 001-merinding-dengar-lagu (preview, id)
+  naskah: - **GAGAL** ID `h00`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **GAGAL** ID `g01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **GAGAL** ID `x01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **PERINGATAN** ID: durasi 3 dtk di luar format seri 35–55 dtk (perkiraan 8 kata ÷ 2.37 kata/dtk).
+  naskah: - **GAGAL** ID: `hook_bank.id` kosong — pilih baris dari `channels/tubuh-sains/ngeh-sains/hooks.md`.
+  naskah: - **GAGAL** EN `g01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **GAGAL** EN `x01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **PERINGATAN** EN: durasi 1 dtk di luar format seri 35–55 dtk (perkiraan 2 kata ÷ 2.49 kata/dtk).
+  naskah: - **GAGAL** EN: `hook_bank.en` kosong — pilih baris dari `channels/tubuh-sains/secretly-why/hooks.md`.
+  cek naskah/kepatuhan GAGAL → TTS & render dibatalkan (renders/naskah.md, kepatuhan.md). Perbaiki atau pakai --force.
+  !! GAGAL: 001-merinding-dengar-lagu
+=== 001-merinding-dengar-lagu (preview, id)
+  naskah: - **GAGAL** ID `h00`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **GAGAL** ID `g01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **GAGAL** ID `x01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **PERINGATAN** ID: durasi 3 dtk di luar format seri 35–55 dtk (perkiraan 8 kata ÷ 2.37 kata/dtk).
+  naskah: - **GAGAL** ID: `hook_bank.id` kosong — pilih baris dari `channels/tubuh-sains/ngeh-sains/hooks.md`.
+  naskah: - **GAGAL** EN `g01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **GAGAL** EN `x01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **PERINGATAN** EN: durasi 1 dtk di luar format seri 35–55 dtk (perkiraan 2 kata ÷ 2.49 kata/dtk).
+  naskah: - **GAGAL** EN: `hook_bank.en` kosong — pilih baris dari `channels/tubuh-sains/secretly-why/hooks.md`.
+  tts id-bian/h00 (elevenlabs)
+  tts id-bian/g01 (elevenlabs)
+  tts id-bian/x01 (elevenlabs)
+id-bian 1k39YpzqXZn52BgyLyGO speech 7.0s (baru 40 karakter)
+  kuota ElevenLabs (creator): 1886/131000 karakter terpakai
+Traceback (most recent call last):
+  File "/home/ahmad-mafaza-afnani/Documents/claude-editor/tools/hf/globe_texture.py", line 7, in <module>
+    from PIL import Image, ImageDraw
+ModuleNotFoundError: No module named 'PIL'
+  !! GAGAL: 001-merinding-dengar-lagu
+=== 001-merinding-dengar-lagu (preview, id)
+  naskah: - **GAGAL** ID `h00`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **GAGAL** ID `g01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **GAGAL** ID `x01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **PERINGATAN** ID: durasi 3 dtk di luar format seri 35–55 dtk (perkiraan 8 kata ÷ 2.37 kata/dtk).
+  naskah: - **GAGAL** ID: `hook_bank.id` kosong — pilih baris dari `channels/tubuh-sains/ngeh-sains/hooks.md`.
+  naskah: - **GAGAL** EN `g01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **GAGAL** EN `x01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **PERINGATAN** EN: durasi 1 dtk di luar format seri 35–55 dtk (perkiraan 2 kata ÷ 2.49 kata/dtk).
+  naskah: - **GAGAL** EN: `hook_bank.en` kosong — pilih baris dari `channels/tubuh-sains/secretly-why/hooks.md`.
+id-bian 1k39YpzqXZn52BgyLyGO speech 7.0s (baru 0 karakter)
+  kuota ElevenLabs (creator): 1886/131000 karakter terpakai
+  check id: 2 error, 7 warning
+  !! GAGAL: 001-merinding-dengar-lagu
+=== 001-merinding-dengar-lagu (preview, id)
+  naskah: - **GAGAL** ID `h00`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **GAGAL** ID `g01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **GAGAL** ID `x01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **PERINGATAN** ID: durasi 10 dtk di luar format seri 35–55 dtk (terukur (build)).
+  naskah: - **GAGAL** ID: `hook_bank.id` kosong — pilih baris dari `channels/tubuh-sains/ngeh-sains/hooks.md`.
+  naskah: - **GAGAL** EN `g01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **GAGAL** EN `x01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+  naskah: - **PERINGATAN** EN: durasi 1 dtk di luar format seri 35–55 dtk (perkiraan 2 kata ÷ 2.49 kata/dtk).
+  naskah: - **GAGAL** EN: `hook_bank.en` kosong — pilih baris dari `channels/tubuh-sains/secretly-why/hooks.md`.
+id-bian 1k39YpzqXZn52BgyLyGO speech 7.0s (baru 0 karakter)
+  kuota ElevenLabs (creator): 1903/131000 karakter terpakai
+  check id: 0 error, 7 warning
+  sheet renders/001-id.sheet.jpg
+  variasi: - **GAGAL** adegan dari pustaka 69% durasi (maks. 60%). Tambah adegan unik `src/`.
+  variasi: - **GAGAL** hanya 0 adegan unik (min. 3).
+  variasi: - **PERINGATAN** hanya 0 ikon berbeda. Tambah ikon (cari: `python3 tools/hf/icons.py cari <kata>`).

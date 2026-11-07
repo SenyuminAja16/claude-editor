@@ -21,7 +21,7 @@ Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md
   ironi, nasib sial yang absurd, reaksi tokoh yang tercatat, perbandingan dengan kehidupan sekarang ("Bayangin kalau ini terjadi di grup WA kantor"),
   atau jeda deadpan setelah fakta yang aneh. Komedi **tidak boleh** mengejek korban, tragedi, SARA, atau tokoh agama, dan tidak boleh mengarang detail demi lucu.
   Di episode tragedi besar, komedi ditekan ke nol. **Kisah Islami: tanpa komedi** (mode tenang, `series/kisah-islami.md`).
-- **Suara brand: ElevenLabs Putra** (`RWiGLY9uXI70QL540WNd`, `eleven_multilingual_v2`, speed 1.0) — pilihan pemilik 2026-11-07, dipakai otomatis oleh `init_comp.py` dari `channel.json`. Cadangan: Edge id-ID-ArdiNeural. Putra = halus & ekspresif, cocok untuk timing komedi dan juga untuk mode tenang.
+- **Suara brand: ElevenLabs Putra** (`RWiGLY9uXI70QL540WNd`, `eleven_multilingual_v2`, speed 1.05) — pilihan pemilik 2026-11-07, dipakai otomatis oleh `init_comp.py` dari `channel.json`. Cadangan: Edge id-ID-ArdiNeural. Putra = halus & ekspresif, cocok untuk timing komedi dan juga untuk mode tenang.
 
 ## Gaya visual channel — kulit "Poster Sablon & Lembar Arsip"
 `../style-bible.md` §0: bidang warna pekat, potongan koran #EFE6CF, halftone, sobekan kertas, Alfa Slab One / Staatliches / Archivo, ikon Phosphor fill. Kisah Islami: mode tenang (`series/kisah-islami.md`).
@@ -35,6 +35,7 @@ Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md
 - Topik sensitif yang **tidak** masuk: 1965/PKI, SARA, Timor Timur, Papua kontemporer, "sejarah yang ditutupi".
 
 ## Riwayat perubahan
+- 2026-11-07 — speed suara 1.0 → 1.05 (≈2.26 kata/dtk termasuk jeda) agar tempo sesuai target; diukur sebelum produksi percobaan.
 - 2026-11-07 — penyesuaian sisa setelah AM → MS (cek pemilik: "apakah sudah disesuaikan semuanya?").
 - 2026-11-07 — unsur komedi di alur cerita (pemilik: "saran saya disini ada unsur komedinya nanti di alur cerita") + suara ElevenLabs Putra.
 - 2026-11-07 — v1 dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
