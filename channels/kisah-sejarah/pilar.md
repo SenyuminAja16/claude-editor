@@ -1,7 +1,8 @@
 # Pilar Kisah & Sejarah
 
 Pasangan channel: **Lembar Zaman** (ID, `@lembarzaman`) + **Kronika Tales** (EN, `@kronikatales`).
-Keduanya **berbagi master visual** (`style-bible.md`). Yang berbeda per channel: brand, hook, tone narasi
+Keduanya berbagi **DNA pilar** (`style-bible.md`, seri, aturan). **Topik default berbeda per channel** (antrean sendiri di `bank-topik.md`;
+satu topik untuk dua channel hanya bila kuat di dua pasar). Yang juga berbeda per channel: kulit visual, brand, hook, tone narasi
 (lihat `lembar-zaman/` dan `kronika-tales/`). Tahap peluncuran: **3** (lihat `rencana-konten.md`).
 
 ## Seri aktif
@@ -24,6 +25,7 @@ Cadangan: #19 Penemuan yang Mengubah Dunia, #21 Legenda Nusantara & Dunia, #22 M
 - Kisah Islami = sisipan musiman di luar rotasi, aturan ketat di `series/kisah-islami.md`. **Tenggat: Isra Mi'raj 5 Jan 2027.**
 
 ## Riwayat perubahan
+- 2026-11-07 — topik default berbeda per channel, antrean per channel (pemilik: "walaupun tema sama topiknya berbeda").
 - 2026-11-07 — aturan khusus pilar dari deep research (permintaan pemilik: terapkan ke pilar lain; deep research `reports/Style bible pilar Sains dan Sejarah.md`).
 - 2026-11-07 — seri aktif jadi rotasi bergantian harian seperti Dunia & Negara (permintaan pemilik).
 - 2026-11-07 — dibuat.

@@ -6,18 +6,29 @@ Sumber bertanda [kandidat] **belum dibuka**; semua klaim wajib dicek saat tahap 
 
 Seri: **TT** = Tubuhmu Ternyata · **KK** (kode riset KM) = Kalau Kamu Mengalami Ini · **MF** = Mitos atau Fakta.
 
-## Antrean (rotasi TT → KK → MF, 1 video/hari setelah tahap 2 dimulai)
+## Antrean per channel (rotasi TT → KK → MF di tiap channel, 1 video/hari/channel)
+
+**Model antrean (pemilik 2026-11-07):** tiap channel punya antrean sendiri; **default topik ID ≠ EN** walau pilar & seri sama (lebih banyak peluang viral). Satu topik untuk dua channel tetap boleh bila kuat di dua pasar (`new_video.py --bahasa id,en`). Topik yang meledak di satu channel → kandidat untuk channel lain (sudut & narasi baru). No = urutan tayang di channel itu, bukan nomor folder. Tandai baris yang sudah jadi video: `✓ videos/<NNN-slug>`.
+
+### Ngeh Sains (ID)
 | No | Seri | Kode | Topik | Skor | Alasan / catatan | Sudut menarik (opsional) |
 |---|---|---|---|---|---|---|
-| 001 | TT | TT1 | Merinding dengar lagu: otak melepas dopamin sebelum bagian puncak (riset ✓ 2026-11-07, `videos/001-merinding-dengar-lagu`) | 18 | sudut "antisipasi" belum dipakai pesaing; ID kosong; jangan sebut persen prevalensi | dopamin dilepas saat menunggu puncak lagu, di bagian otak yang berbeda dari saat merinding (riset ✓) |
+| 001 | TT | TT1 | Merinding dengar lagu: otak melepas dopamin sebelum bagian puncak (✓ videos/001-merinding-dengar-lagu, riset selesai) | 18 | sudut "antisipasi" belum dipakai pesaing; ID kosong; jangan sebut persen prevalensi | dopamin dilepas saat menunggu puncak lagu, di bagian otak yang berbeda dari saat merinding (riset ✓) |
 | 002 | KK | KM1 | Mobil masuk air: ±60 dtk, pintu bukan jalan keluar | 23 | celah ID terbesar (EN 27 jt / 12,6 jt); urutan SWCO kata per kata (Giesbrecht); tanpa rekonstruksi kecelakaan nyata | tekanan air mengunci pintu; jendela + urutan SWCO dalam ±1 menit — hampir tak diketahui penonton ID |
 | 003 | MF | MF1 | Bunyi jari bikin radang sendi? Dokter Unger 60 tahun, satu tangan | 19 | topik jenuh, segar lewat tokoh; cek Unger 1998 (PubMed) | sudut MRI: rekaman MRI 2015 menunjukkan bunyi itu gelembung yang *terbentuk* di sendi, membalik teori lama ⚠️ |
-| 004 | TT | TT9 | 11 hari tanpa tidur (Randy Gardner) | 20 | jangan menantang penonton meniru | otak "mencuci diri" saat tidur (sistem glimfatik) + microsleep, bukan sekadar rekor 11 hari ⚠️ |
+| 004 | TT | TT4 | Cegukan "warisan" nenek moyang berinsang | 19 | hipotesis → sebut "salah satu teori"; Kok Bisa? sudah punya cegukan → sudut insang wajib | refleks cegukan mirip gerakan napas kecebong berinsang; tubuh menyimpan jejak evolusi (salah satu teori) ⚠️ |
 | 005 | KK | KM4 | Air laut surut tiba-tiba: lari ke tempat tinggi (smong Simeulue / Tilly Smith) | 23 | tragedi 2004 → sudut hormat, tanpa visual korban | smong: pengetahuan lokal yang menyelamatkan hampir satu pulau; tanda alam yang bisa dipakai siapa saja ⚠️ |
-| 006 | MF | MF3 | Petir tak menyambar tempat sama dua kali? Empire State ±20×/tahun | 18 | beri jarak ≥ 3 dari KM5 (petir & mobil) | sudah umum; bisa diperdalam: petir "memilih" lewat sambaran pemandu dari tanah ke atas — cara kerja penangkal petir ⚠️ |
-| 007 | TT | TT4 | Cegukan "warisan" nenek moyang berinsang | 19 | hipotesis → sebut "salah satu teori"; Kok Bisa? sudah punya cegukan → sudut insang wajib | refleks cegukan mirip gerakan napas kecebong berinsang; tubuh menyimpan jejak evolusi (salah satu teori) ⚠️ |
-| 008 | KK | KM3 | "Segitiga kehidupan" vs Drop-Cover-Hold On | 22 | hindari gempa baru yang memakan korban | kenapa saran viral bisa salah: bangunan di mana saran itu muncul ≠ bangunan di sini; logika Drop-Cover-Hold On ⚠️ |
-| 009 | MF | MF10 | Gula bikin anak hiperaktif? Studi buta-ganda | 17+ | cek permintaan dulu; kalau < 18, ganti | efek harapan: orang tua *melihat* hiperaktif karena mengira anaknya makan gula ⚠️ |
+| 006 | MF | — | **kandidat baru** (isi lewat `/cari-topik`) | — | slot kosong setelah antrean dipisah per channel |  |
+
+### Secretly Why (EN)
+| No | Seri | Kode | Topik | Skor | Alasan / catatan | Sudut menarik (opsional) |
+|---|---|---|---|---|---|---|
+| 001 | TT | TT9 | 11 hari tanpa tidur (Randy Gardner) | 20 | jangan menantang penonton meniru | otak "mencuci diri" saat tidur (sistem glimfatik) + microsleep, bukan sekadar rekor 11 hari ⚠️ |
+| 002 | KK | KM3 | "Segitiga kehidupan" vs Drop-Cover-Hold On | 22 | hindari gempa baru yang memakan korban | kenapa saran viral bisa salah: bangunan di mana saran itu muncul ≠ bangunan di sini; logika Drop-Cover-Hold On ⚠️ |
+| 003 | MF | MF3 | Petir tak menyambar tempat sama dua kali? Empire State ±20×/tahun | 18 | beri jarak ≥ 3 dari KM5 (petir & mobil) | sudah umum; bisa diperdalam: petir "memilih" lewat sambaran pemandu dari tanah ke atas — cara kerja penangkal petir ⚠️ |
+| 004 | TT | — | **kandidat baru** (isi lewat `/cari-topik`) | — | slot kosong setelah antrean dipisah per channel |  |
+| 005 | KK | — | **kandidat baru** (isi lewat `/cari-topik`) | — | slot kosong setelah antrean dipisah per channel |  |
+| 006 | MF | MF10 | Gula bikin anak hiperaktif? Studi buta-ganda | 17+ | cek permintaan dulu; kalau < 18, ganti | efek harapan: orang tua *melihat* hiperaktif karena mengira anaknya makan gula ⚠️ |
 
 **Celah:** stok MF ≥ 18 paling tipis (MF1, MF3; MF11 Pepsi dipindah ke Asal-Usul Merek). Tiap pekan tambah ≥ 2 kandidat MF.
 **Ditahan / hati-hati:** pertolongan pertama (KM7 ular, KM10 tersedak, KM11 heatstroke) hanya dengan kutipan WHO/PMI/Kemenkes kata per kata; TT8 ketindihan (kepercayaan) → hormat.
@@ -63,5 +74,6 @@ Seri: **TT** = Tubuhmu Ternyata · **KK** (kode riset KM) = Kalau Kamu Mengalami
 | MF8 | MF | Mata kedutan tanda mau dapat rezeki? | ID 564 + 476 rb; EN 1,03 jt | AAO / Cleveland Clinic [kandidat] | 2 | 1 | 1 | 2 | 1 | 1 | 2 | 13 | Kepercayaan → hormat; kompilasi |
 
 ## Riwayat perubahan
+- 2026-11-07 — antrean dipisah per channel, default topik ID ≠ EN; slot kosong untuk /cari-topik (pemilik: "walaupun tema sama topiknya berbeda").
 - 2026-11-07 — kolom "Sudut menarik (opsional)" di antrean (pemilik: isi harus menarik, tanpa aturan ketat).
 - 2026-11-07 — dibuat dari deep research `research_notes/Style bible pilar Sains dan Sejarah/kandidat_topik.md` (permintaan pemilik).

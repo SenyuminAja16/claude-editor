@@ -42,6 +42,19 @@ Permintaan pemilik 2026-11-07: topik sebaiknya tidak sekadar trivia yang sudah b
 - Topik populer tetap boleh; cari sudut yang lebih dalam dari video teratas (kriteria G), jangan sekadar mengulang mereka.
 - Tidak ada skor wajib: kalau ragu, pilih yang lebih seru diceritakan.
 
+## Topik per channel
+- **Default: topik ID ≠ EN** walau pilar & seri sama → dua kali peluang viral per hari.
+- **Objeknya harus menarik bagi penonton channel itu** — tujuan akhirnya tetap memberi wawasan, jadi topik asing boleh.
+  Objek bisa menarik karena salah satu dari ini:
+  1. **familiar** (penonton sudah kenal tempat/benda/merek/tokoh/pengalamannya, lalu diberi sisi yang belum mereka tahu); atau
+  2. **memikat dengan sendirinya** walau asing: tontonan visual (api biru, danau merah), taruhan (bahaya, uang, nyawa),
+     absurditas, atau rekor — yang bisa ditangkap dalam satu kalimat hook tanpa perlu tahu konteksnya dulu.
+  Yang dihindari: objek asing **dan** datar bagi penonton itu (perlu penjelasan panjang sebelum terasa menarik).
+- Satu topik untuk dua channel boleh bila D = 2 **dan** E = 2 dan sudutnya cocok untuk keduanya.
+- Topik satu channel: isi D **dan** E dengan nilai jembatan pasar sasaran (dihitung dua kali), cek permintaan dengan kueri bahasa itu.
+- **Bawa pemenang menyeberang:** topik yang performanya bagus di satu channel (`/evaluasi`) → kandidat untuk channel lain,
+  dengan sudut, contoh, dan narasi baru (cek_duplikat membandingkan per bahasa, jadi tidak dianggap daur ulang).
+
 ## Topik ulang
 Topik yang sudah tayang **boleh dibuat lagi** (mis. karena performanya bagus), asal bukan konten daur ulang:
 - Isi di `meta.json`: `"ulang_dari": "<NNN-slug lama>"`, `"sudut_baru": "<apa yang beda: sudut, fakta baru, format>"`.
@@ -60,6 +73,8 @@ Topik yang sudah tayang **boleh dibuat lagi** (mis. karena performanya bagus), a
 5. Setelah tayang, bandingkan views & retensi dengan skor. Sesuaikan bobot rubrik tiap evaluasi 1–2 bulan.
 
 ## Riwayat perubahan
+- 2026-11-07 — prinsip "objeknya harus menarik" (familiar ATAU memikat dengan sendirinya) (pemilik: "gunakan topik yang familiar juga", lalu "tidak semua berlaku gitu … objeknya saja dipastikan harus menarik").
+- 2026-11-07 — "Topik per channel": default ID ≠ EN, D/E untuk topik satu channel, bawa pemenang menyeberang (pemilik).
 - 2026-11-07 — panduan "Isi harus menarik" (pemilik: topik menambah wawasan; lalu dilonggarkan: "jangan terlalu ketat dan pastikan saja isinya menarik").
 - 2026-11-07 — gerbang 4 + "Topik ulang" + `tools/cek_duplikat.py` (pemilik: cek short sudah pernah dibuat; boleh diulang dengan narasi & visual beda).
 - 2026-11-07 — langkah 4 mengikuti pola tayang seri per pilar (permintaan pemilik).

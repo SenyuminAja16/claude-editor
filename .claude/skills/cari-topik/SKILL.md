@@ -5,7 +5,7 @@ description: Isi dan rawat bank topik satu pilar — cari kandidat baru, cek dup
 
 # Cari topik → bank-topik.md
 
-Argumen: `<pilar> [kode-seri] [jumlah, default 8]`. Pesan ke pemilik dalam Bahasa Indonesia.
+Argumen: `<pilar> [channel id|en] [kode-seri] [jumlah, default 8]`. Antrean per channel; isi dulu slot "kandidat baru". Pesan ke pemilik dalam Bahasa Indonesia.
 
 ## 0. Baca
 `guidelines/pemilihan-topik.md` (rubrik A–G, gerbang, topik ulang) → `guidelines/kepatuhan.md` → `channels/<pilar>/pilar.md`
@@ -33,12 +33,17 @@ Gerbang fakta: cari cepat 2 sumber kredibel untuk inti cerita (cukup tautan kand
 - Isi tabel "Skor lengkap" di `bank-topik.md` dengan format baris yang sudah ada: kalimat janji, data permintaan, sumber kandidat,
   A B C D E F G, **total**, catatan risiko. Skor dari data, bukan selera; jelaskan angka yang dipertanyakan.
 - ≥ 18 → kandidat antrean · 15–17 → perkuat sudut (B/G) atau jadikan kompilasi · < 15 → buang (catat alasannya singkat).
-- Susun ulang "Antrean" mengikuti rotasi seri pilar; aturan jarak (negara/tema sama ≥ 3 episode; topik ulang ≥ 30).
+- Tentukan channel sasaran (ID / EN / keduanya bila D = E = 2) dari **daya tarik objek** bagi penonton channel itu:
+  familiar, atau memikat dengan sendirinya walau asing (visual, taruhan, absurd, rekor) — `pemilihan-topik.md` → "Topik per channel"; kueri cek_topik dalam bahasa sasaran.
+  Topik pemenang dari channel lain (`docs/evaluasi-<pilar>.md`) = kandidat prioritas dengan sudut baru.
+- Susun ulang antrean **channel itu** mengikuti rotasi seri; aturan jarak (negara/tema sama ≥ 3 episode; topik ulang ≥ 30).
 - Baris Riwayat di bank-topik.md.
 
 ## 4. Lapor
 Tabel ringkas kandidat baru (kode, janji, skor, alasan), perubahan antrean, dan stok per seri setelahnya.
 
 ## Riwayat perubahan
+- 2026-11-07 — channel sasaran dipilih dari daya tarik objek (familiar atau memikat) (pemilik).
+- 2026-11-07 — antrean per channel, topik ID ≠ EN, bawa pemenang menyeberang (pemilik).
 - 2026-11-07 — momen "oh, ternyata" sebagai panduan, bukan gerbang (permintaan pemilik).
 - 2026-11-07 — dibuat (permintaan pemilik: optimasi skill).

@@ -1,7 +1,8 @@
 # Pilar Tubuh & Sains
 
 Pasangan channel: **Ngeh Sains** (ID, `@ngehsains`) + **Secretly Why** (EN, `@secretlywhy`).
-Keduanya **berbagi master visual** (`style-bible.md`). Yang berbeda per channel: brand, hook, tone narasi
+Keduanya berbagi **DNA pilar** (`style-bible.md`, seri, aturan). **Topik default berbeda per channel** (antrean sendiri di `bank-topik.md`;
+satu topik untuk dua channel hanya bila kuat di dua pasar). Yang juga berbeda per channel: kulit visual, brand, hook, tone narasi
 (lihat `ngeh-sains/` dan `secretly-why/`). Tahap peluncuran: **2** (lihat `rencana-konten.md`).
 
 ## Seri aktif
@@ -22,6 +23,7 @@ Cadangan: #10 Bagaimana Jika…?, #11 Kenapa Alam Begini?, #14 Kenapa Otak Kita�
 - Topik yang sudah punya Short ≥ 1 jt dari Kok Bisa? (cegukan, masuk angin, ketindihan, tersentak saat tidur) hanya dengan sudut baru.
 
 ## Riwayat perubahan
+- 2026-11-07 — topik default berbeda per channel, antrean per channel (pemilik: "walaupun tema sama topiknya berbeda").
 - 2026-11-07 — aturan khusus pilar dari deep research (permintaan pemilik: terapkan ke pilar lain; deep research `reports/Style bible pilar Sains dan Sejarah.md`).
 - 2026-11-07 — seri aktif jadi rotasi bergantian harian seperti Dunia & Negara (permintaan pemilik).
 - 2026-11-07 — dibuat.

@@ -53,18 +53,9 @@ Tanpa logo/kemasan asli; nada netral, tanpa tuduhan.
 | SJ-7 | L1 | templat | "Babi. Dulu Amerika dan Inggris pernah hampir perang gara-gara hewan ini. Gimana ceritanya?" | PERANG GARA-GARA BABI? | ⚠️ Pig War 1859 |
 | SJ-8 | L6 | templat | "Kenapa [kota/negara] tiba-tiba [kejadian aneh]? Gimana ceritanya?" | — | ⚠️ |
 
-### Rencana pasangan antrean (ID ≠ EN, pola tidak berulang berturut-turut)
-| Ep | Topik | Lembar Zaman | Kronika Tales |
-|---|---|---|---|
-| 001 | KN1 | KN-1 (L5) | KN-2 (K2) |
-| 002 | AM1 | AM-1 (L2) | AM-1 (K5) |
-| 003 | SJ1 | SJ-1 (L1) | SJ-2 (K2) |
-| 004 | KN4 | KN-3 (L4) | KN-3 (K1) |
-| 005 | AM9 | AM-3 (L1) | AM-3 (K6) |
-| 006 | SJ4 | SJ-3 (L5) | SJ-3 (K3) |
-| 007 | KN2 | KN-6 (L4) | KN-6 (K4) |
-| 008 | AM6 | AM-6 (L2) | AM-5 (K6) |
-| 009 | SJ2 | SJ-6 (L4) | SJ-5 (K3) |
+### Pemakaian bank
+Topik ID dan EN kini **berbeda per channel** (antrean di `../bank-topik.md`). Baris bank yang topiknya ada di antrean
+channel ini dipakai langsung; baris untuk topik channel lain jadi templat pola. Jangan pakai pola yang sama dua episode berturut-turut.
 
 Aturan pakai: baris pertama = kata benda/tahun spesifik, bukan kronologi datar; "Gimana ceritanya?" paling lambat detik 4; baris yang sudah dipakai dicoret dan dicatat di "Yang terbukti berhasil".
 
@@ -82,6 +73,7 @@ Tahun besar (Staatliches) + 2–3 kata di sobekan koran: "1815 · EROPA TANPA MU
 Pembuka kronologis datar ("bermula dari Konferensi Malino tahun 1946…" = 5 rb view [T]); kicker "KISAH NYATA"; framing "yang disembunyikan dari kita".
 
 ## Riwayat perubahan
+- 2026-11-07 — tabel pasangan antrean ID/EN diganti (topik kini beda per channel).
 - 2026-11-07 — bank hook v2: 8 baris per seri, terkait antrean bank-topik + rencana pasangan ID/EN (permintaan pemilik: "gass").
 - 2026-11-07 — v1 dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
 - 2026-11-07 — dibuat.

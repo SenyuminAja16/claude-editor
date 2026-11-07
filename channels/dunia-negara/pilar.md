@@ -1,7 +1,8 @@
 # Pilar Dunia & Negara
 
 Pasangan channel: **Selayang Bumi** (ID, `@selayangbumi`) + **Passport Doodle** (EN, `@passportdoodle`).
-Keduanya **berbagi master visual** (`style-bible.md`). Yang berbeda per channel: brand, hook, tone narasi
+Keduanya berbagi **DNA pilar** (`style-bible.md`, seri, aturan). **Topik default berbeda per channel** (antrean sendiri di `bank-topik.md`;
+satu topik untuk dua channel hanya bila kuat di dua pasar). Yang juga berbeda per channel: kulit visual, brand, hook, tone narasi
 (lihat `selayang-bumi/` dan `passport-doodle/`). Tahap peluncuran: **1** (lihat `rencana-konten.md`).
 
 ## Seri aktif
@@ -19,5 +20,6 @@ Cadangan: #2 Tradisi Teraneh, #4 Asal-Usul Nama & Simbol, #5 Indonesia Ternyata�
 - (diisi seiring produksi)
 
 ## Riwayat perubahan
+- 2026-11-07 — topik default berbeda per channel, antrean per channel (pemilik: "walaupun tema sama topiknya berbeda").
 - 2026-11-07 — seri aktif jadi rotasi bergantian (permintaan pemilik).
 - 2026-11-07 — dibuat.

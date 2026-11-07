@@ -4,7 +4,7 @@
 #   tools/produce.sh [opsi] <folder-video> [<folder-video> ...]
 #
 # Opsi:
-#   --langs "id en"   bahasa yang dibuat (default: id en)
+#   --langs "id en"   bahasa yang dibuat (default: meta.json "bahasa" video itu; video lama tanpa kunci = id en)
 #   --preview         hanya TTS + build + check + lembar kontak (tanpa render). Untuk review cepat.
 #   --animatic        seperti --preview tapi tanpa TTS (durasi dari "dur" di script.json). Untuk storyboard.
 #   --no-pack         lewati paket upload
@@ -17,7 +17,7 @@ set -uo pipefail
 REPO="$(cd "$(dirname "$0")/.." && pwd)"
 HF="npx --yes hyperframes@0.9.19"
 PY="$REPO/tools/.venv/bin/python"
-LANGS="id en"; MODE=full; PACK=1; FORCE=0; VIDS=()
+LANGS=""; MODE=full; PACK=1; FORCE=0; VIDS=()
 while [ $# -gt 0 ]; do
   case "$1" in
     --langs) LANGS="$2"; shift 2;;
@@ -30,10 +30,13 @@ while [ $# -gt 0 ]; do
   esac
 done
 [ ${#VIDS[@]} -gt 0 ] || { sed -n 2,16p "$0"; exit 1; }
+LANGS_ARG="$LANGS"
 [ -x "$PY" ] || { python3 -m venv "$REPO/tools/.venv" && "$PY" -m pip -q install edge-tts; }
 
 produce_one() {
   local V="$1" C="$1/composition"
+  local LANGS="$LANGS_ARG"
+  [ -n "$LANGS" ] || LANGS=$(python3 -c "import json;print(' '.join(json.load(open('$V/meta.json')).get('bahasa',['id','en'])))")
   local EP; EP=$(python3 -c "import json;print(json.load(open('$C/script.json'))['episode'])")
   mkdir -p "$V/renders"
   echo "=== $(basename "$V") ($MODE, $LANGS)"

@@ -1,10 +1,11 @@
 # Alur produksi satu video
 
-Satu video = satu **master visual** per pilar, dengan dua narasi (ID + EN) dan dua hasil final
-(satu per channel). Folder: `channels/<pilar>/videos/<NNN-slug>/`. Buat dengan:
+Satu video = satu topik untuk **satu channel** (default; topik ID dan EN berbeda) atau, bila topiknya kuat di dua pasar,
+untuk **kedua channel** (dua narasi, dua hasil final). Folder: `channels/<pilar>/videos/<NNN-slug>/` (nomor folder unik per
+pilar; nomor episode per channel di `meta.json`/`script.json` `"nomor"`). Buat dengan:
 
 ```bash
-python3 tools/new_video.py <pilar> <seri> <slug>      # contoh: dunia-negara cuma-di-negara-ini jepang-tanpa-tempat-sampah
+python3 tools/new_video.py <pilar> <seri> <slug> --bahasa id|en|id,en   # contoh: dunia-negara aturan-teraneh longyearbyen --bahasa id
 ```
 
 ## Isi folder video
@@ -44,6 +45,7 @@ Jangan melompati `review`: pemilik harus menyetujui sebelum video diunggah.
 | `python3 tools/new_video.py <pilar> <seri> <slug>` | folder video + `composition/` siap (aset dasar, `script.json` kerangka) |
 | `tools/produce.sh --animatic <folder>` | tanpa TTS: build + check + lembar kontak `renders/<ep>-<lang>.sheet.jpg` (durasi dari `"dur"`) |
 | `tools/produce.sh --preview <folder>` | + TTS (cache per adegan) + `script.<lang>.md`. Untuk review naskah & visual |
+| (bahasa) | `produce.sh` membuat bahasa di `meta.json` `"bahasa"`; `--langs` untuk memaksa |
 | `tools/produce.sh <folder> [<folder> ...]` | + render, loudnorm −14 LUFS, QA, paket `final/<channel>/` (video ≤ 12 Mbps, SRT, thumbnail, `upload.md`) |
 
 - **Tipe adegan siap pakai** (`"type"` di `script.json`, parameter di `"p"`): `title`, `compare`, `counter`,
@@ -67,12 +69,13 @@ Jangan melompati `review`: pemilik harus menyetujui sebelum video diunggah.
   `tools/hf/init_comp.py <comp> ... --refresh-assets` menyalin ulang setelah library diperbarui.
 
 ## Produksi per batch (ritme 1 video/hari)
-- Satu batch = 3 video, satu per seri dalam urutan rotasi (CN → AT → TM). Riset ketiganya sekaligus, lalu naskah,
+- Satu batch = 3 video per channel, satu per seri dalam urutan rotasi (CN → AT → TM); antrean per channel di `bank-topik.md`. Riset ketiganya sekaligus, lalu naskah,
   lalu `tools/produce.sh --preview` ketiganya untuk review pemilik, lalu `tools/produce.sh v1 v2 v3` (render semalam).
 - Jaga **stok 6–9 video siap-upload** sebelum jadwal harian berjalan; stok < 3 = prioritaskan produksi di atas riset topik baru.
 - Status di `meta.json` tetap per video; antrean di `channels/<pilar>/bank-topik.md`.
 
 ## Riwayat perubahan
+- 2026-11-07 — video satu channel (`--bahasa`), nomor episode per channel, antrean per channel (pemilik: topik ID ≠ EN).
 - 2026-11-07 — gerbang cek naskah/kepatuhan/sumber di produce.sh, status.py, catat_metrik.py, reviu_ustaz.py, skill /naskah /feedback /cari-topik /evaluasi /reviu-ustaz /batch (permintaan pemilik: optimasi skill "gaas semuanya").
 - 2026-11-07 — langkah Riset memakai skill `/riset-topik` (permintaan pemilik).
 - 2026-11-07 — kunci kulit baru (font, gerak, lencana non-stempel, outro rak, tanpa musik) (permintaan pemilik: terapkan ke pilar lain; deep research `reports/Style bible pilar Sains dan Sejarah.md`).

@@ -1,8 +1,11 @@
 #!/usr/bin/env python3
 """Buat folder video baru dari channels/_template/video.
 
-Pemakaian: python3 tools/new_video.py <pilar> <seri> <slug> [--title "Judul ID"] [--title-en "Title EN"]
-Contoh:    python3 tools/new_video.py dunia-negara cuma-di-negara-ini jepang-tanpa-tempat-sampah
+Pemakaian: python3 tools/new_video.py <pilar> <seri> <slug> --bahasa id|en|id,en [--title "Judul ID"] [--title-en "Title EN"]
+  --bahasa id / en  = video satu channel (default kebijakan: topik ID dan EN berbeda)
+  --bahasa id,en    = satu topik untuk kedua channel (pengecualian: topik kuat di dua pasar)
+Contoh:    python3 tools/new_video.py dunia-negara aturan-teraneh longyearbyen-dilarang-mati --bahasa id
+Nomor folder unik per pilar; nomor episode tampil (stempel "No. 004") dihitung per channel → script.json "nomor".
 Juga menyiapkan composition/ (aset dasar + script.json kerangka) lewat tools/hf/init_comp.py.
 Lalu: isi script.json → tools/produce.sh --animatic <folder> → --preview → tools/produce.sh <folder>.
 """
@@ -20,6 +23,8 @@ def main():
     ap.add_argument("--negara", default="", help="kode iso2, untuk cek duplikat topik")
     ap.add_argument("--ulang-dari", default="", help="NNN-slug episode lama bila topik sengaja diulang")
     ap.add_argument("--sudut-baru", default="", help="apa yang beda dari episode lama")
+    ap.add_argument("--bahasa", required=True, choices=["id", "en", "id,en", "en,id"],
+                    help="channel tujuan: id, en, atau id,en (satu topik dua channel)")
     a = ap.parse_args()
     pil = CH / a.pilar
     if not (pil / "pilar.md").exists():
@@ -37,15 +42,24 @@ def main():
                  "--ulang-dari <NNN-slug> --sudut-baru \"...\" (guidelines/pemilihan-topik.md → Topik ulang).")
     if not chk.startswith("OK"):
         print(chk, file=sys.stderr)
-    chans = [json.loads(p.read_text()) for p in sorted(pil.glob("*/channel.json"))]
+    langs = sorted(a.bahasa.split(","))
+    chans = [c for c in (json.loads(p.read_text()) for p in sorted(pil.glob("*/channel.json"))) if c["language"] in langs]
     by_lang = {c["language"]: c for c in chans}
     vids = pil / "videos"; vids.mkdir(exist_ok=True)
     nums = [int(m.group(1)) for p in vids.iterdir() if (m := re.match(r"(\d{3})-", p.name))]
     vid = f"{(max(nums) + 1 if nums else 1):03d}-{a.slug}"
+    # nomor episode per channel = 1 + jumlah video pilar ini yang sudah memuat bahasa itu
+    def has(p, lang):
+        m = json.loads((p / "meta.json").read_text()) if (p / "meta.json").exists() else {}
+        return lang in m.get("bahasa", ["id", "en"])
+    nomor = {l: f"{1 + sum(1 for p in vids.iterdir() if re.match(r'\d{3}-', p.name) and has(p, l)):03d}" for l in langs}
     dst = vids / vid
     shutil.copytree(CH / "_template" / "video", dst)
     title = a.title or a.slug.replace("-", " ").capitalize()
-    subs = {"{{TITLE}}": title, "{{CHANNEL_ID}}": by_lang["id"]["name"], "{{CHANNEL_EN}}": by_lang["en"]["name"]}
+    subs = {"{{TITLE}}": title, "{{CHANNEL_ID}}": by_lang.get("id", {}).get("name", "—"), "{{CHANNEL_EN}}": by_lang.get("en", {}).get("name", "—")}
+    for l in ("id", "en"):
+        if l not in langs and (dst / f"script.{l}.md").exists():
+            (dst / f"script.{l}.md").unlink()
     for f in dst.glob("*.md"):
         t = f.read_text()
         for k, v in subs.items(): t = t.replace(k, v)
@@ -53,8 +67,8 @@ def main():
     for c in chans: (dst / "final" / c["slug"]).mkdir(parents=True, exist_ok=True)
     for lang in by_lang: (dst / "audio" / lang).mkdir(parents=True, exist_ok=True)
     meta = {
-        "id": vid, "pillar": a.pilar, "series": a.seri, "status": "riset",
-        "title": {"id": a.title, "en": a.title_en},
+        "id": vid, "pillar": a.pilar, "series": a.seri, "status": "riset", "bahasa": langs, "nomor": nomor,
+        "title": {l: (a.title if l == "id" else a.title_en) for l in langs},
         "created": date.today().isoformat(),
         "channels": {c["slug"]: {"language": c["language"],
                                  "uploads": {p: {"url": None, "date": None} for p in c["platforms"]},
@@ -65,7 +79,15 @@ def main():
     (dst / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n")
     subprocess.run([sys.executable, str(ROOT / "tools/hf/init_comp.py"), str(dst / "composition"), "--pillar", a.pilar,
                     "--series", a.seri, "--episode", vid[:3]], check=True, stdout=subprocess.DEVNULL)
-    print(dst.relative_to(ROOT))
+    sj = dst / "composition" / "script.json"
+    if sj.exists():
+        cfg = json.loads(sj.read_text())
+        cfg["bahasa"], cfg["nomor"] = langs, nomor
+        cfg["scenes"] = [s for s in cfg.get("scenes", []) if s.get("lang", langs[0]) in langs]
+        if isinstance(cfg.get("order"), dict):
+            cfg["order"] = {l: o for l, o in cfg["order"].items() if l in langs}
+        sj.write_text(json.dumps(cfg, ensure_ascii=False, indent=2) + "\n")
+    print(dst.relative_to(ROOT), "· bahasa", ",".join(langs), "· nomor", nomor)
 
 if __name__ == "__main__":
     main()

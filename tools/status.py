@@ -11,19 +11,22 @@ today = dt.date.today()
 
 
 def queue(pilar):
+    """{judul_bagian: [(no, cells)]} dari bagian Antrean bank-topik.md (per channel bila ada sub-judul ###). Baris ber-✓ dilewati."""
     f = CH / pilar / "bank-topik.md"
-    rows, on = [], False
+    out, on, cur = {}, False, "antrean"
     if not f.exists():
-        return rows
+        return out
     for line in f.read_text().splitlines():
         if line.startswith("## "):
-            on = line.lower().startswith("## antrean")
+            on = line.lower().startswith("## antrean"); continue
+        if not on:
             continue
-        m = re.match(r"\|\s*(\d{3})\s*\|(.*)", line) if on else None
-        if m:
-            cells = [c.strip() for c in m.group(2).strip("|").split("|")]
-            rows.append((m.group(1), cells))
-    return rows
+        if line.startswith("### "):
+            cur = line[4:].strip(); continue
+        m = re.match(r"\|\s*(\d{3})\s*\|(.*)", line)
+        if m and "✓" not in line:
+            out.setdefault(cur, []).append((m.group(1), [c.strip() for c in m.group(2).strip("|").split("|")]))
+    return out
 
 
 def checks(vdir):
@@ -53,16 +56,19 @@ def main(a):
         out += [f"## {pil}", f"Stok siap-upload: **{stok}** {flag} (target {lo}–{hi}) · " +
                 " · ".join(f"{s} {n}" for s, n in cnt.items() if n), ""]
         if vs:
-            out += ["| Video | Seri | Status | Judul ID | Cek GAGAL |", "|---|---|---|---|---|"]
+            out += ["| Video | Channel (no.) | Seri | Status | Judul | Cek GAGAL |", "|---|---|---|---|---|---|"]
             for v in vs:
-                out.append(f"| {v['name']} | {v['series']} | {v['meta'].get('status', '?')} | "
-                           f"{L(v['meta'].get('title', {}), 'id')[:50]} | {checks(v['dir']) or '—'} |")
+                bh = v["meta"].get("bahasa", ["id", "en"]); no = v["meta"].get("nomor", {})
+                ttl = next((L(v["meta"].get("title", {}), l) for l in bh if L(v["meta"].get("title", {}), l)), "")
+                chs = " + ".join(f"{l.upper()} {no.get(l, str(v['num']).zfill(3))}" for l in bh)
+                out.append(f"| {v['name']} | {chs} | {v['series']} | {v['meta'].get('status', '?')} | {ttl[:45]} | {checks(v['dir']) or '—'} |")
             out.append("")
-        have = {v["name"][:3] for v in vs}
-        nxt = [(n, c) for n, c in queue(pil) if n not in have][:3]
-        if nxt:
-            out.append("Antrean berikutnya: " + " · ".join(f"{n} {c[1] if len(c) > 1 else ''} {c[2][:45] if len(c) > 2 else ''}" for n, c in nxt))
-            out.append("")
+        for sec, rows in queue(pil).items():
+            nxt = rows[:3]
+            if nxt:
+                out.append(f"Berikutnya — {sec}: " + " · ".join(
+                    f"{n} {c[0]} {(c[2] if len(c) > 5 else c[1])[:40]}" for n, c in nxt))
+        out.append("")
     td = [t for t in T.get("tenggat", []) if not only or t.get("pilar") == only]
     if td:
         out += ["## Tenggat", ""]

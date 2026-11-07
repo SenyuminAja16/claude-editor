@@ -2,7 +2,7 @@
 
 Format: faceless 2D animated storytelling (motion graphic), video vertikal 9:16, narasi + caption highlight,
 alur **hook → cerita → fakta/"kok bisa" → pelajaran/CTA**, berseri ("Part 1 / Part 2").
-Bahasa: akun **Indonesia** dan akun **Inggris** terpisah — satu master visual, dua narasi.
+Bahasa: akun **Indonesia** dan akun **Inggris** terpisah — DNA pilar sama, **topik default berbeda** (antrean per channel), kulit visual beda.
 Platform: TikTok, YouTube (Shorts + long-form rakitan), Facebook Reels, Instagram Reels.
 
 Gaya visual (diputuskan): **2D flat sebagai gaya utama + momen 3D** (Three.js di HyperFrames) bila membantu —

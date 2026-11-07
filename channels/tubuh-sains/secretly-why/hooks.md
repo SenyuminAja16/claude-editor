@@ -20,7 +20,7 @@ New pattern: **S7** = "Most people do X — don't."
 ### Your Body Is Secretly… (TT)
 | # | Pattern | Topic | Narration 0–3 s | On-screen 0–1 s | Check |
 |---|---|---|---|---|---|
-| TT-1 | S1 | TT1 | "Your brain starts paying you in dopamine up to 15 seconds before the big moment even hits." | BEFORE THE DROP | ✓ claims 3–4 → **used 001** |
+| TT-1 | S1 | TT1 | "Your brain starts paying you in dopamine up to 15 seconds before the big moment even hits." | BEFORE THE DROP | ✓ claims 3–4 (research in tubuh-sains 001; topic now ID-only → template) |
 | TT-2 | S3 | TT1 | "Same song. Same second. Same chills. Every time. Why?" | SAME SECOND | ⚠️ same |
 | TT-3 | S5 | TT9 | "A 17-year-old stayed awake for 264 hours — for a science fair." (line 3: "Don't try this.") | 264 HOURS | ⚠️ Randy Gardner 1963–64 |
 | TT-4 | S6 | TT9 | "What happens to your brain after 11 days without sleep? One teenager found out." | DAY 11 | ⚠️ same; no challenge framing |
@@ -55,8 +55,9 @@ Show the MYTH/FACT verdict badge by second 5.
 | MF-7 | S4 | template | "Don't put water in the microwave." | DON'T. | ⚠️ |
 | MF-8 | S4 | template | "You only use 10% of your brain. Let's test that." | 10%? | ⚠️ |
 
-### Queue pairing (ID ≠ EN; no pattern twice in a row)
-Same table as `../ngeh-sains/hooks.md` → "Rencana pasangan antrean": 001 TT-1 · 002 KK-2 · 003 MF-2 · 004 TT-4 · 005 KK-3 · 006 MF-4 · 007 TT-6 · 008 KK-5 · 009 MF-5.
+### Using the bank
+ID and EN topics now **differ per channel** (queue in `../bank-topik.md`). Rows whose topic is in this channel's queue are
+used directly; rows for the other channel's topics are pattern templates. Never repeat a pattern two episodes in a row.
 
 Rule: line 2 raises the stakes or promises the answer ("Why?" / "Here's the order"); strike used rows here and log them under "Yang terbukti berhasil".
 
@@ -74,6 +75,7 @@ Title Case + satu emoji di akhir, atau pernyataan bertitik ala SciShow. `#shorts
 Hardcode 911; klaim medis tanpa dua sumber; "don't try this at home" sebagai satu-satunya konteks; hook terjemahan dari Ngeh Sains.
 
 ## Riwayat perubahan
+- 2026-11-07 — queue pairing replaced (topics now differ per channel).
 - 2026-11-07 — bank hook v2: 8 baris per seri, terkait antrean bank-topik + rencana pasangan ID/EN (permintaan pemilik: "gass").
 - 2026-11-07 — v1 dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
 - 2026-11-07 — dibuat.

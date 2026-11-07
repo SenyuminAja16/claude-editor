@@ -3,21 +3,24 @@
 ## dunia-negara
 Stok siap-upload: **0** 🔴 (target 6–9) · 
 
-Antrean berikutnya: 002 Norwegia: dilarang meninggal di Longyearbyen 20 · 003 Darvaza, "Gerbang Neraka" Turkmenistan 21 · 004 Swiss: bunker nuklir untuk semua penduduk 22
+Berikutnya — Selayang Bumi (ID): 001 CN Kenapa orang Belanda tertinggi di dunia · 002 AT Norwegia: dilarang meninggal di Longyear · 003 TM Danau Natron: hewan "membatu"
+Berikutnya — Passport Doodle (EN): 001 CN Swiss: bunker nuklir untuk semua pendudu · 002 AT Jepang: lingkar pinggang diukur ("Metabo · 003 TM Darvaza, "Gerbang Neraka" Turkmenistan
 
 ## kisah-sejarah
 Stok siap-upload: **0** 🔴 (target 6–9) · 
 
-Antrean berikutnya: 001 KN1 Aldi Novel Adilang, 49 hari hanyut di rompong · 002 AM1 Indomie: penciptanya kehilangan mereknya (EN: · 003 SJ1 Tambora 1815 → tahun tanpa musim panas → *Fra
+Berikutnya — Lembar Zaman (ID): 001 KN Aldi Novel Adilang, 49 hari hanyut di ro · 002 AM Indomie: penciptanya kehilangan mereknya · 003 SJ Tambora 1815 → tahun tanpa musim panas →
+Berikutnya — Kronika Tales (EN): 001 KN Tsutomu Yamaguchi, selamat dari dua bom  · 002 AM Pepsi & "angkatan laut ke-6" (episode MI · 003 SJ Wabah menari 1518
 
 ## tubuh-sains
 Stok siap-upload: **0** 🔴 (target 6–9) · naskah 1
 
-| Video | Seri | Status | Judul ID | Cek GAGAL |
-|---|---|---|---|---|
-| 001-merinding-dengar-lagu | tubuhmu-ternyata | naskah | Kenapa Kita Merinding Dengar Lagu? | naskah:8✗ |
+| Video | Channel (no.) | Seri | Status | Judul | Cek GAGAL |
+|---|---|---|---|---|---|
+| 001-merinding-dengar-lagu | ID 001 | tubuhmu-ternyata | naskah | Kenapa Kita Merinding Dengar Lagu? | naskah:8✗ |
 
-Antrean berikutnya: 002 KM1 Mobil masuk air: ±60 dtk, pintu bukan jalan k · 003 MF1 Bunyi jari bikin radang sendi? Dokter Unger 6 · 004 TT9 11 hari tanpa tidur (Randy Gardner)
+Berikutnya — Ngeh Sains (ID): 002 KK Mobil masuk air: ±60 dtk, pintu bukan ja · 003 MF Bunyi jari bikin radang sendi? Dokter Un · 004 TT Cegukan "warisan" nenek moyang berinsang
+Berikutnya — Secretly Why (EN): 001 TT 11 hari tanpa tidur (Randy Gardner) · 002 KK "Segitiga kehidupan" vs Drop-Cover-Hold  · 003 MF Petir tak menyambar tempat sama dua kali
 
 ## Tenggat
 

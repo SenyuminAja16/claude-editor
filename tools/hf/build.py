@@ -130,7 +130,8 @@ G = next((x for x in cfg["scenes"] if x.get("type") == "globe"), None)
 st_cfg = cfg.get("stamp") or {}
 line1 = cx.L(st_cfg) if st_cfg else (G and G["text"].get("stamp_" + LANG)) or cx.L(THEME.get("stamp_text", "")) \
     or COUNTRY.get("name_" + LANG, "").upper()
-STAMP_TXT = (line1, f"No. {EP}" if LANG == "id" else f"#{EP}")
+NO = (cfg.get("nomor") or {}).get(LANG, EP)   # nomor episode per channel (new_video.py), cadangan: nomor folder
+STAMP_TXT = (line1, f"No. {NO}" if LANG == "id" else f"#{NO}")
 
 
 # ---------- scenes ----------

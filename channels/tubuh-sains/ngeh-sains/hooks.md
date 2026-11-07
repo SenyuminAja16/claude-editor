@@ -55,18 +55,9 @@ Vonis MITOS/FAKTA muncul paling lambat detik 5 (lencana verdict), jangan ditahan
 | MF-7 | P5 | templat | "'Habis makan jangan langsung berenang, nanti kram.' Kata siapa?" | LANGSUNG BERENANG = KRAM? | ⚠️ |
 | MF-8 | P1 | templat | "Siapa di sini yang dari kecil dilarang [X]? Kita cek beneran." | DILARANG DARI KECIL | — |
 
-### Rencana pasangan antrean (ID ≠ EN, pola tidak berulang berturut-turut)
-| Ep | Topik | Ngeh Sains | Secretly Why |
-|---|---|---|---|
-| 001 | TT1 | TT-1 (P3) | TT-1 (S1) |
-| 002 | KM1 | KK-1 (P4) | KK-2 (S7) |
-| 003 | MF1 | MF-1 (P5) | MF-2 (S4) |
-| 004 | TT9 | TT-3 (P6) | TT-4 (S6) |
-| 005 | KM4 | KK-4 (P8) | KK-3 (S7) |
-| 006 | MF3 | MF-3 (P5) | MF-4 (S6) |
-| 007 | TT4 | TT-5 (P3) | TT-6 (S3) |
-| 008 | KM3 | KK-6 (P5) | KK-5 (S2) |
-| 009 | MF10 | MF-6 (P6) | MF-5 (S4) |
+### Pemakaian bank
+Topik ID dan EN kini **berbeda per channel** (antrean di `../bank-topik.md`). Baris bank yang topiknya ada di antrean
+channel ini dipakai langsung; baris untuk topik channel lain jadi templat pola. Jangan pakai pola yang sama dua episode berturut-turut.
 
 Aturan pakai: kalimat 2 wajib menaikkan taruhan atau menjanjikan jawaban (open loop "Gimana ceritanya?" di detik 4–6); hook yang sudah dipakai dicoret di sini dan dicatat di "Yang terbukti berhasil".
 
@@ -84,6 +75,7 @@ Maks. 4 kata, Lilita One, di label stiker: "MERINDING = HANTU?", "60 DETIK", "PI
 Menakut-nakuti lewat gejala; "gue"; janji medis; menyuruh penonton mencoba hal berbahaya; menahan vonis Mitos/Fakta sampai akhir.
 
 ## Riwayat perubahan
+- 2026-11-07 — tabel pasangan antrean ID/EN diganti (topik kini beda per channel).
 - 2026-11-07 — bank hook v2: 8 baris per seri, terkait antrean bank-topik + rencana pasangan ID/EN (permintaan pemilik: "gass").
 - 2026-11-07 — v1 dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
 - 2026-11-07 — dibuat.

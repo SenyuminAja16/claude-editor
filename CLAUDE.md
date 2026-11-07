@@ -22,7 +22,7 @@ Pengecualian: `guidelines/kepatuhan.md` tidak boleh dilonggarkan oleh lapisan ma
 | Folder                                                           | Isi                                                                                                                 |
 | ---------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------- |
 | `guidelines/`                                                  | Panduan umum: alur produksi, riset fakta, naskah & hook, visual, audio, upload, kepatuhan                           |
-| `channels/<pilar>/`                                            | Satu pilar = pasangan channel ID+EN yang **berbagi naskah & struktur, beda kulit visual**                                            |
+| `channels/<pilar>/`                                            | Satu pilar = pasangan channel ID+EN yang berbagi DNA & seri; **topik default berbeda per channel**, kulit visual beda                                            |
 | `channels/<pilar>/<channel>/`                                  | Lapisan channel: `channel.json` (handle, platform, seri aktif), `profile.md`, `hooks.md`, `brand/`          |
 | `channels/<pilar>/bank-topik.md` | Kandidat topik berskor + antrean episode (rubrik `guidelines/pemilihan-topik.md`) |
 | `channels/<pilar>/videos/<NNN-slug>/`                          | Satu video: riset, naskah ID+EN, storyboard, `composition/` (proyek HyperFrames), render, hasil final per channel |

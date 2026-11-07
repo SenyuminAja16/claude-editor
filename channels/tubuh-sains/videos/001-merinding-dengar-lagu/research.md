@@ -67,7 +67,7 @@ Pembeda dari video teratas (AsapSCIENCE "goosebumps", SciShow "why chills"): fas
 
 ## Hook terpilih
 - **Ngeh Sains (P3, TT-1 direvisi):** "Pernah gak, lagi dengerin lagu, tiba-tiba merinding pas bagian favoritmu mau datang? Itu bukan hantu. Itu otakmu curi start." Teks layar: **MERINDING = HANTU?** → klaim 3, 4.
-- **Secretly Why (S1, TT-1 direvisi):** "Your brain starts paying you in dopamine up to 15 seconds before the big moment even hits." Teks layar: **BEFORE THE DROP** → klaim 3, 4.
+- *(Topik kini khusus Ngeh Sains; baris EN di bawah disimpan sebagai templat untuk Secretly Why.)* **Secretly Why (S1, TT-1 direvisi):** "Your brain starts paying you in dopamine up to 15 seconds before the big moment even hits." Teks layar: **BEFORE THE DROP** → klaim 3, 4.
 
 ## Bahan naskah (±45–55 dtk)
 1. Hook (lihat atas) + situasi yang dikenali: ID = stadion menyanyi bersama / lagu favorit di motor; EN = headphones, the drop. [—]

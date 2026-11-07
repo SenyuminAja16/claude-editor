@@ -19,7 +19,7 @@ def L(v, lang):
     return v.get(lang, "") if isinstance(v, dict) else (v or "")
 
 
-for lang in ("id", "en"):
+for lang in cfg.get("bahasa") or meta.get("bahasa") or ["id", "en"]:
     scn = {s["id"]: s for s in cfg["scenes"] if s.get("lang", lang) == lang}
     order = cfg.get("order", {}).get(lang, list(scn))
     bj = comp / f"build-{lang}.json"
@@ -35,7 +35,7 @@ for lang in ("id", "en"):
            "",
            "| # | Adegan | Tipe | Mulai | Narasi | Teks layar |",
            "|---|---|---|---|---|---|"]
-    for i, sid in enumerate(order, 1):
+    for i, sid in enumerate([x for x in order if x in scn], 1):
         s = scn[sid]
         txt = s.get("text", {})
         extra = [f"{k[:-3]}: {v}" for k, v in txt.items() if k.endswith("_" + lang) and not k.startswith("src")]

@@ -4,38 +4,12 @@
   "series": "tubuhmu-ternyata",
   "status": "naskah",
   "title": {
-    "id": "Kenapa Kita Merinding Dengar Lagu?",
-    "en": "Your Brain Pays You Before the Drop"
+    "id": "Kenapa Kita Merinding Dengar Lagu?"
   },
   "created": "2026-11-07",
   "channels": {
     "ngeh-sains": {
       "language": "id",
-      "uploads": {
-        "youtube": {
-          "url": null,
-          "date": null
-        },
-        "tiktok": {
-          "url": null,
-          "date": null
-        },
-        "instagram": {
-          "url": null,
-          "date": null
-        },
-        "facebook": {
-          "url": null,
-          "date": null
-        }
-      },
-      "metrics": {
-        "48h": {},
-        "7d": {}
-      }
-    },
-    "secretly-why": {
-      "language": "en",
       "uploads": {
         "youtube": {
           "url": null,
@@ -70,8 +44,19 @@
       "date": "2026-11-07",
       "status": "naskah",
       "note": "riset selesai (15 klaim) via /riset-topik"
+    },
+    {
+      "date": "2026-11-07",
+      "status": "naskah",
+      "note": "jadi video khusus Ngeh Sains (topik ID ≠ EN)"
     }
   ],
   "topik": "Merinding dengar lagu: otak melepas dopamin sebelum bagian puncak (Salimpoor 2011)",
-  "kode_topik": "TT1"
+  "kode_topik": "TT1",
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "001"
+  }
 }

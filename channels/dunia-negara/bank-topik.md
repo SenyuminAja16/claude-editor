@@ -6,21 +6,31 @@ Kolom "Klaim inti" **belum diverifikasi**. Semua klaim wajib dicek ke sumber saa
 
 Seri: **CN** = Cuma di Negara Ini · **AT** = Aturan Teraneh · **TM** = Tempat Paling Misterius.
 
-## Antrean berikutnya (rotasi seri CN → AT → TM)
-1 video per hari, seri bergantian per hari (pemilik 2026-11-07). Mulai dari nol (pilot dihapus): 001 = AT, 002 = TM, 003 = CN, lalu berulang.
+## Antrean per channel (rotasi CN → AT → TM di tiap channel, 1 video/hari/channel)
+
+**Model antrean (pemilik 2026-11-07):** tiap channel punya antrean sendiri; **default topik ID ≠ EN** walau pilar & seri sama (lebih banyak peluang viral). Satu topik untuk dua channel tetap boleh bila kuat di dua pasar (`new_video.py --bahasa id,en`). Topik yang meledak di satu channel → kandidat untuk channel lain (sudut & narasi baru). No = urutan tayang di channel itu, bukan nomor folder. Tandai baris yang sudah jadi video: `✓ videos/<NNN-slug>`.
+
+### Selayang Bumi (ID)
 | No | Seri | Topik | Skor | Alasan | Sudut menarik (opsional) |
 |---|---|---|---|---|---|
-| 001 | AT | Norwegia: dilarang meninggal di Longyearbyen | 20 | Taruhan maut + absurd; HAI 3,2 jt & The Atlantic 1 jt membuktikan minat | permafrost menyimpan jasad (dan virus flu 1918 yang diambil peneliti dari makam Longyearbyen) → kenapa aturan itu soal ilmu, bukan takhayul ⚠️ |
-| 002 | TM | Darvaza, "Gerbang Neraka" Turkmenistan | 21 | Takjub + bahaya, visual api kuat, kisah "salah hitung" Soviet | bocoran metana lebih berbahaya bagi iklim daripada apinya; membakar justru "lebih baik" → sudut metana, bukan sekadar "gerbang neraka" ⚠️ |
-| 003 | CN | Swiss: bunker nuklir untuk semua penduduk | 22 | Taruhan tinggi (perang), permintaan terbukti (2 video ±9,6 jt), mudah digambar | hukum 1963 + netralitas bersenjata: kenapa negara netral justru paling siap perang ⚠️ |
-| 004 | AT | Jepang: lingkar pinggang diukur ("Metabo law") | 18 | Aturan absurd + konsekuensi tubuh | cara negara mengubah kebiasaan lewat insentif ke perusahaan/pemda, bukan denda ke warga ⚠️ |
-| 005 | TM | Danau Natron: hewan "membatu" | 20 | Twist "separuh benar"; tayang setelah Darvaza agar TM tidak berurutan | danau mematikan justru jadi tempat paling aman bagi flamingo bertelur (predator tak berani); "membatu" = natron, garam yang juga dipakai Mesir kuno untuk mumi ⚠️ |
-| 006 | CN | Kawah Ijen: api biru Indonesia | 19 | ID bangga, EN penasaran; sudut penambang belerang memberi taruhan | api biru = gas belerang yang terbakar, bukan lava; kenapa warnanya biru dan harga yang dibayar penambang ⚠️ |
-| 007 | AT | Obat flu biasa yang terlarang dibawa ke Jepang | 17 | Berguna untuk turis (taruhan: ditahan bea cukai). Jarak 3 dari 005; perkuat sudut sebelum produksi | obat bebas di sini bisa tergolong narkotika di negara lain (pseudoefedrin) → kenapa batas legal tiap negara beda; berguna langsung bagi pelancong ⚠️ |
-| 008 | TM | Derinkuyu, kota bawah tanah | 19 | | trivia populer; bisa diperdalam: sistem ventilasi & batu pintu bergulir sebagai teknologi pertahanan, ditemukan 1963 saat renovasi rumah ⚠️ |
-| 009 | CN | Kenapa orang Belanda tertinggi di dunia | 18 | Kok Bisa? 1,1 jt membuktikan minat ID | tinggi badan = gen + gizi + seleksi; dan rata-rata tinggi Belanda kini mulai turun ⚠️ |
+| 001 | CN | Kenapa orang Belanda tertinggi di dunia | 18 | Kok Bisa? 1,1 jt membuktikan minat ID | tinggi badan = gen + gizi + seleksi; dan rata-rata tinggi Belanda kini mulai turun ⚠️ |
+| 002 | AT | Norwegia: dilarang meninggal di Longyearbyen | 20 | Taruhan maut + absurd; HAI 3,2 jt & The Atlantic 1 jt membuktikan minat | permafrost menyimpan jasad (dan virus flu 1918 yang diambil peneliti dari makam Longyearbyen) → kenapa aturan itu soal ilmu, bukan takhayul ⚠️ |
+| 003 | TM | Danau Natron: hewan "membatu" | 20 | Twist "separuh benar"; tayang setelah Darvaza agar TM tidak berurutan | danau mematikan justru jadi tempat paling aman bagi flamingo bertelur (predator tak berani); "membatu" = natron, garam yang juga dipakai Mesir kuno untuk mumi ⚠️ |
+| 004 | CN | Kawah Ijen: api biru Indonesia | 19 | ID bangga, EN penasaran; sudut penambang belerang memberi taruhan | api biru = gas belerang yang terbakar, bukan lava; kenapa warnanya biru dan harga yang dibayar penambang ⚠️ |
+| 005 | AT | Obat flu biasa yang terlarang dibawa ke Jepang | 17 | Berguna untuk turis (taruhan: ditahan bea cukai). Jarak 3 dari 005; perkuat sudut sebelum produksi | obat bebas di sini bisa tergolong narkotika di negara lain (pseudoefedrin) → kenapa batas legal tiap negara beda; berguna langsung bagi pelancong ⚠️ |
+| 006 | TM | Derinkuyu, kota bawah tanah | 19 |  | trivia populer; bisa diperdalam: sistem ventilasi & batu pintu bergulir sebagai teknologi pertahanan, ditemukan 1963 saat renovasi rumah ⚠️ |
 
-**Celah:** stok AT paling tipis (hanya 2 kandidat ≥ 18). Setiap pekan tambah ≥ 2 kandidat AT dan cek dengan `cek_topik.py`.
+### Passport Doodle (EN)
+| No | Seri | Topik | Skor | Alasan | Sudut menarik (opsional) |
+|---|---|---|---|---|---|
+| 001 | CN | Swiss: bunker nuklir untuk semua penduduk | 22 | Taruhan tinggi (perang), permintaan terbukti (2 video ±9,6 jt), mudah digambar | hukum 1963 + netralitas bersenjata: kenapa negara netral justru paling siap perang ⚠️ |
+| 002 | AT | Jepang: lingkar pinggang diukur ("Metabo law") | 18 | Aturan absurd + konsekuensi tubuh | cara negara mengubah kebiasaan lewat insentif ke perusahaan/pemda, bukan denda ke warga ⚠️ |
+| 003 | TM | Darvaza, "Gerbang Neraka" Turkmenistan | 21 | Takjub + bahaya, visual api kuat, kisah "salah hitung" Soviet | bocoran metana lebih berbahaya bagi iklim daripada apinya; membakar justru "lebih baik" → sudut metana, bukan sekadar "gerbang neraka" ⚠️ |
+| 004 | CN | **kandidat baru** (isi lewat `/cari-topik`) | — | slot kosong (Kawah Ijen dipindah ke ID: kurang familiar bagi penonton global) |  |
+| 005 | AT | **kandidat baru** (isi lewat `/cari-topik`) | — | slot kosong setelah antrean dipisah per channel |  |
+| 006 | TM | **kandidat baru** (isi lewat `/cari-topik`) | — | slot kosong setelah antrean dipisah per channel |  |
+
+**Celah:** stok AT paling tipis (hanya 2 kandidat ≥ 18). Setiap pekan tambah ≥ 2 kandidat per channel dan cek dengan `cek_topik.py`.
 
 ## Skor lengkap
 | Topik | Seri | Klaim inti (belum diverifikasi) | A | B | C | D | E | F | G | Total | Catatan sudut / risiko |
@@ -60,6 +70,8 @@ Tambah baris, jalankan `cek_topik.py` dengan kueri EN + ID, isi skor, urutkan. T
 `series/<seri>.md` → "Daftar episode" dengan hasil views agar rubrik bisa dikalibrasi.
 
 ## Riwayat perubahan
+- 2026-11-07 — Kawah Ijen dipindah ke Selayang Bumi (pemilik: pakai topik yang familiar bagi penontonnya; Ijen tidak familiar di luar).
+- 2026-11-07 — antrean dipisah per channel, default topik ID ≠ EN; slot kosong untuk /cari-topik (pemilik: "walaupun tema sama topiknya berbeda").
 - 2026-11-07 — pilot 001 Jepang dihapus (pemilik: mulai dari nol); topiknya kembali jadi kandidat biasa.
 - 2026-11-07 — kolom "Sudut menarik (opsional)" di antrean (pemilik: isi harus menarik, tanpa aturan ketat).
 - 2026-11-07 — antrean jadi rotasi seri CN → AT → TM (002–010) + 6 kandidat AT baru (permintaan pemilik).

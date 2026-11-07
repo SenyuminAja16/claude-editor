@@ -53,8 +53,9 @@ No real logos or packaging; neutral tone, no accusations.
 | SJ-7 | K4 | template | "For 38 minutes in 1896, two countries fought the shortest war in history." | 38 MINUTES | ⚠️ Anglo-Zanzibar |
 | SJ-8 | K2 | template | "This map is wrong — and it's been wrong for 400 years." | WRONG MAP | ⚠️ |
 
-### Queue pairing (ID ≠ EN; no form twice in a row)
-Same table as `../lembar-zaman/hooks.md` → "Rencana pasangan antrean": 001 KN-2 · 002 AM-1 · 003 SJ-2 · 004 KN-3 · 005 AM-3 · 006 SJ-3 · 007 KN-6 · 008 AM-5 · 009 SJ-5.
+### Using the bank
+ID and EN topics now **differ per channel** (queue in `../bank-topik.md`). Rows whose topic is in this channel's queue are
+used directly; rows for the other channel's topics are pattern templates. Never repeat a pattern two episodes in a row.
 
 Rule: line 1 = specific year/name/object, never "History they didn't teach you"; strike used rows here and log them under "Yang terbukti berhasil".
 
@@ -73,6 +74,7 @@ Tanggal serif/angka Romawi dalam kartus + 2–3 kata: "MDCCCXV", "DAY 49".
 Terjemahan hook Lembar Zaman; logo merek di thumbnail; gore; Part 2 yang tidak berdiri sendiri.
 
 ## Riwayat perubahan
+- 2026-11-07 — queue pairing replaced (topics now differ per channel).
 - 2026-11-07 — bank hook v2: 8 baris per seri, terkait antrean bank-topik + rencana pasangan ID/EN (permintaan pemilik: "gass").
 - 2026-11-07 — v1 dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
 - 2026-11-07 — dibuat.

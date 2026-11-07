@@ -10,7 +10,7 @@ Argumen: folder video (`channels/<pilar>/videos/<NNN-slug>`) atau `<pilar> <NNN>
 
 ## 0. Baca (berurutan)
 `guidelines/naskah-dan-hook.md` → `guidelines/kepatuhan.md` → `channels/<pilar>/pilar.md` → `series/<seri>.md` (durasi, beat, aturan)
-→ `profile.md` + `hooks.md` **kedua** channel (nada, kata terlarang, bank hook, "Rencana pasangan antrean") → `research.md` video
+→ `profile.md` + `hooks.md` channel tujuan (`meta.json` `"bahasa"`; nada, kata terlarang, bank hook) → `research.md` video
 (terutama "Bahan naskah", "Hook terpilih", "Dibuang", "Sensitivitas") → `feedback.md` video.
 Contoh format: `channels/_template/contoh/script.json`.
 
@@ -22,10 +22,10 @@ Contoh format: `channels/_template/contoh/script.json`.
 - Payoff hook wajib terjadi; CTA satu kalimat dari `profile.md` (bukan tumpukan like-komen-share).
 
 ## 2. Tulis script.json (lapisan narasi)
-- Top-level: `"hook_bank": {"id": "<baris>", "en": "<baris>"}` dari tabel pasangan di hooks.md (atau baris lain bila pola
-  episode sebelumnya sama). ID dan EN **beda pola**, ditulis terpisah, bukan terjemahan.
-- Adegan hook **terpisah per bahasa** (`"lang": "id"` / `"lang": "en"`), adegan lain boleh berbagi dengan `vo.id` + `vo.en`.
-  `"order": {"id": [...], "en": [...]}` bila urutan beda.
+- Hanya bahasa di `"bahasa"` video. Top-level `"hook_bank": {"<lang>": "<baris>"}` dari bank channel itu; pola beda dari episode
+  sebelumnya di channel yang sama.
+- Video dua channel (`"bahasa": ["en","id"]`): hook ID dan EN **beda pola**, adegan hook terpisah per bahasa (`"lang"`), narasi ditulis
+  ulang bukan diterjemahkan; adegan lain boleh berbagi `vo.id` + `vo.en`; `"order"` per bahasa bila urutan beda.
 - Tiap adegan bernarasi: `"klaim": [n, …]` (nomor di research.md) atau `"klaim": "cta" | "transisi" | "pertanyaan"`.
   Angka di narasi harus ada di teks klaim yang dirujuk; angka yang dieja ("dua ribu") tetap dicek manual.
 - `"text"`: teks layar per bahasa, hook ≤ 6 kata. `"say"`: ejaan untuk TTS bila beda dari teks (mis. "Tokio").
@@ -47,5 +47,6 @@ Perbaiki sampai tidak ada GAGAL. PERINGATAN boleh tersisa bila beralasan → tul
 - Laporan ke pemilik: hook ID & EN + teks layar, durasi perkiraan per bahasa, sisa PERINGATAN, tautan ke `script.id.md`/`script.en.md`.
 
 ## Riwayat perubahan
+- 2026-11-07 — naskah satu channel sebagai default (pemilik: topik ID ≠ EN).
 - 2026-11-07 — payoff membawa momen "oh, ternyata" (permintaan pemilik).
 - 2026-11-07 — dibuat (permintaan pemilik: optimasi skill).
