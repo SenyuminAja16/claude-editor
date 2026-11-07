@@ -18,7 +18,7 @@ Status: **draf v1 (2026-11-07)** dari `reports/Style bible dan hook Selayang Bum
 - **"Curious friend telling a weird fact"**: hangat, sedikit wry, humor kering ala Half as Interesting.
   Tanpa gaya "hype". Aksen General American atau British ringan. [U]
 - ~160–170 WPM (±110–135 kata untuk 45 dtk): lebih cepat di hook, melambat saat reveal. Caption burned-in wajib. [B: rentang WPM; U: pilihan]
-- **Suara EN belum diteliti sama sekali.** Perlu tes dengar beberapa suara (Edge TTS en-US/en-GB, dll.).
+- **Suara brand: ElevenLabs Drew** (`q0IMILNRPxOgtBTS4taI`, `eleven_multilingual_v2`, speed 1.0) — pilihan pemilik 2026-11-07, dipakai otomatis oleh `init_comp.py` dari `channel.json`. Cadangan: Edge en-US-AndrewNeural. Drew = General American, santai & penasaran (pemilik suka Drew; aksen tidak jadi syarat).
 
 ## Gaya visual channel (kulit "buku sketsa traveler")
 - Semua bentuk dirender ulang dengan rough.js (3 varian ber-seed, line boil 10 Hz), arsiran tipis pada bidang besar.
@@ -40,6 +40,7 @@ Status: **draf v1 (2026-11-07)** dari `reports/Style bible dan hook Selayang Bum
 - Jadwal unggah tidak bersamaan dengan Selayang Bumi. Tanpa #Shorts. [B: #Shorts tidak perlu]
 
 ## Riwayat perubahan
+- 2026-11-07 — suara ElevenLabs dipilih pemilik dari tes 24 suara ("passport doodle: … saya suka drew"); ditulis juga di `channel.json` → `voice`.
 - 2026-11-07 — dibuat.
 - 2026-11-07 — diisi draf v1 dari deep research.
 - 2026-11-07 — tambah "Gaya visual channel" (kulit visual per channel, permintaan pemilik).

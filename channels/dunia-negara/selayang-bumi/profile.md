@@ -20,7 +20,7 @@ Status: **draf v1 (2026-11-07)** dari `reports/Style bible dan hook Selayang Bum
 - Humor understatement. Tidak pernah mengejek negara lain. Perbandingan dengan Indonesia dipakai sebagai bahan
   renungan, bukan "kita kalah jauh" atau "kita paling hebat". [U]
 - Topik yang perlu hati-hati: SARA, Malaysia, Israel/Palestina, LGBT, Papua, Aceh. [U]
-- **TTS draf:** uji Gadis vs Ardi pada pilot (rate 0 / +5 / +10%), lalu pilih satu sebagai suara brand.
+- **Suara brand: ElevenLabs Pratama** (`q8qwd1jY2jS3AWOBeq25`, `eleven_multilingual_v2`, speed 1.05) — pilihan pemilik 2026-11-07, dipakai otomatis oleh `init_comp.py` dari `channel.json`. Cadangan: Edge id-ID-ArdiNeural.
   Nama asing ditulis fonetis, angka ditulis dalam kata. Ikuti label AI platform bila diminta. [U]
 - Tempo: ±110–125 kata untuk 45 dtk. [U]
 
@@ -48,6 +48,7 @@ Status: **draf v1 (2026-11-07)** dari `reports/Style bible dan hook Selayang Bum
   Usulan: Selayang Bumi memakai oranye DNA, Passport Doodle memakai aksen kontras. Diputuskan setelah tes visual pilot.
 
 ## Riwayat perubahan
+- 2026-11-07 — suara ElevenLabs dipilih pemilik dari tes 24 suara ("selayang bumi: pratama"); ditulis juga di `channel.json` → `voice`.
 - 2026-11-07 — dibuat.
 - 2026-11-07 — diisi draf v1 dari deep research.
 - 2026-11-07 — tambah "Gaya visual channel" (kulit visual per channel, permintaan pemilik).

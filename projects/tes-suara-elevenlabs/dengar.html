@@ -1,0 +1,80 @@
+<title>Casting Suara Narator</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@400&display=swap">
+<style>
+/* Layout: lembar casting satu kolom — tiap channel = satu blok naskah + 4 "take" yang bisa diputar */
+:root{--bg:#f3f1ec;--panel:#ffffff;--fg:#1d2128;--muted:#5d6470;--line:#d9d5cc;--accent:#c2410c;--accent-fg:#ffffff;
+--display:"Fraunces",Georgia,serif;--body:"Atkinson Hyperlegible",system-ui,sans-serif;--mono:"JetBrains Mono",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171b;--panel:#1e2127;--fg:#e9e7e2;--muted:#9aa1ab;--line:#30343c;--accent:#fb923c;--accent-fg:#1a1208;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#15171b;--panel:#1e2127;--fg:#e9e7e2;--muted:#9aa1ab;--line:#30343c;--accent:#fb923c;--accent-fg:#1a1208;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 var(--body);padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:24px 48px}
+main{max-width:680px;margin:0 auto;display:grid;gap:40px}
+h1{font:600 clamp(28px,6vw,40px)/1.1 var(--display);margin:0 0 8px;text-wrap:balance}
+.intro p{margin:0;color:var(--muted);max-width:60ch}
+.ch{display:grid;gap:14px}
+.ch header{display:grid;gap:2px}
+.eyebrow{margin:0;font:12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+h2{font:600 26px/1.2 var(--display);margin:0}
+.persona{margin:0;color:var(--muted);font-size:14px}
+blockquote{margin:0;padding:12px 14px;border-left:3px solid var(--accent);background:var(--panel);font-size:15px}
+.takes{list-style:none;margin:0;padding:0;display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.take{display:flex;align-items:center;gap:12px;padding:10px 12px;background:var(--panel)}
+.meta{display:grid;min-width:0;flex:1}
+.meta span{color:var(--muted);font-size:13px}
+.dur{font:12px var(--mono);color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.play{flex:none;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--accent);background:transparent;cursor:pointer;display:grid;place-items:center;padding:0}
+.play:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.ico{width:0;height:0;border-style:solid;border-width:7px 0 7px 12px;border-color:transparent transparent transparent var(--accent);margin-left:3px}
+.play.on{background:var(--accent)}
+.play.on .ico{border:0;width:12px;height:12px;margin:0;background:linear-gradient(90deg,var(--accent-fg) 0 4px,transparent 4px 8px,var(--accent-fg) 8px)}
+.take.on{box-shadow:inset 3px 0 0 var(--accent)}
+footer{color:var(--muted);font-size:13px}
+</style>
+<main>
+<div class="intro"><h1>Casting Suara Narator</h1><p>24 kandidat ElevenLabs untuk 6 channel, 4 per channel. Dalam satu channel semua kandidat membaca kalimat yang sama. Model eleven_multilingual_v2. Angka di bawah nama = pemakaian setahun di Voice Library.</p></div>
+<section class="ch"><header><p class="eyebrow">Dunia &amp; Negara · Bahasa Indonesia</p><h2>Selayang Bumi</h2>
+<p class="persona">Kakak yang suka jalan-jalan: santai tapi rapi, humor understatement.</p></header><blockquote>“Di negara ini, kamu bisa didenda cuma karena lupa menyiram toilet umum. Kedengarannya aneh banget, kan? Tapi ternyata alasannya masuk akal.”</blockquote><ol class="takes"><li class="take"><button class="play" type="button" data-src="selayang-bumi/pratama.mp3" aria-label="Putar Pratama"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Pratama</b><span>pria muda, hangat, santai · 365 jt karakter/th</span></div><span class="dur">8.5 dtk</span></li><li class="take"><button class="play" type="button" data-src="selayang-bumi/dakocan.mp3" aria-label="Putar Dakocan"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Dakocan</b><span>pria muda, ekspresif ceria · suara ID paling banyak dipakai (2 M)</span></div><span class="dur">7.9 dtk</span></li><li class="take"><button class="play" type="button" data-src="selayang-bumi/tri.mp3" aria-label="Putar Tri"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Tri</b><span>Tri Nugraha, pria muda, ramah mengundang · 306 jt</span></div><span class="dur">10.2 dtk</span></li><li class="take"><button class="play" type="button" data-src="selayang-bumi/honeypie.mp3" aria-label="Putar Honeypie"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Honeypie</b><span>wanita muda, hangat ramah · 128 jt</span></div><span class="dur">12.0 dtk</span></li></ol></section>
+<section class="ch"><header><p class="eyebrow">Tubuh &amp; Sains · Bahasa Indonesia</p><h2>Ngeh Sains</h2>
+<p class="persona">Teman yang penasaran, bukan dokter: menjelaskan &amp; menenangkan.</p></header><blockquote>“Pernah merinding waktu dengar lagu favoritmu? Tenang, itu bukan aneh kok. Ternyata otakmu lagi kasih hadiah kecil buat kamu.”</blockquote><ol class="takes"><li class="take"><button class="play" type="button" data-src="ngeh-sains/bian.mp3" aria-label="Putar Bian"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Bian</b><span>pria, netral tenang jelas, edukasi · 299 jt</span></div><span class="dur">9.1 dtk</span></li><li class="take"><button class="play" type="button" data-src="ngeh-sains/andi.mp3" aria-label="Putar Andi"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Andi</b><span>pria muda, jelas ramah tenang · 203 jt</span></div><span class="dur">8.2 dtk</span></li><li class="take"><button class="play" type="button" data-src="ngeh-sains/gavrila.mp3" aria-label="Putar Gavrila"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Gavrila</b><span>wanita muda, menyemangati, tenang · 114 jt</span></div><span class="dur">7.7 dtk</span></li><li class="take"><button class="play" type="button" data-src="ngeh-sains/kira.mp3" aria-label="Putar Kira"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Kira</b><span>wanita muda, jelas ramah · 91 jt</span></div><span class="dur">7.6 dtk</span></li></ol></section>
+<section class="ch"><header><p class="eyebrow">Kisah &amp; Sejarah · Bahasa Indonesia</p><h2>Lembar Zaman</h2>
+<p class="persona">Pencerita: kalimat pendek, &#x27;Bayangin kamu…&#x27;, tahun + benturan. Juga mode tenang untuk Kisah Islami.</p></header><blockquote>“Tahun seribu sembilan ratus empat puluh lima. Bayangin kamu prajurit yang masih bertempur di hutan, padahal perangnya sudah selesai. Dan kamu baru tahu, dua puluh sembilan tahun kemudian.”</blockquote><ol class="takes"><li class="take"><button class="play" type="button" data-src="lembar-zaman/putra.mp3" aria-label="Putar Putra"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Putra</b><span>pria, halus jelas memikat, cerita · paling banyak diklon (996 rb)</span></div><span class="dur">11.2 dtk</span></li><li class="take"><button class="play" type="button" data-src="lembar-zaman/bram.mp3" aria-label="Putar Bram"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Bram</b><span>pria, hangat ekspresif, cerita · 285 jt</span></div><span class="dur">11.8 dtk</span></li><li class="take"><button class="play" type="button" data-src="lembar-zaman/mahaputra.mp3" aria-label="Putar Mahaputra"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Mahaputra</b><span>pria, tenang agak serak, formal · 443 rb klon</span></div><span class="dur">12.9 dtk</span></li><li class="take"><button class="play" type="button" data-src="lembar-zaman/arunika.mp3" aria-label="Putar Arunika"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Arunika</b><span>wanita, gaya VO TV nasional · 199 jt</span></div><span class="dur">11.7 dtk</span></li></ol></section>
+<section class="ch"><header><p class="eyebrow">Dunia &amp; Negara · English</p><h2>Passport Doodle</h2>
+<p class="persona">Curious friend telling a weird fact: warm, a bit wry, dry humour (Half as Interesting). GenAm or light British.</p></header><blockquote>“In this country, it is technically illegal to run out of gas on the highway. Not dangerous. Not reckless. Illegal. And the reason is surprisingly sensible.”</blockquote><ol class="takes"><li class="take"><button class="play" type="button" data-src="passport-doodle/drew.mp3" aria-label="Putar Drew"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Drew</b><span>male young American, casual curious fun · 567M</span></div><span class="dur">9.8 dtk</span></li><li class="take"><button class="play" type="button" data-src="passport-doodle/sam.mp3" aria-label="Putar Sam"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Sam</b><span>male young British, neutral friendly · 250M</span></div><span class="dur">9.9 dtk</span></li><li class="take"><button class="play" type="button" data-src="passport-doodle/julian.mp3" aria-label="Putar Julian"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Julian</b><span>male young British, warm articulate · 210M</span></div><span class="dur">10.1 dtk</span></li><li class="take"><button class="play" type="button" data-src="passport-doodle/peter.mp3" aria-label="Putar Peter"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Peter</b><span>male young American, youthful expressive · 287M</span></div><span class="dur">8.6 dtk</span></li></ol></section>
+<section class="ch"><header><p class="eyebrow">Tubuh &amp; Sains · English</p><h2>Secretly Why</h2>
+<p class="persona">Calm, precise, slightly dry. &#x27;you / your body&#x27;, short sentences, one &#x27;secretly/actually&#x27; twist.</p></header><blockquote>“Every time you yawn, your brain is secretly doing something. It is not tiredness. It is actually trying to cool itself down.”</blockquote><ol class="takes"><li class="take"><button class="play" type="button" data-src="secretly-why/max.mp3" aria-label="Putar Max"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Max</b><span>male American, e-learning &amp; documentary · 1.25B, 512k clones</span></div><span class="dur">8.8 dtk</span></li><li class="take"><button class="play" type="button" data-src="secretly-why/quentin.mp3" aria-label="Putar Quentin"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Quentin</b><span>male American, narrator &amp; educator, deep · 567M</span></div><span class="dur">8.0 dtk</span></li><li class="take"><button class="play" type="button" data-src="secretly-why/aaron.mp3" aria-label="Putar Aaron"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Aaron</b><span>male young American, monotone tech narrator (dry) · 168M</span></div><span class="dur">7.4 dtk</span></li><li class="take"><button class="play" type="button" data-src="secretly-why/hope.mp3" aria-label="Putar Hope"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Hope</b><span>female young American, clear natural educational · 1.3B</span></div><span class="dur">7.5 dtk</span></li></ol></section>
+<section class="ch"><header><p class="eyebrow">Kisah &amp; Sejarah · English</p><h2>Kronika Tales</h2>
+<p class="persona">Calm, slightly mysterious narrator; past tense; short sentences (MrBallen / Zack D. Films format).</p></header><blockquote>“In nineteen forty-five, a soldier kept fighting in the jungle. The war had already ended. Nobody told him. For twenty-nine years.”</blockquote><ol class="takes"><li class="take"><button class="play" type="button" data-src="kronika-tales/ian.mp3" aria-label="Putar Ian"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Ian</b><span>Ian Cartwell, male American, suspense &amp; mystery · 704k clones</span></div><span class="dur">10.9 dtk</span></li><li class="take"><button class="play" type="button" data-src="kronika-tales/christopher.mp3" aria-label="Putar Christopher"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Christopher</b><span>male British, gentle trustworthy · 5.4B</span></div><span class="dur">7.0 dtk</span></li><li class="take"><button class="play" type="button" data-src="kronika-tales/sully.mp3" aria-label="Putar Sully"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Sully</b><span>male old American, mature deep intriguing · 1.9B</span></div><span class="dur">10.0 dtk</span></li><li class="take"><button class="play" type="button" data-src="kronika-tales/bradford.mp3" aria-label="Putar Bradford"><span class="ico" aria-hidden="true"></span></button>
+<div class="meta"><b>Bradford</b><span>male British, expressive articulate · 3.5B</span></div><span class="dur">10.0 dtk</span></li></ol></section>
+<footer>Pilih satu suara per channel, lalu sebutkan namanya ke Claude.</footer>
+</main>
+<script>
+const a=new Audio();let cur=null;
+function stop(){if(cur){cur.classList.remove("on");cur.closest(".take").classList.remove("on")}cur=null}
+a.addEventListener("ended",stop);
+document.querySelectorAll(".play").forEach(b=>b.addEventListener("click",()=>{
+ if(cur===b){a.pause();stop();return}
+ stop();a.src=b.dataset.src;a.play().catch(()=>{});cur=b;b.classList.add("on");b.closest(".take").classList.add("on")}));
+</script>

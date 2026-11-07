@@ -17,7 +17,7 @@ TikTok, YouTube, Instagram, Facebook. Satu orang + agen. Kualitas & akurasi di a
 | Video | ⬜ mulai dari nol (pilot Jepang dihapus 2026-11-07; contoh format di `channels/_template/contoh/`) |
 | Style bible & hook Tubuh & Sains, Kisah & Sejarah | 🟡 v1 + bank hook v2 terisi + tema mesin jalan (lab 7 seri × 2 bahasa lolos `check`) — `reports/Style bible pilar Sains dan Sejarah.md` |
 | Branding akun (logo, banner, bio) | ⬜ setelah style bible |
-| Suara final (kloning / ElevenLabs) | ⬜ terakhir |
+| Suara final (kloning / ElevenLabs) | ✅ ElevenLabs Creator; suara per channel dipilih (Pratama, Bian, Putra, Drew, Max, Ian) |
 
 ## 3. Log keputusan
 | Tanggal | Keputusan |
@@ -48,6 +48,10 @@ TikTok, YouTube, Instagram, Facebook. Satu orang + agen. Kualitas & akurasi di a
 | 2026-11-07 | Alur kerja berbasis skill (`/cari-topik` → `/riset-topik` → `/naskah` → `/reviu-ustaz` → `/evaluasi`, `/batch`, `/feedback`) + gerbang otomatis naskah/kepatuhan/sumber di `produce.sh`. Naskah wajib merujuk nomor klaim per adegan. |
 | 2026-11-07 | Bank hook v2 untuk Ngeh Sains, Secretly Why, Lembar Zaman, Kronika Tales (8 baris/seri + rencana pasangan ID/EN antrean 001–009). |
 | 2026-11-07 | Pemilik menyerahkan penilaian ke agen ("saya percaya anda"): Kisah Islami **tetap** sebagai seri musiman Lembar Zaman (target Isra Mi'raj 5 Jan 2027); 41 trek musik baru dipertahankan semua, penyaringan dilakukan saat review video pertama tiap seri; kulit 6 channel disetujui sebagai v1, diuji ulang di ponsel. |
+| 2026-11-07 | ElevenLabs ditambahkan sebagai mesin TTS opsional per set suara (`"engine": "elevenlabs"` di `script.json`), Edge tetap default. Akun pemilik saat ini free: tanpa suara Library via API & non-komersial → hanya untuk tes sampai paket berbayar dipilih. |
+| 2026-11-07 | ElevenLabs Creator aktif. Suara brand per channel dipilih pemilik: Selayang Bumi=Pratama, Ngeh Sains=Bian, Lembar Zaman=Putra, Passport Doodle=Drew, Secretly Why=Max, Kronika Tales=Ian (`channel.json` → `voice`). Lembar Zaman diberi unsur komedi di alur (kecuali Kisah Islami). Kronika Tales diberi sudut misteri. |
+| 2026-11-07 | Kronika Tales: seri Asal-Usul Merek diganti **Misteri Sejarah / Unsolved History** (#22, `series/misteri-sejarah.md`, tema `assets/misteri-sejarah/`). Rotasi EN = KN → MS → SJ; Asal-Usul Merek tetap di Lembar Zaman. Pemilik: "gass b". |
+| 2026-11-07 | Lembar Zaman juga mengganti Asal-Usul Merek dengan **Misteri Sejarah** (pemilik memilih dari 4 opsi). AM jadi cadangan nonaktif; rotasi kedua channel = KN → MS → SJ, topik ID ≠ EN. |
 
 ## 4. Backlog
 - [x] Deep research style bible + hook Dunia & Negara → draf v1 di `style-bible.md`, `series/*.md`, `profile.md`, `hooks.md`
@@ -60,7 +64,7 @@ TikTok, YouTube, Instagram, Facebook. Satu orang + agen. Kualitas & akurasi di a
 - [ ] **Isra Mi'raj (5 Jan 2027)**: riset + naskah + reviu ustaz (naskah & visual) selesai ±pertengahan Des 2026
 - [ ] Uji kulit baru di ponsel kelas menengah (arsiran Kronika & IM Fell setelah kompresi, banding latar gelap Night Scan)
 - [ ] Branding Ngeh Sains, Secretly Why, Lembar Zaman, Kronika Tales (logo/maskot Si Ngeh)
-- [ ] Pilih suara TTS berbeda per channel (6 channel, saat ini 2 suara)
+- [x] Pilih suara TTS berbeda per channel (ElevenLabs, 2026-11-07)
 - [ ] Gerak "on twos" (stop-motion) untuk Lembar Zaman — belum ada di mesin
 - [x] Tambah trek musik bebas lisensi → 23 trek CC0 di `library/music/`, rotasi otomatis per seri
 - [ ] Suara final

@@ -26,7 +26,8 @@ python3 tools/cek_duplikat.py --topik "<kalimat janji>" [--negara iso2]   # per 
 python3 tools/cek_topik.py --batch <scratchpad>/kandidat.txt --json <scratchpad>/hasil.json
 #   kandidat.txt: KODE | kueri EN | kueri ID
 ```
-Skor C diambil dari hasil batch. Lihat judul teratas untuk menilai G (sudut sudah dipakai?).
+Cek juga **bank-topik pilar lain** (`grep -i "<kata kunci>" channels/*/bank-topik.md`): cek_duplikat hanya melihat video yang sudah dibuat
+(contoh: Flight 19 ↔ Segitiga Bermuda di Dunia & Negara). Skor C diambil dari hasil batch. Lihat judul teratas untuk menilai G (sudut sudah dipakai?).
 Gerbang fakta: cari cepat 2 sumber kredibel untuk inti cerita (cukup tautan kandidat; riset penuh nanti di `/riset-topik`).
 
 ## 3. Skor & tulis
@@ -36,13 +37,15 @@ Gerbang fakta: cari cepat 2 sumber kredibel untuk inti cerita (cukup tautan kand
 - Tentukan channel sasaran (ID / EN / keduanya bila D = E = 2) dari **daya tarik objek** bagi penonton channel itu:
   familiar, atau memikat dengan sendirinya walau asing (visual, taruhan, absurd, rekor) — `pemilihan-topik.md` → "Topik per channel"; kueri cek_topik dalam bahasa sasaran.
   Topik pemenang dari channel lain (`docs/evaluasi-<pilar>.md`) = kandidat prioritas dengan sudut baru.
-- Susun ulang antrean **channel itu** mengikuti rotasi seri; aturan jarak (negara/tema sama ≥ 3 episode; topik ulang ≥ 30).
+- Susun ulang antrean **channel itu** mengikuti rotasi seri **channel itu** (`channel.json` → `active_series`; seri bisa beda per channel, mis. Kronika Tales KN → MS → SJ); aturan jarak (negara/tema sama ≥ 3 episode; topik ulang ≥ 30).
 - Baris Riwayat di bank-topik.md.
 
 ## 4. Lapor
 Tabel ringkas kandidat baru (kode, janji, skor, alasan), perubahan antrean, dan stok per seri setelahnya.
 
 ## Riwayat perubahan
+- 2026-11-07 — cek tumpang-tindih dengan bank-topik pilar lain (temuan agen saat mengisi Misteri Sejarah).
+- 2026-11-07 — rotasi dibaca per channel dari `active_series` (Kronika Tales: Misteri Sejarah menggantikan Asal-Usul Merek; pemilik "gass b").
 - 2026-11-07 — channel sasaran dipilih dari daya tarik objek (familiar atau memikat) (pemilik).
 - 2026-11-07 — antrean per channel, topik ID ≠ EN, bawa pemenang menyeberang (pemilik).
 - 2026-11-07 — momen "oh, ternyata" sebagai panduan, bukan gerbang (permintaan pemilik).

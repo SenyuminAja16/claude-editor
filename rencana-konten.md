@@ -48,9 +48,9 @@ Status: ⭐ = prioritas kuat · 🚀 = seri peluncuran (mulai duluan)
 | 17 | **Sejarah yang Jarang Diceritakan** / *History They Didn't Teach You* | Sisi aneh/gelap sejarah, tanpa adegan sadis | Perang melawan emu · Wabah menari 1518 · Napoleon sebenarnya tidak pendek |
 | 18 | 🚀 **Kisah Nyata Luar Biasa** / *Unbelievable True Stories* | Kisah bertahan hidup & perjuangan tokoh nyata (tema inspiratif) | Juliane Koepcke selamat jatuh dari pesawat · 438 hari terombang-ambing di laut |
 | 19 | **Penemuan yang Mengubah Dunia** / *Accidents That Changed the World* | Cerita di balik penemuan | Penisilin · Microwave · Lahirnya internet |
-| 20 | ⭐ **Asal-Usul Merek Terkenal** / *How This Brand Began* | Kisah awal merek (celah: belum ada pemain 2D besar) | Nike · Indomie · Toyota · KFC |
+| 20 | **Asal-Usul Merek Terkenal** / *How This Brand Began* (nonaktif sejak 2026-11-07) | Kisah awal merek (celah: belum ada pemain 2D besar) | Nike · Indomie · Toyota · KFC |
 | 21 | ⭐ **Legenda Nusantara & Dunia** / *Legends Explained* | Mitologi & cerita rakyat | Malin Kundang · Atlantis · Medusa |
-| 22 | **Misteri yang Belum Terpecahkan** / *Unsolved Mysteries* | Misteri lama (bukan tragedi baru) | Naskah Voynich |
+| 22 | ⭐ **Misteri Sejarah** / *Unsolved History* (aktif di kedua channel sejak 2026-11-07) | Misteri lama (bukan tragedi baru) | Gunung Padang · Ourang Medan · Naskah Voynich |
 | 23 | **Tokoh yang Terlupakan** / *Forgotten Heroes* | Orang berjasa yang jarang dikenal | — |
 
 ## 🌙 Musiman (khusus akun Indonesia) — Kisah Islami
@@ -77,13 +77,13 @@ Klaim ke-24 akun di hari yang sama. Laporan: `reports/Nama channel 6 akun storyt
 
 ## Seri aktif per channel (diputuskan 2026-11-07)
 Maks. 3 seri aktif per channel: 1 **utama** (±50–60% unggahan) + 2 **pendamping**. Sisanya cadangan.
-**Semua pilar: ketiga seri tayang bergantian**, satu seri per hari, masing-masing ±1/3 unggahan (Dunia & Negara: Cuma di Negara Ini → Aturan Teraneh → Tempat Misterius; Tubuh & Sains: Tubuhmu Ternyata → Kalau Kamu Mengalami Ini → Mitos atau Fakta; Kisah & Sejarah: Kisah Nyata → Asal-Usul Merek → Sejarah Jarang Diceritakan). "Utama" hanya berarti seri pembuka & penanda channel (pemilik 2026-11-07).
+**Semua pilar: ketiga seri tayang bergantian**, satu seri per hari, masing-masing ±1/3 unggahan (Dunia & Negara: Cuma di Negara Ini → Aturan Teraneh → Tempat Misterius; Tubuh & Sains: Tubuhmu Ternyata → Kalau Kamu Mengalami Ini → Mitos atau Fakta; Kisah & Sejarah: Kisah Nyata → Misteri Sejarah → Sejarah Jarang Diceritakan). "Utama" hanya berarti seri pembuka & penanda channel (pemilik 2026-11-07).
 
 | Channel (ID / EN) | Utama | Pendamping | Cadangan |
 |---|---|---|---|
 | Selayang Bumi / Passport Doodle | #1 Cuma di Negara Ini | #6 Aturan Teraneh · #3 Tempat Paling Misterius | #2, #4, #5, #7, #8 |
 | Ngeh Sains / Secretly Why | #9 Tubuhmu Ternyata | #12 Kalau Kamu Mengalami Ini · #13 Mitos atau Fakta | #10, #11, #14, #15, #16 |
-| Lembar Zaman / Kronika Tales | #18 Kisah Nyata Luar Biasa | #20 Asal-Usul Merek · #17 Sejarah yang Jarang Diceritakan | #19, #21, #22, #23 |
+| Lembar Zaman / Kronika Tales | #18 Kisah Nyata Luar Biasa | #22 Misteri Sejarah · #17 Sejarah yang Jarang Diceritakan | #19, #20 (nonaktif), #21, #23 |
 
 Kisah Islami (#24–27) hanya di Lembar Zaman, sebagai sisipan musiman (tidak menghitung jatah 3 seri).
 
@@ -102,6 +102,9 @@ Dipindahkan ke `guidelines/kepatuhan.md` (berlaku untuk semua channel). Struktur
 - (tidak ada — lanjut produksi pilot)
 
 ## Riwayat perubahan
+- 2026-11-07 — penyesuaian sisa setelah AM → MS (cek pemilik: "apakah sudah disesuaikan semuanya?").
+- 2026-11-07 — Lembar Zaman: Asal-Usul Merek juga diganti Misteri Sejarah (pemilik: "yang asal usul merek juga diganti saja deh yang indo" → pilih Misteri Sejarah).
+- 2026-11-07 — Kronika Tales: Asal-Usul Merek diganti seri Misteri Sejarah (pemilik: "… bagus jika memang membahas misteri" → "gass b").
 - 2026-11-07 — tanggal Isra Mi'raj 2027 dikunci; tahap 2–3 siap produksi (deep research).
 - 2026-11-07 — pola rotasi harian diterapkan ke Tubuh & Sains dan Kisah & Sejarah (permintaan pemilik).
 - 2026-11-07 — Dunia & Negara: 1 video/hari, 3 seri bergantian per hari (permintaan pemilik).

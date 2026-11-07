@@ -1,0 +1,50 @@
+{
+ "selayang-bumi": {"title": "Selayang Bumi (ID) — Dunia & Negara", "lang": "id", "speed": 1.05,
+  "persona": "Kakak yang suka jalan-jalan: santai tapi rapi, humor understatement.",
+  "text": "Di negara ini, kamu bisa didenda cuma karena lupa menyiram toilet umum. Kedengarannya aneh banget, kan? Tapi ternyata alasannya masuk akal.",
+  "voices": [
+   {"name": "Pratama", "id": "q8qwd1jY2jS3AWOBeq25", "note": "pria muda, hangat, santai · 365 jt karakter/th"},
+   {"name": "Dakocan", "id": "plgKUYgnlZ1DCNh54DwJ", "note": "pria muda, ekspresif ceria · suara ID paling banyak dipakai (2 M)"},
+   {"name": "Tri", "id": "lFjzhZHq0NwTRiu2GQxy", "note": "Tri Nugraha, pria muda, ramah mengundang · 306 jt"},
+   {"name": "Honeypie", "id": "3AwU3nHsI4YWeBJbz6yn", "note": "wanita muda, hangat ramah · 128 jt"}]},
+ "ngeh-sains": {"title": "Ngeh Sains (ID) — Tubuh & Sains", "lang": "id", "speed": 1.05,
+  "persona": "Teman yang penasaran, bukan dokter: menjelaskan & menenangkan.",
+  "text": "Pernah merinding waktu dengar lagu favoritmu? Tenang, itu bukan aneh kok. Ternyata otakmu lagi kasih hadiah kecil buat kamu.",
+  "voices": [
+   {"name": "Bian", "id": "1k39YpzqXZn52BgyLyGO", "note": "pria, netral tenang jelas, edukasi · 299 jt"},
+   {"name": "Andi", "id": "TMvmhlKUioQA4U7LOoko", "note": "pria muda, jelas ramah tenang · 203 jt"},
+   {"name": "Gavrila", "id": "gjhfBUoH6DHh0DG1X4u0", "note": "wanita muda, menyemangati, tenang · 114 jt"},
+   {"name": "Kira", "id": "gmnazjXOFoOcWA59sd5m", "note": "wanita muda, jelas ramah · 91 jt"}]},
+ "lembar-zaman": {"title": "Lembar Zaman (ID) — Kisah & Sejarah", "lang": "id", "speed": 1.0,
+  "persona": "Pencerita: kalimat pendek, 'Bayangin kamu…', tahun + benturan. Juga mode tenang untuk Kisah Islami.",
+  "text": "Tahun seribu sembilan ratus empat puluh lima. Bayangin kamu prajurit yang masih bertempur di hutan, padahal perangnya sudah selesai. Dan kamu baru tahu, dua puluh sembilan tahun kemudian.",
+  "voices": [
+   {"name": "Putra", "id": "RWiGLY9uXI70QL540WNd", "note": "pria, halus jelas memikat, cerita · paling banyak diklon (996 rb)"},
+   {"name": "Bram", "id": "X8n8hOy3e8VLQnHTUcc5", "note": "pria, hangat ekspresif, cerita · 285 jt"},
+   {"name": "Mahaputra", "id": "v70fYBHUOrHA3AKIBjPq", "note": "pria, tenang agak serak, formal · 443 rb klon"},
+   {"name": "Arunika", "id": "o5s6XRBkPSTD4syv6mZg", "note": "wanita, gaya VO TV nasional · 199 jt"}]},
+ "passport-doodle": {"title": "Passport Doodle (EN) — Dunia & Negara", "lang": "en", "speed": 1.0,
+  "persona": "Curious friend telling a weird fact: warm, a bit wry, dry humour (Half as Interesting). GenAm or light British.",
+  "text": "In this country, it is technically illegal to run out of gas on the highway. Not dangerous. Not reckless. Illegal. And the reason is surprisingly sensible.",
+  "voices": [
+   {"name": "Drew", "id": "q0IMILNRPxOgtBTS4taI", "note": "male young American, casual curious fun · 567M"},
+   {"name": "Sam", "id": "G7ILShrCNLfmS0A37SXS", "note": "male young British, neutral friendly · 250M"},
+   {"name": "Julian", "id": "9IzcwKmvwJcw58h3KnlH", "note": "male young British, warm articulate · 210M"},
+   {"name": "Peter", "id": "douDhHvfoViWmZth0cUX", "note": "male young American, youthful expressive · 287M"}]},
+ "secretly-why": {"title": "Secretly Why (EN) — Tubuh & Sains", "lang": "en", "speed": 1.0,
+  "persona": "Calm, precise, slightly dry. 'you / your body', short sentences, one 'secretly/actually' twist.",
+  "text": "Every time you yawn, your brain is secretly doing something. It is not tiredness. It is actually trying to cool itself down.",
+  "voices": [
+   {"name": "Max", "id": "Gfpl8Yo74Is0W6cPUWWT", "note": "male American, e-learning & documentary · 1.25B, 512k clones"},
+   {"name": "Quentin", "id": "Aa6nEBJJMKJwJkCx8VU2", "note": "male American, narrator & educator, deep · 567M"},
+   {"name": "Aaron", "id": "D9Thk1W7FRMgiOhy3zVI", "note": "male young American, monotone tech narrator (dry) · 168M"},
+   {"name": "Hope", "id": "WZlYpi1yf6zJhNWXih74", "note": "female young American, clear natural educational · 1.3B"}]},
+ "kronika-tales": {"title": "Kronika Tales (EN) — Kisah & Sejarah", "lang": "en", "speed": 0.95,
+  "persona": "Calm, slightly mysterious narrator; past tense; short sentences (MrBallen / Zack D. Films format).",
+  "text": "In nineteen forty-five, a soldier kept fighting in the jungle. The war had already ended. Nobody told him. For twenty-nine years.",
+  "voices": [
+   {"name": "Ian", "id": "e5WNhrdI30aXpS2RSGm1", "note": "Ian Cartwell, male American, suspense & mystery · 704k clones"},
+   {"name": "Christopher", "id": "G17SuINrv2H9FC6nvetn", "note": "male British, gentle trustworthy · 5.4B"},
+   {"name": "Sully", "id": "wAGzRVkxKEs8La0lmdrE", "note": "male old American, mature deep intriguing · 1.9B"},
+   {"name": "Bradford", "id": "NNl6r8mD7vthiJatiJt1", "note": "male British, expressive articulate · 3.5B"}]}
+}

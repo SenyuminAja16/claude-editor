@@ -1,6 +1,6 @@
 # Seri: Asal-Usul Merek Terkenal / How This Brand Began
 
-Peran: **rotasi** (bergantian, lihat `../pilar.md`) · No. di rencana: #20
+Peran: **nonaktif / cadangan** sejak 2026-11-07 (di kedua channel diganti Misteri Sejarah; lihat `../pilar.md`). Isi di bawah disimpan bila seri ini dihidupkan lagi · No. di rencana: #20
 
 ## Konsep
 Kisah awal merek terkenal.
@@ -25,6 +25,8 @@ DNA bersama: `../style-bible.md`. Tema: `../assets/asal-usul-merek/theme.py`.
 |---|---|---|---|---|
 
 ## Riwayat perubahan
+- 2026-11-07 — Lembar Zaman: Asal-Usul Merek juga diganti Misteri Sejarah (pemilik: "yang asal usul merek juga diganti saja deh yang indo" → pilih Misteri Sejarah).
+- 2026-11-07 — Kronika Tales: Asal-Usul Merek diganti seri Misteri Sejarah (pemilik: "… bagus jika memang membahas misteri" → "gass b").
 - 2026-11-07 — diisi dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
 - 2026-11-07 — peran jadi rotasi harian (permintaan pemilik).
 - 2026-11-07 — tambah bagian gaya visual per seri (permintaan pemilik).

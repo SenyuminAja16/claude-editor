@@ -36,6 +36,7 @@ Ilmuwan Muslim (Al-Jazari, Ibnu al-Haytham) bukan sahabat → boleh digambar gen
 ### Audio
 - **Default tanpa musik melodis** (`music_pool: []`): drone/pad sangat pelan + SFX diegetik (angin, jangkrik, langkah unta, api). Klimaks paling jauh daf/rebana tunggal. **Hening saat ayat.**
 - TTS tidak melafalkan ayat Arab; tilawah hanya dengan izin qari, atau narasi membaca terjemahan saja.
+- **Tanpa komedi.** Unsur komedi Lembar Zaman (profil channel, 2026-11-07) tidak berlaku di seri ini; nada khidmat & tenang.
 
 ### Ayat & honorifik
 Salin dari sumber resmi (Qur'an Kemenag / tanzil.net teks Utsmani) dengan tasykil lengkap; rujukan "QS. At-Taubah [9]: 40" + terjemahan Kemenag.
@@ -51,6 +52,7 @@ Ayat tidak dianimasikan per huruf, tidak di atas musik, tidak di adegan jenaka. 
 |---|---|---|---|---|
 
 ## Riwayat perubahan
+- 2026-11-07 — tegaskan tanpa komedi (pemilik minta unsur komedi di Lembar Zaman; seri ini dikecualikan).
 - 2026-11-07 — diisi dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
 - 2026-11-07 — tambah bagian gaya visual per seri (permintaan pemilik).
 - 2026-11-07 — dibuat.

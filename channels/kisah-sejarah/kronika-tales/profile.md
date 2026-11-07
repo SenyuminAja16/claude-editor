@@ -5,17 +5,19 @@ Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md
 
 ## Identitas
 - **Makna:** kronik bergambar ukiran, seperti buku cerita tua. [U]
-- **Janji:** "True stories, brand origins and forgotten history — told like an old engraved storybook." [U]
+- **Janji:** "True stories, unsolved mysteries and forgotten history — told like an old engraved storybook." [U]
+- Seri: Kisah Nyata Luar Biasa → **Misteri Sejarah** → Sejarah yang Jarang Diceritakan (Asal-Usul Merek nonaktif sejak 2026-11-07).
 - Handle `@kronikatales`.
 
 ## Penonton
 - Global English (AS/UK/India/Filipina). [T] MrBallen & Zack D. Films membuktikan format "tahun + orang biasa + detail spesifik" dan cold open orang-kedua (4–13 jt view).
-- [T] Asal-usul merek EN dikuasai format foto/dokumenter (MagnatesMedia 1,86 jt, Business Casual) → versi *digambar* belum punya pesaing langsung.
+- Misteri sejarah = genre besar di Shorts EN (gaya MrBallen/Zack D. Films). Posisi kita: misteri **digambar ukiran** + fakta dan teori dipisah tegas. [U]
 
 ## Tone & suara narasi
 - Lima bentuk hook (lihat `hooks.md`). Narator tenang, sedikit misterius; past tense; kalimat pendek.
-- Judul: "How [person] [impossible result]", "The [object] That [consequence]", "[Brand] Was Almost [X]" + 1 emoji; tanpa hashtag di judul YouTube.
-- TTS draf: en-US (pilih suara berbeda dari Secretly Why & Passport Doodle; mis. en-GB-RyanNeural — uji).
+- Judul: "How [person] [impossible result]", "The [object] That [consequence]", "What Happened to [X]?" + 1 emoji; tanpa hashtag di judul YouTube.
+- **Sudut misteri** (usulan pemilik 2026-11-07): tiap episode dibingkai sebagai teka-teki: pertanyaan terbuka di hook, petunjuk bertahap, jawaban (atau "no one knows" yang jujur) di akhir. Fakta tetap bersumber; teori ditandai sebagai teori.
+- **Suara brand: ElevenLabs Ian** (`e5WNhrdI30aXpS2RSGm1`, `eleven_multilingual_v2`, speed 0.95) — pilihan pemilik 2026-11-07, dipakai otomatis oleh `init_comp.py` dari `channel.json`. Cadangan: Edge en-GB-RyanNeural. Ian Cartwell = suara khusus suspense & mystery.
 
 ## Gaya visual channel — kulit "Engraved Storybook"
 `../style-bible.md` §0: perkamen + vinyet + arsiran, tinta #1C1A17, aksen per seri, IM Fell English / Courier Prime / Libre Baskerville, ikon Phosphor duotone, gerak tenang, iris-in.
@@ -25,5 +27,7 @@ Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md
 - CTA: "Follow for the next chapter."
 
 ## Riwayat perubahan
+- 2026-11-07 — Kronika Tales: Asal-Usul Merek diganti seri Misteri Sejarah (pemilik: "… bagus jika memang membahas misteri" → "gass b").
+- 2026-11-07 — sudut misteri + suara ElevenLabs Ian (pemilik: "yang paling oke memang ian, namun saya rasa channelnya akan bagus jika memang membahas misteri").
 - 2026-11-07 — v1 dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
 - 2026-11-07 — dibuat.

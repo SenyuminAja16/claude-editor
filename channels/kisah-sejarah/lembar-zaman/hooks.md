@@ -6,9 +6,9 @@ Prinsip umum: `guidelines/naskah-dan-hook.md`. Sumber: `reports/Style bible pila
 | Pola | Contoh | Bukti | Seri |
 |---|---|---|---|
 | Kata benda kejutan + "pernah hampir…" + "Gimana ceritanya?" | "Babi. Dulu Amerika dan Inggris pernah hampir perang gara-gara hewan ini. Gimana ceritanya?" | Kok Bisa? [T] | SJ |
-| "Bayangin kamu…" tiga ketukan + "tapi justru…" | "Bayangin kamu yang punya produknya, punya resepnya, punya mereknya — tapi justru kalah." | Sosok Ahli 371 rb [T] | AM |
-| Kontras "Dulu… kini…" | "Dulu raja elektronik, kini tinggal nama." | [T] judul | AM |
-| Bingkai Indonesia | "Merek ini sering dikira brand lokal." / "Tentara Jepang terakhir ditemukan di Morotai." | [U] | AM, KN |
+| "Bayangin kamu…" tiga ketukan + "tapi justru…" | "Bayangin kamu yang punya produknya, punya resepnya, punya mereknya — tapi justru kalah." | Sosok Ahli 371 rb [T] | AM (nonaktif) |
+| Kontras "Dulu… kini…" | "Dulu raja elektronik, kini tinggal nama." | [T] judul | AM (nonaktif) |
+| Bingkai Indonesia | "Merek ini sering dikira brand lokal." / "Tentara Jepang terakhir ditemukan di Morotai." | [U] | KN |
 | Tahun + benturan dalam satu kalimat | "Tahun 2018, remaja 18 tahun hanyut 49 hari — dan kapal-kapal lewat tanpa berhenti." | [U] | KN |
 
 ## Bank hook v2 (2026-11-07)
@@ -28,18 +28,15 @@ Pola baru: **L6** = pertanyaan polos "Kenapa… tiba-tiba…?" + "Gimana ceritan
 | KN-7 | L2 | templat | "Bayangin kamu sendirian di [tempat], [ketukan 1], [ketukan 2] — tapi justru [twist]." | — | — |
 | KN-8 | L1 | templat | "[Benda]. Seseorang pernah bertahan hidup [durasi] cuma dengan benda ini. Gimana ceritanya?" | — | ⚠️ |
 
-### Asal-Usul Merek (AM)
-Tanpa logo/kemasan asli; nada netral, tanpa tuduhan.
+### Misteri Sejarah (MS)
 | # | Pola | Topik | Narasi 0–3 dtk | Teks layar 0–1 dtk | Cek |
 |---|---|---|---|---|---|
-| AM-1 | L2 | AM1 | "Bayangin kamu yang bikin mi instannya, yang kasih nama, yang pertama jualan — tapi justru mereknya lepas dari tanganmu." | MEREKNYA LEPAS | ⚠️ kronologi Sanmaru/Djajadi Djaja |
-| AM-2 | L3 | AM1 | "Dulu produk pabrik kecil, kini dimakan dari Medan sampai Lagos." | DULU · KINI | ⚠️ tahun peluncuran; Nigeria |
-| AM-3 | L1 | AM9 | "Kapal selam. Pepsi pernah 'punya' tujuh belas. Gimana ceritanya?" (kalimat 2: "Tapi cerita 'angkatan laut ke-6' itu mitos.") | PEPSI PUNYA KAPAL SELAM? | ⚠️ barter Uni Soviet 1989; label MITOS |
-| AM-4 | L4 | AM9 | "Kamu mungkin pernah baca: Pepsi pernah jadi angkatan laut terbesar ke-6 dunia. Itu mitos. Aslinya lebih aneh." | MITOS: ANGKATAN LAUT KE-6 | ⚠️ sama |
-| AM-5 | L3 | AM6 | "Dulu cuma pemilik restoran pinggir jalan, kini wajahnya ada di mana-mana. Tapi mulainya di umur 62." | MULAI DI UMUR 62 | ⚠️ waralaba 1952; siluet generik |
-| AM-6 | L2 | AM6 | "Bayangin umurmu 60-an, restoranmu sepi, uang pensiunmu kecil — tapi justru di situ kamu mulai." | 60-AN, MULAI LAGI | ⚠️ sama; mitos "1.009 kali ditolak" |
-| AM-7 | L4 | templat | "Merek ini sering dikira brand lokal." | DIKIRA LOKAL | ⚠️ |
-| AM-8 | L3 | templat | "Dulu raja elektronik, kini tinggal nama." | DULU RAJA | ⚠️ |
+| MS-1 | Bayangin | MS15 | "Bayangin kamu baca berita: piramida tertua di dunia ada di Cianjur. Setahun kemudian, jurnalnya menarik makalah itu." | PIRAMIDA TERTUA? | ⚠️ Maret 2024, hormat pada peneliti |
+| MS-2 | Kok bisa | MS15 | "Bukit di Jawa Barat ini pernah disebut lebih tua dari piramida Mesir. Gimana ceritanya?" | 9.000 TAHUN? | ⚠️ umur yang diklaim vs. arang 2.100 th |
+| MS-3 | Tahun + benturan | MS18 | "Tahun 1945, Jepang kalah perang. Tapi emas rampasannya, konon, masih terkubur sampai hari ini." | EMAS YAMASHITA | ⚠️ "konon" wajib |
+| MS-4 | Kok bisa | MS18 | "Harta karun yang katanya cuma dongeng ini pernah dibawa sampai ke pengadilan Amerika." | SAMPAI KE PENGADILAN | ⚠️ putusan ≠ bukti harta |
+| MS-5 | Bayangin | template | "Bayangin kamu menemukan [benda], dan sampai sekarang nggak ada yang bisa jelasin." | BELUM TERPECAHKAN | ⚠️ |
+| MS-6 | Mitos | template | "Katanya [klaim]. Ternyata yang benar jauh lebih aneh." | MITOS? | ⚠️ teori diberi label |
 
 ### Sejarah yang Jarang Diceritakan (SJ)
 | # | Pola | Topik | Narasi 0–3 dtk | Teks layar 0–1 dtk | Cek |
@@ -73,6 +70,7 @@ Tahun besar (Staatliches) + 2–3 kata di sobekan koran: "1815 · EROPA TANPA MU
 Pembuka kronologis datar ("bermula dari Konferensi Malino tahun 1946…" = 5 rb view [T]); kicker "KISAH NYATA"; framing "yang disembunyikan dari kita".
 
 ## Riwayat perubahan
+- 2026-11-07 — Lembar Zaman: Asal-Usul Merek juga diganti Misteri Sejarah (pemilik: "yang asal usul merek juga diganti saja deh yang indo" → pilih Misteri Sejarah).
 - 2026-11-07 — tabel pasangan antrean ID/EN diganti (topik kini beda per channel).
 - 2026-11-07 — bank hook v2: 8 baris per seri, terkait antrean bank-topik + rencana pasangan ID/EN (permintaan pemilik: "gass").
 - 2026-11-07 — v1 dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").

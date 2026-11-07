@@ -14,6 +14,21 @@ BASE = REPO / "library/hf-base/assets"
 HFV = "0.9.19"
 
 
+def channel_voices(pillar):
+    """Suara brand tiap channel dari channels/<pilar>/<channel>/channel.json → "voice" (ElevenLabs).
+    ID → set "id-<nama>", EN → set "en". Tanpa channel.json bersuara → Edge (Ardi/Andrew) seperti dulu."""
+    voices = {"id-ardi": {"voice": "id-ID-ArdiNeural", "rate": "+18%"}, "en": {"voice": "en-US-AndrewNeural", "rate": "+8%"}}
+    default = "id-ardi"
+    for p in sorted((REPO / "channels" / pillar).glob("*/channel.json")):
+        c = json.loads(p.read_text()); v = c.get("voice") or {}
+        if v.get("engine") != "elevenlabs": continue
+        key = "en" if c["language"] == "en" else f"id-{v['name'].lower()}"
+        voices.pop("id-ardi" if key != "en" else "en", None)
+        voices[key] = {k: v[k] for k in ("engine", "voice_id", "model", "speed") if k in v}
+        if key != "en": default = key
+    return {"default_voice": {"id": default}, "voices": voices}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("comp"); ap.add_argument("--pillar", required=True); ap.add_argument("--series", required=True)
@@ -37,8 +52,7 @@ def main():
     w("script.json", {
         "episode": a.episode, "pillar": a.pillar, "series": a.series,
         "country": {"iso2": "", "num": "", "lat": 0, "lon": 0, "name_id": "", "name_en": ""},
-        "default_voice": {"id": "id-ardi"},
-        "voices": {"id-ardi": {"voice": "id-ID-ArdiNeural", "rate": "+18%"}, "en": {"voice": "en-US-AndrewNeural", "rate": "+8%"}},
+        **channel_voices(a.pillar),
         "order": {"id": ["h00", "g01", "x01"], "en": ["h0e", "g01", "x01"]},
         "scenes": [
             {"id": "h00", "lang": "id", "type": "title", "p": {"sub": "..."}, "vo": {"id": "Hook ID (beda pola dengan EN)."}, "text": {"id": "Hook ID"}},

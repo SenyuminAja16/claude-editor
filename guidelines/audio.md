@@ -1,7 +1,15 @@
 # Audio (umum)
 
-- **Narasi sementara:** Edge TTS (`id-ID-ArdiNeural` untuk ID; suara EN ditetapkan di profil channel).
+- **Narasi:** suara brand **ElevenLabs per channel** di `channels/<pilar>/<channel>/channel.json` → `voice` (dipilih pemilik 2026-11-07 dari tes 24 suara,
+  `projects/tes-suara-elevenlabs/`). `init_comp.py` memasukkannya otomatis ke `script.json` video baru. Edge TTS tetap cadangan (`fallback_edge`).
   **Versi final:** suara sendiri atau kloning suara sendiri, bukan TTS generik.
+- **ElevenLabs (opsional, per set suara):** di `script.json` → `voices`, isi
+  `{"engine": "elevenlabs", "voice_id": "…", "model": "eleven_multilingual_v2", "speed": 1.1, "stability": 0.5, "similarity": 0.75, "style": 0}`.
+  `tools/hf/tts.py` memanggil endpoint `with-timestamps` → mp3 + `words.json` (waktu per kata dari waktu per huruf), ber-cache per adegan
+  (adegan yang tidak berubah tidak memakai kredit). Key **tidak** di repo: env `ELEVENLABS_API_KEY` atau `~/.config/elevenlabs/env`.
+  - Model yang mendukung Bahasa Indonesia: `eleven_multilingual_v2` (default), `eleven_v3`/`eleven_v4` (1 kredit/karakter), `eleven_flash_v2_5`/`eleven_v4_turbo` (0,5).
+  - **Paket free:** 10.000 karakter/bulan, **tidak boleh komersial** (wajib atribusi), dan **suara Library (termasuk suara Indonesia) tidak bisa dipakai lewat API**,
+    hanya suara bawaan (premade). Video yang tayang di channel ber-monetisasi wajib memakai paket berbayar.
 - **Timing kata:** faster-whisper (`~/.local/bin/whisper`, GPU).
 - **Musik & SFX:** orisinal atau berlisensi komersial (Openverse CC0, Kenney). Catat di `CREDITS.md`.
   Musik dimainkan di bawah narasi, jangan sampai menutupi suara.
@@ -27,3 +35,5 @@ Setelah render HyperFrames, normalkan ke −14 LUFS: `ffmpeg -i in.mp4 -c:v copy
 - 2026-11-07 — dibuat.
 - 2026-11-07 — langkah normalisasi loudness setelah render (QA video 001).
 - 2026-11-07 — pustaka musik CC0 + rotasi per seri (permintaan pemilik "musik didapat darimana" → "gasss").
+- 2026-11-07 — mesin TTS ElevenLabs di `tts.py` + batasan paket free (permintaan pemilik "coba ElevenLabs API").
+- 2026-11-07 — suara brand ElevenLabs per channel di `channel.json` (pemilik memilih Pratama/Bian/Putra/Drew/Max/Ian).

@@ -9,7 +9,7 @@ Prinsip umum: `guidelines/naskah-dan-hook.md`. Sumber: `reports/Style bible pila
 | Cold open, tokoh disembunyikan | "He was playing soccer when a bully punched him in the face." | Zack D. Films 13,2 jt [T] | KN |
 | POV orang kedua | "You grab the balloons as a joke, and suddenly your feet leave the pavement." | Zack D. Films 11,2 jt [T] | KN, SJ |
 | "Imagine a [thing] so…" | "Imagine a tank so heavy that bridges would collapse…" | Simple History [T] | SJ |
-| Brand conflict | "The feud behind [Brand]" / "[Brand] was one decision away from not existing." | [U] | AM |
+| Open question (K7) | "In [year], [thing] vanished. [Number] years later, we still don't know why." / "Nobody has ever read this book." | [U] | MS |
 
 ## Hook bank v2 (2026-11-07)
 Basis: forms above + `research_notes/Style bible pilar Sains dan Sejarah/sejarah_hook_kebijakan.md` + queue in `../bank-topik.md`.
@@ -28,18 +28,16 @@ New form: **K6** = myth label up front ("You've heard X. It's a myth. The real s
 | KN-7 | K1 | template | "In [year], a [job] named [name] [ordinary action]. [Number] days later, [stakes]." | — | ⚠️ |
 | KN-8 | K3 | template | "You grab [object] as a joke, and suddenly [stakes]." | — | ⚠️ |
 
-### Brand Origins (AM)
-No real logos or packaging; neutral tone, no accusations.
+### Unsolved History (MS)
+Belum ada topik di antrean (isi lewat `/cari-topik kisah-sejarah misteri-sejarah`). Template:
 | # | Form | Topic | Narration 0–3 s | On-screen 0–1 s | Check |
 |---|---|---|---|---|---|
-| AM-1 | K5 | AM1 | "Nigeria's favourite noodles were born in Indonesia — and the man who created them lost the brand." | BORN IN INDONESIA | ⚠️ creator & dates |
-| AM-2 | K2 | AM1 | "In Lagos, a lot of kids grow up thinking these noodles are Nigerian. They're not." | NOT NIGERIAN? | ⚠️ Nigeria entry date |
-| AM-3 | K6 | AM9 | "You've heard Pepsi once had the sixth-largest navy in the world. That's a myth. The real story is weirder." | MYTH | ⚠️ 1989 Soviet barter |
-| AM-4 | K4 | AM9 | "Imagine paying for soda with warships." | PAID IN SUBMARINES | ⚠️ same |
-| AM-5 | K6 | AM6 | "The Colonel was rejected 1,009 times? Nobody can prove that number. Here's what we do know." | 1,009? PROVE IT | ⚠️ myth source |
-| AM-6 | K1 | AM6 | "In 1952, a 62-year-old named Harland Sanders started over with a pressure cooker and a recipe." | AGE 62 | ⚠️ generic white-suit silhouette only |
-| AM-7 | K5 | template | "[Brand] was one decision away from not existing." | — | ⚠️ |
-| AM-8 | K5 | template | "Two brothers built one shoe company. Then they split the town in half." | ONE TOWN, TWO BRANDS | ⚠️ Adidas/Puma |
+| MS-1 | K7 | template | "In [year], [ship/person] vanished. [Number] years later, we still don't know why." | STILL UNSOLVED | ⚠️ year |
+| MS-2 | K2 | template | "The table was set. The tea was still warm. And there was no one on board." | NO ONE ON BOARD | ⚠️ myth vs. record |
+| MS-3 | K4 | template | "Imagine a book nobody alive can read — not even the best codebreakers in the world." | UNREADABLE | ⚠️ |
+| MS-4 | K6 | template | "You've heard [X] was [aliens/curse]. It wasn't. The real answer is stranger." | NOT A CURSE | ⚠️ theory labelled |
+| MS-5 | K1 | template | "In [year], [number] [people] walked into [place]. Only [clue] came back." | ONE WORD LEFT | ⚠️ |
+Penutup wajib: "solved" (dengan bukti) atau "no one knows — here's what's missing". Teori = "one theory says…".
 
 ### Untold History (SJ)
 | # | Form | Topic | Narration 0–3 s | On-screen 0–1 s | Check |
@@ -74,6 +72,7 @@ Tanggal serif/angka Romawi dalam kartus + 2–3 kata: "MDCCCXV", "DAY 49".
 Terjemahan hook Lembar Zaman; logo merek di thumbnail; gore; Part 2 yang tidak berdiri sendiri.
 
 ## Riwayat perubahan
+- 2026-11-07 — Kronika Tales: Asal-Usul Merek diganti seri Misteri Sejarah (pemilik: "… bagus jika memang membahas misteri" → "gass b").
 - 2026-11-07 — queue pairing replaced (topics now differ per channel).
 - 2026-11-07 — bank hook v2: 8 baris per seri, terkait antrean bank-topik + rencana pasangan ID/EN (permintaan pemilik: "gass").
 - 2026-11-07 — v1 dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").

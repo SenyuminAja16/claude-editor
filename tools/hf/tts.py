@@ -1,64 +1,145 @@
-"""Edge TTS per scene per voice-set + word timings.
+"""TTS per scene per voice-set + word timings (Edge TTS or ElevenLabs).
 Usage: tools/.venv/bin/python tools/hf/tts.py <composition-dir> [id|en|id-ardi ...]  -> assets/vo/<set>/<scene>.mp3 + words.json
-A set whose name starts with 'id' speaks the 'id' text. Scenes are cached: unchanged text+voice is not re-synthesised."""
-import asyncio, json, pathlib, re, sys
-import edge_tts
-ROOT = pathlib.Path(sys.argv[1]).resolve()
+A set whose name starts with 'id' speaks the 'id' text. Scenes are cached: unchanged text+voice settings are not re-synthesised.
 
-async def one(text, voice, rate, out, say=None):
+Voice set in script.json → "voices":
+  Edge (default):  {"voice": "id-ID-ArdiNeural", "rate": "+18%"}
+  ElevenLabs:      {"engine": "elevenlabs", "voice_id": "<id>", "model": "eleven_multilingual_v2",
+                    "speed": 1.1, "stability": 0.5, "similarity": 0.75, "style": 0.0}
+  ElevenLabs key: env ELEVENLABS_API_KEY, else ~/.config/elevenlabs/env (line ELEVENLABS_API_KEY=...). Never in the repo."""
+import asyncio, base64, json, os, pathlib, re, sys, time, urllib.error, urllib.request
+ROOT = pathlib.Path(sys.argv[1]).resolve()
+EL_URL = "https://api.elevenlabs.io/v1"
+UA = "claude-editor-tts/1.0"
+
+
+def caption_words(text, words):
+    """Map engine word timings onto the caption tokens of `text` (the shown text)."""
+    toks = re.findall(r"\S+", text)
+    if len(toks) == len(words):
+        for w, t in zip(words, toks): w["text"] = t
+        return words, False
+    if not words: return words, False
+    # spoken text differs from caption text (numbers spelled out): spread caption tokens
+    # over the spoken span by character weight, keeping pauses at sentence punctuation small.
+    t0, t1 = words[0]["start"], words[-1]["end"]
+    wts = [len(t) + 2 for t in toks]; tot = sum(wts); acc = t0; out = []
+    for t, w in zip(toks, wts):
+        d = (t1 - t0) * w / tot
+        out.append({"text": t, "start": round(acc, 3), "end": round(acc + d * 0.92, 3)}); acc += d
+    return out, True
+
+
+# ---------- Edge TTS ----------
+async def edge_one(text, v, out, say=None):
+    import edge_tts
     for k in range(5):
         try:
-            return await _one(text, voice, rate, out, say)
+            comm = edge_tts.Communicate(say or text, v["voice"], rate=v.get("rate", "+0%"), boundary="WordBoundary")
+            audio, words = bytearray(), []
+            async for ch in comm.stream():
+                if ch["type"] == "audio": audio += ch["data"]
+                elif ch["type"] == "WordBoundary":
+                    s = ch["offset"] / 1e7
+                    words.append({"text": ch["text"], "start": round(s, 3), "end": round(s + ch["duration"] / 1e7, 3)})
+            out.write_bytes(audio)
+            return words
         except edge_tts.exceptions.NoAudioReceived:
             print(f'  retry {out.name}'); await asyncio.sleep(2 + k * 2)
     raise SystemExit(f'TTS failed: {out}')
 
-async def _one(text, voice, rate, out, say=None):
-    comm = edge_tts.Communicate(say or text, voice, rate=rate, boundary="WordBoundary")
-    audio, words = bytearray(), []
-    async for ch in comm.stream():
-        if ch["type"] == "audio": audio += ch["data"]
-        elif ch["type"] == "WordBoundary":
-            s = ch["offset"] / 1e7
-            words.append({"text": ch["text"], "start": round(s, 3), "end": round(s + ch["duration"] / 1e7, 3)})
-    out.write_bytes(audio)
-    toks = re.findall(r"\S+", text)
-    if len(toks) == len(words):
-        for w, t in zip(words, toks): w["text"] = t
-    elif words:
-        # spoken text differs from caption text (numbers spelled out): spread caption tokens
-        # over the spoken span by character weight, keeping pauses at sentence punctuation small.
-        t0, t1 = words[0]["start"], words[-1]["end"]
-        wts = [len(t) + 2 for t in toks]; tot = sum(wts); acc = t0; words = []
-        for t, w in zip(toks, wts):
-            d = (t1 - t0) * w / tot
-            words.append({"text": t, "start": round(acc, 3), "end": round(acc + d * 0.92, 3)}); acc += d
-        print(f"  note {out.name}: say-text differs, {len(toks)} caption tokens spread")
+
+# ---------- ElevenLabs ----------
+def el_key():
+    k = os.environ.get("ELEVENLABS_API_KEY")
+    f = pathlib.Path.home() / ".config/elevenlabs/env"
+    if not k and f.exists():
+        for line in f.read_text().splitlines():
+            if line.startswith("ELEVENLABS_API_KEY="): k = line.split("=", 1)[1].strip().strip("'\"")
+    if not k: raise SystemExit("ElevenLabs: API key tidak ada (env ELEVENLABS_API_KEY atau ~/.config/elevenlabs/env)")
+    return k
+
+
+def el_words(al):
+    """Character alignment → word timings (split on whitespace)."""
+    words, cur = [], None
+    for c, s, e in zip(al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]):
+        if c.isspace():
+            if cur: words.append(cur); cur = None
+            continue
+        if cur is None: cur = {"text": "", "start": round(s, 3), "end": round(e, 3)}
+        cur["text"] += c; cur["end"] = round(e, 3)
+    if cur: words.append(cur)
     return words
+
+
+def el_one(text, v, lang, out, say=None):
+    body = {"text": say or text, "model_id": v.get("model", "eleven_multilingual_v2"),
+            "voice_settings": {"stability": v.get("stability", 0.5), "similarity_boost": v.get("similarity", 0.75),
+                               "style": v.get("style", 0.0), "use_speaker_boost": True, "speed": v.get("speed", 1.0)}}
+    if v.get("language_code", True): body["language_code"] = lang  # some models reject it → set "language_code": false
+    req = urllib.request.Request(f"{EL_URL}/text-to-speech/{v['voice_id']}/with-timestamps?output_format=mp3_44100_128",
+                                 data=json.dumps(body).encode(), method="POST",
+                                 headers={"xi-api-key": el_key(), "Content-Type": "application/json", "User-Agent": UA})
+    for k in range(4):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r: d = json.load(r)
+            break
+        except urllib.error.HTTPError as e:
+            msg = e.read().decode(errors="replace")[:400]
+            if e.code in (429, 500, 502, 503) and k < 3:
+                print(f"  retry {out.name} ({e.code})"); time.sleep(3 + k * 4); continue
+            raise SystemExit(f"ElevenLabs {e.code} untuk {out.name}: {msg}")
+    out.write_bytes(base64.b64decode(d["audio_base64"]))
+    return el_words(d.get("alignment") or d.get("normalized_alignment"))
+
+
+def el_quota():
+    try:
+        req = urllib.request.Request(f"{EL_URL}/user/subscription", headers={"xi-api-key": el_key(), "User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=20) as r: d = json.load(r)
+        return f"kuota ElevenLabs ({d['tier']}): {d['character_count']}/{d['character_limit']} karakter terpakai"
+    except Exception as e:
+        return f"kuota ElevenLabs: tidak terbaca ({e})"
+
+
+def voice_key(v):
+    if v.get("engine") == "elevenlabs":
+        return ["elevenlabs", v["voice_id"], v.get("model", "eleven_multilingual_v2"), v.get("speed", 1.0),
+                v.get("stability", 0.5), v.get("similarity", 0.75), v.get("style", 0.0)]
+    return [v["voice"], v.get("rate")]  # unchanged shape → existing Edge caches stay valid
+
 
 async def main():
     cfg = json.loads((ROOT / "script.json").read_text())
     sets = sys.argv[2:] or list(cfg["voices"])
+    used_el = False
     for vs in sets:
         v = cfg["voices"][vs]; lang = "id" if vs.startswith("id") else "en"
+        el = v.get("engine") == "elevenlabs"; used_el |= el
         d = ROOT / "assets" / "vo" / vs; d.mkdir(parents=True, exist_ok=True)
         res, cache_f = {}, d / "cache.json"
         old = json.loads((d / "words.json").read_text()) if (d / "words.json").exists() else {}
         cache = json.loads(cache_f.read_text()) if cache_f.exists() else {}
-        new_cache = {}
+        new_cache, chars = {}, 0
         for s in cfg["scenes"]:
             if s.get("lang", lang) != lang or not s.get("vo", {}).get(lang): continue
-            key = json.dumps([s["vo"][lang], s.get("say", {}).get(lang), v["voice"], v["rate"]], ensure_ascii=False)
+            text, say = s["vo"][lang], s.get("say", {}).get(lang)
+            key = json.dumps([text, say, *voice_key(v)], ensure_ascii=False)
             mp3 = d / f"{s['id']}.mp3"
             if cache.get(s["id"]) == key and s["id"] in old and mp3.exists():
                 res[s["id"]] = old[s["id"]]
             else:
-                print(f"  tts {vs}/{s['id']}")
-                res[s["id"]] = await one(s["vo"][lang], v["voice"], v["rate"], mp3, s.get("say", {}).get(lang))
+                print(f"  tts {vs}/{s['id']}" + (" (elevenlabs)" if el else ""))
+                raw = el_one(text, v, lang, mp3, say) if el else await edge_one(text, v, mp3, say)
+                chars += len(say or text)
+                res[s["id"]], spread = caption_words(text, raw)
+                if spread: print(f"  note {mp3.name}: say-text differs, caption tokens spread")
             new_cache[s["id"]] = key
         (d / "words.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
         cache_f.write_text(json.dumps(new_cache, ensure_ascii=False, indent=1))
-        tot = sum(w[-1]["end"] for w in res.values())
-        print(vs, v["voice"], f"speech {tot:.1f}s")
+        tot = sum(w[-1]["end"] for w in res.values() if w)
+        print(vs, v.get("voice_id") if el else v["voice"], f"speech {tot:.1f}s", f"(baru {chars} karakter)" if el else "")
+    if used_el: print(" ", el_quota())
 
 asyncio.run(main())

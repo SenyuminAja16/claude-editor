@@ -29,12 +29,18 @@
   },
   "active_series": [
     "kisah-nyata-luar-biasa",
-    "asal-usul-merek",
+    "misteri-sejarah",
     "sejarah-jarang-diceritakan",
     "kisah-islami"
   ],
   "voice": {
-    "draft_tts": "id-ID-ArdiNeural",
+    "engine": "elevenlabs",
+    "name": "Putra",
+    "voice_id": "RWiGLY9uXI70QL540WNd",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.0,
+    "chosen": "2026-11-07",
+    "fallback_edge": "id-ID-ArdiNeural",
     "final": "suara sendiri / kloning (belum)"
   },
   "created": "2026-11-07"

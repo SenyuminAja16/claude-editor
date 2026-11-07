@@ -9,8 +9,8 @@ Berikutnya — Passport Doodle (EN): 001 CN Swiss: bunker nuklir untuk semua pen
 ## kisah-sejarah
 Stok siap-upload: **0** 🔴 (target 6–9) · 
 
-Berikutnya — Lembar Zaman (ID): 001 KN Aldi Novel Adilang, 49 hari hanyut di ro · 002 AM Indomie: penciptanya kehilangan mereknya · 003 SJ Tambora 1815 → tahun tanpa musim panas →
-Berikutnya — Kronika Tales (EN): 001 KN Tsutomu Yamaguchi, selamat dari dua bom  · 002 AM Pepsi & "angkatan laut ke-6" (episode MI · 003 SJ Wabah menari 1518
+Berikutnya — Lembar Zaman (ID): 001 KN Aldi Novel Adilang, 49 hari hanyut di ro · 002 MS Gunung Padang: "piramida tertua di dunia · 003 SJ Tambora 1815 → tahun tanpa musim panas →
+Berikutnya — Kronika Tales (EN): 001 KN Tsutomu Yamaguchi, selamat dari dua bom  · 002 MS Ourang Medan, kapal hantu dekat Sumatra  · 003 SJ Wabah menari 1518
 
 ## tubuh-sains
 Stok siap-upload: **0** 🔴 (target 6–9) · naskah 1

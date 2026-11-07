@@ -33,7 +33,13 @@
     "mitos-atau-fakta"
   ],
   "voice": {
-    "draft_tts": "id-ID-ArdiNeural",
+    "engine": "elevenlabs",
+    "name": "Bian",
+    "voice_id": "1k39YpzqXZn52BgyLyGO",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.05,
+    "chosen": "2026-11-07",
+    "fallback_edge": "id-ID-ArdiNeural",
     "final": "suara sendiri / kloning (belum)"
   },
   "created": "2026-11-07"

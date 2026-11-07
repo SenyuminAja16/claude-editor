@@ -29,11 +29,17 @@
   },
   "active_series": [
     "kisah-nyata-luar-biasa",
-    "asal-usul-merek",
+    "misteri-sejarah",
     "sejarah-jarang-diceritakan"
   ],
   "voice": {
-    "draft_tts": null,
+    "engine": "elevenlabs",
+    "name": "Ian",
+    "voice_id": "e5WNhrdI30aXpS2RSGm1",
+    "model": "eleven_multilingual_v2",
+    "speed": 0.95,
+    "chosen": "2026-11-07",
+    "fallback_edge": "en-US-AndrewNeural",
     "final": "suara sendiri / kloning (belum)"
   },
   "created": "2026-11-07"

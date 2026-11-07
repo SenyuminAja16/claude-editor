@@ -34,7 +34,7 @@ EN: peta berarsir, mawar kompas, kartus, label "Fig. 1", catatan kaki.
 Ketukan 1,5–3 dtk di hook, 2,5–4 dtk di momen emosional. Kartu "Bab 1 / Chapter I" tiap 20–30 dtk. Tahun di 2 dtk pertama.
 ## 7. Momen 3D — tidak dipakai di v1 (gaya cetak).
 ## 8. Layout — sama dengan mesin (kicker y 210, judul y 320, caption y 1090).
-## 9. Elemen pengenal seri → `series/<seri>.md`. Lencana: `calendar` (Kisah Nyata), `ticket` (Merek), `tab` (Sejarah) di ID; `cartouche` di EN. Penutup `shelf`.
+## 9. Elemen pengenal seri → `series/<seri>.md`. Lencana ID: `calendar` (Kisah Nyata), `lens` (Misteri Sejarah), `tab` (Sejarah), `ticket` (Merek, nonaktif); EN: `cartouche` (Misteri: kartus "UNSOLVED"). Penutup `shelf`.
 ## 10. Thumbnail — satu benda/tokoh siluet + tahun besar + 2–4 kata; **tanpa logo merek**, tanpa senjata realistis.
 ## 11. Yang dilarang
 Darah/luka/jenazah (bahkan distilisasi), logo & kemasan asli, foto arsip berhak cipta, kostum adat sebagai lelucon, framing konspirasi.
@@ -43,6 +43,8 @@ Tekstur tipis saja: grain ≤ 3–5%, halftone 12–18% (kompresi). [T praktisi]
 ## 12. Kisah Islami (mode tenang, khusus Lembar Zaman) → `series/kisah-islami.md`
 
 ## Riwayat perubahan
+- 2026-11-07 — penyesuaian sisa setelah AM → MS (cek pemilik: "apakah sudah disesuaikan semuanya?").
+- 2026-11-07 — Kronika Tales: Asal-Usul Merek diganti seri Misteri Sejarah (pemilik: "… bagus jika memang membahas misteri" → "gass b").
 - 2026-11-07 — diisi dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
 - 2026-11-07 — jadi DNA bersama; gaya visual dipindah per seri (permintaan pemilik).
 - 2026-11-07 — dibuat (kerangka).
