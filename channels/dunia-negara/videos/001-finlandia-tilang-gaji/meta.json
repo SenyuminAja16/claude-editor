@@ -18,12 +18,20 @@
       "language": "id",
       "uploads": {
         "youtube": {
-          "url": null,
-          "date": null
+          "url": "https://youtube.com/shorts/uDRRBEvPT74",
+          "date": "2026-11-10",
+          "id": "uDRRBEvPT74",
+          "uploaded": "2026-11-09 23:11 WIB",
+          "scheduled_wib": "2026-11-10 18:00",
+          "privacy": "private"
         },
         "facebook": {
-          "url": null,
-          "date": null
+          "url": "https://www.facebook.com/1366386199899706/videos/1119264037617499",
+          "date": "2026-11-10",
+          "id": "1119264037617499",
+          "jalur": "video",
+          "uploaded": "2026-11-09 23:29 WIB",
+          "scheduled_wib": "2026-11-10 18:00"
         }
       },
       "metrics": {
@@ -69,6 +77,16 @@
       "date": "2026-11-09",
       "status": "siap-upload",
       "note": "folder 007 → 001 (percobaan lama 001–006 diarsip ke arsip/2026-11-09-percobaan-dunia-negara-2)"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "siap-upload",
+      "note": "YouTube upload API uDRRBEvPT74, jadwal 2026-11-10 18:00 WIB"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "siap-upload",
+      "note": "Facebook API (video) 1119264037617499, jadwal 2026-11-10 18:00 WIB"
     }
   ],
   "kode_topik": "AT (eks-EN 002, topik ulang dari 005)",

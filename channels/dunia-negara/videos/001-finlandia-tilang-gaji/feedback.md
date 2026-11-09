@@ -32,3 +32,6 @@ Catat setiap permintaan revisi/temuan. Kolom "Dinaikkan ke" diisi bila aturan be
 
 ## 2026-11-09 — disetujui
 - Pemilik: "untuk video ini sudah oke" (v3). Final 112,9 dtk, −14,4 LUFS, QA PASS. upload.md dilengkapi manual: sumber UU LLAJ + kurs, CTA di caption + komentar sematan, caption FB lebih menjelaskan.
+
+## 2026-11-09 — upload YouTube
+- `tools/upload_yt.py`: uDRRBEvPT74 dijadwalkan publik 10 Nov 2026 18:00 WIB (pemilik pilih jam). Studio: "Scheduled", tidak terkunci private walau project API belum diaudit. Subtitle masuk. Thumbnail ditolak 403 (nomor HP channel belum diverifikasi) → pasang manual setelah verifikasi. Komentar sematan manual setelah tayang.

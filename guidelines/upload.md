@@ -9,6 +9,30 @@
 - **Label AI:** narasi TTS/kloning suara mengikuti aturan label tiap platform yang berlaku saat unggah.
 - Setelah tayang, isi URL dan metrik (48 jam, 7 hari) di `meta.json`.
 
+## Upload otomatis & jadwal
+- **YouTube — `tools/upload_yt.py`** (YouTube Data API, OAuth Desktop "Turis Apes Uploader", project `quiet-canto-498415-g6`
+  akun mafazaafnani2005, **In production**, branding = halaman publik studio https://senyuminajastudio.my.id/info/ dari repo
+  *Youtube Automation*). Rahasia di `~/.config/stok/` (di luar git). Login sekali per channel:
+  `uv run tools/upload_yt.py login <channel>`. Upload: `uv run tools/upload_yt.py upload <video> --jadwal "YYYY-MM-DD HH:MM"` (WIB;
+  private + publishAt → tayang otomatis), selalu `--dry-run` dulu. Mengirim judul/deskripsi dari upload.md, thumbnail, subtitle,
+  mencatat id/url di meta.json. Token harus milik channel di `channel.json` (kalau beda → dihentikan).
+- **Upload = publikasi:** hanya video `siap-upload` dan hanya atas perintah pemilik per video (jadwal disebut pemilik).
+- **Batas yang diketahui:** project API yang belum diaudit YouTube bisa membuat upload terkunci *private* (uji pertama 2026-11-09,
+  Turis Apes 001: **tidak terkunci**, status Scheduled → tetap cek tiap video baru di Studio); bila "terkunci" → ajukan audit (formulir YouTube API Services) atau pakai client project studio lama yang
+  terbukti bisa publik (`tepulala`, repo Youtube Automation). Komentar sematan tidak bisa lewat API → pemilik.
+  Thumbnail custom lewat API ditolak 403 selama nomor HP channel belum diverifikasi (fitur lanjutan).
+- **Facebook (otomatis):** `tools/upload_fb.py` (Meta app "Turis Apes Uploader", ID 2067003880748643, mode development,
+  use case "Kelola segala sesuatu di Halaman Anda" + izin `pages_manage_posts`, `pages_read_engagement`).
+  Persiapan sekali: redirect `http://localhost:8765/` di Facebook Login for Business → Pengaturan; `FB_APP_ID`/`FB_APP_SECRET`
+  di `~/.config/stok/env` (App Secret disalin **pemilik sendiri**); `uv run tools/upload_fb.py login <channel>` → token Page
+  di `~/.config/stok/facebook-token-<channel>.json` (tidak kedaluwarsa kecuali kata sandi diganti/izin dicabut).
+  Jalur: ≤ 90 dtk → Reels API (jadwal maks. 29 hari); > 90 dtk → video Page (`published=false` + `scheduled_publish_time`).
+  Terbukti 2026-11-09 (Turis Apes 001, 112,9 dtk): jalur video Page tetap jadi **Reel** (permalink `/reel/…`), jadwal tercatat benar.
+  `page_id` di `channel.json` = ID profil Page versi baru, **bukan** ID Graph → login mencocokkan lewat username dan
+  menyimpan `graph_page_id`. Dialog login yang pernah disetujui hanya menampilkan "Lanjutkan" (pengaturan sebelumnya).
+  Selalu `--dry-run` dulu; upload sungguhan hanya atas perintah pemilik. Skrip menolak video yang sudah punya id (cegah dobel).
+  Cadangan bila API gagal: jadwalkan manual di Meta Business Suite (agen isi via Chrome, pemilik klik Jadwalkan).
+
 ## Profil akun (deskripsi, bio, link)
 - **Setiap channel berdiri sendiri.** Deskripsi dan bio tidak menyebut channel pasangan bahasanya ("channel saudara", "EN: @…"), walau temanya sama. Pasangan ID+EN hanya urusan internal (DNA pilar).
 - **Link antar-platform = sosmed channel itu sendiri.** YouTube menautkan ke Facebook, TikTok, dan Instagram channel yang sama; begitu juga sebaliknya. Jangan menautkan ke channel pasangan.
@@ -18,6 +42,8 @@
 - Link baru dipasang setelah akun tujuannya benar-benar ada (jangan menautkan ke handle yang belum dibuat). Teks per channel: `channels/<pilar>/<channel>/brand/final/about.md`.
 
 ## Riwayat perubahan
+- 2026-11-09 — upload otomatis Facebook `tools/upload_fb.py` + persiapan Meta app (lanjutan permintaan upload otomatis).
+- 2026-11-09 — upload otomatis YouTube `tools/upload_yt.py` + catatan batas API (pemilik: "apakah anda bisa otomatis upload dan penjadwalan").
 - 2026-11-09 — CTA bersuara kembali jadi default, uji tanpa CTA bersuara dihentikan (pemilik saat review 001 Indomie: "kok outro cta nya ngga ada?").
 - 2026-11-09 — komentar sematan untuk ajakan komentar (uji tanpa CTA bersuara; riset struktur konten).
 - 2026-11-08 — catatan penolakan nama saat membuat channel YouTube (kasus Lembar Zaman).
