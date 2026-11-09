@@ -1,0 +1,37 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .ttl { position: absolute; left: 80px; right: 140px; top: 316px; font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .num { position: absolute; left: 160px; width: 760px; top: 700px; text-align: center; font: 800 150px/1 var(--font); color: var(--card-ink); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+    .unit { position: absolute; left: 240px; width: 600px; top: 880px; text-align: center; font: 700 44px/1.15 var(--font); color: var(--card-ink); opacity: 0.85; }
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920">
+    <div class="stage" id="s07-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+        <circle cx="540" cy="830" r="330" fill="#fffaf1" stroke="#14213D" stroke-width="6"/>
+        <circle id="s07-ring" data-norough cx="540" cy="830" r="296" fill="none" stroke="#FFC93C" stroke-width="34" stroke-linecap="round" transform="rotate(-90 540 830)"/>
+      </svg>
+      <div class="num" id="s07-n">0°C</div><div class="unit" id="s07-u">suhu tubuh lansia, pakai kipas atau tidak</div>
+      <div class="ttl" id="s07-t">Kipas atau tidak: SAMA</div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = 12.84;
+      const tl = gsap.timeline({ paused: true });
+      
+      const el = document.querySelector("#s07-n"), pre = "", suf = "\u00b0C";
+      const fmt = v => { const [i, f] = v.toFixed(1).split("."); return i.replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (f ? "," + f : ""); };
+      const o = { v: 36.0 };
+      tl.fromTo("#s07-ring", { drawSVG: "0%" }, { drawSVG: "100%", duration: Math.min(2.2, D * 0.5), ease: "power2.out" }, 0.2);
+      tl.fromTo(o, { v: 36.0 }, { v: 38.3, duration: Math.min(2.2, D * 0.5), ease: "power2.out", onUpdate: () => { el.textContent = pre + fmt(o.v) + suf; } }, 0.2);
+      tl.fromTo("#s07-u", { opacity: 0, y: 20 }, { opacity: 0.85, y: 0, duration: 0.35 }, 0.6);
+      tl.fromTo("#s07-n", { scale: 1 }, { scale: 1.08, duration: 0.15, yoyo: true, repeat: 1, ease: "sine.inOut" }, 0.2 + Math.min(2.2, D * 0.5));
+      tl.fromTo("#s07-t", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(2)" }, 0.05);
+      tl.to("#s07-stage", { opacity: 0, duration: 0.25, ease: "power2.in" }, D - 0.25);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,47 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920">
+    <div class="stage" id="s02-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+<rect x="70" y="620" width="440" height="560" rx="22" fill="#FFFFFF" stroke="#1D3557" stroke-width="6"/>
+<rect x="170" y="700" width="240" height="240" rx="24" fill="#BFE3F0" stroke="#1D3557" stroke-width="6" opacity="0.9"/>
+<g id="s02-po">{{ICON "fluent:pile-of-poo", 290, 820, 150}}</g>
+<path d="M190 720 L250 760 M380 720 L340 770" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+<text x="290" y="1010" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="42" fill="#1D3557">doesn't break down</text>
+<g id="s02-cold">{{ICON "fluent:cold-face", 430, 690, 100}}</g>
+<rect x="570" y="620" width="440" height="560" rx="22" fill="#FFFFFF" stroke="#1D3557" stroke-width="6"/>
+<path d="M600 1000 Q790 960 980 1000 L980 1060 L600 1060 Z" fill="#FFFFFF" stroke="#1D3557" stroke-width="5"/>
+<path d="M600 1060 L980 1060 L980 1130 L600 1130 Z" fill="#A7B0BC" stroke="#1D3557" stroke-width="5"/>
+<g transform="translate(790 860) rotate(25)"><g id="s02-sh"><rect x="-10" y="-150" width="20" height="170" fill="#B07A4A" stroke="#1D3557" stroke-width="4"/>
+  <path d="M-50 20 L50 20 L40 100 Q0 120 -40 100 Z" fill="#A7B0BC" stroke="#1D3557" stroke-width="5"/></g></g>
+<g transform="translate(870 760)"><g id="s02-x"><path d="M-40 -40 L40 40 M40 -40 L-40 40" stroke="#D62828" stroke-width="14" stroke-linecap="round"/></g></g>
+<text x="790" y="1160" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="42" fill="#1D3557">snow too thin to dig</text>
+      </svg>
+      <div class="head"><div class="ttl" id="s02-t">{{T}} <span class="emph" id="s02-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s02-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s02-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s02-po", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.2);
+      tl.fromTo("#s02-cold", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.7);
+      tl.fromTo("#s02-cold", { x: 0 }, { x: 4, duration: 0.05, yoyo: true, repeat: 5, ease: "sine.inOut" }, 1.0);
+      tl.fromTo("#s02-sh", { y: -60 }, { y: 30, duration: 0.25, yoyo: true, repeat: 3, ease: "power2.in" }, D * 0.55);
+      tl.fromTo("#s02-x", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, D * 0.55 + 1.0);
+      tl.to("#s02-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

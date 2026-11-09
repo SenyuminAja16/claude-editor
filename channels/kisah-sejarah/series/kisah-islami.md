@@ -47,11 +47,14 @@ Ayat tidak dianimasikan per huruf, tidak di atas musik, tidak di adegan jenaka. 
 - Hashtag: #SejarahIslam #1Muharram #IsraMiraj (hindari #Hijrah saja — di TikTok ID bermakna "bertaubat").
 - **Alur reviu:** `research.md` mencantumkan QS x:y, nomor hadis + derajat → naskah **dan deskripsi visual tiap adegan** ke satu ustaz tetap (idealnya berafiliasi NU/Muhammadiyah) dengan checklist (riwayat, honorifik, tidak ada visualisasi tokoh suci, ayat & terjemah, musik) → snapshot frame kunci direviu kedua → baru `siap-upload`; nama pereviu + tanggal di `meta.json` (`"reviu_ustaz"`).
 
+- **Penutup `pages`: buku terbuka + deret buku berikutnya (tanpa figur).** (`tools/hf/scenes.py` OUTRO_KINDS; theme.py `"outro"`)
+
 ## Daftar episode
 | No | Slug | Judul ID | Judul EN | Status |
 |---|---|---|---|---|
 
 ## Riwayat perubahan
+- 2026-11-09 — penutup khas seri (pemilik: bedakan per seri).
 - 2026-11-07 — tegaskan tanpa komedi (pemilik minta unsur komedi di Lembar Zaman; seri ini dikecualikan).
 - 2026-11-07 — diisi dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
 - 2026-11-07 — tambah bagian gaya visual per seri (permintaan pemilik).

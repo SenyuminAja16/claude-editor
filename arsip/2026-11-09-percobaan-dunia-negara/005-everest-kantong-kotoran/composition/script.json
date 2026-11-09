@@ -1,0 +1,285 @@
+{
+  "episode": "005",
+  "pillar": "dunia-negara",
+  "series": "aturan-teraneh",
+  "country": {
+    "iso2": "np",
+    "num": "524",
+    "lat": 27.99,
+    "lon": 86.93,
+    "name_id": "Nepal",
+    "name_en": "Nepal"
+  },
+  "default_voice": {
+    "en": "en"
+  },
+  "voices": {
+    "en": {
+      "engine": "elevenlabs",
+      "voice_id": "q0IMILNRPxOgtBTS4taI",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.0
+    },
+    "id-pratama": {
+      "engine": "elevenlabs",
+      "voice_id": "q8qwd1jY2jS3AWOBeq25",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.1
+    }
+  },
+  "order": {
+    "en": [
+      "h00",
+      "h01",
+      "g01",
+      "s01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s08",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "lang": "en",
+      "dur": 4,
+      "vo": {
+        "en": "You've just climbed Mount Everest. Now someone hands you a bag."
+      },
+      "text": {
+        "en": "Top of the world…",
+        "emph_en": "A BAG?"
+      },
+      "klaim": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "h01",
+      "lang": "en",
+      "dur": 3.5,
+      "vo": {
+        "en": "It's for your poop. And they check it when you come back."
+      },
+      "text": {
+        "en": "For your poop.",
+        "emph_en": "CHECKED."
+      },
+      "klaim": [
+        2
+      ]
+    },
+    {
+      "id": "g01",
+      "type": "world",
+      "dur": 5.5,
+      "vo": {
+        "en": "This is Nepal's rule for Everest and its neighbour, Lhotse. Since 2024, above base camp, your waste comes down with you."
+      },
+      "say": {
+        "en": "This is Nepal's rule for Everest and its neighbour, Lhotse. Since twenty twenty-four, above base camp, your waste comes down with you."
+      },
+      "text": {
+        "en": "Everest, Nepal",
+        "src_en": "Kathmandu Post 2024 · BBC 2024",
+        "stamp_en": "NEPAL"
+      },
+      "klaim": [
+        1
+      ]
+    },
+    {
+      "id": "s01",
+      "dur": 5,
+      "vo": {
+        "en": "Why? The local council chief put it bluntly: our mountains have begun to stink."
+      },
+      "text": {
+        "en": "\"Our mountains have",
+        "emph_en": "begun to stink\"",
+        "src_en": "Mingma Sherpa, 2024 · The Independent"
+      },
+      "klaim": [
+        5
+      ]
+    },
+    {
+      "id": "s02",
+      "dur": 6,
+      "vo": {
+        "en": "Up there, it's so cold that poop doesn't break down. It just stays. And the snow's too thin to dig a hole."
+      },
+      "text": {
+        "en": "It doesn't",
+        "emph_en": "BREAK DOWN",
+        "src_en": "BBC 2024 · The Independent 2024"
+      },
+      "klaim": [
+        6
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "counter",
+      "dur": 6,
+      "p": {
+        "to": 3,
+        "from": 0,
+        "suffix": " tonnes",
+        "unit": {
+          "en": "half of it at Camp 4"
+        },
+        "icon": "fluent:pile-of-poo",
+        "grid": 10,
+        "ratio": 0.5,
+        "v": 1
+      },
+      "vo": {
+        "en": "One estimate: about three tonnes of human waste between Camp 1 and Camp 4. Half of it at Camp 4, the highest."
+      },
+      "say": {
+        "en": "One estimate: about three tonnes of human waste between Camp one and Camp four. Half of it at Camp four, the highest."
+      },
+      "text": {
+        "en": "Estimated, Camp 1–4",
+        "src_en": "Sagarmatha Pollution Control Committee, 2024"
+      },
+      "klaim": [
+        7
+      ]
+    },
+    {
+      "id": "s04",
+      "dur": 6,
+      "vo": {
+        "en": "So everyone gets a special bag. A powder inside turns it solid and almost odourless. About 8,000 were ordered from the US."
+      },
+      "say": {
+        "en": "So everyone gets a special bag. A powder inside turns it solid and almost odourless. About eight thousand were ordered from the US."
+      },
+      "text": {
+        "en": "Powder inside:",
+        "emph_en": "SOLID",
+        "src_en": "BBC 2024"
+      },
+      "klaim": [
+        3
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "list",
+      "dur": 6,
+      "p": {
+        "items": [
+          {
+            "text": {
+              "en": "Bag above base camp"
+            },
+            "icon": "fluent:camping"
+          },
+          {
+            "text": {
+              "en": "Rs 580 per bag"
+            },
+            "icon": "fluent:coin"
+          },
+          {
+            "text": {
+              "en": "No bag = no certificate"
+            },
+            "icon": "fluent:cross-mark-button"
+          }
+        ]
+      },
+      "vo": {
+        "en": "And yes, they check. Each bag costs 580 rupees. Don't bring it back, and you don't get your garbage certificate."
+      },
+      "say": {
+        "en": "And yes, they check. Each bag costs five hundred and eighty rupees. Don't bring it back, and you don't get your garbage certificate."
+      },
+      "text": {
+        "en": "The fine print",
+        "src_en": "Kathmandu Post, Apr 2024"
+      },
+      "klaim": [
+        2
+      ]
+    },
+    {
+      "id": "s06",
+      "dur": 3,
+      "vo": {
+        "en": "But Nepal wasn't done."
+      },
+      "text": {
+        "en": "Then, 2026:",
+        "emph_en": "STRICTER"
+      },
+      "klaim": "transisi"
+    },
+    {
+      "id": "s07",
+      "dur": 6,
+      "vo": {
+        "en": "In 2026, your own bags aren't allowed anymore. Only the official ones. And you must carry 2 kilos of trash down from above Camp 2."
+      },
+      "say": {
+        "en": "In twenty twenty-six, your own bags aren't allowed anymore. Only the official ones. And you must carry two kilos of trash down from above Camp two."
+      },
+      "text": {
+        "en": "Your own bag?",
+        "emph_en": "NOT ALLOWED",
+        "src_en": "The Himalayan Times, Mar 2026"
+      },
+      "klaim": [
+        4
+      ]
+    },
+    {
+      "id": "s08",
+      "dur": 4.5,
+      "vo": {
+        "en": "That's on top of the 8 kilos you already had to bring down."
+      },
+      "say": {
+        "en": "That's on top of the eight kilos you already had to bring down."
+      },
+      "text": {
+        "en": "8 kg",
+        "emph_en": "+ 2 kg",
+        "src_en": "Kathmandu Post 2024 · Himalayan Times 2026"
+      },
+      "klaim": [
+        4
+      ]
+    },
+    {
+      "id": "x01",
+      "type": "outro",
+      "dur": 4,
+      "vo": {
+        "en": "So, would you still climb it?"
+      },
+      "text": {
+        "en": "Still climbing? ✓/✗"
+      },
+      "klaim": "cta"
+    }
+  ],
+  "bahasa": [
+    "en"
+  ],
+  "nomor": {
+    "en": "002"
+  },
+  "hook_bank": {
+    "en": "3"
+  }
+}

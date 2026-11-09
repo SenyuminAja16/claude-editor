@@ -7,6 +7,8 @@ INK = "#1D3557"
 THEME = {
     "kicker": {"id": "ATURAN TERANEH", "en": "WEIRDEST LAWS"},
     "stamp": "rect",
+    "outro": "rulebook",   # penutup per seri (tools/hf/scenes.py OUTRO_KINDS)
+    "world": "dossier",   # gaya peta dunia 2D (tools/hf/scenes.py t_world)
     "stamp_text": {"id": "DILARANG", "en": "BANNED"},
     "music": "happy_acoustic_guitar.mp3",
     # rotasi per episode (tools/hf/build.py); trek di library/music, kredit di library/music/README.md

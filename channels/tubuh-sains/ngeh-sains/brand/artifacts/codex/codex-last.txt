@@ -1,0 +1,8 @@
+Created with the image generation tool and verified the requested dimensions:
+
+- [avatar-a.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/tubuh-sains/ngeh-sains/brand/artifacts/codex/avatar-a.png) — 1024×1024
+- [avatar-b.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/tubuh-sains/ngeh-sains/brand/artifacts/codex/avatar-b.png) — 1024×1024
+- [banner-a.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/tubuh-sains/ngeh-sains/brand/artifacts/codex/banner-a.png) — 1536×1024
+- [banner-b.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/tubuh-sains/ngeh-sains/brand/artifacts/codex/banner-b.png) — 1536×1024
+
+[Prompt set](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/tubuh-sains/ngeh-sains/brand/artifacts/codex/image-prompts.txt) saved alongside the images.

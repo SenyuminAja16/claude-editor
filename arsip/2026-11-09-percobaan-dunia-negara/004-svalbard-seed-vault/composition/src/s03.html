@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1080" data-height="1920">
+    <div class="stage" id="s03-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+<g id="s03-d0"><rect x="140" y="620" width="240" height="160" rx="10" fill="#9AA5B1" stroke="#14213D" stroke-width="6"/><circle cx="350" cy="700" r="10" fill="#14213D"/></g><g id="s03-p0">{{ICON "fluent:seedling", 250, 700, 100}}</g><g id="s03-d1"><rect x="420" y="620" width="240" height="160" rx="10" fill="#9AA5B1" stroke="#14213D" stroke-width="6"/><circle cx="630" cy="700" r="10" fill="#14213D"/></g><g id="s03-p1">{{ICON "fluent:sheaf-of-rice", 530, 700, 100}}</g><g id="s03-d2"><rect x="700" y="620" width="240" height="160" rx="10" fill="#9AA5B1" stroke="#14213D" stroke-width="6"/><circle cx="910" cy="700" r="10" fill="#14213D"/></g><g id="s03-p2">{{ICON "fluent:seedling", 810, 700, 100}}</g><g id="s03-d3"><rect x="140" y="810" width="240" height="160" rx="10" fill="#9AA5B1" stroke="#14213D" stroke-width="6"/><circle cx="350" cy="890" r="10" fill="#14213D"/></g><g id="s03-p3">{{ICON "fluent:sheaf-of-rice", 250, 890, 100}}</g><g id="s03-d4"><rect x="420" y="810" width="240" height="160" rx="10" fill="#9AA5B1" stroke="#14213D" stroke-width="6"/><circle cx="630" cy="890" r="10" fill="#14213D"/></g><g id="s03-p4">{{ICON "fluent:seedling", 530, 890, 100}}</g><g id="s03-d5"><rect x="700" y="810" width="240" height="160" rx="10" fill="#9AA5B1" stroke="#14213D" stroke-width="6"/><circle cx="910" cy="890" r="10" fill="#14213D"/></g><g id="s03-p5">{{ICON "fluent:sheaf-of-rice", 810, 890, 100}}</g><g id="s03-d6"><rect x="140" y="1000" width="240" height="160" rx="10" fill="#9AA5B1" stroke="#14213D" stroke-width="6"/><circle cx="350" cy="1080" r="10" fill="#14213D"/></g><g id="s03-p6">{{ICON "fluent:seedling", 250, 1080, 100}}</g><g id="s03-d7"><rect x="420" y="1000" width="240" height="160" rx="10" fill="#9AA5B1" stroke="#14213D" stroke-width="6"/><circle cx="630" cy="1080" r="10" fill="#14213D"/></g><g id="s03-p7">{{ICON "fluent:sheaf-of-rice", 530, 1080, 100}}</g><g id="s03-d8"><rect x="700" y="1000" width="240" height="160" rx="10" fill="#9AA5B1" stroke="#14213D" stroke-width="6"/><circle cx="910" cy="1080" r="10" fill="#14213D"/></g><g id="s03-p8">{{ICON "fluent:seedling", 810, 1080, 100}}</g>
+      </svg>
+      <div class="head"><div class="ttl" id="s03-t">{{T}} <span class="emph" id="s03-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s03-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s03-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s03-d0", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 0.00);
+      tl.fromTo("#s03-d1", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 0.05);
+      tl.fromTo("#s03-d2", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 0.10);
+      tl.fromTo("#s03-d3", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 0.15);
+      tl.fromTo("#s03-d4", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 0.20);
+      tl.fromTo("#s03-d5", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 0.25);
+      tl.fromTo("#s03-d6", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 0.30);
+      tl.fromTo("#s03-d7", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 0.35);
+      tl.fromTo("#s03-d8", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.25, ease: "back.out(2)" }, 0.40);
+      tl.fromTo("#s03-p0", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.60);
+      tl.fromTo("#s03-p1", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.72);
+      tl.fromTo("#s03-p2", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.84);
+      tl.fromTo("#s03-p3", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.96);
+      tl.fromTo("#s03-p4", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.08);
+      tl.fromTo("#s03-p5", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.20);
+      tl.fromTo("#s03-p6", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.32);
+      tl.fromTo("#s03-p7", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.44);
+      tl.fromTo("#s03-p8", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.56);
+      tl.to("#s03-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s03"] = tl;
+    })();
+  </script>
+</template>

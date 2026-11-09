@@ -28,11 +28,16 @@ python3 tools/catat_metrik.py --ringkas <pilar> --tulis
   ≥ 3 video → turunkan prioritas / pindah ke "gagal". Satu video = anekdot, jangan ubah aturan.
 - Spearman skor topik ↔ views < 0,3 dengan n ≥ 5 → usulkan perubahan bobot rubrik di `guidelines/pemilihan-topik.md`
   (tunjukkan kriteria mana yang paling meleset), jangan ubah tanpa persetujuan pemilik.
-- Retensi jatuh di detik tertentu (bila pemilik memberi grafik) → catat penyebab di `feedback.md` video, naikkan bila berulang.
+- Retensi jatuh di detik tertentu (bila pemilik memberi grafik/CSV YouTube Studio) → petakan detik itu ke adegan & `beat` lewat
+  `composition/build-<lang>.json` → `timing`; catat di `feedback.md`. Beat yang berulang kali jadi titik jatuh (≥ 3 video) → ubah timing template
+  di `guidelines/naskah-dan-hook.md`.
+- **Uji tanpa CTA bersuara** (mulai 2026-11): bandingkan 6 episode uji vs 6 episode lama per channel lewat viewed% + rata-rata % ditonton
+  (bukan views mentah); hasilnya → keputusan di `docs/PRD.md`.
 - Topik yang meledak → kandidat **topik ulang** (sudut baru, ≥ 30 episode) di bank-topik.
 
 ## 4. Lapor
 3–5 kalimat: video terbaik/terburuk per channel, pola yang menang, perubahan yang diusulkan/diterapkan.
 
 ## Riwayat perubahan
+- 2026-11-09 — retensi dipetakan ke beat, evaluasi uji tanpa CTA bersuara (riset struktur konten).
 - 2026-11-07 — dibuat (permintaan pemilik: optimasi skill).

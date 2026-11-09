@@ -27,7 +27,7 @@ Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md
 `../style-bible.md` §0: bidang warna pekat, potongan koran #EFE6CF, halftone, sobekan kertas, Alfa Slab One / Staatliches / Archivo, ikon Phosphor fill. Kisah Islami: mode tenang (`series/kisah-islami.md`).
 
 ## Brand
-- Logo: selembar kertas sobek bertuliskan "LZ" Alfa Slab di atas indigo (`brand/final/`, belum dibuat).
+- Logo/foto profil: jam pasir kunyit sablon di atas sobekan kertas gading, latar indigo halftone (tanpa huruf "LZ": brand tanpa teks di avatar) (ilustrasi Codex varian A — dipilih pemilik, `brand/final/logo.png`, 2026-11-08). Banner & sampul FB: nama channel + slogan umum, **tanpa nama seri**. Nama, deskripsi, bio & pengaturan platform: `brand/final/about.md`.
 - Kicker: sobekan koran miring −2°, huruf Staatliches. Hashtag 3–5, tanpa spam #fyp.
 - CTA: "Follow buat lembar berikutnya", "Kamu pernah dengar kisah ini?"
 
@@ -35,6 +35,8 @@ Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md
 - Topik sensitif yang **tidak** masuk: 1965/PKI, SARA, Timor Timur, Papua kontemporer, "sejarah yang ditutupi".
 
 ## Riwayat perubahan
+- 2026-11-08 — varian A (logo & banner) dipilih pemilik ("oke yang A semua").
+- 2026-11-08 — brand dibuat: about.md (nama, deskripsi, 4 platform) + logo/banner/sampul/watermark dari ilustrasi Codex, tanpa nama seri (pemilik: "buatin versi channel yang lain dengan konsep yang sama").
 - 2026-11-07 — speed suara 1.0 → 1.05 (≈2.26 kata/dtk termasuk jeda) agar tempo sesuai target; diukur sebelum produksi percobaan.
 - 2026-11-07 — penyesuaian sisa setelah AM → MS (cek pemilik: "apakah sudah disesuaikan semuanya?").
 - 2026-11-07 — unsur komedi di alur cerita (pemilik: "saran saya disini ada unsur komedinya nanti di alur cerita") + suara ElevenLabs Putra.

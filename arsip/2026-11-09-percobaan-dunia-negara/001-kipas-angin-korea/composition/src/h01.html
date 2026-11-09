@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="h01" data-width="1080" data-height="1920">
+    <div class="stage" id="h01-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+<g id="h01-old">{{ICON "fluent:older-person", 250, 900, 230}}
+  <g transform="translate(560 690)"><g id="h01-bub"><rect x="-200" y="-75" width="400" height="150" rx="40" fill="#fffaf1" stroke="#14213D" stroke-width="6"/>
+    <path d="M-150 70 L-210 140 L-90 72" fill="#fffaf1" stroke="#14213D" stroke-width="6" stroke-linejoin="round"/>
+    <text y="18" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="64" fill="#14213D">"Awas kipas!"</text></g></g></g>
+<g id="h01-doc" transform="rotate(-2 540 900)"><rect x="150" y="620" width="780" height="560" rx="14" fill="#fffaf1" stroke="#14213D" stroke-width="6"/>
+  <rect x="150" y="620" width="780" height="90" rx="14" fill="#14213D"/>
+  <text x="540" y="680" text-anchor="middle" font-family="Mono" font-weight="700" font-size="34" fill="#FFFFFF" letter-spacing="3">PERINGATAN KESELAMATAN</text>
+  {{ICON "fluent:classical-building", 290, 830, 150}}
+  <text x="400" y="815" font-family="Jakarta" font-weight="800" font-size="40" fill="#14213D">Korea Consumer</text>
+  <text x="400" y="865" font-family="Jakarta" font-weight="800" font-size="40" fill="#14213D">Protection Board</text>
+  <g fill="#9AA5B1"><rect x="210" y="960" width="560" height="18" rx="9"/><rect x="210" y="1010" width="480" height="18" rx="9"/><rect x="210" y="1060" width="520" height="18" rx="9"/></g>
+  <g transform="translate(800 1060) rotate(-14)"><g id="h01-seal"><circle r="92" fill="none" stroke="#D62828" stroke-width="9"/><circle r="72" fill="none" stroke="#D62828" stroke-width="4"/>
+    <text y="16" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="44" fill="#D62828">RESMI</text></g></g></g>
+      </svg>
+      <div class="head"><div class="ttl" id="h01-t">{{T}} <span class="emph" id="h01-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#h01-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#h01-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#h01-old", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.1);
+      tl.fromTo("#h01-bub", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2.5)" }, 0.5);
+      tl.to("#h01-old", { opacity: 0, duration: 0.25 }, D * 0.45 + 0.2);
+      tl.fromTo("#h01-doc", { y: 900, rotation: 6 }, { y: 0, rotation: 0, duration: 0.55, ease: "power4.out" }, D * 0.45);
+      tl.fromTo("#h01-seal", { scale: 2.4, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, D * 0.45 + 0.9);
+      tl.fromTo("#h01-doc", { x: 0 }, { x: 6, duration: 0.05, yoyo: true, repeat: 3 }, D * 0.45 + 1.12);
+      tl.to("#h01-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["h01"] = tl;
+    })();
+  </script>
+</template>

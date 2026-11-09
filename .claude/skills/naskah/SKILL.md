@@ -17,7 +17,12 @@ Contoh format: `channels/_template/contoh/script.json`.
 ## 1. Kerangka
 - Beat mengikuti `series/<seri>.md` (mis. Mitos atau Fakta: mitos → jeda "menurutmu?" → bukti → **vonis ≤ dtk 5** → alasan → kartu sumber).
 - Target durasi = format seri (kata ÷ 2,37 ID / 2,91 EN ≈ detik). Kejelasan > singkat, maks. 120 dtk.
+- **Batas praktis ≤ 90 dtk video** (Reels Facebook via API menolak > 90 dtk). Video jadi ±8–9 dtk lebih panjang dari perkiraan
+  `cek_naskah` (jeda adegan + outro), jadi targetkan **perkiraan ≤ 78 dtk** (±190 kata ID). Contoh: 001 perkiraan 86 → video 94,5; 002 perkiraan 77 → 85,8.
+  **EN (Drew, 2,6 kata/dtk) hampir pas dengan perkiraan** (±3 dtk: 004 77 → 79,1; 005 78 → 73,9; 006 73 → 76,8) — target EN tetap ≤ 78.
 - Satu adegan ≈ satu kalimat/caption, kalimat ≤ 15 kata. Re-hook di ±40–60% durasi ("Tapi tunggu…").
+- **ID: pintu masuk dari penonton di 0–3 dtk** (objek asing → mulai dari benda/kebiasaan/mitos yang mereka kenal) dan **kalimat bekal**
+  sebelum CTA — satu kalimat yang bisa diceritakan ulang (`naskah-dan-hook.md`; pemilik 2026-11-09).
 - Momen "oh, ternyata" (bila ada di research.md) disampaikan jelas di payoff; isi harus terasa menarik, bukan daftar fakta.
 - Payoff hook wajib terjadi; CTA satu kalimat dari `profile.md` (bukan tumpukan like-komen-share).
 
@@ -26,11 +31,21 @@ Contoh format: `channels/_template/contoh/script.json`.
   sebelumnya di channel yang sama.
 - Video dua channel (`"bahasa": ["en","id"]`): hook ID dan EN **beda pola**, adegan hook terpisah per bahasa (`"lang"`), narasi ditulis
   ulang bukan diterjemahkan; adegan lain boleh berbagi `vo.id` + `vo.en`; `"order"` per bahasa bila urutan beda.
+- **Struktur 8 beat** (`naskah-dan-hook.md` → Struktur dasar): tiap adegan diberi `"beat"`: `hook → janji → kira → tapi → maka → twist →
+  jawaban → bekal` (+ `kuis`, `cta`). Sebelum menulis: tulis inti video dalam satu kalimat dan tandai beat mana yang dirancang untuk kagum.
+  Sambung adegan dengan "tapi/makanya", bukan "lalu". Akhiri ≤ 8 dtk setelah `jawaban`; **tanpa CTA bersuara** (uji mulai 2026-11):
+  adegan outro tanpa `vo` dengan `"dur": 2` dan teks ajakan komentar, atau CTA dilebur ke kalimat bekal. Ajakan komentar → `upload` (komentar sematan).
 - Tiap adegan bernarasi: `"klaim": [n, …]` (nomor di research.md) atau `"klaim": "cta" | "transisi" | "pertanyaan"`.
   Angka di narasi harus ada di teks klaim yang dirujuk; angka yang dieja ("dua ribu") tetap dicek manual.
 - `"text"`: teks layar per bahasa, hook ≤ 6 kata. `"say"`: ejaan untuk TTS bila beda dari teks (mis. "Tokio").
+  `say` hanya untuk ejaan/angka — **jangan** tambah "…", koma ekstra, atau KAPITAL untuk penekanan (uji A–E 2026-11-09: suara polos dipilih pemilik, penekanan buatan memperpanjang durasi).
 - Klaim berlabel `lemah` tidak boleh dipakai. Isi bagian "Dibuang" tidak boleh muncul.
+- Penanda lokasi Dunia & Negara: `"type": "world"` (peta 2D gaya seri; ID otomatis rute dari Jakarta + jarak di varian 1) — `globe` hanya sesekali
+  sebagai variasi. Teksnya sama: judul, `src_<lang>`, `stamp_<lang>`.
 - Lapisan visual (`"type"`, `"p"`, `src/`) cukup usulan `"type"` + `"dur"` per adegan; detailnya di tahap storyboard (`/hyperframes`).
+- **Rencanakan adegan unik sejak naskah:** ≥ 3 adegan tanpa `"type"` (digambar sendiri di `src/`) yang totalnya ≥ 40% durasi —
+  pilih momen paling visual (hook, mekanisme, twist). Tipe `title` maks. 2× dan tidak berurutan. Kalau tidak, `variasi.py` GAGAL saat preview.
+- Teks layar adegan `src/`: `"text": {"id": "<judul>", "emph_id": "<kata kunci>", "src_id": "<sumber pendek>"}`.
 
 ## 3. Gerbang
 ```bash
@@ -40,6 +55,8 @@ python3 tools/cek_sumber.py <video>          # tautan & klaim inti
 python3 tools/hf/script_md.py <video>         # script.id.md / script.en.md untuk dibaca pemilik
 ```
 Perbaiki sampai tidak ada GAGAL. PERINGATAN boleh tersisa bila beralasan → tulis alasannya di `feedback.md`.
+`cek_naskah` juga memeriksa struktur beat (urutan, janji ≤ dtk 8, ekor ≤ 8 dtk setelah jawaban, pasangan kira→tapi, re-hook ≤ 20 dtk,
+sapaan penonton di 8 dtk pertama untuk ID, adegan > 8,5 dtk, CTA bersuara) — semua PERINGATAN; INFO rasio "tapi/makanya" vs "lalu".
 
 ## 4. Tutup
 - `meta.json`: `status` → `storyboard`, `title` final ID/EN (pola judul di hooks.md), riwayat.
@@ -47,6 +64,13 @@ Perbaiki sampai tidak ada GAGAL. PERINGATAN boleh tersisa bila beralasan → tul
 - Laporan ke pemilik: hook ID & EN + teks layar, durasi perkiraan per bahasa, sisa PERINGATAN, tautan ke `script.id.md`/`script.en.md`.
 
 ## Riwayat perubahan
+- 2026-11-09 — `say` hanya untuk ejaan, tanpa penekanan buatan (uji TTS A–E; pemilik memilih suara awal).
+- 2026-11-09 — penanda lokasi `world` menggantikan globe sebagai default Dunia & Negara (pemilik: "peta 2 dimensi").
+- 2026-11-09 — struktur 8 beat + field `beat`, tanpa CTA bersuara (uji), cek struktur di cek_naskah (pemilik: "implementasikan" hasil riset struktur konten).
+- 2026-11-09 — pintu masuk dari penonton + kalimat bekal (pemilik: topik terasa random bagi awam Indonesia).
+- 2026-11-09 — durasi EN ≈ perkiraan cek_naskah (temuan agen 004–006 Passport Doodle).
+- 2026-11-08 — perkiraan ≤ 78 dtk agar video ≤ 90 dtk (temuan agen: 001 94,5 dtk kena peringatan Reels FB).
+- 2026-11-08 — rencana adegan unik ≥ 40% durasi sejak naskah (temuan agen: preview 001 kipas Korea GAGAL variasi).
 - 2026-11-07 — naskah satu channel sebagai default (pemilik: topik ID ≠ EN).
 - 2026-11-07 — payoff membawa momen "oh, ternyata" (permintaan pemilik).
 - 2026-11-07 — dibuat (permintaan pemilik: optimasi skill).

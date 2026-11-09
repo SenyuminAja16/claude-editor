@@ -1,0 +1,336 @@
+{
+  "episode": "003",
+  "pillar": "dunia-negara",
+  "series": "tempat-misterius",
+  "country": {
+    "iso2": "br",
+    "num": "076",
+    "lat": -24,
+    "lon": -46.7,
+    "name_id": "Brasil",
+    "name_en": "Brazil"
+  },
+  "default_voice": {
+    "id": "id-pratama"
+  },
+  "voices": {
+    "en": {
+      "engine": "elevenlabs",
+      "voice_id": "q0IMILNRPxOgtBTS4taI",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.0
+    },
+    "id-pratama": {
+      "engine": "elevenlabs",
+      "voice_id": "q8qwd1jY2jS3AWOBeq25",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.1
+    }
+  },
+  "order": {
+    "id": [
+      "h00",
+      "h01",
+      "g01",
+      "s01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s08",
+      "s09",
+      "s10",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "lang": "id",
+      "dur": 4,
+      "vo": {
+        "id": "Pulau di Brasil ini tertutup untuk umum. Tapi bukan buat melindungi kamu."
+      },
+      "text": {
+        "id": "Dilindungi dari ular?",
+        "emph_id": "BUKAN"
+      },
+      "klaim": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "h01",
+      "lang": "id",
+      "dur": 3.5,
+      "vo": {
+        "id": "Yang dilindungi justru ular-ularnya. Dari kita."
+      },
+      "text": {
+        "id": "Yang dilindungi:",
+        "emph_id": "ULARNYA"
+      },
+      "klaim": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "g01",
+      "type": "globe",
+      "dur": 5.5,
+      "vo": {
+        "id": "Namanya Queimada Grande. Pulau 43 hektare di lepas pantai São Paulo, satu-satunya rumah ular jararaca-ilhoa."
+      },
+      "say": {
+        "id": "Namanya Keimada Grandi. Pulau empat puluh tiga hektare di lepas pantai Sao Paulo, satu-satunya rumah ular jararaka ilyoa."
+      },
+      "text": {
+        "id": "Queimada Grande",
+        "src_id": "FAPESP 2026 · Martins dkk. 2008",
+        "stamp_id": "SELAYANG BRASIL"
+      },
+      "klaim": [
+        1
+      ]
+    },
+    {
+      "id": "s01",
+      "dur": 5,
+      "vo": {
+        "id": "Kata internet, ada lima ular di tiap meter persegi. Bisanya bisa melelehkan daging."
+      },
+      "text": {
+        "id": "Kata internet:",
+        "emph_id": "5 ular/m²",
+        "src_id": "contoh dikumpulkan Borges dkk. 2026"
+      },
+      "klaim": [
+        4
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "counter",
+      "dur": 6,
+      "p": {
+        "to": 94,
+        "from": 0,
+        "suffix": "%",
+        "unit": {
+          "id": "dari 230 sumber online: berisi info salah"
+        },
+        "v": 0
+      },
+      "vo": {
+        "id": "Tahun 2026, peneliti Brasil mengecek 230 sumber online soal pulau ini. 94 persen berisi info salah."
+      },
+      "say": {
+        "id": "Tahun dua ribu dua puluh enam, peneliti Brasil mengecek dua ratus tiga puluh sumber online soal pulau ini. Sembilan puluh empat persen berisi info salah."
+      },
+      "text": {
+        "id": "Info salah",
+        "src_id": "Borges dkk., Anais Acad. Bras. Ciênc. 2026"
+      },
+      "klaim": [
+        3
+      ]
+    },
+    {
+      "id": "s03",
+      "type": "compare",
+      "dur": 5.5,
+      "p": {
+        "left": {
+          "label": {
+            "id": "INTERNET"
+          },
+          "value": {
+            "id": "5 / m²"
+          },
+          "mark": "x"
+        },
+        "right": {
+          "label": {
+            "id": "DATA"
+          },
+          "value": {
+            "id": "±55 / hektare"
+          },
+          "mark": "check",
+          "hi": true
+        },
+        "v": 0
+      },
+      "vo": {
+        "id": "Faktanya, ularnya cuma sekitar 2.400 sampai 2.900 ekor. Padat, tapi jauh dari lima per meter persegi."
+      },
+      "say": {
+        "id": "Faktanya, ularnya cuma sekitar dua ribu empat ratus sampai dua ribu sembilan ratus ekor. Padat, tapi jauh dari lima per meter persegi."
+      },
+      "text": {
+        "id": "Sepadat apa?",
+        "src_id": "Martins dkk. 2008 · Abrahão dkk. 2021"
+      },
+      "klaim": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "s04",
+      "dur": 6,
+      "vo": {
+        "id": "Bisanya berbahaya, tapi bukan yang terkuat, bahkan di Brasil. Kata peneliti, antibisa Bothrops biasa pun bisa menetralkannya."
+      },
+      "say": {
+        "id": "Bisanya berbahaya, tapi bukan yang terkuat, bahkan di Brasil. Kata peneliti, antibisa Botrops biasa pun bisa menetralkannya."
+      },
+      "text": {
+        "id": "Bisa terkuat?",
+        "emph_id": "MITOS",
+        "src_id": "Borges dkk. 2026 · Zelanis dkk. 2008"
+      },
+      "klaim": [
+        6
+      ]
+    },
+    {
+      "id": "s05",
+      "dur": 3,
+      "vo": {
+        "id": "Tapi tunggu. Kenapa ular ini cuma ada di sini?"
+      },
+      "text": {
+        "id": "Kenapa cuma",
+        "emph_id": "DI SINI?"
+      },
+      "klaim": "pertanyaan"
+    },
+    {
+      "id": "s06",
+      "dur": 5,
+      "vo": {
+        "id": "Ribuan tahun lalu, laut naik. Pulau ini terpisah dari daratan, dan ularnya terjebak."
+      },
+      "text": {
+        "id": "Laut naik,",
+        "emph_id": "TERJEBAK",
+        "src_id": "Borges dkk. 2026 · FAPESP 2026"
+      },
+      "klaim": [
+        7
+      ]
+    },
+    {
+      "id": "s07",
+      "dur": 5,
+      "vo": {
+        "id": "Di sini nggak ada tikus. Jadi mereka berburu burung kecil yang mampir saat bermigrasi."
+      },
+      "text": {
+        "id": "Menunya:",
+        "emph_id": "BURUNG",
+        "src_id": "Borges dkk. 2026 · FAPESP 2026"
+      },
+      "klaim": [
+        8
+      ]
+    },
+    {
+      "id": "s08",
+      "dur": 6,
+      "vo": {
+        "id": "Salah satu dugaan peneliti: bisanya bukan makin kuat, tapi makin lemah buat mamalia. Di sini kan nggak ada mamalia."
+      },
+      "text": {
+        "id": "Malah",
+        "emph_id": "MELEMAH?",
+        "src_id": "salah satu dugaan · Zelanis dkk. 2008"
+      },
+      "klaim": [
+        9
+      ]
+    },
+    {
+      "id": "s09",
+      "type": "list",
+      "dur": 6.5,
+      "p": {
+        "items": [
+          {
+            "text": {
+              "id": "Status: kritis"
+            },
+            "icon": "fluent:warning"
+          },
+          {
+            "text": {
+              "id": "Diburu diam-diam"
+            },
+            "icon": "fluent:pirate-flag"
+          },
+          {
+            "text": {
+              "id": "≤ US$30.000 seekor"
+            },
+            "icon": "fluent:dollar-banknote"
+          }
+        ]
+      },
+      "vo": {
+        "id": "Yang nyata justru ini: ular ini terancam punah, status kritis. Pemburu liar datang diam-diam, satu ekor bisa laku sampai 30.000 dolar."
+      },
+      "say": {
+        "id": "Yang nyata justru ini: ular ini terancam punah, status kritis. Pemburu liar datang diam-diam, satu ekor bisa laku sampai tiga puluh ribu dolar."
+      },
+      "text": {
+        "id": "Yang terancam: ULARNYA",
+        "src_id": "Guimarães dkk., PLOS ONE 2014 · Borges dkk. 2026"
+      },
+      "klaim": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "s10",
+      "dur": 4.5,
+      "vo": {
+        "id": "Kata peneliti, mitos seram itu malah bisa ikut menaikkan perdagangan ilegalnya."
+      },
+      "text": {
+        "id": "Mitos seram,",
+        "emph_id": "PERBURUAN naik",
+        "src_id": "Borges dkk. 2026"
+      },
+      "klaim": [
+        12
+      ]
+    },
+    {
+      "id": "x01",
+      "type": "outro",
+      "dur": 4.5,
+      "vo": {
+        "id": "Kamu pernah dengar mitos pulau ini yang mana? Tulis di komentar."
+      },
+      "text": {
+        "id": "Mitos mana yang kamu dengar?"
+      },
+      "klaim": "cta"
+    }
+  ],
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "003"
+  },
+  "hook_bank": {
+    "id": "2"
+  }
+}

@@ -53,7 +53,8 @@ Tandai baris antrean `✓ videos/<NNN-slug>`. Kode seri di bank: TT/KK(KM)/MF, K
 Format seperti 001: `# Riset — <judul>` → `## Klaim` (bagian A/B/C, nomor urut global) → `## Dibuang` →
 `## Pertanyaan terbuka` → `## Sensitivitas (kepatuhan)` (visual yang dilarang, nada, aturan seri) →
 `## Permintaan & sudut` (hasil cek_topik: median, ≥ 1 jt, sudut pesaing, sudut kita) →
-`## Yang bikin menarik` (opsional: momen "oh, ternyata" + nomor klaim; kalau ternyata datar, sebutkan ke pemilik) → `## Hook terpilih` (lihat langkah 5) → `## Bahan naskah` (5–8 butir alur 45–60 dtk, tiap butir merujuk nomor klaim).
+`## Yang bikin menarik` (opsional: momen "oh, ternyata" + nomor klaim; kalau ternyata datar, sebutkan ke pemilik) → `## Bekal penonton` (wajib: jawaban "kenapa saya harus tahu ini?" + satu kalimat yang akan diceritakan penonton ke teman + pintu masuk dari hidup penonton untuk 0–3 dtk; ID tidak boleh kosong) → `## Hook terpilih` (lihat langkah 5) → `## Bahan naskah` (alur per beat `hook / janji / kira / tapi / maka / twist / jawaban / bekal`, tiap butir merujuk nomor klaim).
+Cari khusus **"yang biasanya dikira orang"** (mitos, salah kaprah, dugaan wajar) + bukti yang membantahnya — itulah beat `kira → tapi`, mekanisme belajar terkuat (Muller 2008).
 
 ## 5. Pilih hook
 - Ambil baris bank di `hooks.md` channel tujuan yang cocok dengan topik (atau pakai baris lain sebagai templat pola).
@@ -75,7 +76,30 @@ Format seperti 001: `# Riset — <judul>` → `## Klaim` (bagian A/B/C, nomor ur
   `pdftotext` lalu `grep` (Methods: jumlah peserta, definisi, durasi). Angka dari media sering salah baca (mis. pendaftar ≠ peserta).
 - Rumusan hook dari bank sering lebih "berani" dari studinya → cocokkan kata per kata dengan metode (mis. "reff" vs musik instrumental).
 
+## Kiat teknis (dari 001 Dunia & Negara, kipas angin Korea)
+- WebFetch tidak bisa membuka `web.archive.org` → `curl -sL -A "<UA jujur>"` ke folder baru di scratchpad, lalu ambil teks dengan
+  `python3 -I` (buang tag). Arsip siaran pers lembaga lama sering hanya ada di sana. Simpan salinannya di `sumber/`.
+- Reuters (401) dan Maclean's (403) memblokir bot → kutip lewat cetak ulang/media lain dan tandai `sedang`; `cek_sumber.py` menganggap 401/403/429 = INFO.
+- Mitos budaya Korea: cek fakta YTN (팩트체크) dan arsip koran yang dikutipnya kuat untuk asal-usul; kueri berbahasa Korea memberi hasil yang tidak muncul di kueri EN.
+- URL berisi koma (mis. nomor perkara `2010다12241,12258`) dipotong oleh cek_sumber → tulis koma sebagai `%2C`.
+- Topik "mitos dengan sisi benar" (format MITOS/FAKTA): cari studi yang menguji **bagian benarnya** (di sini: JAMA 2024 kipas & lansia), agar twist tidak sekadar "ternyata hoaks".
+
+## Kiat teknis (dari 002–003 Dunia & Negara)
+- Data resmi Jepang: tabel statistik MHLW (PDF) → `pdftotext -layout`; hitung sendiri dari tabel dan tulis rentang tahunnya di klaim.
+- Europe PMC REST: `search?query=DOI:<doi>&resultType=core` memberi abstrak; `<PMCID>/fullTextXML` memberi teks penuh. Jurnal SciELO: `curl -sL https://doi.org/<doi>`.
+- Cari **studi tentang misinformasi topik itu sendiri** (kueri: `"<nama ilmiah>" misinformation media`) — sering memberi hook terkuat dan daftar mitos siap bantah (003: 94% konten salah).
+- `cek_sumber.py`: 5xx = gangguan server sementara (INFO, tidak di-cache); URL berkurung/kurung siku → encode `%28 %29 %5B %5D`.
+- Klaim di catatan bank-topik sering usang/dilebih-lebihkan (002 "lisensi bertahun-tahun", 003 "bisa makin kuat", 005 deposit US$4.000 yang skemanya berubah,
+  006 "500 rb tahun" & "kini terendam") → cek dulu; yang terbalik bisa jadi twist.
+- Aturan yang masih berjalan (005 Everest): cari **pembaruan musim terbaru** (2026: kantong pribadi ditolak, +2 kg) — sering jadi re-hook.
+- Klaim sains yang diumumkan di konferensi tanpa tinjauan sejawat (006 mikroba Naica) boleh dipakai dengan label "may be / not yet peer-reviewed", kekuatan sedang.
+
 ## Riwayat perubahan
+- 2026-11-09 — Bahan naskah per beat + cari anggapan umum yang bisa dibantah (riset struktur konten).
+- 2026-11-09 — bagian wajib `## Bekal penonton` di research.md (pemilik: topik terasa random bagi awam Indonesia).
+- 2026-11-09 — kiat bank usang, pembaruan aturan, klaim konferensi (temuan agen 005–006).
+- 2026-11-08 — kiat MHLW/Europe PMC/SciELO, studi misinformasi sebagai sudut, 5xx, catatan bank usang (temuan agen di 002–003).
+- 2026-11-08 — kiat teknis arsip web, situs pemblokir bot, sumber Korea, URL berkoma, twist mitos (temuan agen di 001 kipas angin Korea).
 - 2026-11-07 — topik per channel (`--bahasa`), hook dari bank channel tujuan (pemilik: topik ID ≠ EN).
 - 2026-11-07 — bagian opsional `## Yang bikin menarik` di research.md (permintaan pemilik).
 - 2026-11-07 — folder `sumber/`, `kode_topik`, `cek_sumber.py`, rujukan `/batch` (optimasi skill).

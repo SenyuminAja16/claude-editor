@@ -67,6 +67,7 @@ Catat setiap video di tabel "Yang terbukti berhasil" di `hooks.md`. Kolomnya: no
 - Narasi dengan perbedaan superfisial antar episode (*inauthentic content*, YouTube 15 Jul 2025). [B]
 
 ## Riwayat perubahan
+- 2026-11-09 — tanda "dipakai" 001–006 dilepas: video percobaan diarsipkan (pemilik: "reset keenam topik ini").
 - 2026-11-07 — dibuat.
 - 2026-11-07 — diisi draf v1 dari deep research.
 - 2026-11-07 — bank hook v2 + checklist 0–3 dtk + cara uji, dari deep research hook (permintaan pemilik).

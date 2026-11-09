@@ -1,0 +1,49 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="h00" data-width="1080" data-height="1920">
+    <div class="stage" id="h00-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+<path d="M80 1200 L420 720 L540 830 L700 600 L1000 1200 Z" fill="#DCE6F2" stroke="#1D3557" stroke-width="7" stroke-linejoin="round"/><path d="M600 740 L700 600 L790 730 L740 700 L700 750 L650 705 Z" fill="#FFFFFF" stroke="#1D3557" stroke-width="5" stroke-linejoin="round"/><path d="M350 820 L420 720 L480 790 L440 775 L410 810 Z" fill="#FFFFFF" stroke="#1D3557" stroke-width="5" stroke-linejoin="round"/>
+<g id="h00-fl"><line x1="700" y1="600" x2="700" y2="480" stroke="#1D3557" stroke-width="7"/>{{FLAG "np", 735, 520, 70}}</g>
+<g transform="translate(560 690) rotate(-6) scale(0.55)"><g id="h00-pp">
+  <rect x="-95" y="-130" width="190" height="260" rx="18" fill="#7B2CBF" stroke="#1D3557" stroke-width="7"/>
+  <rect x="-95" y="-130" width="26" height="260" rx="10" fill="#1D3557" opacity="0.25"/>
+  <circle cx="10" cy="40" r="44" fill="none" stroke="#FFC93C" stroke-width="7"/>
+  <path d="M-34 40 H54 M10 -4 V84 M-20 12 Q10 40 -20 68 M40 12 Q10 40 40 68" fill="none" stroke="#FFC93C" stroke-width="5"/>
+  <g id="h00-pp-eye"><ellipse cx="-22" cy="-60" rx="20" ry="24" fill="#FFFFFF" stroke="#1D3557" stroke-width="5"/><ellipse cx="38" cy="-60" rx="20" ry="24" fill="#FFFFFF" stroke="#1D3557" stroke-width="5"/>
+    <circle cx="-16" cy="-56" r="8" fill="#1D3557"/><circle cx="44" cy="-56" r="8" fill="#1D3557"/></g>
+  <path id="h00-pp-mouth" d="M-14 -16 Q14 2 42 -22" fill="none" stroke="#1D3557" stroke-width="6" stroke-linecap="round"/>
+</g></g>
+<g transform="translate(820 700) scale(0.75)"><g id="h00-b">
+  <path d="M-80 -70 L80 -70 L95 110 Q0 130 -95 110 Z" fill="#C9B6E4" stroke="#1D3557" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M-80 -70 Q-60 -110 -30 -80 Q0 -120 30 -80 Q60 -110 80 -70" fill="#C9B6E4" stroke="#1D3557" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="-62" y="-10" width="124" height="44" rx="6" fill="#FFFFFF" stroke="#1D3557" stroke-width="4"/>
+  <text y="20" text-anchor="middle" font-family="Mono" font-weight="700" font-size="22" fill="#1D3557">WASTE BAG</text>
+</g></g>
+      </svg>
+      <div class="head"><div class="ttl" id="h00-t">{{T}} <span class="emph" id="h00-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#h00-e", { scale: 1.25, transformOrigin: "0% 60%" }, { scale: 1, duration: 0.35, ease: "back.out(3)" }, 0.05);
+      tl.fromTo("#h00-pp-eye", { scaleY: 1, transformOrigin: "50% 50%" }, { scaleY: 0.1, duration: 0.08, yoyo: true, repeat: 1 }, 0.4);
+      tl.fromTo("#h00-b", { y: -420, rotation: -20, opacity: 0 }, { y: 0, rotation: 0, opacity: 1, duration: 0.6, ease: "bounce.out" }, 0.9);
+      tl.fromTo("#h00-pp", { x: 0 }, { x: 5, duration: 0.05, yoyo: true, repeat: 5, ease: "sine.inOut" }, 1.5);
+      tl.fromTo("#h00-pp-mouth", { scaleY: 1 }, { scaleY: -1, duration: 0.2, transformOrigin: "50% 50%" }, 1.5);
+      tl.to("#h00-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["h00"] = tl;
+    })();
+  </script>
+</template>

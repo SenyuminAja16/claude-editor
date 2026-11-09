@@ -1,0 +1,29 @@
+=== 006-gua-kristal-naica (preview, en)
+  tts en/h00 (elevenlabs)
+  tts en/h01 (elevenlabs)
+  tts en/g01 (elevenlabs)
+  note g01.mp3: say-text differs, caption tokens spread
+  tts en/s01 (elevenlabs)
+  tts en/s02 (elevenlabs)
+  tts en/s03 (elevenlabs)
+  tts en/s04 (elevenlabs)
+  tts en/s05 (elevenlabs)
+  tts en/s06 (elevenlabs)
+  note s06.mp3: say-text differs, caption tokens spread
+  tts en/s07 (elevenlabs)
+  tts en/s08 (elevenlabs)
+  note s08.mp3: say-text differs, caption tokens spread
+  tts en/s09 (elevenlabs)
+  note s09.mp3: say-text differs, caption tokens spread
+  tts en/x01 (elevenlabs)
+en q0IMILNRPxOgtBTS4taI speech 68.5s (baru 1132 karakter)
+  kuota ElevenLabs (creator): 4753/131000 karakter terpakai
+  check en: 0 error, 16 warning
+  sheet renders/006-en.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 005: outro#0. Paksa varian lain dengan `"v"` di `p`.
+=== 006-gua-kristal-naica (preview, en)
+en q0IMILNRPxOgtBTS4taI speech 68.5s (baru 0 karakter)
+  kuota ElevenLabs (creator): 5252/131000 karakter terpakai
+  check en: 0 error, 16 warning
+  sheet renders/006-en.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 005: outro#0. Paksa varian lain dengan `"v"` di `p`.

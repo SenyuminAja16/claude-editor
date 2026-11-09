@@ -1,0 +1,511 @@
+{
+ "lang": "en",
+ "voice": "en",
+ "total": 76.81,
+ "timing": [
+  {
+   "id": "h00",
+   "start": 0.0,
+   "dur": 3.66
+  },
+  {
+   "id": "h01",
+   "start": 3.66,
+   "dur": 4.03
+  },
+  {
+   "id": "g01",
+   "start": 7.69,
+   "dur": 6.74
+  },
+  {
+   "id": "s01",
+   "start": 14.43,
+   "dur": 5.33
+  },
+  {
+   "id": "s02",
+   "start": 19.76,
+   "dur": 6.96
+  },
+  {
+   "id": "s03",
+   "start": 26.72,
+   "dur": 3.33
+  },
+  {
+   "id": "s04",
+   "start": 30.05,
+   "dur": 9.79
+  },
+  {
+   "id": "s05",
+   "start": 39.84,
+   "dur": 4.4
+  },
+  {
+   "id": "s06",
+   "start": 44.24,
+   "dur": 7.2
+  },
+  {
+   "id": "s07",
+   "start": 51.44,
+   "dur": 6.49
+  },
+  {
+   "id": "s08",
+   "start": 57.93,
+   "dur": 6.46
+  },
+  {
+   "id": "s09",
+   "start": 64.39,
+   "dur": 8.31
+  },
+  {
+   "id": "x01",
+   "start": 72.7,
+   "dur": 4.11
+  }
+ ],
+ "missing_vo": [],
+ "series": "tempat-misterius",
+ "music": "tm-suspenseful-strings-music-01-fs475737.mp3",
+ "scenes": [
+  {
+   "id": "h00",
+   "type": "custom",
+   "dur": 3.66,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:stopwatch"
+   ]
+  },
+  {
+   "id": "h01",
+   "type": "custom",
+   "dur": 4.03,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:droplet"
+   ]
+  },
+  {
+   "id": "g01",
+   "type": "globe",
+   "dur": 6.74,
+   "icons": []
+  },
+  {
+   "id": "s01",
+   "type": "custom",
+   "dur": 5.33,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s02",
+   "type": "custom",
+   "dur": 6.96,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:sweat-droplets",
+    "fluent:thermometer"
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "custom",
+   "dur": 3.33,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s04",
+   "type": "custom",
+   "dur": 9.79,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s05",
+   "type": "counter",
+   "dur": 4.4,
+   "variant": 0,
+   "enter": 2,
+   "icons": []
+  },
+  {
+   "id": "s06",
+   "type": "custom",
+   "dur": 7.2,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s07",
+   "type": "custom",
+   "dur": 6.49,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s08",
+   "type": "custom",
+   "dur": 6.46,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s09",
+   "type": "custom",
+   "dur": 8.31,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:microbe"
+   ]
+  },
+  {
+   "id": "x01",
+   "type": "outro",
+   "dur": 4.11,
+   "variant": 0,
+   "enter": 0,
+   "icons": []
+  }
+ ],
+ "hook": "There's a cave where scientists could only stay ten minutes.",
+ "captions": [
+  {
+   "start": 0.15,
+   "end": 0.873,
+   "text": "There's a cave"
+  },
+  {
+   "start": 0.893,
+   "end": 1.732,
+   "text": "where scientists"
+  },
+  {
+   "start": 1.752,
+   "end": 2.406,
+   "text": "could only stay"
+  },
+  {
+   "start": 2.426,
+   "end": 3.758,
+   "text": "ten minutes."
+  },
+  {
+   "start": 3.81,
+   "end": 5.067,
+   "text": "Not because of the crystals."
+  },
+  {
+   "start": 5.087,
+   "end": 5.485,
+   "text": "In there,"
+  },
+  {
+   "start": 5.505,
+   "end": 6.414,
+   "text": "your sweat stops"
+  },
+  {
+   "start": 6.434,
+   "end": 7.789,
+   "text": "cooling you."
+  },
+  {
+   "start": 7.84,
+   "end": 9.069,
+   "text": "It's in Naica,"
+  },
+  {
+   "start": 9.089,
+   "end": 9.694,
+   "text": "Mexico."
+  },
+  {
+   "start": 9.714,
+   "end": 10.457,
+   "text": "In 2000,"
+  },
+  {
+   "start": 10.477,
+   "end": 12.262,
+   "text": "miners broke into it,"
+  },
+  {
+   "start": 12.282,
+   "end": 14.528,
+   "text": "290 metres underground."
+  },
+  {
+   "start": 14.58,
+   "end": 15.349,
+   "text": "Inside:"
+  },
+  {
+   "start": 15.369,
+   "end": 16.336,
+   "text": "crystals nearly"
+  },
+  {
+   "start": 16.356,
+   "end": 17.718,
+   "text": "12 metres long."
+  },
+  {
+   "start": 17.738,
+   "end": 18.716,
+   "text": "Bigger than telephone"
+  },
+  {
+   "start": 18.736,
+   "end": 19.86,
+   "text": "poles."
+  },
+  {
+   "start": 19.91,
+   "end": 21.353,
+   "text": "It's about 50 degrees,"
+  },
+  {
+   "start": 21.373,
+   "end": 22.177,
+   "text": "with over 90"
+  },
+  {
+   "start": 22.197,
+   "end": 23.443,
+   "text": "percent humidity."
+  },
+  {
+   "start": 23.463,
+   "end": 24.859,
+   "text": "Sweat can't evaporate,"
+  },
+  {
+   "start": 24.879,
+   "end": 25.509,
+   "text": "so it can't"
+  },
+  {
+   "start": 25.529,
+   "end": 26.815,
+   "text": "cool you."
+  },
+  {
+   "start": 26.87,
+   "end": 28.139,
+   "text": "But the real mystery:"
+  },
+  {
+   "start": 28.159,
+   "end": 28.65,
+   "text": "how did they"
+  },
+  {
+   "start": 28.67,
+   "end": 30.153,
+   "text": "get this big?"
+  },
+  {
+   "start": 30.2,
+   "end": 30.993,
+   "text": "The cave was"
+  },
+  {
+   "start": 31.013,
+   "end": 32.049,
+   "text": "once full of hot"
+  },
+  {
+   "start": 32.069,
+   "end": 33.059,
+   "text": "mineral water."
+  },
+  {
+   "start": 33.079,
+   "end": 34.766,
+   "text": "It cooled very slowly,"
+  },
+  {
+   "start": 34.786,
+   "end": 36.798,
+   "text": "just below 58 degrees."
+  },
+  {
+   "start": 36.818,
+   "end": 37.378,
+   "text": "So a few"
+  },
+  {
+   "start": 37.398,
+   "end": 38.319,
+   "text": "crystals formed,"
+  },
+  {
+   "start": 38.339,
+   "end": 39.938,
+   "text": "and kept growing."
+  },
+  {
+   "start": 39.99,
+   "end": 41.294,
+   "text": "Scientists measured it."
+  },
+  {
+   "start": 41.314,
+   "end": 42.42,
+   "text": "The slowest crystal"
+  },
+  {
+   "start": 42.44,
+   "end": 44.341,
+   "text": "growth ever recorded."
+  },
+  {
+   "start": 44.39,
+   "end": 45.615,
+   "text": "That's like adding"
+  },
+  {
+   "start": 45.635,
+   "end": 46.916,
+   "text": "one sheet of paper"
+  },
+  {
+   "start": 46.936,
+   "end": 48.048,
+   "text": "every 200 years."
+  },
+  {
+   "start": 48.068,
+   "end": 49.52,
+   "text": "A metre-thick crystal?"
+  },
+  {
+   "start": 49.54,
+   "end": 51.538,
+   "text": "Nearly a million years."
+  },
+  {
+   "start": 51.59,
+   "end": 52.267,
+   "text": "The twist?"
+  },
+  {
+   "start": 52.287,
+   "end": 52.963,
+   "text": "We only saw"
+  },
+  {
+   "start": 52.983,
+   "end": 53.88,
+   "text": "it because the mine"
+  },
+  {
+   "start": 53.9,
+   "end": 54.925,
+   "text": "pumped water out."
+  },
+  {
+   "start": 54.945,
+   "end": 56.098,
+   "text": "An Olympic pool"
+  },
+  {
+   "start": 56.118,
+   "end": 58.031,
+   "text": "every 40 minutes."
+  },
+  {
+   "start": 58.08,
+   "end": 58.916,
+   "text": "Around 2015,"
+  },
+  {
+   "start": 58.936,
+   "end": 59.772,
+   "text": "a leak beat"
+  },
+  {
+   "start": 59.792,
+   "end": 60.513,
+   "text": "the pumps."
+  },
+  {
+   "start": 60.533,
+   "end": 61.712,
+   "text": "The route closed,"
+  },
+  {
+   "start": 61.732,
+   "end": 62.682,
+   "text": "and the water"
+  },
+  {
+   "start": 62.702,
+   "end": 64.489,
+   "text": "started coming back."
+  },
+  {
+   "start": 64.54,
+   "end": 65.215,
+   "text": "In 2017,"
+  },
+  {
+   "start": 65.235,
+   "end": 66.478,
+   "text": "a NASA scientist"
+  },
+  {
+   "start": 66.498,
+   "end": 67.741,
+   "text": "reported microbes"
+  },
+  {
+   "start": 67.761,
+   "end": 69.004,
+   "text": "in the crystals."
+  },
+  {
+   "start": 69.024,
+   "end": 70.773,
+   "text": "Maybe 50,000 years old."
+  },
+  {
+   "start": 70.793,
+   "end": 72.804,
+   "text": "Not yet peer-reviewed."
+  },
+  {
+   "start": 72.85,
+   "end": 73.051,
+   "text": "So,"
+  },
+  {
+   "start": 73.071,
+   "end": 73.515,
+   "text": "would you go"
+  },
+  {
+   "start": 73.535,
+   "end": 75.111,
+   "text": "in for ten minutes?"
+  }
+ ]
+}

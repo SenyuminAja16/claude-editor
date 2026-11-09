@@ -1,0 +1,8 @@
+Saved all four images with verified dimensions:
+
+- [avatar-a.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/passport-doodle/brand/artifacts/codex/avatar-a.png) — 1024×1024
+- [avatar-b.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/passport-doodle/brand/artifacts/codex/avatar-b.png) — 1024×1024
+- [banner-a.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/passport-doodle/brand/artifacts/codex/banner-a.png) — 1536×1024
+- [banner-b.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/passport-doodle/brand/artifacts/codex/banner-b.png) — 1536×1024
+
+Created with the built-in image tool. [Generation prompts](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/passport-doodle/brand/artifacts/codex/generation-prompts.md).

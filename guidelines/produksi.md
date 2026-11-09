@@ -35,7 +35,8 @@ Jangan melompati `review`: pemilik harus menyetujui sebelum video diunggah.
    dibuat otomatis). Pakai pustaka adegan (`tools/hf/scenes.py`) untuk bagian yang berulang; tulis `src/<id>.html`
    hanya untuk 3–5 adegan unik episode (wajib, anti-template). Aset diambil dari `library/` dulu.
 5. **QA + render.** `tools/produce.sh <folder-video>` menjalankan semuanya (lihat "Mesin produksi" di bawah).
-6. **Review pemilik.** Catat semua permintaan di `feedback.md` (skill `/feedback`). Kisah Islami: `/reviu-ustaz` wajib disetujui.
+6. **Review pemilik.** Beri pemilik draf MP4 untuk ditonton di ponsel: `cd composition && npx hyperframes render -q draft -o ../renders/<ep>-<lang>-preview-draft.mp4` (±3 menit untuk 90 dtk), plus `script.<lang>.md`.
+    Catat semua permintaan di `feedback.md` (skill `/feedback`). Kisah Islami: `/reviu-ustaz` wajib disetujui.
 7. **Final & upload** (`upload.md`). Unggah native per platform, tanpa watermark platform lain.
 8. **Belajar.** Naikkan temuan ke lapisan panduan yang tepat. Metrik 48 jam & 7 hari: skill `/evaluasi` (`tools/catat_metrik.py`).
 
@@ -49,14 +50,28 @@ Jangan melompati `review`: pemilik harus menyetujui sebelum video diunggah.
 | `tools/produce.sh <folder> [<folder> ...]` | + render, loudnorm −14 LUFS, QA, paket `final/<channel>/` (video ≤ 12 Mbps, SRT, thumbnail, `upload.md`) |
 
 - **Tipe adegan siap pakai** (`"type"` di `script.json`, parameter di `"p"`): `title`, `compare`, `counter`,
-  `timeline`, `list`, `map` (peta negara Natural Earth + pin), `doc` (kartu pasal + lencana seri), `outro` (paspor atau rak kartu), `globe`.
+  `timeline`, `list`, `map` (peta negara Natural Earth + pin), `world` (peta dunia 2D → zoom ke negara; gaya per seri), `doc` (kartu pasal + lencana seri), `outro` (bentuk per seri, lihat bawah), `globe`.
   Contoh parameter: docstring `tools/hf/scenes.py` dan `tools/hf/build.py`.
 - **Tema seri** di `channels/<pilar>/assets/<seri>/theme.py` (pilar Sains & Sejarah: DNA kulit di `assets/_kulit.py`): palet, lencana,
   kertas, caption, kicker, kulit per bahasa. Adegan memakai warna tema, jadi satu adegan otomatis cocok di semua seri & bahasa.
   Kunci kulit (`skins.id|en`): `font`, `fonts` (font OFL tambahan), `svg_font`, `mono`, `cap_font`, `icon_set`, `pal` (peta warna
   ID→bahasa ini), `ease` (`bouncy`/`precise`/`calm`/peta), `stamp` (jenis lencana per bahasa), `doodle`, `paper_svg`, `cap_*`, `chrome_css`.
   Kunci tema: `stamp` = `ring|rect|oval` (stempel, khusus Dunia & Negara) atau lencana `lens|tab|verdict|calendar|ticket|cartouche`;
-  `outro` = `passport|shelf`; `music_pool` (kosong `[]` = tanpa musik, mis. Kisah Islami).
+  `world` = peta dunia **persegi panjang penuh** (proyeksi Miller, bukan lonjong — pemilik 2026-11-09), kotak 960 px mengikuti bentuk peta, **kontras tinggi** (daratan terang + garis batas gelap di atas laut gelap, atau sebaliknya; ubah gelap/terang lewat opacity agar kulit EN tetap memetakan warna); gaya per seri (`theme.py` → `"world"`): `atlas` (CN) · `dossier` (AT) · `radar` (TM). Varian per episode
+  (`"p": {"v": 0|1}` atau otomatis): 0 = zoom ke negara + pin; 1 = **rute dari Jakarta + jarak** (ID) lalu zoom (EN tanpa titik asal kecuali
+  `"p": {"from": {"lat", "lon", "label"}}`). Teks: `text.<lang>` judul, `src_<lang>`, `stamp_<lang>` (sama dengan globe). Peta 2D ikut kulit EN
+  (doodle), lebih ringan dari globe 3D; `globe` tetap ada sebagai variasi (mis. Tempat Misterius sesekali).
+  `outro` = bentuk penutup **per seri** (`tools/hf/scenes.py` → `OUTRO_KINDS`): Dunia & Negara `passport` (CN) · `rulebook` (AT) · `trail` (TM);
+  Tubuh & Sains `verdict` (MF) · `checklist` (KK) · `scan` (TT); Kisah & Sejarah `shelf` (AM) · `pages` (KI) · `calendar` (KN) · `casefile` (MS) · `timeline` (SJ).
+  Bentuk baru: fungsi `_o_<nama>(c)` + daftar `OUTRO_ART`. Tubuh & Sains: aksen pembeda per seri lewat `accent`/`accent_en`/`tape` di `theme(...)` (`_kulit.py`); `music_pool` (kosong `[]` = tanpa musik, mis. Kisah Islami).
+- **Adegan unik (`src/`):** cek variasi mewajibkan ≥ 3 adegan unik dan ≤ 60% durasi dari pustaka. Cara cepat: satu skrip
+  `composition/src_gen.py` per video yang memakai pustaka bersama **`tools/hf/srckit.py`** (`Kit`: kerangka adegan judul+sumber, hook frame 0,
+  pop/slam/slide/shake, stempel persegi/oval, chip, ✓/✗). Contoh: `videos/002-lisensi-ikan-buntal` (tema terang), `videos/003-pulau-ular-brasil` (tema gelap).
+  Ikon: `python3 tools/hf/icons.py cari <satu kata>` (set `fluent` = berwarna); jangan ulang ikon episode sebelumnya.
+  Jangan animasikan x/y/rotation pada `<g>` yang punya atribut `transform` (005: sekop terlempar) — bungkus: grup luar transform, grup dalam id animasi.
+  Zoom/pan bertahap (≥ 2 tween scale+x/y pada satu `<g>` SVG): GSAP `svgOrigin` meleset saat di-seek → tween objek biasa
+  `{k,x,y}` dengan `fromTo` + `immediateRender: false` dan `onUpdate` yang menulis atribut `transform` (contoh `t_world` di `tools/hf/scenes.py`).
+  Kulit EN memetakan warna seri otomatis (`theme.py` → `skins.en.pal`): tulis src_gen dengan hex seri, bukan hex Passport Doodle. Contoh EN: 004–006.
 - **Varian & ikon:** tipe `title` (3 varian), `compare`, `counter`, `list`, `timeline` (2 varian) + 4 gaya masuk dipilih
   otomatis per episode; parameter `"icon"` (atau `{{ICON "set:nama", x, y, ukuran}}` di `src/`). Cek: `python3 tools/hf/variasi.py <folder>`; duplikat topik/narasi/visual vs semua episode lama: `python3 tools/cek_duplikat.py <folder>`.
 - **Gerbang otomatis** (laporan di `renders/`): sebelum TTS `cek_naskah.py` (rujukan klaim, durasi format seri, kalimat > 15 kata,
@@ -75,6 +90,13 @@ Jangan melompati `review`: pemilik harus menyetujui sebelum video diunggah.
 - Status di `meta.json` tetap per video; antrean di `channels/<pilar>/bank-topik.md`.
 
 ## Riwayat perubahan
+- 2026-11-09 — peta `world` dibuat lebih kontras (pemilik: "lebih di kontraskan lagi petanya").
+- 2026-11-09 — peta `world` wajib persegi penuh, bukan lonjong (pemilik: "harusnya peta yang benar benar kotak").
+- 2026-11-09 — tipe adegan `world` (peta dunia 2D persegi (Miller), 3 gaya per seri, rute Jakarta + jarak) (pemilik: "divariasikan lagi bagian globenya… peta 2 dimensi" → "gass").
+- 2026-11-09 — outro per seri (11 bentuk) + aksen pembeda seri Tubuh & Sains (pemilik: "poin 1 dan 2 dulu" setelah cek tema visual per seri).
+- 2026-11-09 — aturan transform SVG vs GSAP, palet seri dipetakan kulit EN (temuan agen 004–006).
+- 2026-11-08 — pustaka `tools/hf/srckit.py` untuk adegan unik (temuan agen di 002–003 Dunia & Negara).
+- 2026-11-08 — draf MP4 untuk review pemilik; adegan unik lewat `src_gen.py` (temuan agen di 001 kipas angin Korea).
 - 2026-11-07 — video satu channel (`--bahasa`), nomor episode per channel, antrean per channel (pemilik: topik ID ≠ EN).
 - 2026-11-07 — gerbang cek naskah/kepatuhan/sumber di produce.sh, status.py, catat_metrik.py, reviu_ustaz.py, skill /naskah /feedback /cari-topik /evaluasi /reviu-ustaz /batch (permintaan pemilik: optimasi skill "gaas semuanya").
 - 2026-11-07 — langkah Riset memakai skill `/riset-topik` (permintaan pemilik).

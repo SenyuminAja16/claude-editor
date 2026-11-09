@@ -21,11 +21,14 @@ DNA bersama: `../style-bible.md`. Tema: `../assets/sejarah-jarang-diceritakan/th
 - Tidak masuk: 1965/PKI (TAP MPRS XXV/1966), SARA, Timor Timur, Papua kontemporer, framing "sejarah yang ditutupi" (konspirasi/nasionalisme).
 - Kolonial dibahas netral; perbandingan dengan kota Indonesia tidak menghina.
 
+- **Penutup `timeline`: garis waktu, titik berikutnya "?".** (`tools/hf/scenes.py` OUTRO_KINDS; theme.py `"outro"`)
+
 ## Daftar episode
 | No | Slug | Judul ID | Judul EN | Status |
 |---|---|---|---|---|
 
 ## Riwayat perubahan
+- 2026-11-09 — penutup khas seri (pemilik: bedakan per seri).
 - 2026-11-07 — diisi dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
 - 2026-11-07 — peran jadi rotasi harian (permintaan pemilik).
 - 2026-11-07 — tambah bagian gaya visual per seri (permintaan pemilik).

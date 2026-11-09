@@ -1,0 +1,565 @@
+{
+ "lang": "id",
+ "voice": "id-pratama",
+ "total": 85.77,
+ "timing": [
+  {
+   "id": "h00",
+   "start": 0.0,
+   "dur": 3.52
+  },
+  {
+   "id": "h01",
+   "start": 3.52,
+   "dur": 5.42
+  },
+  {
+   "id": "g01",
+   "start": 8.94,
+   "dur": 5.05
+  },
+  {
+   "id": "s01",
+   "start": 13.99,
+   "dur": 3.1
+  },
+  {
+   "id": "s02",
+   "start": 17.09,
+   "dur": 6.12
+  },
+  {
+   "id": "s03",
+   "start": 23.21,
+   "dur": 5.18
+  },
+  {
+   "id": "s04",
+   "start": 28.39,
+   "dur": 6.17
+  },
+  {
+   "id": "s05",
+   "start": 34.56,
+   "dur": 3.52
+  },
+  {
+   "id": "s06",
+   "start": 38.08,
+   "dur": 8.66
+  },
+  {
+   "id": "s07",
+   "start": 46.74,
+   "dur": 6.72
+  },
+  {
+   "id": "s08",
+   "start": 53.46,
+   "dur": 6.4
+  },
+  {
+   "id": "s09",
+   "start": 59.86,
+   "dur": 5.43
+  },
+  {
+   "id": "s10",
+   "start": 65.29,
+   "dur": 6.63
+  },
+  {
+   "id": "s11",
+   "start": 71.92,
+   "dur": 7.88
+  },
+  {
+   "id": "x01",
+   "start": 79.8,
+   "dur": 5.97
+  }
+ ],
+ "missing_vo": [],
+ "series": "aturan-teraneh",
+ "music": "at-numskull-fs650939.mp3",
+ "scenes": [
+  {
+   "id": "h00",
+   "type": "custom",
+   "dur": 3.52,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:kitchen-knife"
+   ]
+  },
+  {
+   "id": "h01",
+   "type": "custom",
+   "dur": 5.42,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:pill"
+   ]
+  },
+  {
+   "id": "g01",
+   "type": "globe",
+   "dur": 5.05,
+   "icons": []
+  },
+  {
+   "id": "s01",
+   "type": "custom",
+   "dur": 3.1,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:bucket",
+    "fluent:fire",
+    "fluent:salt"
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "doc",
+   "dur": 6.12,
+   "variant": 0,
+   "enter": 2,
+   "icons": []
+  },
+  {
+   "id": "s03",
+   "type": "custom",
+   "dur": 5.18,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s04",
+   "type": "compare",
+   "dur": 6.17,
+   "variant": 1,
+   "enter": 2,
+   "icons": [
+    "fluent:locked",
+    "fluent:money-bag"
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "custom",
+   "dur": 3.52,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:face-with-monocle"
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "counter",
+   "dur": 8.66,
+   "variant": 1,
+   "enter": 1,
+   "icons": [
+    "fluent:house"
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "custom",
+   "dur": 6.72,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:cook",
+    "fluent:fishing-pole",
+    "fluent:house"
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "custom",
+   "dur": 6.4,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:microbe",
+    "fluent:snail"
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "custom",
+   "dur": 5.43,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s10",
+   "type": "custom",
+   "dur": 6.63,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s11",
+   "type": "map",
+   "dur": 7.88,
+   "variant": 0,
+   "enter": 0,
+   "icons": []
+  },
+  {
+   "id": "x01",
+   "type": "outro",
+   "dur": 5.97,
+   "variant": 0,
+   "enter": 2,
+   "icons": []
+  }
+ ],
+ "hook": "Di Jepang, memotong ikan ini tanpa lisensi itu dilarang.",
+ "captions": [
+  {
+   "start": 0.15,
+   "end": 0.769,
+   "text": "Di Jepang,"
+  },
+  {
+   "start": 0.789,
+   "end": 1.918,
+   "text": "memotong ikan ini tanpa"
+  },
+  {
+   "start": 1.938,
+   "end": 3.619,
+   "text": "lisensi itu dilarang."
+  },
+  {
+   "start": 3.67,
+   "end": 4.73,
+   "text": "Salah potong sedikit,"
+  },
+  {
+   "start": 4.75,
+   "end": 6.042,
+   "text": "racunnya bisa membunuh."
+  },
+  {
+   "start": 6.062,
+   "end": 7.272,
+   "text": "Dan sampai sekarang,"
+  },
+  {
+   "start": 7.292,
+   "end": 9.043,
+   "text": "nggak ada penawarnya."
+  },
+  {
+   "start": 9.09,
+   "end": 9.906,
+   "text": "Ikan itu fugu,"
+  },
+  {
+   "start": 9.926,
+   "end": 11.079,
+   "text": "alias ikan buntal."
+  },
+  {
+   "start": 11.099,
+   "end": 12.031,
+   "text": "Dua miligram racunnya"
+  },
+  {
+   "start": 12.051,
+   "end": 14.091,
+   "text": "diperkirakan bisa mematikan."
+  },
+  {
+   "start": 14.14,
+   "end": 15.467,
+   "text": "Dan racunnya nggak hilang,"
+  },
+  {
+   "start": 15.487,
+   "end": 17.191,
+   "text": "walau dimasak sekalipun."
+  },
+  {
+   "start": 17.24,
+   "end": 18.323,
+   "text": "Makanya di Tokyo ada"
+  },
+  {
+   "start": 18.343,
+   "end": 19.066,
+   "text": "ujiannya."
+  },
+  {
+   "start": 19.086,
+   "end": 19.658,
+   "text": "Tes tulis,"
+  },
+  {
+   "start": 19.678,
+   "end": 20.471,
+   "text": "lalu praktik:"
+  },
+  {
+   "start": 20.491,
+   "end": 21.527,
+   "text": "kenali 5 ekor fugu"
+  },
+  {
+   "start": 21.547,
+   "end": 23.309,
+   "text": "asli dalam 3 menit."
+  },
+  {
+   "start": 23.36,
+   "end": 24.641,
+   "text": "Lalu dalam 18 menit,"
+  },
+  {
+   "start": 24.661,
+   "end": 25.839,
+   "text": "pisahkan yang boleh"
+  },
+  {
+   "start": 25.859,
+   "end": 26.359,
+   "text": "dimakan,"
+  },
+  {
+   "start": 26.379,
+   "end": 28.493,
+   "text": "dan buang bagian beracunnya."
+  },
+  {
+   "start": 28.54,
+   "end": 30.053,
+   "text": "Hati fugu dilarang dijual."
+  },
+  {
+   "start": 30.073,
+   "end": 31.214,
+   "text": "Melanggar?"
+  },
+  {
+   "start": 31.234,
+   "end": 32.444,
+   "text": "Penjara sampai 3 tahun,"
+  },
+  {
+   "start": 32.464,
+   "end": 33.489,
+   "text": "atau denda sampai 3"
+  },
+  {
+   "start": 33.509,
+   "end": 34.656,
+   "text": "juta yen."
+  },
+  {
+   "start": 34.71,
+   "end": 35.561,
+   "text": "Tapi tunggu."
+  },
+  {
+   "start": 35.581,
+   "end": 36.699,
+   "text": "Aturan seketat ini,"
+  },
+  {
+   "start": 36.719,
+   "end": 37.244,
+   "text": "berhasil nggak,"
+  },
+  {
+   "start": 37.264,
+   "end": 38.179,
+   "text": "sih?"
+  },
+  {
+   "start": 38.23,
+   "end": 39.58,
+   "text": "Dalam 10 tahun,"
+  },
+  {
+   "start": 39.6,
+   "end": 41.238,
+   "text": "116 dari 137 kasus"
+  },
+  {
+   "start": 41.258,
+   "end": 43.329,
+   "text": "keracunan fugu di Jepang"
+  },
+  {
+   "start": 43.349,
+   "end": 44.844,
+   "text": "terjadi di rumah."
+  },
+  {
+   "start": 44.864,
+   "end": 46.837,
+   "text": "Bukan di restoran."
+  },
+  {
+   "start": 46.89,
+   "end": 47.903,
+   "text": "Makanya Kemenkes Jepang"
+  },
+  {
+   "start": 47.923,
+   "end": 48.739,
+   "text": "berpesan:"
+  },
+  {
+   "start": 48.759,
+   "end": 50.04,
+   "text": "jangan sekali-kali masak"
+  },
+  {
+   "start": 50.06,
+   "end": 51.514,
+   "text": "sendiri fugu hasil mancing,"
+  },
+  {
+   "start": 51.534,
+   "end": 53.563,
+   "text": "atau pemberian kenalan."
+  },
+  {
+   "start": 53.61,
+   "end": 54.797,
+   "text": "Dan yang paling aneh:"
+  },
+  {
+   "start": 54.817,
+   "end": 56.539,
+   "text": "fugu nggak lahir beracun."
+  },
+  {
+   "start": 56.559,
+   "end": 57.584,
+   "text": "Racunnya dibuat bakteri"
+  },
+  {
+   "start": 57.604,
+   "end": 57.99,
+   "text": "laut,"
+  },
+  {
+   "start": 58.01,
+   "end": 59.958,
+   "text": "masuk lewat makanannya."
+  },
+  {
+   "start": 60.01,
+   "end": 61.322,
+   "text": "Lebih dari 6.000 fugu"
+  },
+  {
+   "start": 61.342,
+   "end": 62.603,
+   "text": "ternak berpakan bebas"
+  },
+  {
+   "start": 62.623,
+   "end": 63.576,
+   "text": "racun diperiksa."
+  },
+  {
+   "start": 63.596,
+   "end": 65.388,
+   "text": "Semuanya nggak beracun."
+  },
+  {
+   "start": 65.44,
+   "end": 67.08,
+   "text": "Tapi hatinya tetap dilarang."
+  },
+  {
+   "start": 67.1,
+   "end": 68.137,
+   "text": "Saga dua kali minta"
+  },
+  {
+   "start": 68.157,
+   "end": 68.915,
+   "text": "izin."
+  },
+  {
+   "start": 68.935,
+   "end": 69.727,
+   "text": "Jawabannya:"
+  },
+  {
+   "start": 69.747,
+   "end": 70.737,
+   "text": "keamanannya belum bisa"
+  },
+  {
+   "start": 70.757,
+   "end": 72.02,
+   "text": "dipastikan."
+  },
+  {
+   "start": 72.07,
+   "end": 73.634,
+   "text": "Buntal juga ada di laut"
+  },
+  {
+   "start": 73.654,
+   "end": 74.017,
+   "text": "kita."
+  },
+  {
+   "start": 74.037,
+   "end": 75.492,
+   "text": "Tahun 2024 di Pinrang,"
+  },
+  {
+   "start": 75.512,
+   "end": 76.912,
+   "text": "lima nelayan keracunan"
+  },
+  {
+   "start": 76.932,
+   "end": 78.497,
+   "text": "buntal tangkapan sendiri."
+  },
+  {
+   "start": 78.517,
+   "end": 79.898,
+   "text": "Satu meninggal."
+  },
+  {
+   "start": 79.95,
+   "end": 80.627,
+   "text": "Menurutmu,"
+  },
+  {
+   "start": 80.647,
+   "end": 81.637,
+   "text": "Indonesia perlu lisensi"
+  },
+  {
+   "start": 81.657,
+   "end": 82.542,
+   "text": "kayak gini juga?"
+  },
+  {
+   "start": 82.562,
+   "end": 84.069,
+   "text": "Tulis di komentar."
+  }
+ ]
+}

@@ -18,15 +18,20 @@ DNA bersama: `../style-bible.md`. Tema: `../assets/mitos-atau-fakta/theme.py`.
 
 ## Format
 - Durasi 35–50 dtk. Beat: pernyataan mitos → jeda "menurutmu?" 1–1,5 dtk → bukti → **vonis** → alasan sebenarnya → kartu sumber.
+  Tag `beat`: `hook` (mitos) → `kuis` → `tapi` (bukti+vonis) → `maka` (alasan sebenarnya) → `jawaban` (mekanisme) → `bekal`. Celah utama bergeser dari "benar?" ke "kenapa?".
 - **Vonis jangan ditahan sampai akhir** (penonton yang pergi sebelum vonis pulang membawa mitosnya).
 - Kepercayaan lokal (masuk angin, kerokan, kedutan) dibahas **hormat**, bukan "bodoh".
 - CTA: "Kamu tim mitos atau fakta?"
+
+- **Penutup `verdict`: kartu ✗/✓ + "?" berikutnya. Aksen coral-merah (warna vonis).** (`tools/hf/scenes.py` OUTRO_KINDS; theme.py `"outro"`)
 
 ## Daftar episode
 | No | Slug | Judul ID | Judul EN | Status |
 |---|---|---|---|---|
 
 ## Riwayat perubahan
+- 2026-11-09 — penutup khas seri (pemilik: bedakan per seri).
+- 2026-11-09 — pemetaan tag `beat` (template 8 beat umum).
 - 2026-11-07 — diisi dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
 - 2026-11-07 — peran jadi rotasi harian (permintaan pemilik).
 - 2026-11-07 — tambah bagian gaya visual per seri (permintaan pemilik).

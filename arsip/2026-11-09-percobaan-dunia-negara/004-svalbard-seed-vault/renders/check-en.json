@@ -1,0 +1,520 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"globe\"> is a timeline element that contains nested <canvas id=\"globe-canvas\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#globe",
+        "dataAttributes": {},
+        "sourceFile": "/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/004-svalbard-seed-vault/composition/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"globe\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 1104 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/004-svalbard-seed-vault/composition/compositions/captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      }
+    ],
+    "filesScanned": 15
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 13,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-h00\" is 5.02s but its slot (data-duration) is 5.28s — the slot is shortened to the media length when rendered. Set data-duration to ~5.02s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "79.13",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-h01\" is 2.23s but its slot (data-duration) is 2.53s — the slot is shortened to the media length when rendered. Set data-duration to ~2.23s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "79.13",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-g01\" is 7.62s but its slot (data-duration) is 7.86s — the slot is shortened to the media length when rendered. Set data-duration to ~7.62s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "79.13",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s01\" is 4.74s but its slot (data-duration) is 5.04s — the slot is shortened to the media length when rendered. Set data-duration to ~4.74s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "79.13",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s02\" is 4.13s but its slot (data-duration) is 4.43s — the slot is shortened to the media length when rendered. Set data-duration to ~4.13s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "79.13",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s03\" is 3.20s but its slot (data-duration) is 3.50s — the slot is shortened to the media length when rendered. Set data-duration to ~3.20s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "79.13",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s04\" is 6.73s but its slot (data-duration) is 6.98s — the slot is shortened to the media length when rendered. Set data-duration to ~6.73s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "79.13",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s05\" is 7.06s but its slot (data-duration) is 7.30s — the slot is shortened to the media length when rendered. Set data-duration to ~7.06s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "79.13",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s06\" is 3.02s but its slot (data-duration) is 3.32s — the slot is shortened to the media length when rendered. Set data-duration to ~3.02s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "79.13",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s07\" is 6.36s but its slot (data-duration) is 6.66s — the slot is shortened to the media length when rendered. Set data-duration to ~6.36s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "79.13",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s08\" is 9.10s but its slot (data-duration) is 9.36s — the slot is shortened to the media length when rendered. Set data-duration to ~9.10s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "79.13",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s09\" is 8.54s but its slot (data-duration) is 8.85s — the slot is shortened to the media length when rendered. Set data-duration to ~8.54s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "79.13",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-x01\" is 3.34s but its slot (data-duration) is 3.64s — the slot is shortened to the media length when rendered. Set data-duration to ~3.34s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "79.13",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 79.13,
+    "samples": [
+      4.396,
+      13.188,
+      21.981,
+      30.773,
+      39.565,
+      48.357,
+      57.149,
+      65.942,
+      74.734
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.65:1; WCAG AA requires 3:1.",
+        "text": "OPENED",
+        "fg": "rgb(255,111,145)",
+        "bg": "rgb(255,255,255)",
+        "ratio": 2.65,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(238,104,135)",
+        "large": true,
+        "selector": "#h00-e",
+        "dataAttributes": {},
+        "sourceFile": "compositions/h00.html",
+        "bbox": {
+          "x": 80,
+          "y": 397.890625,
+          "width": 278.234375,
+          "height": 81.890625
+        },
+        "time": 4.396,
+        "times": [
+          4.396
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.65:1; WCAG AA requires 3:1.",
+        "text": "GOT IN",
+        "fg": "rgb(255,111,145)",
+        "bg": "rgb(255,255,255)",
+        "ratio": 2.65,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(238,104,135)",
+        "large": true,
+        "selector": "#s08-e",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s08.html",
+        "bbox": {
+          "x": 459.640625,
+          "y": 316,
+          "width": 240.640625,
+          "height": 81.890625
+        },
+        "time": 57.149,
+        "times": [
+          57.149
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      4.396,
+      21.981,
+      39.565,
+      57.149,
+      74.734
+    ],
+    "checked": 29,
+    "passed": 27
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"2015\" renders at 15 px for 4.62 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "2015",
+        "selector": "#h00-b > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/h00.html",
+        "bbox": {
+          "x": 505.35,
+          "y": 1113.45,
+          "width": 36.47,
+          "height": 21.77
+        },
+        "time": 0.925,
+        "times": [
+          0.925
+        ],
+        "fontPx": 14.9,
+        "floorPx": 28,
+        "seconds": 4.623,
+        "elements": [
+          {
+            "selector": "#h00-b > text:nth-of-type(1)",
+            "text": "2015",
+            "fontPx": 14.9,
+            "time": 0.925,
+            "seconds": 4.623
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"2015\" (1 word) is on screen 0.07 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "2015",
+        "selector": "#h00-b > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/h00.html",
+        "bbox": {
+          "x": 518.57,
+          "y": 1166.85,
+          "width": 50.289999999999964,
+          "height": 30.029999999999973
+        },
+        "time": 1.14,
+        "words": 1,
+        "seconds": 0.066,
+        "floorSeconds": 0.4
+      }
+    ],
+    "enabled": true,
+    "step": 0.1319999999999999,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "e1bf07e8-e48a-47e0-9595-3c1e3ec0d432",
+    "revision": "f023ebc4-07a3-45a6-9a32-f00db2dcdc9b",
+    "report": "/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/004-svalbard-seed-vault/composition/.hyperframes/artifacts/checks/e1bf07e8-e48a-47e0-9595-3c1e3ec0d432.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.19",
+    "latestVersion": "0.9.23",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-08T16:49:22.508Z",
+    "skillsOutdated": 0,
+    "skillsMissing": 0
+  }
+}

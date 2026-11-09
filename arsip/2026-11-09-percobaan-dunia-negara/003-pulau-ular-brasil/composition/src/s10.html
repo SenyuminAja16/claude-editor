@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s10" data-width="1080" data-height="1920">
+    <div class="stage" id="s10-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+<rect x="80" y="600" width="360" height="560" rx="46" fill="#0B1D2E" stroke="#F6EFE3" stroke-width="7"/><rect x="102" y="660" width="316" height="450" rx="16" fill="#F6EFE3"/><rect x="210.0" y="624" width="100" height="14" rx="7" fill="#3A506B"/>
+<g id="s10-p"><rect x="110" y="740" width="300" height="90" rx="16" fill="#FFFFFF" stroke="#0B1D2E" stroke-width="4"/>
+  <text x="260" y="798" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="30" fill="#0B1D2E">PALING seram!</text></g>
+<g id="s10-v"><g id="s10-vc"><rect x="130.0" y="895.0" width="260" height="70" rx="35.0" fill="#FFD166" stroke="#0B1D2E" stroke-width="5"/><text x="260" y="942" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="34" fill="#0B1D2E">jutaan views</text></g></g>
+<path id="s10-ar" d="M470 900 L560 900" stroke="#F6EFE3" stroke-width="10" stroke-linecap="round"/>
+<path id="s10-arh" d="M540 878 L566 900 L540 922" fill="none" stroke="#F6EFE3" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="s10-R"><rect x="600" y="600" width="410" height="560" rx="22" fill="#F6EFE3" stroke="#0B1D2E" stroke-width="6"/>
+  {{ICON "fluent:pirate-flag", 700, 720, 110}}{{ICON "fluent:money-with-wings", 900, 720, 110}}
+  <path d="M660 1080 L740 1010 L810 1040 L940 880" fill="none" stroke="#E4572E" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" id="s10-ln"/>
+  <text x="805" y="1130" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="40" fill="#0B1D2E">perdagangan ilegal</text></g>
+      </svg>
+      <div class="head"><div class="ttl" id="s10-t">{{T}} <span class="emph" id="s10-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s10-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s10-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s10-p", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.2);
+      tl.fromTo("#s10-v", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.7);
+      tl.fromTo("#s10-ar", { drawSVG: "0% 0%" }, { drawSVG: "0% 100%", duration: 0.3 }, 1.4);
+      tl.fromTo("#s10-arh", { opacity: 0 }, { opacity: 1, duration: 0.1 }, 1.65);
+      tl.fromTo("#s10-R", { x: 80, y: 0, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 1.6);
+      tl.fromTo("#s10-ln", { drawSVG: "0% 0%" }, { drawSVG: "0% 100%", duration: 0.9, ease: "power2.out" }, 2.1);
+      tl.to("#s10-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s10"] = tl;
+    })();
+  </script>
+</template>

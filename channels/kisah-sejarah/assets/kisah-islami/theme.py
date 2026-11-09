@@ -41,3 +41,4 @@ sid.update({
     #handle {{ position: absolute; right: 110px; top: 226px; font: 400 28px/1 "Staat", sans-serif; letter-spacing: 0.1em; color: {LIGHT}; opacity: 0.6; }}""",
 })
 THEME["skins"]["en"]["pal"].update({SKY: "#EFE3C8", NAVY: "#C9BFA8", SAND_D: "#8A6A45", SAND: "#D8C7A3", GOLD: "#C9A24A", LIGHT: "#2B2118"})
+THEME["outro"] = "pages"   # penutup per seri (tools/hf/scenes.py OUTRO_KINDS)

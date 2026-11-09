@@ -36,11 +36,14 @@ DNA bersama: `../style-bible.md`. Tema: `../assets/misteri-sejarah/theme.py`.
   MH370 (sensitif & masih berjalan), framing "pemerintah menutupi" tanpa bukti.
 - Suara: Putra (ID) · Ian (EN, speed 1.0); jeda singkat sebelum tiap petunjuk.
 
+- **Penutup `casefile`: map kasus bertumpuk, kasus berikutnya "?".** (`tools/hf/scenes.py` OUTRO_KINDS; theme.py `"outro"`)
+
 ## Daftar episode
 | No | Channel | Slug | Judul | Status |
 |---|---|---|---|---|
 
 ## Riwayat perubahan
+- 2026-11-09 — penutup khas seri (pemilik: bedakan per seri).
 - 2026-11-07 — penyesuaian sisa setelah AM → MS (cek pemilik: "apakah sudah disesuaikan semuanya?").
 - 2026-11-07 — Lembar Zaman: Asal-Usul Merek juga diganti Misteri Sejarah (pemilik: "yang asal usul merek juga diganti saja deh yang indo" → pilih Misteri Sejarah).
 - 2026-11-07 — dibuat; menggantikan Asal-Usul Merek di Kronika Tales (pemilik: "channelnya akan bagus jika memang membahas misteri" → "gass b").

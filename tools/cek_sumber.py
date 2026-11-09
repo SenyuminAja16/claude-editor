@@ -6,7 +6,7 @@
     --final    sebelum tayang: akses > 60 hari pada klaim yang dipakai naskah = PERINGATAN (fakta bisa berubah)
 
 Klaim inti = klaim yang dirujuk adegan hook atau ≥ 2 adegan di script.json ("klaim": [..]).
-UA jujur, timeout 15 dtk, cache 7 hari di tools/.cache/cek_sumber/. 403/429 = situs memblokir bot → cek manual, bukan mati.
+UA jujur, timeout 15 dtk, cache 7 hari di tools/.cache/cek_sumber/. 401/403/429 = situs memblokir bot → cek manual, bukan mati; 5xx = gangguan sementara (INFO, tidak di-cache).
 """
 import datetime as dt, hashlib, json, re, sys, time, urllib.error, urllib.parse, urllib.request
 sys.path.insert(0, __import__("os").path.dirname(__file__))
@@ -30,12 +30,13 @@ def probe(url):
             break
         except urllib.error.HTTPError as e:
             code = e.code
-            if e.code not in (403, 405, 400):
+            if e.code not in (401, 403, 405, 400):
                 break
         except Exception as e:
             code = f"error:{type(e).__name__}"
         time.sleep(0.5)
-    f.write_text(json.dumps({"code": code}))
+    if not (isinstance(code, int) and code >= 500):  # 5xx = gangguan sementara; jangan di-cache
+        f.write_text(json.dumps({"code": code}))
     return code
 
 
@@ -108,8 +109,10 @@ def main(a):
             codes = {u: probe(u.rstrip(".")) for u in c["urls"]}
             alive = [u for u, k in codes.items() if isinstance(k, int) and k < 400]
             for u, code in codes.items():
-                if code in (403, 429, 405):
+                if code in (401, 403, 429, 405):
                     add("INFO", f"klaim {n}: {u} → {code} (situs memblokir bot; cek manual di browser).")
+                elif isinstance(code, int) and code >= 500:
+                    add("INFO", f"klaim {n}: {u} → {code} (server sedang error; ulangi nanti, tidak di-cache).")
                 elif not (isinstance(code, int) and code < 400):
                     dead += 1
                     lv = "GAGAL" if n in use and not alive else "PERINGATAN"

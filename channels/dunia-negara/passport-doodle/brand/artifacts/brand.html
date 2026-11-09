@@ -1,0 +1,15 @@
+<!doctype html>
+<!-- Brand Passport Doodle v2: ilustrasi Codex (codex/, tanpa teks) + teks Kalam 700. Umum, tanpa nama seri.
+     Varian: ?a=a|b (avatar) &b=a|b (banner). Render: python3 tools/render_brand.py channels/dunia-negara/passport-doodle -->
+<html><head><meta charset="utf-8"></head><body>
+<script>
+const q=new URLSearchParams(location.search);
+window.CFG={avatar:'codex/avatar-'+(q.get('a')||'a')+'.png', banner:'codex/banner-'+(q.get('b')||'a')+'.png',
+  title:'Passport Doodle', slogan:'one country · one weird story · every day',
+  font:{family:'Kalam',weight:700,url:'../../../../../library/hf-base/assets/fonts/kalam-latin-700-normal.woff2'},
+  sloganFont:{family:'Kalam7',weight:700,url:'../../../../../library/hf-base/assets/fonts/kalam-latin-700-normal.woff2'},
+  ink:'#1D3557', accent:'#FFE66D', accentInk:'#1D3557', ring:'#FFFFFF', halo:'rgba(255,255,255,.9)',
+  titleHighlight:'rgba(255,230,109,.85)', sloganStyle:'tape', bannerFocus:[.5,.5]};
+</script>
+<script src="../../../../../tools/brand_compose.js"></script>
+</body></html>

@@ -13,6 +13,16 @@
 - **Level & tempo narasi:** `tts.py` menyamakan setiap klip ke **−17 LUFS** (acuan musik 0.16) karena kerasnya suara ElevenLabs berbeda jauh
   (Pratama mentah −31 LUFS). Tempo diatur lewat `speed` di `channel.json` dan diukur ulang (`voice.wps`, kata/dtk termasuk jeda) untuk perkiraan
   durasi di `cek_naskah.py`. Ganti suara/speed → ukur ulang wps (contoh: `projects/tes-suara-elevenlabs/`).
+- **Selesai — intonasi (pemilik 2026-11-09, video 001–006):** tempo sudah pas, tapi beberapa bagian kaku/penekanan kurang.
+  Dugaan utama: `tts.py` membuat tiap adegan terpisah tanpa konteks, jadi intonasi tiap klip "mulai dari nol".
+  Rencana uji (sebelum render final apa pun): `previous_text`/`next_text` dari adegan tetangga di permintaan ElevenLabs; turunkan `stability`
+  (±0,35–0,45) + `style` ±0,2; tanda baca/penekanan di `say` (koma, "…", huruf kapital kata kunci); bandingkan `eleven_v3`. Uji A/B di satu video ID + satu EN.
+  **Uji A–E (2026-11-09, 001 ID + 005 EN, salinan scratch):** A sekarang · B + konteks (`"context": true` di set suara, `tts.py` kirim
+  `previous_text`/`next_text`) · C = B + `stability` 0,4 + `style` 0,2 · D = C + tanda baca di `say` (koma, "…", KAPITAL kata kunci; jumlah kata
+  harus sama dengan `vo` agar caption tetap pas) · E = `eleven_v3` + tanda baca (v3 tidak mendukung konteks). Kata kapital tidak dieja per huruf,
+  hanya dipanjangkan. Durasi naik: 001 86→91/93/101/109 dtk, 005 66→68/66/74/75 dtk — "…" menambah jeda, v3 tanpa `speed` lebih lambat.
+  **Hasil: pemilik memilih A (setelan sekarang).** Masalah intonasi ditutup. Standar tetap: `eleven_multilingual_v2`, setelan bawaan
+  (stability 0,5, style 0), tanpa konteks, tanpa tanda baca/kapital penekanan di `say`. Opsi `"context"` tetap ada di `tts.py` bila kelak perlu.
 - **Timing kata:** langsung dari mesin TTS (ElevenLabs `with-timestamps` / Edge WordBoundary) → `words.json`. Whisper **tidak dipakai** di produksi;
   baru perlu bila narasi direkam sendiri (pakai `large-v3-turbo`, sudah ada di laptop).
 - **Musik & SFX:** orisinal atau berlisensi komersial (Openverse CC0, Kenney). Catat di `CREDITS.md`.
@@ -36,6 +46,9 @@ Setelah render HyperFrames, normalkan ke −14 LUFS: `ffmpeg -i in.mp4 -c:v copy
 - Bila kena klaim Content ID atas trek CC0: ajukan sengketa dengan tautan halaman Freesound + lisensi CC0.
 
 ## Riwayat perubahan
+- 2026-11-09 — hasil uji A–E: setelan TTS sekarang (A) yang dipakai (pemilik: "sudah bagus yang awal ternyata").
+- 2026-11-09 — uji intonasi A–E dijalankan; opsi `context` di `tts.py` (pemilik: "oke langsung uji coba ini").
+- 2026-11-09 — masalah terbuka intonasi TTS + rencana uji (pemilik: "beberapa bagian agak kaku… intonasinya kurang pas atau kurang penekanan").
 - 2026-11-08 — timing kata dari TTS, Whisper tidak dipakai (pertanyaan pemilik "untuk model whisper jadinya pakai apa").
 - 2026-11-08 — normalisasi narasi −17 LUFS + tempo per channel (uji pipeline sebelum produksi percobaan).
 - 2026-11-07 — dibuat.

@@ -62,7 +62,8 @@
       "klaim": [
         14,
         7
-      ]
+      ],
+      "beat": "hook"
     },
     {
       "id": "h0e",
@@ -80,7 +81,8 @@
       "klaim": [
         16,
         17
-      ]
+      ],
+      "beat": "hook"
     },
     {
       "id": "s01",
@@ -93,7 +95,8 @@
         "id": "Tanpa tempat sampah?",
         "en": "No bins. Still clean."
       },
-      "klaim": "transisi"
+      "klaim": "transisi",
+      "beat": "janji"
     },
     {
       "id": "s02",
@@ -115,7 +118,8 @@
         15,
         16,
         17
-      ]
+      ],
+      "beat": "janji"
     },
     {
       "id": "s03",
@@ -133,7 +137,8 @@
       },
       "klaim": [
         1
-      ]
+      ],
+      "beat": "kira"
     },
     {
       "id": "t05",
@@ -149,7 +154,8 @@
       "klaim": [
         1,
         2
-      ]
+      ],
+      "beat": "tapi"
     },
     {
       "id": "s04",
@@ -164,7 +170,8 @@
       },
       "klaim": [
         3
-      ]
+      ],
+      "beat": "maka"
     },
     {
       "id": "s05",
@@ -186,7 +193,8 @@
         7,
         8,
         9
-      ]
+      ],
+      "beat": "maka"
     },
     {
       "id": "s06",
@@ -201,7 +209,8 @@
       },
       "klaim": [
         14
-      ]
+      ],
+      "beat": "maka"
     },
     {
       "id": "s07",
@@ -214,7 +223,8 @@
         "id": "Kok tetap bersih?",
         "en": "Still clean. Why?"
       },
-      "klaim": "pertanyaan"
+      "klaim": "pertanyaan",
+      "beat": "tapi"
     },
     {
       "id": "s08",
@@ -230,7 +240,8 @@
       "klaim": [
         10,
         11
-      ]
+      ],
+      "beat": "jawaban"
     },
     {
       "id": "k11",
@@ -253,7 +264,8 @@
       },
       "klaim": [
         12
-      ]
+      ],
+      "beat": "jawaban"
     },
     {
       "id": "s09",
@@ -270,7 +282,8 @@
       },
       "klaim": [
         13
-      ]
+      ],
+      "beat": "twist"
     },
     {
       "id": "s10",
@@ -288,7 +301,8 @@
       },
       "klaim": [
         20
-      ]
+      ],
+      "beat": "twist"
     },
     {
       "id": "s11",
@@ -307,7 +321,8 @@
       "klaim": [
         18,
         19
-      ]
+      ],
+      "beat": "twist"
     },
     {
       "id": "s12",
@@ -322,7 +337,8 @@
         "stamp_id": "SELAYANG JEPANG",
         "stamp_en": "JAPAN · STAMPED"
       },
-      "klaim": "cta"
+      "klaim": "cta",
+      "beat": "bekal"
     }
   ],
   "order": {

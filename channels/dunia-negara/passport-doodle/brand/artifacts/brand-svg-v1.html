@@ -1,0 +1,137 @@
+<!doctype html>
+<!-- Sumber brand Passport Doodle (kulit "buku sketsa traveler", rough.js ber-seed = hasil selalu sama).
+     Render: python3 tools/render_brand.py channels/dunia-negara/passport-doodle   ·  hash: #logo #watermark #banner #fbcover -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Kalam;font-weight:700;src:url(../../../../../library/hf-base/assets/fonts/kalam-latin-700-normal.woff2)}
+html,body{margin:0;background:transparent;overflow:hidden}
+svg{display:block}
+</style>
+<script>var module={exports:{}};</script>
+<script src="../../../../../tools/vendor/rough.cjs.js"></script>
+<script>var rough=module.exports;</script>
+</head><body>
+<svg id="s" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+(()=>{ // dibungkus: rough.cjs.js memakai nama global satu huruf
+const C={ink:'#1D3557',paper:'#FFFFFF',rule:'#C9DDF2',margin:'#FF8FA3',yellow:'#FFE66D',pink:'#FF6F91',blue:'#4D96FF',purple:'#7B2CBF'};
+const SIZES={logo:[800,800],watermark:[300,300],banner:[2560,1440],fbcover:[1640,624]};
+const A=(location.hash||'#logo').slice(1);
+const [W,H]=SIZES[A];
+const NS='http://www.w3.org/2000/svg';
+const svg=document.getElementById('s');
+svg.setAttribute('width',W);svg.setAttribute('height',H);svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+const rc=rough.svg(svg);
+let SEED=7; const o=(x)=>Object.assign({seed:SEED++,roughness:1.3,bowing:1.2},x);
+
+function g(parent,attrs={}){const e=document.createElementNS(NS,'g');for(const k in attrs)e.setAttribute(k,attrs[k]);parent.appendChild(e);return e;}
+function add(parent,node){parent.appendChild(node);return node;}
+function text(parent,str,attrs){const e=document.createElementNS(NS,'text');for(const k in attrs)e.setAttribute(k,attrs[k]);e.textContent=str;parent.appendChild(e);return e;}
+function rr(x,y,w,h,r){return `M${x+r} ${y} H${x+w-r} Q${x+w} ${y} ${x+w} ${y+r} V${y+h-r} Q${x+w} ${y+h} ${x+w-r} ${y+h} H${x+r} Q${x} ${y+h} ${x} ${y+h-r} V${y+r} Q${x} ${y} ${x+r} ${y} Z`;}
+
+// "The Passport" mascot, centred on (0,0), ~300x400.
+function mascot(parent){
+  add(parent,rc.path(rr(-128,-186,290,392,22),o({fill:C.paper,fillStyle:'solid',stroke:C.ink,strokeWidth:6})));
+  add(parent,rc.line(150,-150,150,180,o({stroke:C.rule,strokeWidth:4})));
+  add(parent,rc.path(rr(-150,-200,290,392,26),o({fill:C.blue,fillStyle:'solid',stroke:C.ink,strokeWidth:8})));
+  add(g(parent,{opacity:.22}),rc.path(rr(-150,-200,290,392,26),o({fill:C.ink,fillStyle:'hachure',hachureGap:20,fillWeight:2.5,stroke:'none'})));
+  add(parent,rc.circle(-5,70,124,o({stroke:C.yellow,strokeWidth:7})));
+  add(parent,rc.ellipse(-5,70,52,124,o({stroke:C.yellow,strokeWidth:5})));
+  add(parent,rc.line(-67,70,57,70,o({stroke:C.yellow,strokeWidth:5})));
+  text(parent,'PASSPORT',{x:-5,y:172,'text-anchor':'middle','font-family':'Kalam','font-weight':700,'font-size':38,fill:C.yellow,'letter-spacing':3});
+  add(parent,rc.ellipse(-102,-38,46,28,o({fill:C.pink,fillStyle:'solid',stroke:'none'})));
+  add(parent,rc.ellipse(92,-38,46,28,o({fill:C.pink,fillStyle:'solid',stroke:'none'})));
+  for(const [x,px] of [[-60,-50],[48,58]]){
+    add(parent,rc.circle(x,-96,76,o({fill:C.paper,fillStyle:'solid',stroke:C.ink,strokeWidth:6})));
+    add(parent,rc.circle(px,-90,32,o({fill:C.ink,fillStyle:'solid',stroke:C.ink,strokeWidth:2,roughness:.6})));
+    add(parent,rc.circle(px+6,-97,9,o({fill:C.paper,fillStyle:'solid',stroke:'none',roughness:.2})));
+  }
+  add(parent,rc.path('M -44 -34 Q -6 6 34 -34',o({stroke:C.ink,strokeWidth:7})));
+}
+function star(parent,x,y,r,col){
+  let d='';for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.45:r;d+=(i?'L':'M')+(x+rr*Math.cos(a)).toFixed(1)+' '+(y+rr*Math.sin(a)).toFixed(1);}
+  add(parent,rc.path(d+'Z',o({fill:col,fillStyle:'solid',stroke:C.ink,strokeWidth:3,roughness:.8})));
+}
+function plane(parent,x,y,rot,s){
+  const p=g(parent,{transform:`translate(${x} ${y}) rotate(${rot}) scale(${s})`});
+  add(p,rc.path('M 0 0 L -100 -42 L -70 0 L -100 42 Z',o({fill:C.paper,fillStyle:'solid',stroke:C.ink,strokeWidth:6})));
+  add(p,rc.path('M 0 0 L -70 0 L -86 22',o({stroke:C.ink,strokeWidth:5})));
+}
+// Emblem in an 800x800 box.
+function emblem(parent,{paper=true}={}){
+  const defs=document.createElementNS(NS,'defs');
+  defs.innerHTML=`<path id="pt" d="M 98,400 A 302,302 0 0 1 702,400"/><path id="pb" d="M 54,400 A 346,346 0 0 0 746,400"/>`;
+  parent.appendChild(defs);
+  if(paper)add(parent,rc.circle(400,400,750,o({fill:C.paper,fillStyle:'solid',stroke:'none',roughness:.4})));
+  add(parent,rc.circle(400,400,560,o({fill:C.yellow,fillStyle:'zigzag',fillWeight:28,hachureGap:20,hachureAngle:-35,stroke:'none'})));
+  add(parent,rc.circle(400,400,720,o({stroke:C.ink,strokeWidth:9})));
+  add(parent,rc.circle(400,400,576,o({stroke:C.ink,strokeWidth:4})));
+  const t=g(parent,{'font-family':'Kalam','font-weight':700,'font-size':40,fill:C.ink,'letter-spacing':5});
+  t.innerHTML=`<text><textPath href="#pt" startOffset="50%" text-anchor="middle">PASSPORT DOODLE</textPath></text>
+               <text><textPath href="#pb" startOffset="50%" text-anchor="middle">NEW STAMP DAILY</textPath></text>`;
+  star(parent,66,400,16,C.pink);star(parent,734,400,16,C.pink);
+  mascot(g(parent,{transform:'translate(400 412) rotate(-8) scale(.98)'}));
+}
+// Series stamps (doodle versions of the series shapes).
+function stampCircle(parent,x,y,s,rot){
+  const p=g(parent,{transform:`translate(${x} ${y}) rotate(${rot}) scale(${s})`,opacity:.9});
+  add(p,rc.circle(0,0,260,o({stroke:C.blue,strokeWidth:8})));add(p,rc.circle(0,0,216,o({stroke:C.blue,strokeWidth:4})));
+  const t=g(p,{'font-family':'Kalam','font-weight':700,fill:C.blue,'text-anchor':'middle'});
+  text(t,'ONLY IN',{y:-22,'font-size':38});text(t,'THIS COUNTRY',{y:16,'font-size':26});text(t,'#001',{y:58,'font-size':28});
+}
+function stampRect(parent,x,y,s,rot){
+  const p=g(parent,{transform:`translate(${x} ${y}) rotate(${rot}) scale(${s})`,opacity:.9});
+  add(p,rc.rectangle(-190,-80,380,160,o({stroke:C.purple,strokeWidth:8})));add(p,rc.rectangle(-170,-60,340,120,o({stroke:C.purple,strokeWidth:4})));
+  const t=g(p,{'font-family':'Kalam','font-weight':700,fill:C.purple,'text-anchor':'middle'});
+  text(t,'WEIRD',{y:-6,'font-size':46,'letter-spacing':4});text(t,'LAWS',{y:40,'font-size':46,'letter-spacing':4});
+}
+function stampOval(parent,x,y,s,rot){
+  const p=g(parent,{transform:`translate(${x} ${y}) rotate(${rot}) scale(${s})`,opacity:.9});
+  let d='';for(let i=0;i<=60;i++){const a=i/60*2*Math.PI,r=i%2?1:1.07;d+=(i?'L':'M')+(200*r*Math.cos(a)).toFixed(1)+' '+(105*r*Math.sin(a)).toFixed(1);}
+  add(p,rc.path(d+'Z',o({stroke:C.ink,strokeWidth:6,roughness:.8})));add(p,rc.ellipse(0,0,340,160,o({stroke:C.ink,strokeWidth:4})));
+  const t=g(p,{'font-family':'Kalam','font-weight':700,fill:C.ink,'text-anchor':'middle'});
+  text(t,'UNSOLVED',{y:16,'font-size':52,'letter-spacing':4});
+}
+function paper(parent,marginX){
+  add(parent,rc.rectangle(0,0,W,H,o({fill:C.paper,fillStyle:'solid',stroke:'none',roughness:0})));
+  const step=Math.round(H/24);
+  for(let y=step;y<H;y+=step)add(parent,rc.line(0,y,W,y,o({stroke:C.rule,strokeWidth:3,roughness:.5,bowing:.3})));
+  if(marginX!=null){add(parent,rc.line(marginX,0,marginX,H,o({stroke:C.margin,strokeWidth:4,roughness:.5})));add(parent,rc.line(marginX+12,0,marginX+12,H,o({stroke:C.margin,strokeWidth:3,roughness:.5})));}
+}
+function banner(sx,sy,sw,sh,withLogo){
+  paper(svg,sx-90);
+  const side=sx, ds=Math.min(1.25,side/440), lx=side/2, rx=sx+sw+side/2, cy=sy+sh/2;
+  stampCircle(svg,lx+30*ds,cy-10*ds,ds,-10);
+  add(svg,rc.path(`M ${lx-180*ds} ${cy+170*ds} Q ${sx-30} ${cy+230*ds} ${sx-60} ${cy-150*ds}`,o({stroke:C.ink,strokeWidth:6*ds,strokeLineDash:[18*ds,14*ds]})));
+  plane(svg,sx-60,cy-150*ds,-85,ds*.85);
+  stampRect(svg,rx-20*ds,cy-80*ds,ds*.9,6);
+  stampOval(svg,rx+10*ds,cy+110*ds,ds*.85,-5);
+  star(svg,lx-150*ds,cy-160*ds,20*ds,C.yellow);star(svg,rx+190*ds,cy-200*ds,16*ds,C.pink);
+  let tx=sx,tw=sw;
+  if(withLogo){emblem(g(svg,{transform:`translate(${sx} ${sy}) scale(${sh/800})`}),{paper:false});tx=sx+sh*1.1;tw=sx+sw-tx;}
+  const hl=g(svg), tg=g(svg);
+  const wm=text(tg,'Passport Doodle',{'font-family':'Kalam','font-weight':700,'font-size':200,fill:C.ink});
+  let f=Math.min(200*tw/wm.getBBox().width, sh*.55/0.7); wm.setAttribute('font-size',f);
+  const tag=text(tg,'one country · one weird story · every day',{'font-family':'Kalam','font-weight':700,fill:C.ink});
+  let tf=f*.3; tag.setAttribute('font-size',tf); const tw2=tag.getBBox().width+tf*1.4; if(tw2>tw){tf*=tw/tw2;tag.setAttribute('font-size',tf);}
+  const wmH=f*.7, tapeH=tf*1.6, gap=f*.22, top=sy+(sh-(wmH+gap+tapeH))/2;
+  const wmW=wm.getBBox().width, x0=withLogo?tx:tx+(tw-wmW)/2;
+  wm.setAttribute('x',x0); wm.setAttribute('y',top+wmH);
+  add(hl,rc.rectangle(x0-10,top+wmH*.45,wmW+20,wmH*.6,o({fill:C.yellow,fillStyle:'zigzag',fillWeight:f*.16,hachureGap:f*.12,hachureAngle:-20,stroke:'none'})));
+  const tagW=tag.getBBox().width, pw=tagW+tf*1.4, px=withLogo?x0+tf*.4:tx+(tw-pw)/2, py=top+wmH+gap;
+  const tape=g(tg,{transform:`rotate(-2 ${px+pw/2} ${py+tapeH/2})`}); tg.insertBefore(tape,tag);
+  let d=`M ${px} ${py}`;for(let i=1;i<=6;i++)d+=` L ${px+(i%2?8:-4)} ${py+tapeH*i/6}`;d+=` L ${px+pw} ${py+tapeH}`;for(let i=5;i>=0;i--)d+=` L ${px+pw+(i%2?-8:4)} ${py+tapeH*i/6}`;
+  add(tape,rc.path(d+' Z',o({fill:C.yellow,fillStyle:'solid',stroke:'none',roughness:.3})));
+  tape.setAttribute('opacity',.9); tape.appendChild(tag);
+  tag.setAttribute('x',px+tf*.7); tag.setAttribute('y',py+tapeH/2+tf*.32);
+}
+
+document.fonts.load('700 40px Kalam').then(()=>{
+  if(A==='logo'){paper(svg,null);emblem(svg,{paper:false});}
+  if(A==='watermark')emblem(g(svg,{transform:`scale(${300/800})`}));
+  if(A==='banner')banner(662,551,1235,338,true);
+  if(A==='fbcover')banner(400,170,840,250,false);
+  document.title='ready';
+});
+})();
+</script></body></html>

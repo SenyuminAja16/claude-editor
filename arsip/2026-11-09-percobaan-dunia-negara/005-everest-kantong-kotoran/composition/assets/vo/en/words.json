@@ -1,0 +1,986 @@
+{
+ "h00": [
+  {
+   "text": "You've",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "text": "just",
+   "start": 0.279,
+   "end": 0.418
+  },
+  {
+   "text": "climbed",
+   "start": 0.464,
+   "end": 0.755
+  },
+  {
+   "text": "Mount",
+   "start": 0.778,
+   "end": 0.987
+  },
+  {
+   "text": "Everest.",
+   "start": 1.057,
+   "end": 1.521
+  },
+  {
+   "text": "Now",
+   "start": 1.602,
+   "end": 1.765
+  },
+  {
+   "text": "someone",
+   "start": 1.823,
+   "end": 2.09
+  },
+  {
+   "text": "hands",
+   "start": 2.125,
+   "end": 2.322
+  },
+  {
+   "text": "you",
+   "start": 2.345,
+   "end": 2.426
+  },
+  {
+   "text": "a",
+   "start": 2.485,
+   "end": 2.519
+  },
+  {
+   "text": "bag.",
+   "start": 2.566,
+   "end": 3.251
+  }
+ ],
+ "h01": [
+  {
+   "text": "It's",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "text": "for",
+   "start": 0.267,
+   "end": 0.418
+  },
+  {
+   "text": "your",
+   "start": 0.476,
+   "end": 0.604
+  },
+  {
+   "text": "poop.",
+   "start": 0.673,
+   "end": 1.149
+  },
+  {
+   "text": "And",
+   "start": 1.324,
+   "end": 1.474
+  },
+  {
+   "text": "they",
+   "start": 1.521,
+   "end": 1.625
+  },
+  {
+   "text": "check",
+   "start": 1.683,
+   "end": 1.892
+  },
+  {
+   "text": "it",
+   "start": 1.927,
+   "end": 1.974
+  },
+  {
+   "text": "when",
+   "start": 1.997,
+   "end": 2.09
+  },
+  {
+   "text": "you",
+   "start": 2.125,
+   "end": 2.194
+  },
+  {
+   "text": "come",
+   "start": 2.264,
+   "end": 2.461
+  },
+  {
+   "text": "back.",
+   "start": 2.496,
+   "end": 3.065
+  }
+ ],
+ "g01": [
+  {
+   "text": "This",
+   "start": 0.0,
+   "end": 0.39
+  },
+  {
+   "text": "is",
+   "start": 0.424,
+   "end": 0.684
+  },
+  {
+   "text": "Nepal's",
+   "start": 0.706,
+   "end": 1.291
+  },
+  {
+   "text": "rule",
+   "start": 1.342,
+   "end": 1.732
+  },
+  {
+   "text": "for",
+   "start": 1.766,
+   "end": 2.091
+  },
+  {
+   "text": "Everest",
+   "start": 2.119,
+   "end": 2.704
+  },
+  {
+   "text": "and",
+   "start": 2.755,
+   "end": 3.08
+  },
+  {
+   "text": "its",
+   "start": 3.108,
+   "end": 3.433
+  },
+  {
+   "text": "neighbour,",
+   "start": 3.461,
+   "end": 4.241
+  },
+  {
+   "text": "Lhotse.",
+   "start": 4.309,
+   "end": 4.894
+  },
+  {
+   "text": "Since",
+   "start": 4.945,
+   "end": 5.4
+  },
+  {
+   "text": "2024,",
+   "start": 5.439,
+   "end": 5.894
+  },
+  {
+   "text": "above",
+   "start": 5.934,
+   "end": 6.389
+  },
+  {
+   "text": "base",
+   "start": 6.428,
+   "end": 6.818
+  },
+  {
+   "text": "camp,",
+   "start": 6.852,
+   "end": 7.307
+  },
+  {
+   "text": "your",
+   "start": 7.347,
+   "end": 7.737
+  },
+  {
+   "text": "waste",
+   "start": 7.77,
+   "end": 8.225
+  },
+  {
+   "text": "comes",
+   "start": 8.265,
+   "end": 8.72
+  },
+  {
+   "text": "down",
+   "start": 8.759,
+   "end": 9.149
+  },
+  {
+   "text": "with",
+   "start": 9.183,
+   "end": 9.573
+  },
+  {
+   "text": "you.",
+   "start": 9.607,
+   "end": 9.997
+  }
+ ],
+ "s01": [
+  {
+   "text": "Why?",
+   "start": 0.0,
+   "end": 0.511
+  },
+  {
+   "text": "The",
+   "start": 0.627,
+   "end": 0.766
+  },
+  {
+   "text": "local",
+   "start": 0.836,
+   "end": 1.126
+  },
+  {
+   "text": "council",
+   "start": 1.196,
+   "end": 1.567
+  },
+  {
+   "text": "chief",
+   "start": 1.625,
+   "end": 1.869
+  },
+  {
+   "text": "put",
+   "start": 1.927,
+   "end": 2.078
+  },
+  {
+   "text": "it",
+   "start": 2.113,
+   "end": 2.171
+  },
+  {
+   "text": "bluntly:",
+   "start": 2.206,
+   "end": 2.728
+  },
+  {
+   "text": "our",
+   "start": 3.053,
+   "end": 3.262
+  },
+  {
+   "text": "mountains",
+   "start": 3.379,
+   "end": 3.831
+  },
+  {
+   "text": "have",
+   "start": 3.855,
+   "end": 3.982
+  },
+  {
+   "text": "begun",
+   "start": 4.005,
+   "end": 4.249
+  },
+  {
+   "text": "to",
+   "start": 4.296,
+   "end": 4.354
+  },
+  {
+   "text": "stink.",
+   "start": 4.447,
+   "end": 5.155
+  }
+ ],
+ "s02": [
+  {
+   "text": "Up",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "text": "there,",
+   "start": 0.221,
+   "end": 0.418
+  },
+  {
+   "text": "it's",
+   "start": 0.441,
+   "end": 0.557
+  },
+  {
+   "text": "so",
+   "start": 0.592,
+   "end": 0.72
+  },
+  {
+   "text": "cold",
+   "start": 0.836,
+   "end": 1.091
+  },
+  {
+   "text": "that",
+   "start": 1.126,
+   "end": 1.254
+  },
+  {
+   "text": "poop",
+   "start": 1.3,
+   "end": 1.544
+  },
+  {
+   "text": "doesn't",
+   "start": 1.614,
+   "end": 1.858
+  },
+  {
+   "text": "break",
+   "start": 1.892,
+   "end": 2.101
+  },
+  {
+   "text": "down.",
+   "start": 2.159,
+   "end": 2.566
+  },
+  {
+   "text": "It",
+   "start": 2.647,
+   "end": 2.775
+  },
+  {
+   "text": "just",
+   "start": 2.833,
+   "end": 2.984
+  },
+  {
+   "text": "stays.",
+   "start": 3.042,
+   "end": 3.657
+  },
+  {
+   "text": "And",
+   "start": 3.831,
+   "end": 3.971
+  },
+  {
+   "text": "the",
+   "start": 4.017,
+   "end": 4.087
+  },
+  {
+   "text": "snow's",
+   "start": 4.133,
+   "end": 4.458
+  },
+  {
+   "text": "too",
+   "start": 4.505,
+   "end": 4.667
+  },
+  {
+   "text": "thin",
+   "start": 4.725,
+   "end": 4.911
+  },
+  {
+   "text": "to",
+   "start": 4.969,
+   "end": 5.027
+  },
+  {
+   "text": "dig",
+   "start": 5.074,
+   "end": 5.236
+  },
+  {
+   "text": "a",
+   "start": 5.283,
+   "end": 5.317
+  },
+  {
+   "text": "hole.",
+   "start": 5.387,
+   "end": 5.991
+  }
+ ],
+ "s03": [
+  {
+   "text": "One",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "text": "estimate:",
+   "start": 0.221,
+   "end": 0.639
+  },
+  {
+   "text": "about",
+   "start": 0.673,
+   "end": 0.987
+  },
+  {
+   "text": "three",
+   "start": 1.045,
+   "end": 1.358
+  },
+  {
+   "text": "tonnes",
+   "start": 1.416,
+   "end": 1.73
+  },
+  {
+   "text": "of",
+   "start": 1.776,
+   "end": 1.846
+  },
+  {
+   "text": "human",
+   "start": 1.892,
+   "end": 2.159
+  },
+  {
+   "text": "waste",
+   "start": 2.218,
+   "end": 2.519
+  },
+  {
+   "text": "between",
+   "start": 2.554,
+   "end": 2.844
+  },
+  {
+   "text": "Camp",
+   "start": 2.902,
+   "end": 3.193
+  },
+  {
+   "text": "1",
+   "start": 3.309,
+   "end": 3.564
+  },
+  {
+   "text": "and",
+   "start": 3.611,
+   "end": 3.75
+  },
+  {
+   "text": "Camp",
+   "start": 3.808,
+   "end": 4.075
+  },
+  {
+   "text": "4.",
+   "start": 4.145,
+   "end": 4.505
+  },
+  {
+   "text": "Half",
+   "start": 4.714,
+   "end": 4.992
+  },
+  {
+   "text": "of",
+   "start": 5.05,
+   "end": 5.108
+  },
+  {
+   "text": "it",
+   "start": 5.166,
+   "end": 5.236
+  },
+  {
+   "text": "at",
+   "start": 5.271,
+   "end": 5.329
+  },
+  {
+   "text": "Camp",
+   "start": 5.375,
+   "end": 5.642
+  },
+  {
+   "text": "4,",
+   "start": 5.712,
+   "end": 6.084
+  },
+  {
+   "text": "the",
+   "start": 6.118,
+   "end": 6.246
+  },
+  {
+   "text": "highest.",
+   "start": 6.316,
+   "end": 7.152
+  }
+ ],
+ "s04": [
+  {
+   "text": "So",
+   "start": 0.0,
+   "end": 0.231
+  },
+  {
+   "text": "everyone",
+   "start": 0.251,
+   "end": 0.829
+  },
+  {
+   "text": "gets",
+   "start": 0.879,
+   "end": 1.225
+  },
+  {
+   "text": "a",
+   "start": 1.255,
+   "end": 1.429
+  },
+  {
+   "text": "special",
+   "start": 1.444,
+   "end": 1.964
+  },
+  {
+   "text": "bag.",
+   "start": 2.009,
+   "end": 2.355
+  },
+  {
+   "text": "A",
+   "start": 2.385,
+   "end": 2.559
+  },
+  {
+   "text": "powder",
+   "start": 2.574,
+   "end": 3.036
+  },
+  {
+   "text": "inside",
+   "start": 3.076,
+   "end": 3.538
+  },
+  {
+   "text": "turns",
+   "start": 3.578,
+   "end": 3.982
+  },
+  {
+   "text": "it",
+   "start": 4.017,
+   "end": 4.248
+  },
+  {
+   "text": "solid",
+   "start": 4.269,
+   "end": 4.673
+  },
+  {
+   "text": "and",
+   "start": 4.708,
+   "end": 4.997
+  },
+  {
+   "text": "almost",
+   "start": 5.022,
+   "end": 5.484
+  },
+  {
+   "text": "odourless.",
+   "start": 5.524,
+   "end": 6.217
+  },
+  {
+   "text": "About",
+   "start": 6.277,
+   "end": 6.681
+  },
+  {
+   "text": "8,000",
+   "start": 6.717,
+   "end": 7.121
+  },
+  {
+   "text": "were",
+   "start": 7.156,
+   "end": 7.503
+  },
+  {
+   "text": "ordered",
+   "start": 7.533,
+   "end": 8.052
+  },
+  {
+   "text": "from",
+   "start": 8.098,
+   "end": 8.444
+  },
+  {
+   "text": "the",
+   "start": 8.474,
+   "end": 8.763
+  },
+  {
+   "text": "US.",
+   "start": 8.788,
+   "end": 9.077
+  }
+ ],
+ "s05": [
+  {
+   "text": "And",
+   "start": 0.0,
+   "end": 0.257
+  },
+  {
+   "text": "yes,",
+   "start": 0.279,
+   "end": 0.588
+  },
+  {
+   "text": "they",
+   "start": 0.615,
+   "end": 0.923
+  },
+  {
+   "text": "check.",
+   "start": 0.95,
+   "end": 1.361
+  },
+  {
+   "text": "Each",
+   "start": 1.397,
+   "end": 1.705
+  },
+  {
+   "text": "bag",
+   "start": 1.732,
+   "end": 1.989
+  },
+  {
+   "text": "costs",
+   "start": 2.011,
+   "end": 2.371
+  },
+  {
+   "text": "580",
+   "start": 2.402,
+   "end": 2.659
+  },
+  {
+   "text": "rupees.",
+   "start": 2.682,
+   "end": 3.144
+  },
+  {
+   "text": "Don't",
+   "start": 3.184,
+   "end": 3.544
+  },
+  {
+   "text": "bring",
+   "start": 3.575,
+   "end": 3.935
+  },
+  {
+   "text": "it",
+   "start": 3.966,
+   "end": 4.172
+  },
+  {
+   "text": "back,",
+   "start": 4.19,
+   "end": 4.55
+  },
+  {
+   "text": "and",
+   "start": 4.581,
+   "end": 4.838
+  },
+  {
+   "text": "you",
+   "start": 4.86,
+   "end": 5.117
+  },
+  {
+   "text": "don't",
+   "start": 5.14,
+   "end": 5.499
+  },
+  {
+   "text": "get",
+   "start": 5.531,
+   "end": 5.788
+  },
+  {
+   "text": "your",
+   "start": 5.81,
+   "end": 6.118
+  },
+  {
+   "text": "garbage",
+   "start": 6.145,
+   "end": 6.608
+  },
+  {
+   "text": "certificate.",
+   "start": 6.648,
+   "end": 7.367
+  }
+ ],
+ "s06": [
+  {
+   "text": "But",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "text": "Nepal",
+   "start": 0.221,
+   "end": 0.488
+  },
+  {
+   "text": "wasn't",
+   "start": 0.557,
+   "end": 0.824
+  },
+  {
+   "text": "done.",
+   "start": 0.859,
+   "end": 1.44
+  }
+ ],
+ "s07": [
+  {
+   "text": "In",
+   "start": 0.0,
+   "end": 0.206
+  },
+  {
+   "text": "2026,",
+   "start": 0.224,
+   "end": 0.584
+  },
+  {
+   "text": "your",
+   "start": 0.616,
+   "end": 0.925
+  },
+  {
+   "text": "own",
+   "start": 0.951,
+   "end": 1.209
+  },
+  {
+   "text": "bags",
+   "start": 1.231,
+   "end": 1.54
+  },
+  {
+   "text": "aren't",
+   "start": 1.567,
+   "end": 1.979
+  },
+  {
+   "text": "allowed",
+   "start": 2.015,
+   "end": 2.478
+  },
+  {
+   "text": "anymore.",
+   "start": 2.519,
+   "end": 3.033
+  },
+  {
+   "text": "Only",
+   "start": 3.078,
+   "end": 3.387
+  },
+  {
+   "text": "the",
+   "start": 3.414,
+   "end": 3.671
+  },
+  {
+   "text": "official",
+   "start": 3.694,
+   "end": 4.209
+  },
+  {
+   "text": "ones.",
+   "start": 4.254,
+   "end": 4.614
+  },
+  {
+   "text": "And",
+   "start": 4.645,
+   "end": 4.903
+  },
+  {
+   "text": "you",
+   "start": 4.925,
+   "end": 5.183
+  },
+  {
+   "text": "must",
+   "start": 5.205,
+   "end": 5.514
+  },
+  {
+   "text": "carry",
+   "start": 5.541,
+   "end": 5.901
+  },
+  {
+   "text": "2",
+   "start": 5.933,
+   "end": 6.087
+  },
+  {
+   "text": "kilos",
+   "start": 6.101,
+   "end": 6.461
+  },
+  {
+   "text": "of",
+   "start": 6.492,
+   "end": 6.698
+  },
+  {
+   "text": "trash",
+   "start": 6.716,
+   "end": 7.077
+  },
+  {
+   "text": "down",
+   "start": 7.108,
+   "end": 7.417
+  },
+  {
+   "text": "from",
+   "start": 7.444,
+   "end": 7.753
+  },
+  {
+   "text": "above",
+   "start": 7.78,
+   "end": 8.14
+  },
+  {
+   "text": "Camp",
+   "start": 8.171,
+   "end": 8.48
+  },
+  {
+   "text": "2.",
+   "start": 8.507,
+   "end": 8.713
+  }
+ ],
+ "s08": [
+  {
+   "text": "That's",
+   "start": 0.0,
+   "end": 0.255
+  },
+  {
+   "text": "on",
+   "start": 0.302,
+   "end": 0.372
+  },
+  {
+   "text": "top",
+   "start": 0.418,
+   "end": 0.592
+  },
+  {
+   "text": "of",
+   "start": 0.639,
+   "end": 0.685
+  },
+  {
+   "text": "the",
+   "start": 0.708,
+   "end": 0.778
+  },
+  {
+   "text": "8",
+   "start": 0.836,
+   "end": 1.045
+  },
+  {
+   "text": "kilos",
+   "start": 1.08,
+   "end": 1.451
+  },
+  {
+   "text": "you",
+   "start": 1.486,
+   "end": 1.567
+  },
+  {
+   "text": "already",
+   "start": 1.683,
+   "end": 2.032
+  },
+  {
+   "text": "had",
+   "start": 2.09,
+   "end": 2.218
+  },
+  {
+   "text": "to",
+   "start": 2.252,
+   "end": 2.299
+  },
+  {
+   "text": "bring",
+   "start": 2.345,
+   "end": 2.566
+  },
+  {
+   "text": "down.",
+   "start": 2.624,
+   "end": 3.251
+  }
+ ],
+ "x01": [
+  {
+   "text": "So,",
+   "start": 0.0,
+   "end": 0.221
+  },
+  {
+   "text": "would",
+   "start": 0.244,
+   "end": 0.418
+  },
+  {
+   "text": "you",
+   "start": 0.453,
+   "end": 0.522
+  },
+  {
+   "text": "still",
+   "start": 0.58,
+   "end": 0.801
+  },
+  {
+   "text": "climb",
+   "start": 0.859,
+   "end": 1.196
+  },
+  {
+   "text": "it?",
+   "start": 1.242,
+   "end": 1.579
+  }
+ ]
+}

@@ -11,7 +11,7 @@ script.json (keys used here):
   episode, series, country {iso2, num, lat, lon, name_id, name_en}, voices, brand? (override), stamp? {id, en},
   order {id: [...], en: [...]}, music? (file in assets/music), globe_from? [lat, lon]
   scenes[]: {id, lang?, type?, p?, vo {id, en}, say?, text {id, en, <key>_id, <key>_en}, hold?, dur?}
-     type = title|compare|counter|timeline|list|map|doc|outro (tools/hf/scenes.py) or "globe" (root Three.js),
+     type = title|compare|counter|timeline|list|map|world|doc|outro (tools/hf/scenes.py) or "globe" (root Three.js),
      no type = hand-written src/<id>.html with {{T}}, {{D}}, {{KEY}}, {{PELANCONG ...}}, {{PERSON ...}},
      {{STAMP ...}}, {{FLAG iso2, x, y, w}}, {{ICON "set:name", x, y, size[, color]}}, {{STAMP1}}/{{STAMP2}}.
      Typed scenes pick a layout variant + entrance per episode (deterministic); force with p.v / p.enter.
@@ -49,7 +49,8 @@ brand.update(cfg.get("brand", {}).get(LANG, {}))
 COUNTRY = cfg.get("country", {})
 ISO2 = COUNTRY.get("iso2", "").lower()
 cx = SC.Ctx(LANG, C, SKIN.get("stamp", THEME.get("stamp", "ring")), seed=str(cfg["episode"]), icon_set=SKIN.get("icon_set"))
-cx.outro = THEME.get("outro")  # "passport" (Dunia & Negara) | "shelf"; default ikut jenis lencana
+cx.outro = THEME.get("outro")  # bentuk penutup per seri (scenes.OUTRO_KINDS); default ikut jenis lencana
+cx.world = THEME.get("world")  # gaya peta dunia 2D per seri: atlas | dossier | radar (scenes.t_world)
 
 wfile = ROOT / "assets/vo" / VSET / "words.json"
 words = json.loads(wfile.read_text()) if wfile.exists() else {}
@@ -127,8 +128,9 @@ ensure_flag(ISO2)
 # ---------- stamp text ----------
 EP = cfg["episode"]
 G = next((x for x in cfg["scenes"] if x.get("type") == "globe"), None)
+GW = G or next((x for x in cfg["scenes"] if x.get("type") == "world"), None)   # sumber teks lencana negara
 st_cfg = cfg.get("stamp") or {}
-line1 = cx.L(st_cfg) if st_cfg else (G and G["text"].get("stamp_" + LANG)) or cx.L(THEME.get("stamp_text", "")) \
+line1 = cx.L(st_cfg) if st_cfg else (GW and GW["text"].get("stamp_" + LANG)) or cx.L(THEME.get("stamp_text", "")) \
     or COUNTRY.get("name_" + LANG, "").upper()
 NO = (cfg.get("nomor") or {}).get(LANG, EP)   # nomor episode per channel (new_video.py), cadangan: nomor folder
 STAMP_TXT = (line1, f"No. {NO}" if LANG == "id" else f"#{NO}")
@@ -172,6 +174,9 @@ for s in cfg["scenes"]:
             kw["stamp_txt"] = STAMP_TXT
         if typ == "outro":
             kw["iso2"] = ISO2 or None
+        if typ == "world":
+            kw.update(stamp_txt=(s.get("text", {}).get("stamp_" + LANG) or STAMP_TXT[0], STAMP_TXT[1]), country=COUNTRY, src=html.escape(s.get("text", {}).get("src_" + LANG, "")),
+                      origin=SC.JAKARTA if LANG == "id" and ISO2 != "id" else None)
         cx.D = T[s["id"]]["dur"]
         if s.get("p", {}).get("flag"):
             ensure_flag(s["p"]["flag"])
@@ -236,7 +241,7 @@ for gi, (g, st, en) in enumerate(cg):
 (ROOT / "compositions/captions.html").write_text(f'''<template>
   <style>
     #root {{ position: absolute; inset: 0; pointer-events: none; }}
-    .cg {{ position: absolute; left: 150px; width: 770px; top: 1090px; display: flex; justify-content: center;
+    .cg {{ position: absolute; left: 150px; width: 770px; top: 1280px; display: flex; justify-content: center;
       opacity: 0; visibility: hidden; overflow: visible; }}
     .cline {{ max-width: 770px; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 6px; }}
 {SKIN["cap_css"]}
@@ -438,9 +443,11 @@ for _fn in _need:
       #paper {{ position: absolute; inset: 0; }}
       #globe {{ position: absolute; inset: 0; }}
       #globe-canvas {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }}
-      #g-title {{ position: absolute; left: 80px; right: 120px; top: 320px; font: 800 74px/1.06 var(--font); color: var(--title); letter-spacing: -0.02em; }}
+      #g-title {{ position: absolute; left: 80px; right: 120px; top: 320px; font: 800 74px/1.06 var(--font); color: var(--title); letter-spacing: -0.02em;
+        -webkit-text-stroke: 14px {C["paper"]}; paint-order: stroke fill; }}  /* halo warna kertas: terbaca di atas daratan globe (tema gelap) */
       #g-title .n {{ color: {C["accent"]}; }}
-      #g-src {{ position: absolute; left: 80px; right: 120px; top: 470px; font: 700 36px/1.2 var(--hand); color: var(--title); opacity: 0.8; }}
+      #g-src {{ position: absolute; left: 80px; right: 120px; top: 470px; font: 700 36px/1.2 var(--hand); color: var(--title); opacity: 0.8;
+        -webkit-text-stroke: 8px {C["paper"]}; paint-order: stroke fill; }}
       #g-stamp {{ position: absolute; inset: 0; }}
     </style>
   </head>

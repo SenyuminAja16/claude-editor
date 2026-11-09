@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920">
+    <div class="stage" id="s01-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+<path d="M80 1180 L420 720 L540 830 L700 600 L1000 1180 Z" fill="#DCE6F2" stroke="#1D3557" stroke-width="7" stroke-linejoin="round"/><path d="M600 740 L700 600 L790 730 L740 700 L700 750 L650 705 Z" fill="#FFFFFF" stroke="#1D3557" stroke-width="5" stroke-linejoin="round"/><path d="M350 820 L420 720 L480 790 L440 775 L410 810 Z" fill="#FFFFFF" stroke="#1D3557" stroke-width="5" stroke-linejoin="round"/>
+<path id="s01-w0" d="M330 760 q -18 -30 0 -60 q 18 -30 0 -60" fill="none" stroke="#2A9D8F" stroke-width="8" stroke-linecap="round"/><path id="s01-w1" d="M376 760 q -18 -30 0 -60 q 18 -30 0 -60" fill="none" stroke="#2A9D8F" stroke-width="8" stroke-linecap="round"/><path id="s01-w2" d="M422 760 q -18 -30 0 -60 q 18 -30 0 -60" fill="none" stroke="#2A9D8F" stroke-width="8" stroke-linecap="round"/><path id="s01-v0" d="M640 640 q -18 -30 0 -60 q 18 -30 0 -60" fill="none" stroke="#2A9D8F" stroke-width="8" stroke-linecap="round"/><path id="s01-v1" d="M686 640 q -18 -30 0 -60 q 18 -30 0 -60" fill="none" stroke="#2A9D8F" stroke-width="8" stroke-linecap="round"/><path id="s01-v2" d="M732 640 q -18 -30 0 -60 q 18 -30 0 -60" fill="none" stroke="#2A9D8F" stroke-width="8" stroke-linecap="round"/>
+<g id="s01-n">{{ICON "fluent:nose", 900, 1060, 150}}</g>
+<g transform="translate(900 1060) rotate(0)"><g id="s01-q"><g transform="translate(0 0)"><g id="s01-x"><path d="M-70 -70 L70 70 M70 -70 L-70 70" stroke="#D62828" stroke-width="14" stroke-linecap="round"/></g></g></g></g>
+      </svg>
+      <div class="head"><div class="ttl" id="s01-t">{{T}} <span class="emph" id="s01-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s01-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s01-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s01-w0", { drawSVG: "0% 0%", opacity: 1 }, { drawSVG: "0% 100%", duration: 0.6, ease: "sine.inOut", repeat: 2, repeatDelay: 0.3 }, 0.30);
+      tl.fromTo("#s01-w1", { drawSVG: "0% 0%", opacity: 1 }, { drawSVG: "0% 100%", duration: 0.6, ease: "sine.inOut", repeat: 2, repeatDelay: 0.3 }, 0.50);
+      tl.fromTo("#s01-w2", { drawSVG: "0% 0%", opacity: 1 }, { drawSVG: "0% 100%", duration: 0.6, ease: "sine.inOut", repeat: 2, repeatDelay: 0.3 }, 0.70);
+      tl.fromTo("#s01-v0", { drawSVG: "0% 0%", opacity: 1 }, { drawSVG: "0% 100%", duration: 0.6, ease: "sine.inOut", repeat: 2, repeatDelay: 0.3 }, 0.60);
+      tl.fromTo("#s01-v1", { drawSVG: "0% 0%", opacity: 1 }, { drawSVG: "0% 100%", duration: 0.6, ease: "sine.inOut", repeat: 2, repeatDelay: 0.3 }, 0.80);
+      tl.fromTo("#s01-v2", { drawSVG: "0% 0%", opacity: 1 }, { drawSVG: "0% 100%", duration: 0.6, ease: "sine.inOut", repeat: 2, repeatDelay: 0.3 }, 1.00);
+      tl.fromTo("#s01-n", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 1.2);
+      tl.fromTo("#s01-q", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.7);
+      tl.fromTo("#s01-n", { x: 0 }, { x: 6, duration: 0.05, yoyo: true, repeat: 5, ease: "sine.inOut" }, 1.9);
+      tl.to("#s01-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s01"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,20 @@
+Ngeh Sains — final image prompt set
+Generation mode: built-in image_gen. No CLI/API fallback.
+
+Shared specification for all four assets:
+Premium bold pop cartoon die-cut stickers for an Indonesian science explainer channel, audience ages 16–34. Friendly, curious, calm, cheerful, never scary, not a kids channel. Thick dark grape-purple #2B1A4A outlines, crisp white sticker borders, subtle offset shadows, restrained soft cel shading, saturated pastel mint #C9F2E7, sky #A7D8FF, lilac #D9C8FF, signature coral #FF5D73 and highlight yellow #FFD23F. White polka dots and faint halftone texture. Absolutely no text, letters, numbers, words, logos, watermarks, brands, real flags or readable writing. No doctors, lab coats, stethoscopes, pills, syringes, blood, gore or realistic organs. Organs are friendly rounded cartoons. No cream paper, passport stamps, doodle or handwriting look.
+
+avatar-a.png — square avatar:
+Coral round soft-disc mascot with gentle dimple, expressive oval eyes and delighted open-mouth aha smile, rounded arms, yellow glowing lightbulb above head with geometric ding rays. Centered die-cut sticker, mint full-bleed background, bold simple silhouette readable at 98px in a circle. Final exported size 1024x1024.
+
+avatar-b.png — square alternative:
+Coral disc mascot on left pointing upward toward a yellow sparkle, small friendly lilac cartoon brain with a smiling face on right. Closely grouped central stickers, sky-blue full-bleed background, bold simple shapes readable at 98px in a circle. Final exported size 1024x1024.
+
+banner-a.png — 1536x1024:
+Use avatar-a as mascot/style reference. Spacious border collage on mint. Exactly one each of smiling heart, smiling brain, lungs, bone, DNA double helix, magnifying glass, atom, lightbulb, water drop, lightning bolt, lilac first-aid-style plus, and coral mascot waving at bottom-left. Reserve exact center rectangle x=384..1152, y=384..640 as plain mint, without stickers, shadows, texture, dots or visible boundary. All decoration belongs near perimeter.
+
+banner-b.png — 1536x1024:
+Use avatar-a as mascot/style reference. Large layered mint, sky and lilac color blocks near perimeter, continuous mint field at center. Coral mascot peeks from right edge, yellow lightbulb above; smiling rounded stomach and eye at top, ear, nose and thermometer-free smiling sun at bottom, lightning and stars near edges. Reserve center x=384..1152, y=384..640 as plain mint with no illustration, shadow, dots, texture or color-block seams.
+Final targeted edit: move the entire mascot, hands, sticker border and shadow about 130px farther right so its leftmost outline is at x=1200 or beyond; restore matching mint where it used to be. Preserve other subjects, styling and composition, keep size 1536x1024, and repeat all no-text and health-content constraints.
+
+Export: retained original generated images; resized avatars with Lanczos only to meet the exact requested 1024x1024 dimensions. Banners copied unchanged from selected generated outputs.

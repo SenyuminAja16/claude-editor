@@ -8,3 +8,4 @@ THEME = K["theme"]("ms", {"id": "MISTERI SEJARAH", "en": "UNSOLVED HISTORY"}, "l
 # belum ada trek "ms": pakai trek misteri CC0 yang sudah ada (sj + tm), urutan tetap
 _mystery = ("mystery", "suspense", "detective", "eerie", "lost-memories", "atmosphere")
 THEME["music_pool"] = [f for f in K["pool"]("sj") + K["pool"]("tm") if any(w in f for w in _mystery)]
+THEME["outro"] = "casefile"   # penutup per seri (tools/hf/scenes.py OUTRO_KINDS)

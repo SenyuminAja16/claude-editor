@@ -1,0 +1,83 @@
+{
+  "id": "005-everest-kantong-kotoran",
+  "pillar": "dunia-negara",
+  "series": "aturan-teraneh",
+  "status": "produksi",
+  "bahasa": [
+    "en"
+  ],
+  "nomor": {
+    "en": "002"
+  },
+  "title": {
+    "en": "On Everest, They Check Your Poop Bag 🇳🇵"
+  },
+  "created": "2026-11-09",
+  "channels": {
+    "passport-doodle": {
+      "language": "en",
+      "uploads": {
+        "youtube": {
+          "url": null,
+          "date": null
+        },
+        "tiktok": {
+          "url": null,
+          "date": null
+        },
+        "instagram": {
+          "url": null,
+          "date": null
+        },
+        "facebook": {
+          "url": null,
+          "date": null
+        }
+      },
+      "metrics": {
+        "48h": {},
+        "7d": {}
+      }
+    }
+  },
+  "history": [
+    {
+      "date": "2026-11-09",
+      "status": "riset",
+      "note": "dibuat"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "naskah",
+      "note": "riset selesai: 9 klaim (7 kuat, 2 sedang), hook EN pola #3"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "storyboard",
+      "note": "naskah EN ±78 dtk lolos cek"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "produksi",
+      "note": "preview + draf MP4 (73,9 dtk, 8 adegan unik)"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "produksi",
+      "note": "final ditahan: intonasi TTS akan diperbaiki (pemilik 2026-11-09); render ulang setelah uji TTS"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "produksi",
+      "note": "draf ulang: globe → peta dunia 2D gaya dossier + outro rulebook, 73,9 dtk"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "produksi",
+      "note": "diarsipkan: pemilik mereset keenam topik percobaan (tidak diunggah)"
+    }
+  ],
+  "kode_topik": "AT-EVR",
+  "topik": "Since 2024, Everest climbers must carry their poop down in bags that get checked — because up there it never breaks down.",
+  "arsip": "2026-11-09"
+}

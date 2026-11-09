@@ -1,0 +1,307 @@
+{
+  "episode": "004",
+  "pillar": "dunia-negara",
+  "series": "cuma-di-negara-ini",
+  "country": {
+    "iso2": "no",
+    "num": "578",
+    "lat": 78.2,
+    "lon": 15.5,
+    "name_id": "Norwegia",
+    "name_en": "Norway"
+  },
+  "default_voice": {
+    "en": "en"
+  },
+  "voices": {
+    "en": {
+      "engine": "elevenlabs",
+      "voice_id": "q0IMILNRPxOgtBTS4taI",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.0
+    },
+    "id-pratama": {
+      "engine": "elevenlabs",
+      "voice_id": "q8qwd1jY2jS3AWOBeq25",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.1
+    }
+  },
+  "order": {
+    "en": [
+      "h00",
+      "h01",
+      "g01",
+      "s01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s08",
+      "s09",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "lang": "en",
+      "dur": 4.5,
+      "vo": {
+        "en": "The world's doomsday seed vault had its first-ever withdrawal in 2015."
+      },
+      "say": {
+        "en": "The world's doomsday seed vault had its first-ever withdrawal in twenty fifteen."
+      },
+      "text": {
+        "en": "The doomsday vault:",
+        "emph_en": "OPENED"
+      },
+      "klaim": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "h01",
+      "lang": "en",
+      "dur": 3,
+      "vo": {
+        "en": "It wasn't for doomsday. It was for a war."
+      },
+      "text": {
+        "en": "Not doomsday.",
+        "emph_en": "A WAR."
+      },
+      "klaim": [
+        6
+      ]
+    },
+    {
+      "id": "g01",
+      "type": "globe",
+      "dur": 5.5,
+      "vo": {
+        "en": "It's in Norway, inside an Arctic mountain. Over 1.4 million seed samples, kept at minus 18 degrees."
+      },
+      "say": {
+        "en": "It's in Norway, inside an Arctic mountain. Over one point four million seed samples, kept at minus eighteen degrees."
+      },
+      "text": {
+        "en": "Svalbard, Norway",
+        "src_en": "Crop Trust 2026 · The Guardian 2020",
+        "stamp_en": "NORWAY"
+      },
+      "klaim": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "s01",
+      "dur": 5,
+      "vo": {
+        "en": "The rules are very Norwegian. Norway pays for storage, but can't open your box."
+      },
+      "text": {
+        "en": "Norway pays.",
+        "emph_en": "Can't open it.",
+        "src_en": "Deposit Agreement, Art. 4.1"
+      },
+      "klaim": [
+        4
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "doc",
+      "dur": 6,
+      "p": {
+        "head": {
+          "en": "DEPOSIT AGREEMENT"
+        },
+        "lines": {
+          "en": [
+            "Storage: Norway pays",
+            "Boxes: stay sealed",
+            "Withdraw: owner only"
+          ]
+        },
+        "hl": 2,
+        "stamp": {
+          "en": "SEALED"
+        }
+      },
+      "vo": {
+        "en": "The boxes stay sealed, and only whoever put them in can take them out."
+      },
+      "text": {
+        "en": "The rules",
+        "src_en": "Deposit Agreement · Crop Trust"
+      },
+      "klaim": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "s03",
+      "dur": 3,
+      "vo": {
+        "en": "Basically, a safe-deposit box for the world's crops."
+      },
+      "text": {
+        "en": "A safe-deposit box",
+        "emph_en": "for crops"
+      },
+      "klaim": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "map",
+      "dur": 6,
+      "p": {
+        "iso": "sy",
+        "pins": [
+          {
+            "lon": 37.16,
+            "lat": 36.2,
+            "label": {
+              "en": "Aleppo genebank"
+            }
+          }
+        ]
+      },
+      "vo": {
+        "en": "Then came the war in Syria. By 2015, a major seed bank in Aleppo couldn't operate anymore."
+      },
+      "say": {
+        "en": "Then came the war in Syria. By twenty fifteen, a major seed bank in Aleppo couldn't operate anymore."
+      },
+      "text": {
+        "en": "Aleppo, 2015",
+        "src_en": "Svalbard Global Seed Vault, 2019"
+      },
+      "klaim": [
+        6
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "counter",
+      "dur": 5.5,
+      "p": {
+        "to": 38073,
+        "from": 0,
+        "unit": {
+          "en": "seed samples → Lebanon & Morocco"
+        },
+        "v": 0
+      },
+      "vo": {
+        "en": "So it asked for its backup. 38,073 samples went to new labs in Lebanon and Morocco."
+      },
+      "say": {
+        "en": "So it asked for its backup. Thirty-eight thousand and seventy-three samples went to new labs in Lebanon and Morocco."
+      },
+      "text": {
+        "en": "Withdrawn",
+        "src_en": "Svalbard Global Seed Vault, 2017"
+      },
+      "klaim": [
+        7
+      ]
+    },
+    {
+      "id": "s06",
+      "dur": 3,
+      "vo": {
+        "en": "And then they did something nobody expects from a backup."
+      },
+      "text": {
+        "en": "Then they did",
+        "emph_en": "THIS"
+      },
+      "klaim": "transisi"
+    },
+    {
+      "id": "s07",
+      "dur": 5.5,
+      "vo": {
+        "en": "They planted them, grew fresh seeds, and sent thousands back to Svalbard. The old seeds had kept perfectly."
+      },
+      "text": {
+        "en": "Planted, grown,",
+        "emph_en": "SENT BACK",
+        "src_en": "Crop Trust 2017"
+      },
+      "klaim": [
+        8
+      ]
+    },
+    {
+      "id": "s08",
+      "dur": 6,
+      "vo": {
+        "en": "But the disaster-proof vault had its own scare. In 2017, meltwater from thawing permafrost got into the entrance tunnel."
+      },
+      "say": {
+        "en": "But the disaster-proof vault had its own scare. In twenty seventeen, meltwater from thawing permafrost got into the entrance tunnel."
+      },
+      "text": {
+        "en": "Meltwater",
+        "emph_en": "GOT IN",
+        "src_en": "Live Science 2017 · The Guardian 2020"
+      },
+      "klaim": [
+        9
+      ]
+    },
+    {
+      "id": "s09",
+      "dur": 6,
+      "vo": {
+        "en": "The seeds were fine. Norway spent about 20 million euros waterproofing it. As one expert said: no one thought summers would be so warm."
+      },
+      "say": {
+        "en": "The seeds were fine. Norway spent about twenty million euros waterproofing it. As one expert said: no one thought summers would be so warm."
+      },
+      "text": {
+        "en": "€20 million to",
+        "emph_en": "WATERPROOF",
+        "src_en": "The Guardian 2020"
+      },
+      "klaim": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": "x01",
+      "type": "outro",
+      "dur": 4.5,
+      "vo": {
+        "en": "If your country could store one crop in there, what would it be?"
+      },
+      "text": {
+        "en": "Your country's seed?"
+      },
+      "klaim": "cta"
+    }
+  ],
+  "bahasa": [
+    "en"
+  ],
+  "nomor": {
+    "en": "001"
+  },
+  "hook_bank": {
+    "en": "2"
+  }
+}

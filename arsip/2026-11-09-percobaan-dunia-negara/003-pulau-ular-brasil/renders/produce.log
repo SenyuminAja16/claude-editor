@@ -1,0 +1,51 @@
+=== 003-pulau-ular-brasil (preview, id)
+  tts id-pratama/h00 (elevenlabs)
+  tts id-pratama/h01 (elevenlabs)
+  tts id-pratama/g01 (elevenlabs)
+  note g01.mp3: say-text differs, caption tokens spread
+  tts id-pratama/s01 (elevenlabs)
+  tts id-pratama/s02 (elevenlabs)
+  note s02.mp3: say-text differs, caption tokens spread
+  tts id-pratama/s03 (elevenlabs)
+  note s03.mp3: say-text differs, caption tokens spread
+  tts id-pratama/s04 (elevenlabs)
+  tts id-pratama/s05 (elevenlabs)
+  tts id-pratama/s06 (elevenlabs)
+  tts id-pratama/s07 (elevenlabs)
+  tts id-pratama/s08 (elevenlabs)
+  tts id-pratama/s09 (elevenlabs)
+  note s09.mp3: say-text differs, caption tokens spread
+  tts id-pratama/s10 (elevenlabs)
+  tts id-pratama/x01 (elevenlabs)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 76.4s (baru 1352 karakter)
+  kuota ElevenLabs (creator): 3173/131000 karakter terpakai
+  check id: 0 error, 19 warning
+  sheet renders/003-id.sheet.jpg
+  variasi: - **PERINGATAN** ikon sudah dipakai di episode terakhir: `fluent:money-bag` (002). Ganti dengan ikon lain.
+  variasi: - **PERINGATAN** tata letak sama dengan episode 002: outro#0. Paksa varian lain dengan `"v"` di `p`.
+=== 003-pulau-ular-brasil (preview, id)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 76.4s (baru 0 karakter)
+  kuota ElevenLabs (creator): 3769/131000 karakter terpakai
+  check id: 0 error, 19 warning
+  sheet renders/003-id.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 002: outro#0. Paksa varian lain dengan `"v"` di `p`.
+=== 003-pulau-ular-brasil (preview, id)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 76.4s (baru 0 karakter)
+  kuota ElevenLabs (creator): 3769/131000 karakter terpakai
+  check id: 0 error, 19 warning
+  sheet renders/003-id.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 002: outro#0. Paksa varian lain dengan `"v"` di `p`.
+=== 003-pulau-ular-brasil (full, id)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 76.4s (baru 0 karakter)
+  kuota ElevenLabs (creator): 3769/131000 karakter terpakai
+  check id: 0 error, 19 warning
+  sheet renders/003-id.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 002: outro#0. Paksa varian lain dengan `"v"` di `p`.
+  Lint: 0 error(s), 3 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+  ✅ duration        85.30s (limit 3-120s; >90 s may not post as a Facebook Reel via API)
+  ✅ loudness        -14.7 LUFS (target -14)
+  ✅ true peak       -2.2 dBTP (max -1)
+  ✅ loudness range  2.8 LU
+  PASS: 0 fail, 1 warn  ·  safe-zone sheet: /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/003-pulau-ular-brasil/renders/003-id.qa.png
+  final/selayang-bumi: video.mp4 8.7 MB, 69 caption, thumbnail @ 4.29s

@@ -23,7 +23,7 @@ Lihat `../style-bible.md` §0. Pastel jenuh + garis anggur #2B1A4A, koral #FF5D7
 Lilita One / Baloo 2, organ berwajah, maskot **Si Ngeh**, gerak memantul, ikon Fluent.
 
 ## Brand
-- Logo/foto profil: Si Ngeh dengan bohlam "ding" di bidang mint (`brand/final/`, belum dibuat).
+- Logo/foto profil: maskot Si Ngeh (gumpalan koral mirip sel darah, wajah "aha!") dengan bohlam "ding", stiker di bidang mint (ilustrasi Codex varian A — dipilih pemilik, `brand/final/logo.png`, 2026-11-08). Banner & sampul FB: nama channel + slogan umum, **tanpa nama seri**. Nama, deskripsi, bio & pengaturan platform: `brand/final/about.md`.
 - Kicker: nama seri di label stiker koral miring −3°. Handle kanan-atas.
 - CTA: memancing kirim & komentar — "Kirim ke teman yang suka nahan bersin", "Kamu tim mitos atau fakta?"; survival: "Simpan video ini".
 
@@ -32,6 +32,8 @@ Lilita One / Baloo 2, organ berwajah, maskot **Si Ngeh**, gerak memantul, ikon F
 - Kepercayaan lokal (masuk angin, kerokan, ketindihan, kedutan) dibahas hormat.
 
 ## Riwayat perubahan
+- 2026-11-08 — varian A (logo & banner) dipilih pemilik ("oke yang A semua").
+- 2026-11-08 — brand dibuat: about.md (nama, deskripsi, 4 platform) + logo/banner/sampul/watermark dari ilustrasi Codex, tanpa nama seri (pemilik: "buatin versi channel yang lain dengan konsep yang sama").
 - 2026-11-07 — speed suara 1.05 → 1.15 (≈2.37 kata/dtk termasuk jeda) agar tempo sesuai target; diukur sebelum produksi percobaan.
 - 2026-11-07 — suara ElevenLabs dipilih pemilik dari tes 24 suara ("ngeh sains: Bian"); ditulis juga di `channel.json` → `voice`.
 - 2026-11-07 — v1 dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").

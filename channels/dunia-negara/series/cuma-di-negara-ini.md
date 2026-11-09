@@ -23,8 +23,8 @@ Draf v1 (2026-11-07) dari `reports/Style bible dan hook Selayang Bumi.md`. DNA 1
 
 ## Format (diisi setelah pilot)
 - Durasi:
-- Struktur beat:
-- Elemen pengenal seri (pembuka/penutup/cap visual):
+- Struktur beat: template 8 beat (`guidelines/naskah-dan-hook.md`). `janji` lewat pembanding Indonesia ("kalau di sini…"); `kira` = dugaan penonton soal alasannya; `maka` = sejarah/sebab; `twist` = efek yang tak terduga.
+- Elemen pengenal seri (pembuka/penutup/cap visual): penanda lokasi = peta `world` gaya **atlas** (rute dari Jakarta + jarak di ID); penutup `passport` (paspor + slot negara berikutnya).
 - Pola judul ID / EN:
 
 ## Daftar episode
@@ -33,6 +33,9 @@ Draf v1 (2026-11-07) dari `reports/Style bible dan hook Selayang Bumi.md`. DNA 1
 | 001 | jepang-tanpa-tempat-sampah | Cuma di Jepang: Sampahmu Harus Dibawa Pulang | In Japan, You Take Your Trash Home | review |
 
 ## Riwayat perubahan
+- 2026-11-09 — penanda lokasi = peta dunia 2D gaya seri (pemilik: variasikan globe).
+- 2026-11-09 — penutup khas seri (pemilik: bedakan outro per seri).
+- 2026-11-09 — struktur beat = template 8 beat umum (riset struktur konten; pemilik "implementasikan").
 - 2026-11-07 — tema seri dipindah dari build video 001 ke `assets/cuma-di-negara-ini/theme.py`.
 - 2026-11-07 — tautan ke bank topik berskor (permintaan pemilik).
 - 2026-11-07 — gaya visual seri diisi draf v1 dari deep research.

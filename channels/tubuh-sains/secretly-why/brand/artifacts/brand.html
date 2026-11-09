@@ -1,0 +1,14 @@
+<!doctype html>
+<!-- Brand Secretly Why v2: ilustrasi Codex (codex/, tanpa teks) + teks font channel. Umum, tanpa nama seri.
+     Varian: ?a=a|b (avatar) &b=a|b (banner). Render: python3 tools/render_brand.py channels/tubuh-sains/secretly-why -->
+<html><head><meta charset="utf-8"></head><body>
+<script>
+const q=new URLSearchParams(location.search);
+window.CFG=Object.assign({avatar:'codex/avatar-'+(q.get('a')||'a')+'.png', banner:'codex/banner-'+(q.get('b')||'a')+'.png',
+  title:'Secretly Why', slogan:'the hidden science of your body', bannerFocus:[.5,.5]}, {font:{family:'Bricolage',weight:800,url:'../../../../../library/hf-base/assets/fonts/bricolage-grotesque-latin-800-normal.woff2'},
+  sloganFont:{family:'SpaceG',weight:700,url:'../../../../../library/hf-base/assets/fonts/space-grotesk-latin-700-normal.woff2'},
+  ink:'#FFFFFF', accent:'#FF5FA2', accentInk:'#0B1020', pillBorder:'none', ring:'#FF5FA2', halo:'rgba(11,16,32,.92)',
+  titleShadow:'0 0 28px rgba(255,95,162,.55)', sloganSpacing:'.04em', titleHighlight:null, sloganStyle:'pill'});
+</script>
+<script src="../../../../../tools/brand_compose.js"></script>
+</body></html>

@@ -20,11 +20,14 @@ DNA bersama: `../style-bible.md`. Tema: `../assets/asal-usul-merek/theme.py`.
 - **Merek:** nama ditulis dengan font channel (bukan huruf merek), produk digambar generik (sepatu tanpa swoosh, bungkus bertuliskan "MI"), **tanpa logo/kemasan/maskot asli**; thumbnail bebas logo; deskripsi "Tidak berafiliasi dengan / Not affiliated with [Merek]".
 - Klaim negatif tentang pendiri = fakta tercatat bersumber, bukan ejekan. Mitos merek (Pepsi "angkatan laut", Kopiko "NASA") hanya sebagai episode MITOS.
 
+- **Penutup `shelf`: rak kartu produk + "?" berikutnya.** (`tools/hf/scenes.py` OUTRO_KINDS; theme.py `"outro"`)
+
 ## Daftar episode
 | No | Slug | Judul ID | Judul EN | Status |
 |---|---|---|---|---|
 
 ## Riwayat perubahan
+- 2026-11-09 — penutup khas seri (pemilik: bedakan per seri).
 - 2026-11-07 — Lembar Zaman: Asal-Usul Merek juga diganti Misteri Sejarah (pemilik: "yang asal usul merek juga diganti saja deh yang indo" → pilih Misteri Sejarah).
 - 2026-11-07 — Kronika Tales: Asal-Usul Merek diganti seri Misteri Sejarah (pemilik: "… bagus jika memang membahas misteri" → "gass b").
 - 2026-11-07 — diisi dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").

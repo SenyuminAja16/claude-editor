@@ -1,0 +1,67 @@
+=== 001-kipas-angin-korea (preview, id)
+  tts id-pratama/h00 (elevenlabs)
+  tts id-pratama/h01 (elevenlabs)
+  tts id-pratama/g01 (elevenlabs)
+  tts id-pratama/s01 (elevenlabs)
+  note s01.mp3: say-text differs, caption tokens spread
+  tts id-pratama/s02 (elevenlabs)
+  note s02.mp3: say-text differs, caption tokens spread
+  tts id-pratama/s03 (elevenlabs)
+  tts id-pratama/s04 (elevenlabs)
+  tts id-pratama/s05 (elevenlabs)
+  tts id-pratama/s06 (elevenlabs)
+  tts id-pratama/s07 (elevenlabs)
+  note s07.mp3: say-text differs, caption tokens spread
+  tts id-pratama/s08 (elevenlabs)
+  tts id-pratama/s09 (elevenlabs)
+  tts id-pratama/x01 (elevenlabs)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 86.2s (baru 1528 karakter)
+  kuota ElevenLabs (creator): 1903/131000 karakter terpakai
+  check id: 4 error, 15 warning
+  !! GAGAL: 001-kipas-angin-korea
+=== 001-kipas-angin-korea (preview, id)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 86.2s (baru 0 karakter)
+  kuota ElevenLabs (creator): 2575/131000 karakter terpakai
+  check id: 0 error, 15 warning
+  sheet renders/001-id.sheet.jpg
+  variasi: - **GAGAL** adegan dari pustaka 92% durasi (maks. 60%). Tambah adegan unik `src/`.
+  variasi: - **GAGAL** hanya 0 adegan unik (min. 3).
+  variasi: - **PERINGATAN** tipe `title` dipakai 5× dalam satu episode (maks. 2).
+  variasi: - **PERINGATAN** `s05` dan `s06` berurutan dengan tipe sama (title).
+  variasi: - **PERINGATAN** hanya 1 ikon berbeda. Tambah ikon (cari: `python3 tools/hf/icons.py cari <kata>`).
+=== 001-kipas-angin-korea (preview, id)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 86.2s (baru 0 karakter)
+  kuota ElevenLabs (creator): 2575/131000 karakter terpakai
+  check id: 5 error, 18 warning
+  !! GAGAL: 001-kipas-angin-korea
+=== 001-kipas-angin-korea (preview, id)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 86.2s (baru 0 karakter)
+  kuota ElevenLabs (creator): 2575/131000 karakter terpakai
+  check id: 0 error, 15 warning
+  sheet renders/001-id.sheet.jpg
+=== 001-kipas-angin-korea (preview, id)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 86.2s (baru 0 karakter)
+  kuota ElevenLabs (creator): 2575/131000 karakter terpakai
+  check id: 0 error, 15 warning
+  sheet renders/001-id.sheet.jpg
+=== 001-kipas-angin-korea (full, id)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 86.2s (baru 0 karakter)
+  kuota ElevenLabs (creator): 2575/131000 karakter terpakai
+  check id: 0 error, 15 warning
+  sheet renders/001-id.sheet.jpg
+  Lint: 0 error(s), 2 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+  ⚠️  duration        94.60s (limit 3-120s; >90 s may not post as a Facebook Reel via API)
+  ✅ loudness        -14.8 LUFS (target -14)
+  ✅ true peak       -2.2 dBTP (max -1)
+  ✅ loudness range  3.2 LU
+  PASS: 0 fail, 2 warn  ·  safe-zone sheet: /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/001-kipas-angin-korea/renders/001-id.qa.png
+  final/selayang-bumi: video.mp4 13.0 MB, 76 caption, thumbnail @ 5.83s
+=== 001-kipas-angin-korea (preview, id)
+  naskah: - **PERINGATAN** ID: belum ada `"beat"` per adegan — tandai hook/janji/kira/tapi/maka/twist/jawaban/bekal (cek struktur dilewati sebagian).
+  naskah: - **PERINGATAN** ID: CTA bersuara `x01` — uji 2026-11: CTA hanya teks layar ≤ 2 dtk + komentar sematan, atau lebur ke kalimat bekal.
+  naskah: - **PERINGATAN** ID: adegan > 8,5 dtk tanpa ganti visual: `s02` 12, `s04` 9, `s07` 13 dtk — pecah adegan, atau (adegan src) beri gerak kedua di tengah, mis. pop pada `D * 0.5`.
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 86.2s (baru 0 karakter)
+  kuota ElevenLabs (creator): 5252/131000 karakter terpakai
+  check id: 0 error, 14 warning
+  sheet renders/001-id.sheet.jpg

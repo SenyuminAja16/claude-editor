@@ -8,6 +8,8 @@ NIGHT = "#0B1D2E"
 THEME = {
     "kicker": {"id": "TEMPAT MISTERIUS", "en": "MYSTERIOUS PLACES"},
     "stamp": "oval",
+    "outro": "trail",   # penutup per seri (tools/hf/scenes.py OUTRO_KINDS)
+    "world": "radar",   # gaya peta dunia 2D (tools/hf/scenes.py t_world)
     "stamp_text": {"id": "BELUM TERPECAHKAN", "en": "UNSOLVED"},
     "music": "happy_acoustic_guitar.mp3",
     # rotasi per episode (tools/hf/build.py); trek di library/music, kredit di library/music/README.md

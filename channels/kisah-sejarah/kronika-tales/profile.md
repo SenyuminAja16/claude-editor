@@ -23,10 +23,12 @@ Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md
 `../style-bible.md` §0: perkamen + vinyet + arsiran, tinta #1C1A17, aksen per seri, IM Fell English / Courier Prime / Libre Baskerville, ikon Phosphor duotone, gerak tenang, iris-in.
 
 ## Brand
-- Logo: mata pena di dalam kartus (`brand/final/`, belum dibuat). Kicker: kartus bergaris ganda small-caps.
+- Logo/foto profil: mata pena ukiran meneteskan tinta teal di dalam kartus oval, latar perkamen (ilustrasi Codex varian A — dipilih pemilik, `brand/final/logo.png`, 2026-11-08). Banner & sampul FB: nama channel + slogan umum, **tanpa nama seri**. Nama, deskripsi, bio & pengaturan platform: `brand/final/about.md`.
 - CTA: "Follow for the next chapter."
 
 ## Riwayat perubahan
+- 2026-11-08 — varian A (logo & banner) dipilih pemilik ("oke yang A semua").
+- 2026-11-08 — brand dibuat: about.md (nama, deskripsi, 4 platform) + logo/banner/sampul/watermark dari ilustrasi Codex, tanpa nama seri (pemilik: "buatin versi channel yang lain dengan konsep yang sama").
 - 2026-11-07 — speed suara 0.95 → 1.0 (≈1.86 kata/dtk termasuk jeda) agar tempo sesuai target; diukur sebelum produksi percobaan.
 - 2026-11-07 — Kronika Tales: Asal-Usul Merek diganti seri Misteri Sejarah (pemilik: "… bagus jika memang membahas misteri" → "gass b").
 - 2026-11-07 — sudut misteri + suara ElevenLabs Ian (pemilik: "yang paling oke memang ian, namun saya rasa channelnya akan bagus jika memang membahas misteri").

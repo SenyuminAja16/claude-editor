@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920">
+    <div class="stage" id="s07-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+<rect x="80" y="660" width="380" height="420" rx="22" fill="#3A506B" stroke="#0B1D2E" stroke-width="6"/>
+<rect x="80" y="860" width="380" height="220" rx="0" fill="#3D7EA6" opacity="0.85"/>
+<g transform="translate(110 1060) rotate(-27.3)"><g id="s07-b"><path d="M0 -17.0 L314.85527085024813 -17.0 L348.85527085024813 0 L314.85527085024813 17.0 L0 17.0 Z" fill="#EAF4F7" stroke="#0B1D2E" stroke-width="6" stroke-linejoin="round"/><path d="M0 -5.666666666666667 L325.0552708502481 -5.666666666666667" stroke="#BCD3DC" stroke-width="7" stroke-linecap="round"/></g></g>
+<g id="s07-pipe"><path d="M300 700 L300 620 L700 620 L700 780" fill="none" stroke="#8FB8C9" stroke-width="34" stroke-linejoin="round"/>
+  <path d="M300 700 L300 620 L700 620 L700 780" fill="none" stroke="#0B1D2E" stroke-width="6" stroke-linejoin="round"/></g>
+<g id="s07-pool"><rect x="560" y="820" width="440" height="240" rx="18" fill="#3D7EA6" stroke="#0B1D2E" stroke-width="7"/>
+  <path d="M600 860 V1030" stroke="#F6EFE3" stroke-width="5" stroke-dasharray="14 12"/><path d="M670 860 V1030" stroke="#F6EFE3" stroke-width="5" stroke-dasharray="14 12"/><path d="M740 860 V1030" stroke="#F6EFE3" stroke-width="5" stroke-dasharray="14 12"/><path d="M810 860 V1030" stroke="#F6EFE3" stroke-width="5" stroke-dasharray="14 12"/><path d="M880 860 V1030" stroke="#F6EFE3" stroke-width="5" stroke-dasharray="14 12"/><path d="M950 860 V1030" stroke="#F6EFE3" stroke-width="5" stroke-dasharray="14 12"/></g>
+<text x="780" y="1130" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="46" fill="#F6EFE3">Olympic pool</text>
+<g id="s07-tm"><g id="s07-c"><rect x="600.0" y="1173.0" width="360" height="74" rx="37.0" fill="#5EEAD4" stroke="#0B1D2E" stroke-width="5"/><text x="780" y="1224" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="40" fill="#0B1D2E">every 40 min</text></g></g>
+      </svg>
+      <div class="head"><div class="ttl" id="s07-t">{{T}} <span class="emph" id="s07-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s07-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s07-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s07-pipe", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.2);
+      tl.fromTo("#s07-pool", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 1.4, ease: "sine.out" }, 0.7);
+      tl.fromTo("#s07-tm", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, D * 0.6);
+      tl.to("#s07-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>

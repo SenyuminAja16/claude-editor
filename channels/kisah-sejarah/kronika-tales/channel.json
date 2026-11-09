@@ -7,9 +7,17 @@
   "sister_channel": "lembar-zaman",
   "platforms": {
     "youtube": {
-      "handle": "kronikatales",
-      "url": null,
-      "status": "diklaim"
+      "handle": "KronikaTales",
+      "url": "https://www.youtube.com/channel/UCCt4mMiw6UIxofRtLNdUwnw",
+      "status": "aktif",
+      "configured": "2026-11-08",
+      "todo": [
+        "link TikTok setelah akunnya dibuat (Instagram & Facebook sudah)",
+        "verifikasi nomor HP",
+        "email bisnis di Kontak",
+        "playlist per seri",
+        "2FA akun Google"
+      ]
     },
     "tiktok": {
       "handle": "kronikatales",
@@ -18,13 +26,24 @@
     },
     "instagram": {
       "handle": "kronikatales",
-      "url": null,
-      "status": "diklaim"
+      "url": "https://www.instagram.com/kronikatales/",
+      "status": "aktif",
+      "configured": "2026-11-08",
+      "todo": [
+        "emoji di bio + link YouTube/TikTok dari aplikasi HP (web tidak bisa)",
+        "hubungkan ke Page Facebook Kronika Tales",
+        "Remix nyala, unduh Reels mati, auto-share Reels ke FB mati (aplikasi)",
+        "2FA"
+      ]
     },
     "facebook": {
       "handle": "kronikatales",
-      "url": null,
-      "status": "diklaim"
+      "url": "https://www.facebook.com/kronikatales",
+      "status": "aktif",
+      "configured": "2026-11-08",
+      "todo": [
+        "tautan YouTube/TikTok/Instagram setelah akunnya dibuat"
+      ]
     }
   },
   "active_series": [

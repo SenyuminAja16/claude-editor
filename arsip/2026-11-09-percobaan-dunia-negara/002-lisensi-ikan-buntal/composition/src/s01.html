@@ -1,0 +1,54 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920">
+    <div class="stage" id="s01-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+<g transform="translate(540 720) scale(0.95 0.95)"><g id="s01-f">
+  <path d="M-100 0 L-170 -60 L-160 0 L-170 60 Z" fill="#E7B858" stroke="#1D3557" stroke-width="6" stroke-linejoin="round"/>
+  <g id="s01-f-sp"><path d="M0 -104 L10 -128 L-10 -128 Z" transform="rotate(-150)" fill="#1D3557"/><path d="M0 -104 L10 -128 L-10 -128 Z" transform="rotate(-120)" fill="#1D3557"/><path d="M0 -104 L10 -128 L-10 -128 Z" transform="rotate(-90)" fill="#1D3557"/><path d="M0 -104 L10 -128 L-10 -128 Z" transform="rotate(-60)" fill="#1D3557"/><path d="M0 -104 L10 -128 L-10 -128 Z" transform="rotate(-30)" fill="#1D3557"/><path d="M0 -104 L10 -128 L-10 -128 Z" transform="rotate(0)" fill="#1D3557"/><path d="M0 -104 L10 -128 L-10 -128 Z" transform="rotate(30)" fill="#1D3557"/><path d="M0 -104 L10 -128 L-10 -128 Z" transform="rotate(60)" fill="#1D3557"/><path d="M0 -104 L10 -128 L-10 -128 Z" transform="rotate(90)" fill="#1D3557"/><path d="M0 -104 L10 -128 L-10 -128 Z" transform="rotate(120)" fill="#1D3557"/><path d="M0 -104 L10 -128 L-10 -128 Z" transform="rotate(150)" fill="#1D3557"/></g>
+  <circle r="106" fill="#F2D27A" stroke="#1D3557" stroke-width="7"/>
+  <path d="M-92 30 Q0 112 92 30 Q60 96 0 100 Q-60 96 -92 30 Z" fill="#FFF4D6"/>
+  <circle cx="-40" cy="-60" r="12" fill="#B8862F" opacity="0.55"/><circle cx="10" cy="-78" r="9" fill="#B8862F" opacity="0.55"/><circle cx="48" cy="-48" r="11" fill="#B8862F" opacity="0.55"/><circle cx="-70" cy="-18" r="8" fill="#B8862F" opacity="0.55"/><circle cx="-10" cy="-34" r="7" fill="#B8862F" opacity="0.55"/>
+  <circle id="s01-f-tox" r="102" fill="#7B2CBF" opacity="0"/>
+  <path d="M-10 20 Q20 60 -6 78" fill="none" stroke="#1D3557" stroke-width="5" stroke-linecap="round"/>
+  <ellipse cx="-14" cy="40" rx="34" ry="16" fill="#E7B858" stroke="#1D3557" stroke-width="5" transform="rotate(-25 -14 40)"/>
+  <circle cx="52" cy="-22" r="26" fill="#FFFFFF" stroke="#1D3557" stroke-width="5"/><circle cx="60" cy="-20" r="12" fill="#1D3557"/>
+  <ellipse cx="104" cy="22" rx="12" ry="9" fill="#F7A9A0" stroke="#1D3557" stroke-width="5"/>
+</g></g>
+<g id="s01-c0"><circle cx="220" cy="1060" r="92" fill="#FFFFFF" stroke="#1D3557" stroke-width="6"/>{{ICON "fluent:salt", 220, 1060, 110}}
+  <text x="220" y="1215" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="50" fill="#1D3557">garam</text></g><g transform="translate(290 990)"><g id="s01-x0"><path d="M-34 -34 L34 34 M34 -34 L-34 34" stroke="#D62828" stroke-width="14" stroke-linecap="round"/></g></g><g id="s01-c1"><circle cx="540" cy="1060" r="92" fill="#FFFFFF" stroke="#1D3557" stroke-width="6"/>{{ICON "fluent:bucket", 540, 1060, 110}}
+  <text x="540" y="1215" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="50" fill="#1D3557">rendam</text></g><g transform="translate(610 990)"><g id="s01-x1"><path d="M-34 -34 L34 34 M34 -34 L-34 34" stroke="#D62828" stroke-width="14" stroke-linecap="round"/></g></g><g id="s01-c2"><circle cx="860" cy="1060" r="92" fill="#FFFFFF" stroke="#1D3557" stroke-width="6"/>{{ICON "fluent:fire", 860, 1060, 110}}
+  <text x="860" y="1215" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="50" fill="#1D3557">masak</text></g><g transform="translate(930 990)"><g id="s01-x2"><path d="M-34 -34 L34 34 M34 -34 L-34 34" stroke="#D62828" stroke-width="14" stroke-linecap="round"/></g></g>
+      </svg>
+      <div class="head"><div class="ttl" id="s01-t">{{T}} <span class="emph" id="s01-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s01-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s01-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s01-f-tox", { opacity: 0 }, { opacity: 0.5, duration: 0.01, ease: "power2.inOut" }, 0.0);
+      tl.to("#s01-f", { y: -8, duration: 0.45, yoyo: true, repeat: 5, ease: "sine.inOut" }, 0.2);
+      tl.fromTo("#s01-c0", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.40);
+      tl.fromTo("#s01-x0", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.75);
+      tl.fromTo("#s01-c1", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 1.15);
+      tl.fromTo("#s01-x1", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.50);
+      tl.fromTo("#s01-c2", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 1.90);
+      tl.fromTo("#s01-x2", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 2.25);
+      tl.to("#s01-f-tox", { opacity: 0.62, duration: 0.15, yoyo: true, repeat: 3 }, 2.75);
+      tl.to("#s01-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s01"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,49 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="h01" data-width="1080" data-height="1920">
+    <div class="stage" id="h01-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+<g transform="translate(330 920) scale(1.5)"><g id="h01-b">
+  <path d="M-80 -70 L80 -70 L95 110 Q0 130 -95 110 Z" fill="#C9B6E4" stroke="#1D3557" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M-80 -70 Q-60 -110 -30 -80 Q0 -120 30 -80 Q60 -110 80 -70" fill="#C9B6E4" stroke="#1D3557" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="-62" y="-10" width="124" height="44" rx="6" fill="#FFFFFF" stroke="#1D3557" stroke-width="4"/>
+  <text y="20" text-anchor="middle" font-family="Mono" font-weight="700" font-size="22" fill="#1D3557">WASTE BAG</text>
+</g></g>
+<g id="h01-po">{{ICON "fluent:pile-of-poo", 330, 730, 120}}</g>
+<g id="h01-cb"><rect x="620" y="650" width="340" height="460" rx="20" fill="#FFFFFF" stroke="#1D3557" stroke-width="6"/>
+  <rect x="720" y="630" width="140" height="50" rx="12" fill="#A7B0BC" stroke="#1D3557" stroke-width="5"/>
+  <rect x="660" y="720" width="40" height="40" rx="6" fill="none" stroke="#1D3557" stroke-width="4"/><rect x="720" y="732" width="200" height="16" rx="8" fill="#A7B0BC"/><rect x="660" y="800" width="40" height="40" rx="6" fill="none" stroke="#1D3557" stroke-width="4"/><rect x="720" y="812" width="200" height="16" rx="8" fill="#A7B0BC"/><rect x="660" y="880" width="40" height="40" rx="6" fill="none" stroke="#1D3557" stroke-width="4"/><rect x="720" y="892" width="200" height="16" rx="8" fill="#A7B0BC"/></g>
+<g transform="translate(680 740)"><g id="h01-c0"><path d="M-16.2 0 L-4.5 11.700000000000001 L18 -11.700000000000001" fill="none" stroke="#2A9D8F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(680 820)"><g id="h01-c1"><path d="M-16.2 0 L-4.5 11.700000000000001 L18 -11.700000000000001" fill="none" stroke="#2A9D8F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(680 900)"><g id="h01-c2"><path d="M-16.2 0 L-4.5 11.700000000000001 L18 -11.700000000000001" fill="none" stroke="#2A9D8F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g transform="translate(790 1040) rotate(-10)"><g id="h01-st"><rect x="-160.0" y="-55.0" width="320" height="110" rx="10" fill="none" stroke="#D62828" stroke-width="10"/><rect x="-148.0" y="-43.0" width="296" height="86" rx="6" fill="none" stroke="#D62828" stroke-width="3"/><text y="19" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="52" fill="#D62828" letter-spacing="4">CHECKED</text></g></g>
+      </svg>
+      <div class="head"><div class="ttl" id="h01-t">{{T}} <span class="emph" id="h01-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#h01-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#h01-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#h01-b", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.05);
+      tl.fromTo("#h01-po", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.4);
+      tl.to("#h01-po", { y: 140, opacity: 0, duration: 0.4, ease: "power2.in" }, 0.9);
+      tl.fromTo("#h01-cb", { x: 80, y: 0, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 1.3);
+      tl.fromTo("#h01-c0", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.60);
+      tl.fromTo("#h01-c1", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.80);
+      tl.fromTo("#h01-c2", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 2.00);
+      tl.fromTo("#h01-st", { scale: 2.3, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, D * 0.72);
+      tl.to("#h01-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["h01"] = tl;
+    })();
+  </script>
+</template>

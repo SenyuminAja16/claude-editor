@@ -18,15 +18,20 @@ DNA bersama: `../style-bible.md`. Tema: `../assets/kalau-kamu-mengalami-ini/them
 
 ## Format
 - Durasi 35–55 dtk. Beat: situasi → bahaya naik (puncak ≤ 2 dtk) → **3 langkah bernomor** dari lembaga resmi (ID: PMI/BNPB/Basarnas/Kemenkes; EN: Red Cross/NFPA/NHS/CDC, dua lembaga beda negara) → kenapa berhasil → kartu sumber.
+  Tag `beat`: `hook` (situasi) → `janji` → `kira` (refleks yang salah, bila ada) → `tapi` → `maka` (3 langkah) → `jawaban` (kenapa berhasil) → `bekal`. CTA "Simpan video ini" tetap boleh (nilai praktis).
 - Langkah inti sebelum detik 30. Imperatif hanya untuk langkah yang dikutip dengan atribusi lisan ("Menurut PMI…").
 - Frame akhir: "Ikuti panduan PMI/BNPB" (ID) · "call your local emergency number" (EN, **tanpa** hardcode 911). CTA: "Simpan video ini".
 - Tanpa rekonstruksi kecelakaan nyata; tanpa korban; tanpa aksi yang mudah ditiru.
+
+- **Penutup `checklist`: kartu langkah 1-2-3 + pita simpan. Aksen **oranye darurat** #D9480F (EN #FF9F43, pita #B8360B).** (`tools/hf/scenes.py` OUTRO_KINDS; theme.py `"outro"`)
 
 ## Daftar episode
 | No | Slug | Judul ID | Judul EN | Status |
 |---|---|---|---|---|
 
 ## Riwayat perubahan
+- 2026-11-09 — penutup khas seri + aksen pembeda (pemilik: bedakan per seri).
+- 2026-11-09 — pemetaan tag `beat` (template 8 beat umum).
 - 2026-11-07 — diisi dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
 - 2026-11-07 — peran jadi rotasi harian (permintaan pemilik).
 - 2026-11-07 — tambah bagian gaya visual per seri (permintaan pemilik).

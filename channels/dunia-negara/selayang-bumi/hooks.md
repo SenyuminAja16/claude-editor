@@ -70,6 +70,7 @@ zoom). Menumpuk 3 hook (ucapan + teks + gerak) adalah pola Short viral. [B] Atur
 - Pola pembuka yang sama dua episode berturut-turut.
 
 ## Riwayat perubahan
+- 2026-11-09 — tanda "dipakai" 001–006 dilepas: video percobaan diarsipkan (pemilik: "reset keenam topik ini").
 - 2026-11-07 — dibuat.
 - 2026-11-07 — diisi draf v1 dari deep research.
 - 2026-11-07 — bank hook v2 + checklist 0–3 dtk + cara uji, dari deep research hook (permintaan pemilik).

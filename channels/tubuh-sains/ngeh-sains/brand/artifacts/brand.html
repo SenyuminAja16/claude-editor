@@ -1,0 +1,15 @@
+<!doctype html>
+<!-- Brand Ngeh Sains v2: ilustrasi Codex (codex/, tanpa teks) + teks font channel. Umum, tanpa nama seri.
+     Varian: ?a=a|b (avatar) &b=a|b (banner). Render: python3 tools/render_brand.py channels/tubuh-sains/ngeh-sains -->
+<html><head><meta charset="utf-8"></head><body>
+<script>
+const q=new URLSearchParams(location.search);
+window.CFG=Object.assign({avatar:'codex/avatar-'+(q.get('a')||'a')+'.png', banner:'codex/banner-'+(q.get('b')||'a')+'.png',
+  title:'Ngeh Sains', slogan:'Kok bisa? Kita bahas sampai kamu ngeh', bannerFocus:[.5,.5]}, {font:{family:'Lilita',weight:400,url:'../../../../../library/hf-base/assets/fonts/lilita-one-latin-400-normal.woff2'},
+  sloganFont:{family:'Baloo',weight:800,url:'../../../../../library/hf-base/assets/fonts/baloo-2-latin-800-normal.woff2'},
+  ink:'#2B1A4A', accent:'#FF5D73', accentInk:'#FFFFFF', pillBorder:'#2B1A4A', ring:'#FFFFFF', halo:'rgba(201,242,231,.9)',
+  titleShadow:'0 0 0 #fff, 5px 5px 0 #fff, -5px -5px 0 #fff, 5px -5px 0 #fff, -5px 5px 0 #fff, 0 7px 0 #fff, 0 -7px 0 #fff, 7px 0 0 #fff, -7px 0 0 #fff, 10px 12px 0 rgba(43,26,74,.25)',
+  titleHighlight:null, sloganStyle:'pill'});
+</script>
+<script src="../../../../../tools/brand_compose.js"></script>
+</body></html>

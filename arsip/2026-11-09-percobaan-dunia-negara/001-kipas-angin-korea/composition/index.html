@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="id" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <script src="assets/vendor/DrawSVGPlugin.min.js"></script>
+    <script src="assets/vendor/MorphSVGPlugin.min.js"></script>
+    <style>
+      @font-face { font-family: "Jakarta"; font-weight: 700; src: url("assets/fonts/plus-jakarta-sans-latin-700-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Jakarta"; font-weight: 800; src: url("assets/fonts/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Jakarta"; font-weight: 800; src: url("assets/fonts/plus-jakarta-sans-latin-ext-800-normal.woff2") format("woff2"); unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20CF; }
+      @font-face { font-family: "Hand"; font-weight: 400; src: url("assets/fonts/kalam-latin-400-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Hand"; font-weight: 700; src: url("assets/fonts/kalam-latin-700-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Hand"; font-weight: 800; src: url("assets/fonts/kalam-latin-700-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Caveat"; font-weight: 700; src: url("assets/fonts/caveat-latin-700-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Mono"; font-weight: 700; src: url("assets/fonts/space-mono-latin-700-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Mono"; font-weight: 800; src: url("assets/fonts/space-mono-latin-700-normal.woff2") format("woff2"); }
+      :root { --font: "Jakarta", sans-serif; --hand: "Caveat", cursive; --mono: "Mono", monospace;
+        --cap-font: "Jakarta", sans-serif;
+        --title: #14213D; --card-ink: #14213D; --c-paper: #F6EFE3; --c-ink: #14213D; --c-title: #14213D; --c-card: #fffaf1; --c-card-ink: #14213D; --c-accent: #E4572E; --c-hi: #FFC93C; --c-focus: #2A9D8F; --c-sea: #9ED8E6; --c-land: #D9CBB3; --c-muted: #9AA5B1; --c-muted-text: #7d8793; --c-good: #2A9D8F; --c-bad: #D62828; --c-washi: #F4A261;
+        --navy: #14213D; --ink: #E4572E; --paper: #F6EFE3; --sea: #9ED8E6; --land: #D9CBB3; --teal: #2A9D8F; --hi: #FFC93C; --grey: #9AA5B1; --washi: #F4A261; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #F6EFE3; }
+      #root { position: relative; width: 1080px; height: 1920px; font-family: var(--font); overflow: hidden; }
+      #paper { position: absolute; inset: 0; }
+      #globe { position: absolute; inset: 0; }
+      #globe-canvas { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      #g-title { position: absolute; left: 80px; right: 120px; top: 320px; font: 800 74px/1.06 var(--font); color: var(--title); letter-spacing: -0.02em;
+        -webkit-text-stroke: 14px #F6EFE3; paint-order: stroke fill; }  /* halo warna kertas: terbaca di atas daratan globe (tema gelap) */
+      #g-title .n { color: #E4572E; }
+      #g-src { position: absolute; left: 80px; right: 120px; top: 470px; font: 700 36px/1.2 var(--hand); color: var(--title); opacity: 0.8;
+        -webkit-text-stroke: 8px #F6EFE3; paint-order: stroke fill; }
+      #g-stamp { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="94.52" data-width="1080" data-height="1920">
+      <svg id="paper" viewBox="0 0 1080 1920" aria-hidden="true"><defs><pattern id="guil" width="120" height="60" patternUnits="userSpaceOnUse"><path d="M0 30 C30 0 60 60 90 30 S 150 0 180 30" fill="none" stroke="#14213D" stroke-width="2" opacity="0.06"/><path d="M0 45 C30 15 60 75 90 45 S 150 15 180 45" fill="none" stroke="#2A9D8F" stroke-width="2" opacity="0.05"/></pattern></defs><rect width="1080" height="1920" fill="#F6EFE3"/><rect width="1080" height="1920" fill="url(#guil)"/></svg>
+            <div id="h00" class="clip" data-composition-id="h00" data-composition-src="compositions/h00.html" data-start="0.0" data-duration="6.86" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="h01" class="clip" data-composition-id="h01" data-composition-src="compositions/h01.html" data-start="6.86" data-duration="5.24" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="g01" class="clip" data-composition-id="g01" data-composition-src="compositions/g01.html" data-start="12.1" data-duration="7.23" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s01" class="clip" data-composition-id="s01" data-composition-src="compositions/s01.html" data-start="19.33" data-duration="8.3" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s02" class="clip" data-composition-id="s02" data-composition-src="compositions/s02.html" data-start="27.63" data-duration="11.51" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s03" class="clip" data-composition-id="s03" data-composition-src="compositions/s03.html" data-start="39.14" data-duration="3.15" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s04" class="clip" data-composition-id="s04" data-composition-src="compositions/s04.html" data-start="42.29" data-duration="9.04" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s05" class="clip" data-composition-id="s05" data-composition-src="compositions/s05.html" data-start="51.33" data-duration="8.44" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s06" class="clip" data-composition-id="s06" data-composition-src="compositions/s06.html" data-start="59.77" data-duration="2.54" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s07" class="clip" data-composition-id="s07" data-composition-src="compositions/s07.html" data-start="62.31" data-duration="12.84" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s08" class="clip" data-composition-id="s08" data-composition-src="compositions/s08.html" data-start="75.15" data-duration="7.47" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s09" class="clip" data-composition-id="s09" data-composition-src="compositions/s09.html" data-start="82.62" data-duration="6.44" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="x01" class="clip" data-composition-id="x01" data-composition-src="compositions/x01.html" data-start="89.06" data-duration="5.46" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      
+      <div id="chrome" class="clip" data-composition-id="chrome" data-composition-src="compositions/chrome.html" data-start="0" data-duration="94.52" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="captions" class="clip" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="94.52" data-track-index="3" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:6"></div>
+            <audio id="vo-h00" class="clip" src="assets/vo/id-pratama/h00.mp3" data-start="0.2" data-duration="6.66" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo-h01" class="clip" src="assets/vo/id-pratama/h01.mp3" data-start="7.06" data-duration="5.04" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo-g01" class="clip" src="assets/vo/id-pratama/g01.mp3" data-start="12.3" data-duration="7.03" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo-s01" class="clip" src="assets/vo/id-pratama/s01.mp3" data-start="19.53" data-duration="8.1" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo-s02" class="clip" src="assets/vo/id-pratama/s02.mp3" data-start="27.83" data-duration="11.31" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo-s03" class="clip" src="assets/vo/id-pratama/s03.mp3" data-start="39.34" data-duration="2.95" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo-s04" class="clip" src="assets/vo/id-pratama/s04.mp3" data-start="42.49" data-duration="8.85" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo-s05" class="clip" src="assets/vo/id-pratama/s05.mp3" data-start="51.53" data-duration="8.24" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo-s06" class="clip" src="assets/vo/id-pratama/s06.mp3" data-start="59.97" data-duration="2.34" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo-s07" class="clip" src="assets/vo/id-pratama/s07.mp3" data-start="62.51" data-duration="12.64" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo-s08" class="clip" src="assets/vo/id-pratama/s08.mp3" data-start="75.35" data-duration="7.27" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo-s09" class="clip" src="assets/vo/id-pratama/s09.mp3" data-start="82.82" data-duration="6.24" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo-x01" class="clip" src="assets/vo/id-pratama/x01.mp3" data-start="89.26" data-duration="3.46" data-track-index="10" data-volume="1"></audio>
+      <audio id="music" class="clip" src="assets/music/cn-happy-acoustic-guitar-fs713738.mp3" data-start="0.0" data-duration="70.1" data-media-start="0" data-track-index="30" data-volume="0.16" data-fade-in="0.6" data-fade-out="2.0"></audio>
+      <audio id="music1" class="clip" src="assets/music/cn-happy-acoustic-guitar-fs713738.mp3" data-start="68.1" data-duration="26.42" data-media-start="8.0" data-track-index="31" data-volume="0.16" data-fade-in="2.0" data-fade-out="1.6"></audio>
+    </div>
+    <script>
+      gsap.registerPlugin(DrawSVGPlugin, MorphSVGPlugin);
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

@@ -29,17 +29,21 @@ Status: **draf v1 (2026-11-07)** dari `reports/Style bible dan hook Selayang Bum
 - Build: `tools/build.py en` (kulit doodle otomatis via `tools/doodle.mjs`).
 
 ## Brand (lapisan di atas master visual)
-- **Avatar:** paspor doodle dalam cincin stempel yang sama dengan Selayang Bumi, dengan aksen kontras. [U]
+- **Avatar:** maskot "the Passport" (paspor biru bermata, senyum licik, emblem globe) di atas stabilo kuning dalam cincin tinta ganda (ilustrasi Codex varian A — dipilih pemilik, `brand/final/logo.png`, 2026-11-08). Brand umum, tanpa nama seri. Wordmark Kalam 700 hanya di banner & sampul.
 - **Warna aksen channel:** kontras dengan Selayang Bumi (usulan: biru tinta paspor). Diputuskan saat pilot. [U]
 - **Teks stempel:** "PASSPORT STAMP · [COUNTRY]". [U]
 - **Sting:** "thunk" yang sama + motif berbeda dari Selayang Bumi. [U]
-- **Bio TikTok (≤ 80):** "Weird & wonderful facts from every country 🛂 New stamp daily. ID: @selayangbumi" [U]
+- **Nama tampilan, deskripsi & bio tiap platform + pengaturan akun:** `brand/final/about.md` (final 2026-11-08).
 
 ## Aturan khusus channel
 - Naskah EN ditulis ulang untuk penonton global, bukan terjemahan harfiah. Contoh dan perbandingan boleh berbeda.
 - Jadwal unggah tidak bersamaan dengan Selayang Bumi. Tanpa #Shorts. [B: #Shorts tidak perlu]
 
 ## Riwayat perubahan
+- 2026-11-08 — varian A (logo & banner) dipilih pemilik ("oke saya suka opsi A").
+- 2026-11-08 — brand v2: ilustrasi Codex, tanpa nama seri (pemilik: "jangan terlalu dikunci … buat secara umum saja").
+- 2026-11-08 — avatar, banner, sampul FB & watermark dibuat (`brand/final/`, permintaan pemilik).
+- 2026-11-08 — bio dipindah ke `brand/final/about.md` beserta deskripsi & pengaturan 4 platform (permintaan pemilik).
 - 2026-11-07 — suara ElevenLabs dipilih pemilik dari tes 24 suara ("passport doodle: … saya suka drew"); ditulis juga di `channel.json` → `voice`.
 - 2026-11-07 — dibuat.
 - 2026-11-07 — diisi draf v1 dari deep research.

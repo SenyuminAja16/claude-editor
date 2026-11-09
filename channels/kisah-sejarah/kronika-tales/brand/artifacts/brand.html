@@ -1,0 +1,14 @@
+<!doctype html>
+<!-- Brand Kronika Tales v2: ilustrasi Codex (codex/, tanpa teks) + teks font channel. Umum, tanpa nama seri.
+     Varian: ?a=a|b (avatar) &b=a|b (banner). Render: python3 tools/render_brand.py channels/kisah-sejarah/kronika-tales -->
+<html><head><meta charset="utf-8"></head><body>
+<script>
+const q=new URLSearchParams(location.search);
+window.CFG=Object.assign({avatar:'codex/avatar-'+(q.get('a')||'a')+'.png', banner:'codex/banner-'+(q.get('b')||'a')+'.png',
+  title:'Kronika Tales', slogan:'true stories from the pages of history', bannerFocus:[.5,.5]}, {font:{family:'Fell',weight:400,url:'../../../../../library/hf-base/assets/fonts/im-fell-english-latin-400-normal.woff2'},
+  sloganFont:{family:'Baskerville',weight:700,url:'../../../../../library/hf-base/assets/fonts/libre-baskerville-latin-700-normal.woff2'},
+  ink:'#1C1A17', accent:'none', accentInk:'#5A5246', ring:'#1C1A17', halo:'rgba(241,233,216,.94)',
+  titleShadow:'none', sloganSpacing:'.06em', titleHighlight:null, sloganStyle:'plain'});
+</script>
+<script src="../../../../../tools/brand_compose.js"></script>
+</body></html>

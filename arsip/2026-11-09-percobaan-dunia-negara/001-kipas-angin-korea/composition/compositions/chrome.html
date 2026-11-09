@@ -1,0 +1,20 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    #kick { position: absolute; left: 80px; top: 214px; }
+    .tape { display: flex; align-items: center; gap: 14px; padding: 12px 22px 12px 14px; background: #E4572E; border: 5px solid #14213D;
+      border-radius: 999px; font: 800 30px/1 var(--font); letter-spacing: 0.12em; color: #FFFFFF; box-shadow: 6px 6px 0 #14213D; }
+    .tape img { width: 46px; height: 34px; border-radius: 6px; border: 3px solid #14213D; display: block; }
+    #handle { position: absolute; right: 120px; top: 226px; font: 800 28px/1 var(--font); color: #14213D; opacity: 0.55; }
+  </style>
+  <div id="root" data-composition-id="chrome" data-width="1080" data-height="1920">
+    <div id="kick"><div class="tape"><img src="assets/flags/kr.svg" alt="" /><span>CUMA DI NEGARA INI</span></div></div>
+    <div id="handle">@selayangbumi</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#kick", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.35, ease: "back.out(2)" }, 0.05);
+    tl.fromTo("#handle", { opacity: 0 }, { opacity: 0.55, duration: 0.4 }, 0.3);
+    window.__timelines["chrome"] = tl;
+  </script>
+</template>

@@ -1,0 +1,563 @@
+{
+ "lang": "id",
+ "voice": "id-pratama",
+ "total": 85.22,
+ "timing": [
+  {
+   "id": "h00",
+   "start": 0.0,
+   "dur": 5.05
+  },
+  {
+   "id": "h01",
+   "start": 5.05,
+   "dur": 3.29
+  },
+  {
+   "id": "g01",
+   "start": 8.34,
+   "dur": 7.3
+  },
+  {
+   "id": "s01",
+   "start": 15.64,
+   "dur": 5.14
+  },
+  {
+   "id": "s02",
+   "start": 20.78,
+   "dur": 8.4
+  },
+  {
+   "id": "s03",
+   "start": 29.18,
+   "dur": 8.25
+  },
+  {
+   "id": "s04",
+   "start": 37.43,
+   "dur": 7.88
+  },
+  {
+   "id": "s05",
+   "start": 45.31,
+   "dur": 3.38
+  },
+  {
+   "id": "s06",
+   "start": 48.69,
+   "dur": 5.14
+  },
+  {
+   "id": "s07",
+   "start": 53.83,
+   "dur": 4.87
+  },
+  {
+   "id": "s08",
+   "start": 58.7,
+   "dur": 6.54
+  },
+  {
+   "id": "s09",
+   "start": 65.24,
+   "dur": 9.61
+  },
+  {
+   "id": "s10",
+   "start": 74.85,
+   "dur": 4.96
+  },
+  {
+   "id": "x01",
+   "start": 79.81,
+   "dur": 5.41
+  }
+ ],
+ "missing_vo": [],
+ "series": "tempat-misterius",
+ "music": "tm-egypt-detective-flute-orcher-fs609748.mp3",
+ "scenes": [
+  {
+   "id": "h00",
+   "type": "custom",
+   "dur": 5.05,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:man-rowing-boat"
+   ]
+  },
+  {
+   "id": "h01",
+   "type": "custom",
+   "dur": 3.29,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:man-rowing-boat"
+   ]
+  },
+  {
+   "id": "g01",
+   "type": "globe",
+   "dur": 7.3,
+   "icons": []
+  },
+  {
+   "id": "s01",
+   "type": "custom",
+   "dur": 5.14,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:face-screaming-in-fear"
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "counter",
+   "dur": 8.4,
+   "variant": 0,
+   "enter": 0,
+   "icons": []
+  },
+  {
+   "id": "s03",
+   "type": "compare",
+   "dur": 8.25,
+   "variant": 0,
+   "enter": 3,
+   "icons": []
+  },
+  {
+   "id": "s04",
+   "type": "custom",
+   "dur": 7.88,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:crown",
+    "fluent:test-tube"
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "custom",
+   "dur": 3.38,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:flashlight"
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "custom",
+   "dur": 5.14,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s07",
+   "type": "custom",
+   "dur": 4.87,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:bird",
+    "fluent:rat"
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "custom",
+   "dur": 6.54,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:mouse"
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "list",
+   "dur": 9.61,
+   "variant": 1,
+   "enter": 0,
+   "icons": [
+    "fluent:dollar-banknote",
+    "fluent:pirate-flag",
+    "fluent:warning"
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "custom",
+   "dur": 4.96,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:money-with-wings",
+    "fluent:pirate-flag"
+   ]
+  },
+  {
+   "id": "x01",
+   "type": "outro",
+   "dur": 5.41,
+   "variant": "trail",
+   "enter": 2,
+   "icons": []
+  }
+ ],
+ "hook": "Pulau di Brasil ini tertutup untuk umum. Tapi bukan buat melindungi kamu.",
+ "captions": [
+  {
+   "start": 0.15,
+   "end": 1.105,
+   "text": "Pulau di Brasil ini"
+  },
+  {
+   "start": 1.125,
+   "end": 2.487,
+   "text": "tertutup untuk umum."
+  },
+  {
+   "start": 2.507,
+   "end": 4.043,
+   "text": "Tapi bukan buat melindungi"
+  },
+  {
+   "start": 4.063,
+   "end": 5.151,
+   "text": "kamu."
+  },
+  {
+   "start": 5.2,
+   "end": 6.237,
+   "text": "Yang dilindungi justru"
+  },
+  {
+   "start": 6.257,
+   "end": 7.061,
+   "text": "ular-ularnya."
+  },
+  {
+   "start": 7.081,
+   "end": 8.436,
+   "text": "Dari kita."
+  },
+  {
+   "start": 8.49,
+   "end": 10.022,
+   "text": "Namanya Queimada Grande."
+  },
+  {
+   "start": 10.042,
+   "end": 11.74,
+   "text": "Pulau 43 hektare di lepas"
+  },
+  {
+   "start": 11.76,
+   "end": 12.904,
+   "text": "pantai São Paulo,"
+  },
+  {
+   "start": 12.924,
+   "end": 14.401,
+   "text": "satu-satunya rumah ular"
+  },
+  {
+   "start": 14.421,
+   "end": 15.738,
+   "text": "jararaca-ilhoa."
+  },
+  {
+   "start": 15.79,
+   "end": 16.559,
+   "text": "Kata internet,"
+  },
+  {
+   "start": 16.579,
+   "end": 17.535,
+   "text": "ada lima ular di tiap"
+  },
+  {
+   "start": 17.555,
+   "end": 18.475,
+   "text": "meter persegi."
+  },
+  {
+   "start": 18.495,
+   "end": 19.822,
+   "text": "Bisanya bisa melelehkan"
+  },
+  {
+   "start": 19.842,
+   "end": 20.884,
+   "text": "daging."
+  },
+  {
+   "start": 20.93,
+   "end": 21.868,
+   "text": "Tahun 2026,"
+  },
+  {
+   "start": 21.888,
+   "end": 23.785,
+   "text": "peneliti Brasil mengecek"
+  },
+  {
+   "start": 23.805,
+   "end": 25.634,
+   "text": "230 sumber online soal"
+  },
+  {
+   "start": 25.654,
+   "end": 26.523,
+   "text": "pulau ini."
+  },
+  {
+   "start": 26.543,
+   "end": 28.303,
+   "text": "94 persen berisi info"
+  },
+  {
+   "start": 28.323,
+   "end": 29.277,
+   "text": "salah."
+  },
+  {
+   "start": 29.33,
+   "end": 30.037,
+   "text": "Faktanya,"
+  },
+  {
+   "start": 30.057,
+   "end": 31.624,
+   "text": "ularnya cuma sekitar"
+  },
+  {
+   "start": 31.644,
+   "end": 33.542,
+   "text": "2.400 sampai 2.900 ekor."
+  },
+  {
+   "start": 33.562,
+   "end": 34.071,
+   "text": "Padat,"
+  },
+  {
+   "start": 34.091,
+   "end": 35.657,
+   "text": "tapi jauh dari lima"
+  },
+  {
+   "start": 35.677,
+   "end": 37.529,
+   "text": "per meter persegi."
+  },
+  {
+   "start": 37.58,
+   "end": 38.535,
+   "text": "Bisanya berbahaya,"
+  },
+  {
+   "start": 38.555,
+   "end": 39.847,
+   "text": "tapi bukan yang terkuat,"
+  },
+  {
+   "start": 39.867,
+   "end": 41.055,
+   "text": "bahkan di Brasil."
+  },
+  {
+   "start": 41.075,
+   "end": 41.809,
+   "text": "Kata peneliti,"
+  },
+  {
+   "start": 41.829,
+   "end": 43.388,
+   "text": "antibisa Bothrops biasa"
+  },
+  {
+   "start": 43.408,
+   "end": 45.414,
+   "text": "pun bisa menetralkannya."
+  },
+  {
+   "start": 45.46,
+   "end": 46.543,
+   "text": "Tapi tunggu."
+  },
+  {
+   "start": 46.563,
+   "end": 47.495,
+   "text": "Kenapa ular ini cuma"
+  },
+  {
+   "start": 47.515,
+   "end": 48.789,
+   "text": "ada di sini?"
+  },
+  {
+   "start": 48.84,
+   "end": 49.795,
+   "text": "Ribuan tahun lalu,"
+  },
+  {
+   "start": 49.815,
+   "end": 50.608,
+   "text": "laut naik."
+  },
+  {
+   "start": 50.628,
+   "end": 51.653,
+   "text": "Pulau ini terpisah dari"
+  },
+  {
+   "start": 51.673,
+   "end": 52.129,
+   "text": "daratan,"
+  },
+  {
+   "start": 52.149,
+   "end": 53.934,
+   "text": "dan ularnya terjebak."
+  },
+  {
+   "start": 53.98,
+   "end": 54.68,
+   "text": "Di sini nggak ada"
+  },
+  {
+   "start": 54.7,
+   "end": 55.214,
+   "text": "tikus."
+  },
+  {
+   "start": 55.234,
+   "end": 56.061,
+   "text": "Jadi mereka berburu"
+  },
+  {
+   "start": 56.081,
+   "end": 57.153,
+   "text": "burung kecil yang mampir"
+  },
+  {
+   "start": 57.173,
+   "end": 58.795,
+   "text": "saat bermigrasi."
+  },
+  {
+   "start": 58.85,
+   "end": 60.328,
+   "text": "Salah satu dugaan peneliti:"
+  },
+  {
+   "start": 60.348,
+   "end": 61.222,
+   "text": "bisanya bukan makin"
+  },
+  {
+   "start": 61.242,
+   "end": 61.558,
+   "text": "kuat,"
+  },
+  {
+   "start": 61.578,
+   "end": 62.638,
+   "text": "tapi makin lemah buat"
+  },
+  {
+   "start": 62.658,
+   "end": 63.288,
+   "text": "mamalia."
+  },
+  {
+   "start": 63.308,
+   "end": 63.996,
+   "text": "Di sini kan nggak"
+  },
+  {
+   "start": 64.016,
+   "end": 65.337,
+   "text": "ada mamalia."
+  },
+  {
+   "start": 65.39,
+   "end": 66.953,
+   "text": "Yang nyata justru ini:"
+  },
+  {
+   "start": 66.973,
+   "end": 68.654,
+   "text": "ular ini terancam punah,"
+  },
+  {
+   "start": 68.674,
+   "end": 69.651,
+   "text": "status kritis."
+  },
+  {
+   "start": 69.671,
+   "end": 71.0,
+   "text": "Pemburu liar datang"
+  },
+  {
+   "start": 71.02,
+   "end": 71.704,
+   "text": "diam-diam,"
+  },
+  {
+   "start": 71.724,
+   "end": 73.111,
+   "text": "satu ekor bisa laku"
+  },
+  {
+   "start": 73.131,
+   "end": 74.951,
+   "text": "sampai 30.000 dolar."
+  },
+  {
+   "start": 75.0,
+   "end": 75.99,
+   "text": "Kata peneliti,"
+  },
+  {
+   "start": 76.01,
+   "end": 77.174,
+   "text": "mitos seram itu malah"
+  },
+  {
+   "start": 77.194,
+   "end": 78.115,
+   "text": "bisa ikut menaikkan"
+  },
+  {
+   "start": 78.135,
+   "end": 79.908,
+   "text": "perdagangan ilegalnya."
+  },
+  {
+   "start": 79.96,
+   "end": 81.031,
+   "text": "Kamu pernah dengar mitos"
+  },
+  {
+   "start": 81.051,
+   "end": 81.89,
+   "text": "pulau ini yang mana?"
+  },
+  {
+   "start": 81.91,
+   "end": 83.521,
+   "text": "Tulis di komentar."
+  }
+ ]
+}

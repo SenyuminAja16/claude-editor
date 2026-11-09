@@ -1,0 +1,529 @@
+{
+ "lang": "en",
+ "voice": "en",
+ "total": 73.84,
+ "timing": [
+  {
+   "id": "h00",
+   "start": 0.0,
+   "dur": 3.75
+  },
+  {
+   "id": "h01",
+   "start": 3.75,
+   "dur": 3.56
+  },
+  {
+   "id": "g01",
+   "start": 7.31,
+   "dur": 10.5
+  },
+  {
+   "id": "s01",
+   "start": 17.81,
+   "dur": 5.66
+  },
+  {
+   "id": "s02",
+   "start": 23.47,
+   "dur": 6.49
+  },
+  {
+   "id": "s03",
+   "start": 29.96,
+   "dur": 7.65
+  },
+  {
+   "id": "s04",
+   "start": 37.61,
+   "dur": 9.58
+  },
+  {
+   "id": "s05",
+   "start": 47.19,
+   "dur": 7.87
+  },
+  {
+   "id": "s06",
+   "start": 55.06,
+   "dur": 1.94
+  },
+  {
+   "id": "s07",
+   "start": 57.0,
+   "dur": 9.21
+  },
+  {
+   "id": "s08",
+   "start": 66.21,
+   "dur": 3.75
+  },
+  {
+   "id": "x01",
+   "start": 69.96,
+   "dur": 3.88
+  }
+ ],
+ "missing_vo": [],
+ "series": "aturan-teraneh",
+ "music": "at-country-bumpkin-fs532351.mp3",
+ "scenes": [
+  {
+   "id": "h00",
+   "type": "custom",
+   "dur": 3.75,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "h01",
+   "type": "custom",
+   "dur": 3.56,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:pile-of-poo"
+   ]
+  },
+  {
+   "id": "g01",
+   "type": "world",
+   "dur": 10.5,
+   "variant": 0,
+   "enter": 0,
+   "icons": []
+  },
+  {
+   "id": "s01",
+   "type": "custom",
+   "dur": 5.66,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:nose"
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "custom",
+   "dur": 6.49,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:cold-face",
+    "fluent:pile-of-poo"
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "counter",
+   "dur": 7.65,
+   "variant": 1,
+   "enter": 0,
+   "icons": [
+    "fluent:pile-of-poo"
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "custom",
+   "dur": 9.58,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:nose"
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "list",
+   "dur": 7.87,
+   "variant": 0,
+   "enter": 1,
+   "icons": [
+    "fluent:camping",
+    "fluent:coin",
+    "fluent:cross-mark-button"
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "custom",
+   "dur": 1.94,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s07",
+   "type": "custom",
+   "dur": 9.21,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:shopping-bags",
+    "fluent:wastebasket"
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "custom",
+   "dur": 3.75,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "x01",
+   "type": "outro",
+   "dur": 3.88,
+   "variant": "rulebook",
+   "enter": 1,
+   "icons": []
+  }
+ ],
+ "hook": "You've just climbed Mount Everest. Now someone hands you a bag.",
+ "captions": [
+  {
+   "start": 0.15,
+   "end": 0.908,
+   "text": "You've just climbed"
+  },
+  {
+   "start": 0.928,
+   "end": 1.732,
+   "text": "Mount Everest."
+  },
+  {
+   "start": 1.752,
+   "end": 2.475,
+   "text": "Now someone hands"
+  },
+  {
+   "start": 2.495,
+   "end": 3.851,
+   "text": "you a bag."
+  },
+  {
+   "start": 3.9,
+   "end": 5.204,
+   "text": "It's for your poop."
+  },
+  {
+   "start": 5.224,
+   "end": 5.807,
+   "text": "And they check"
+  },
+  {
+   "start": 5.827,
+   "end": 6.144,
+   "text": "it when you"
+  },
+  {
+   "start": 6.164,
+   "end": 7.415,
+   "text": "come back."
+  },
+  {
+   "start": 7.46,
+   "end": 8.782,
+   "text": "This is Nepal's"
+  },
+  {
+   "start": 8.802,
+   "end": 10.195,
+   "text": "rule for Everest"
+  },
+  {
+   "start": 10.215,
+   "end": 11.749,
+   "text": "and its neighbour,"
+  },
+  {
+   "start": 11.769,
+   "end": 12.385,
+   "text": "Lhotse."
+  },
+  {
+   "start": 12.405,
+   "end": 13.374,
+   "text": "Since 2024,"
+  },
+  {
+   "start": 13.394,
+   "end": 14.787,
+   "text": "above base camp,"
+  },
+  {
+   "start": 14.807,
+   "end": 16.199,
+   "text": "your waste comes"
+  },
+  {
+   "start": 16.219,
+   "end": 17.907,
+   "text": "down with you."
+  },
+  {
+   "start": 17.96,
+   "end": 18.567,
+   "text": "Why?"
+  },
+  {
+   "start": 18.587,
+   "end": 19.565,
+   "text": "The local council"
+  },
+  {
+   "start": 19.585,
+   "end": 20.993,
+   "text": "chief put it bluntly:"
+  },
+  {
+   "start": 21.013,
+   "end": 21.945,
+   "text": "our mountains have"
+  },
+  {
+   "start": 21.965,
+   "end": 23.565,
+   "text": "begun to stink."
+  },
+  {
+   "start": 23.62,
+   "end": 24.041,
+   "text": "Up there,"
+  },
+  {
+   "start": 24.061,
+   "end": 24.726,
+   "text": "it's so cold"
+  },
+  {
+   "start": 24.746,
+   "end": 25.492,
+   "text": "that poop doesn't"
+  },
+  {
+   "start": 25.512,
+   "end": 26.247,
+   "text": "break down."
+  },
+  {
+   "start": 26.267,
+   "end": 27.431,
+   "text": "It just stays."
+  },
+  {
+   "start": 27.451,
+   "end": 28.105,
+   "text": "And the snow's"
+  },
+  {
+   "start": 28.125,
+   "end": 28.883,
+   "text": "too thin to dig"
+  },
+  {
+   "start": 28.903,
+   "end": 30.061,
+   "text": "a hole."
+  },
+  {
+   "start": 30.11,
+   "end": 30.763,
+   "text": "One estimate:"
+  },
+  {
+   "start": 30.783,
+   "end": 31.866,
+   "text": "about three tonnes"
+  },
+  {
+   "start": 31.886,
+   "end": 32.644,
+   "text": "of human waste"
+  },
+  {
+   "start": 32.664,
+   "end": 33.701,
+   "text": "between Camp 1"
+  },
+  {
+   "start": 33.721,
+   "end": 34.804,
+   "text": "and Camp 4."
+  },
+  {
+   "start": 34.824,
+   "end": 35.361,
+   "text": "Half of it"
+  },
+  {
+   "start": 35.381,
+   "end": 36.208,
+   "text": "at Camp 4,"
+  },
+  {
+   "start": 36.228,
+   "end": 37.712,
+   "text": "the highest."
+  },
+  {
+   "start": 37.76,
+   "end": 38.995,
+   "text": "So everyone gets"
+  },
+  {
+   "start": 39.015,
+   "end": 40.125,
+   "text": "a special bag."
+  },
+  {
+   "start": 40.145,
+   "end": 41.318,
+   "text": "A powder inside"
+  },
+  {
+   "start": 41.338,
+   "end": 42.448,
+   "text": "turns it solid"
+  },
+  {
+   "start": 42.468,
+   "end": 44.017,
+   "text": "and almost odourless."
+  },
+  {
+   "start": 44.037,
+   "end": 45.273,
+   "text": "About 8,000 were"
+  },
+  {
+   "start": 45.293,
+   "end": 47.287,
+   "text": "ordered from the US."
+  },
+  {
+   "start": 47.34,
+   "end": 47.935,
+   "text": "And yes,"
+  },
+  {
+   "start": 47.955,
+   "end": 48.717,
+   "text": "they check."
+  },
+  {
+   "start": 48.737,
+   "end": 49.722,
+   "text": "Each bag costs"
+  },
+  {
+   "start": 49.742,
+   "end": 50.504,
+   "text": "580 rupees."
+  },
+  {
+   "start": 50.524,
+   "end": 51.901,
+   "text": "Don't bring it back,"
+  },
+  {
+   "start": 51.921,
+   "end": 52.851,
+   "text": "and you don't"
+  },
+  {
+   "start": 52.871,
+   "end": 53.968,
+   "text": "get your garbage"
+  },
+  {
+   "start": 53.988,
+   "end": 55.157,
+   "text": "certificate."
+  },
+  {
+   "start": 55.21,
+   "end": 57.1,
+   "text": "But Nepal wasn't done."
+  },
+  {
+   "start": 57.15,
+   "end": 57.746,
+   "text": "In 2026,"
+  },
+  {
+   "start": 57.766,
+   "end": 58.697,
+   "text": "your own bags"
+  },
+  {
+   "start": 58.717,
+   "end": 60.208,
+   "text": "aren't allowed anymore."
+  },
+  {
+   "start": 60.228,
+   "end": 61.775,
+   "text": "Only the official ones."
+  },
+  {
+   "start": 61.795,
+   "end": 62.671,
+   "text": "And you must"
+  },
+  {
+   "start": 62.691,
+   "end": 63.622,
+   "text": "carry 2 kilos"
+  },
+  {
+   "start": 63.642,
+   "end": 64.574,
+   "text": "of trash down"
+  },
+  {
+   "start": 64.594,
+   "end": 66.313,
+   "text": "from above Camp 2."
+  },
+  {
+   "start": 66.36,
+   "end": 66.979,
+   "text": "That's on top"
+  },
+  {
+   "start": 66.999,
+   "end": 67.42,
+   "text": "of the 8"
+  },
+  {
+   "start": 67.44,
+   "end": 68.43,
+   "text": "kilos you already"
+  },
+  {
+   "start": 68.45,
+   "end": 70.061,
+   "text": "had to bring down."
+  },
+  {
+   "start": 70.11,
+   "end": 70.334,
+   "text": "So,"
+  },
+  {
+   "start": 70.354,
+   "end": 70.949,
+   "text": "would you still"
+  },
+  {
+   "start": 70.969,
+   "end": 72.139,
+   "text": "climb it?"
+  }
+ ]
+}

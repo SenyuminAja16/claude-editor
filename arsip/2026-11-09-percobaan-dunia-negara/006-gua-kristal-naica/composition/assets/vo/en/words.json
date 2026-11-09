@@ -1,0 +1,938 @@
+{
+ "h00": [
+  {
+   "text": "There's",
+   "start": 0.0,
+   "end": 0.267
+  },
+  {
+   "text": "a",
+   "start": 0.29,
+   "end": 0.313
+  },
+  {
+   "text": "cave",
+   "start": 0.372,
+   "end": 0.708
+  },
+  {
+   "text": "where",
+   "start": 0.743,
+   "end": 0.929
+  },
+  {
+   "text": "scientists",
+   "start": 0.987,
+   "end": 1.567
+  },
+  {
+   "text": "could",
+   "start": 1.602,
+   "end": 1.741
+  },
+  {
+   "text": "only",
+   "start": 1.788,
+   "end": 1.962
+  },
+  {
+   "text": "stay",
+   "start": 2.009,
+   "end": 2.206
+  },
+  {
+   "text": "ten",
+   "start": 2.276,
+   "end": 2.473
+  },
+  {
+   "text": "minutes.",
+   "start": 2.531,
+   "end": 3.158
+  }
+ ],
+ "h01": [
+  {
+   "text": "Not",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "text": "because",
+   "start": 0.244,
+   "end": 0.453
+  },
+  {
+   "text": "of",
+   "start": 0.476,
+   "end": 0.522
+  },
+  {
+   "text": "the",
+   "start": 0.557,
+   "end": 0.627
+  },
+  {
+   "text": "crystals.",
+   "start": 0.662,
+   "end": 1.219
+  },
+  {
+   "text": "In",
+   "start": 1.277,
+   "end": 1.428
+  },
+  {
+   "text": "there,",
+   "start": 1.474,
+   "end": 1.672
+  },
+  {
+   "text": "your",
+   "start": 1.695,
+   "end": 1.834
+  },
+  {
+   "text": "sweat",
+   "start": 1.892,
+   "end": 2.218
+  },
+  {
+   "text": "stops",
+   "start": 2.264,
+   "end": 2.566
+  },
+  {
+   "text": "cooling",
+   "start": 2.624,
+   "end": 2.984
+  },
+  {
+   "text": "you.",
+   "start": 3.053,
+   "end": 3.529
+  }
+ ],
+ "g01": [
+  {
+   "text": "It's",
+   "start": 0.0,
+   "end": 0.383
+  },
+  {
+   "text": "in",
+   "start": 0.416,
+   "end": 0.672
+  },
+  {
+   "text": "Naica,",
+   "start": 0.694,
+   "end": 1.205
+  },
+  {
+   "text": "Mexico.",
+   "start": 1.249,
+   "end": 1.824
+  },
+  {
+   "text": "In",
+   "start": 1.874,
+   "end": 2.129
+  },
+  {
+   "text": "2000,",
+   "start": 2.152,
+   "end": 2.599
+  },
+  {
+   "text": "miners",
+   "start": 2.637,
+   "end": 3.148
+  },
+  {
+   "text": "broke",
+   "start": 3.193,
+   "end": 3.64
+  },
+  {
+   "text": "into",
+   "start": 3.679,
+   "end": 4.062
+  },
+  {
+   "text": "it,",
+   "start": 4.095,
+   "end": 4.414
+  },
+  {
+   "text": "290",
+   "start": 4.442,
+   "end": 4.761
+  },
+  {
+   "text": "metres",
+   "start": 4.789,
+   "end": 5.3
+  },
+  {
+   "text": "underground.",
+   "start": 5.344,
+   "end": 6.238
+  }
+ ],
+ "s01": [
+  {
+   "text": "Inside:",
+   "start": 0.0,
+   "end": 0.615
+  },
+  {
+   "text": "crystals",
+   "start": 0.789,
+   "end": 1.324
+  },
+  {
+   "text": "nearly",
+   "start": 1.393,
+   "end": 1.707
+  },
+  {
+   "text": "12",
+   "start": 1.776,
+   "end": 2.206
+  },
+  {
+   "text": "metres",
+   "start": 2.264,
+   "end": 2.566
+  },
+  {
+   "text": "long.",
+   "start": 2.635,
+   "end": 3.03
+  },
+  {
+   "text": "Bigger",
+   "start": 3.158,
+   "end": 3.437
+  },
+  {
+   "text": "than",
+   "start": 3.471,
+   "end": 3.599
+  },
+  {
+   "text": "telephone",
+   "start": 3.646,
+   "end": 4.122
+  },
+  {
+   "text": "poles.",
+   "start": 4.156,
+   "end": 4.83
+  }
+ ],
+ "s02": [
+  {
+   "text": "It's",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "text": "about",
+   "start": 0.244,
+   "end": 0.464
+  },
+  {
+   "text": "50",
+   "start": 0.546,
+   "end": 0.894
+  },
+  {
+   "text": "degrees,",
+   "start": 0.952,
+   "end": 1.44
+  },
+  {
+   "text": "with",
+   "start": 1.463,
+   "end": 1.591
+  },
+  {
+   "text": "over",
+   "start": 1.637,
+   "end": 1.811
+  },
+  {
+   "text": "90",
+   "start": 1.892,
+   "end": 2.229
+  },
+  {
+   "text": "percent",
+   "start": 2.287,
+   "end": 2.647
+  },
+  {
+   "text": "humidity.",
+   "start": 2.705,
+   "end": 3.344
+  },
+  {
+   "text": "Sweat",
+   "start": 3.553,
+   "end": 3.913
+  },
+  {
+   "text": "can't",
+   "start": 3.982,
+   "end": 4.226
+  },
+  {
+   "text": "evaporate,",
+   "start": 4.272,
+   "end": 4.946
+  },
+  {
+   "text": "so",
+   "start": 4.969,
+   "end": 5.097
+  },
+  {
+   "text": "it",
+   "start": 5.178,
+   "end": 5.248
+  },
+  {
+   "text": "can't",
+   "start": 5.294,
+   "end": 5.561
+  },
+  {
+   "text": "cool",
+   "start": 5.619,
+   "end": 5.898
+  },
+  {
+   "text": "you.",
+   "start": 5.956,
+   "end": 6.455
+  }
+ ],
+ "s03": [
+  {
+   "text": "But",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "text": "the",
+   "start": 0.209,
+   "end": 0.279
+  },
+  {
+   "text": "real",
+   "start": 0.337,
+   "end": 0.522
+  },
+  {
+   "text": "mystery:",
+   "start": 0.58,
+   "end": 1.115
+  },
+  {
+   "text": "how",
+   "start": 1.289,
+   "end": 1.451
+  },
+  {
+   "text": "did",
+   "start": 1.498,
+   "end": 1.614
+  },
+  {
+   "text": "they",
+   "start": 1.649,
+   "end": 1.753
+  },
+  {
+   "text": "get",
+   "start": 1.8,
+   "end": 1.939
+  },
+  {
+   "text": "this",
+   "start": 1.974,
+   "end": 2.136
+  },
+  {
+   "text": "big?",
+   "start": 2.206,
+   "end": 2.833
+  }
+ ],
+ "s04": [
+  {
+   "text": "The",
+   "start": 0.0,
+   "end": 0.163
+  },
+  {
+   "text": "cave",
+   "start": 0.209,
+   "end": 0.546
+  },
+  {
+   "text": "was",
+   "start": 0.592,
+   "end": 0.731
+  },
+  {
+   "text": "once",
+   "start": 0.813,
+   "end": 1.022
+  },
+  {
+   "text": "full",
+   "start": 1.068,
+   "end": 1.312
+  },
+  {
+   "text": "of",
+   "start": 1.37,
+   "end": 1.44
+  },
+  {
+   "text": "hot",
+   "start": 1.533,
+   "end": 1.8
+  },
+  {
+   "text": "mineral",
+   "start": 1.869,
+   "end": 2.229
+  },
+  {
+   "text": "water.",
+   "start": 2.299,
+   "end": 2.67
+  },
+  {
+   "text": "It",
+   "start": 2.879,
+   "end": 3.053
+  },
+  {
+   "text": "cooled",
+   "start": 3.123,
+   "end": 3.529
+  },
+  {
+   "text": "very",
+   "start": 3.622,
+   "end": 3.982
+  },
+  {
+   "text": "slowly,",
+   "start": 4.052,
+   "end": 4.54
+  },
+  {
+   "text": "just",
+   "start": 4.586,
+   "end": 4.83
+  },
+  {
+   "text": "below",
+   "start": 4.876,
+   "end": 5.12
+  },
+  {
+   "text": "58",
+   "start": 5.236,
+   "end": 5.805
+  },
+  {
+   "text": "degrees.",
+   "start": 5.84,
+   "end": 6.409
+  },
+  {
+   "text": "So",
+   "start": 6.618,
+   "end": 6.769
+  },
+  {
+   "text": "a",
+   "start": 6.838,
+   "end": 6.873
+  },
+  {
+   "text": "few",
+   "start": 6.943,
+   "end": 7.129
+  },
+  {
+   "text": "crystals",
+   "start": 7.198,
+   "end": 7.651
+  },
+  {
+   "text": "formed,",
+   "start": 7.721,
+   "end": 8.115
+  },
+  {
+   "text": "and",
+   "start": 8.139,
+   "end": 8.22
+  },
+  {
+   "text": "kept",
+   "start": 8.266,
+   "end": 8.498
+  },
+  {
+   "text": "growing.",
+   "start": 8.557,
+   "end": 9.288
+  }
+ ],
+ "s05": [
+  {
+   "text": "Scientists",
+   "start": 0.0,
+   "end": 0.58
+  },
+  {
+   "text": "measured",
+   "start": 0.639,
+   "end": 0.964
+  },
+  {
+   "text": "it.",
+   "start": 0.998,
+   "end": 1.149
+  },
+  {
+   "text": "The",
+   "start": 1.324,
+   "end": 1.463
+  },
+  {
+   "text": "slowest",
+   "start": 1.544,
+   "end": 2.009
+  },
+  {
+   "text": "crystal",
+   "start": 2.067,
+   "end": 2.403
+  },
+  {
+   "text": "growth",
+   "start": 2.45,
+   "end": 2.717
+  },
+  {
+   "text": "ever",
+   "start": 2.798,
+   "end": 3.03
+  },
+  {
+   "text": "recorded.",
+   "start": 3.111,
+   "end": 3.901
+  }
+ ],
+ "s06": [
+  {
+   "text": "That's",
+   "start": 0.0,
+   "end": 0.416
+  },
+  {
+   "text": "like",
+   "start": 0.453,
+   "end": 0.765
+  },
+  {
+   "text": "adding",
+   "start": 0.792,
+   "end": 1.209
+  },
+  {
+   "text": "one",
+   "start": 1.245,
+   "end": 1.505
+  },
+  {
+   "text": "sheet",
+   "start": 1.528,
+   "end": 1.892
+  },
+  {
+   "text": "of",
+   "start": 1.924,
+   "end": 2.132
+  },
+  {
+   "text": "paper",
+   "start": 2.15,
+   "end": 2.515
+  },
+  {
+   "text": "every",
+   "start": 2.546,
+   "end": 2.911
+  },
+  {
+   "text": "200",
+   "start": 2.943,
+   "end": 3.203
+  },
+  {
+   "text": "years.",
+   "start": 3.226,
+   "end": 3.642
+  },
+  {
+   "text": "A",
+   "start": 3.678,
+   "end": 3.834
+  },
+  {
+   "text": "metre-thick",
+   "start": 3.848,
+   "end": 4.525
+  },
+  {
+   "text": "crystal?",
+   "start": 4.584,
+   "end": 5.104
+  },
+  {
+   "text": "Nearly",
+   "start": 5.15,
+   "end": 5.566
+  },
+  {
+   "text": "a",
+   "start": 5.602,
+   "end": 5.758
+  },
+  {
+   "text": "million",
+   "start": 5.772,
+   "end": 6.241
+  },
+  {
+   "text": "years.",
+   "start": 6.281,
+   "end": 6.698
+  }
+ ],
+ "s07": [
+  {
+   "text": "The",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "text": "twist?",
+   "start": 0.197,
+   "end": 0.662
+  },
+  {
+   "text": "We",
+   "start": 0.697,
+   "end": 0.836
+  },
+  {
+   "text": "only",
+   "start": 0.894,
+   "end": 1.091
+  },
+  {
+   "text": "saw",
+   "start": 1.149,
+   "end": 1.335
+  },
+  {
+   "text": "it",
+   "start": 1.393,
+   "end": 1.463
+  },
+  {
+   "text": "because",
+   "start": 1.509,
+   "end": 1.765
+  },
+  {
+   "text": "the",
+   "start": 1.8,
+   "end": 1.869
+  },
+  {
+   "text": "mine",
+   "start": 1.939,
+   "end": 2.264
+  },
+  {
+   "text": "pumped",
+   "start": 2.31,
+   "end": 2.589
+  },
+  {
+   "text": "water",
+   "start": 2.647,
+   "end": 2.937
+  },
+  {
+   "text": "out.",
+   "start": 3.007,
+   "end": 3.262
+  },
+  {
+   "text": "An",
+   "start": 3.355,
+   "end": 3.495
+  },
+  {
+   "text": "Olympic",
+   "start": 3.553,
+   "end": 3.971
+  },
+  {
+   "text": "pool",
+   "start": 4.04,
+   "end": 4.412
+  },
+  {
+   "text": "every",
+   "start": 4.528,
+   "end": 4.818
+  },
+  {
+   "text": "40",
+   "start": 4.934,
+   "end": 5.248
+  },
+  {
+   "text": "minutes.",
+   "start": 5.306,
+   "end": 5.991
+  }
+ ],
+ "s08": [
+  {
+   "text": "Around",
+   "start": 0.0,
+   "end": 0.42
+  },
+  {
+   "text": "2015,",
+   "start": 0.456,
+   "end": 0.824
+  },
+  {
+   "text": "a",
+   "start": 0.856,
+   "end": 1.013
+  },
+  {
+   "text": "leak",
+   "start": 1.027,
+   "end": 1.342
+  },
+  {
+   "text": "beat",
+   "start": 1.369,
+   "end": 1.684
+  },
+  {
+   "text": "the",
+   "start": 1.712,
+   "end": 1.974
+  },
+  {
+   "text": "pumps.",
+   "start": 1.997,
+   "end": 2.417
+  },
+  {
+   "text": "The",
+   "start": 2.453,
+   "end": 2.716
+  },
+  {
+   "text": "route",
+   "start": 2.739,
+   "end": 3.106
+  },
+  {
+   "text": "closed,",
+   "start": 3.138,
+   "end": 3.611
+  },
+  {
+   "text": "and",
+   "start": 3.652,
+   "end": 3.914
+  },
+  {
+   "text": "the",
+   "start": 3.937,
+   "end": 4.199
+  },
+  {
+   "text": "water",
+   "start": 4.222,
+   "end": 4.59
+  },
+  {
+   "text": "started",
+   "start": 4.622,
+   "end": 5.094
+  },
+  {
+   "text": "coming",
+   "start": 5.135,
+   "end": 5.555
+  },
+  {
+   "text": "back.",
+   "start": 5.592,
+   "end": 5.959
+  }
+ ],
+ "s09": [
+  {
+   "text": "In",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "text": "2017,",
+   "start": 0.253,
+   "end": 0.659
+  },
+  {
+   "text": "a",
+   "start": 0.695,
+   "end": 0.869
+  },
+  {
+   "text": "NASA",
+   "start": 0.884,
+   "end": 1.233
+  },
+  {
+   "text": "scientist",
+   "start": 1.263,
+   "end": 1.902
+  },
+  {
+   "text": "reported",
+   "start": 1.958,
+   "end": 2.539
+  },
+  {
+   "text": "microbes",
+   "start": 2.59,
+   "end": 3.171
+  },
+  {
+   "text": "in",
+   "start": 3.221,
+   "end": 3.454
+  },
+  {
+   "text": "the",
+   "start": 3.474,
+   "end": 3.764
+  },
+  {
+   "text": "crystals.",
+   "start": 3.79,
+   "end": 4.429
+  },
+  {
+   "text": "Maybe",
+   "start": 4.484,
+   "end": 4.891
+  },
+  {
+   "text": "50,000",
+   "start": 4.926,
+   "end": 5.391
+  },
+  {
+   "text": "years",
+   "start": 5.432,
+   "end": 5.839
+  },
+  {
+   "text": "old.",
+   "start": 5.874,
+   "end": 6.223
+  },
+  {
+   "text": "Not",
+   "start": 6.253,
+   "end": 6.543
+  },
+  {
+   "text": "yet",
+   "start": 6.569,
+   "end": 6.859
+  },
+  {
+   "text": "peer-reviewed.",
+   "start": 6.884,
+   "end": 7.814
+  }
+ ],
+ "x01": [
+  {
+   "text": "So,",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "text": "would",
+   "start": 0.221,
+   "end": 0.36
+  },
+  {
+   "text": "you",
+   "start": 0.395,
+   "end": 0.464
+  },
+  {
+   "text": "go",
+   "start": 0.522,
+   "end": 0.615
+  },
+  {
+   "text": "in",
+   "start": 0.685,
+   "end": 0.766
+  },
+  {
+   "text": "for",
+   "start": 0.824,
+   "end": 0.929
+  },
+  {
+   "text": "ten",
+   "start": 0.975,
+   "end": 1.149
+  },
+  {
+   "text": "minutes?",
+   "start": 1.196,
+   "end": 1.811
+  }
+ ]
+}

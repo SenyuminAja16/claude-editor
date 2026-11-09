@@ -1,0 +1,369 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<div id=\"globe\"> is a timeline element that contains nested <canvas id=\"globe-canvas\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#globe",
+        "dataAttributes": {},
+        "sourceFile": "/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/tubuh-sains/videos/001-merinding-dengar-lagu/composition/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <div id=\"globe\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 5
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-h00\" is 3.20s but its slot (data-duration) is 3.50s — the slot is shortened to the media length when rendered. Set data-duration to ~3.20s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "10.31",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-g01\" is 2.69s but its slot (data-duration) is 2.99s — the slot is shortened to the media length when rendered. Set data-duration to ~2.69s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "10.31",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-x01\" is 1.11s but its slot (data-duration) is 1.42s — the slot is shortened to the media length when rendered. Set data-duration to ~1.11s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "10.31",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 2,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 0.573,
+        "selector": "#paper > circle:nth-of-type(1)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": 720,
+          "top": 40,
+          "right": 1240,
+          "bottom": 560,
+          "width": 520,
+          "height": 520
+        },
+        "containerSelector": "#paper",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "right": 160
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 720,
+          "y": 40,
+          "width": 520,
+          "height": 520
+        },
+        "firstSeen": 0.573,
+        "lastSeen": 9.737,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          0.573,
+          1.718,
+          2.864,
+          4.009,
+          5.155,
+          6.301,
+          7.446,
+          8.592,
+          9.737
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "warning",
+        "time": 0.573,
+        "selector": "#paper > circle:nth-of-type(2)",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -110,
+          "top": 1060,
+          "right": 270,
+          "bottom": 1440,
+          "width": 380,
+          "height": 380
+        },
+        "containerSelector": "#paper",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 110
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": -110,
+          "y": 1060,
+          "width": 380,
+          "height": 380
+        },
+        "firstSeen": 0.573,
+        "lastSeen": 9.737,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          0.573,
+          1.718,
+          2.864,
+          4.009,
+          5.155,
+          6.301,
+          7.446,
+          8.592,
+          9.737
+        ]
+      },
+      {
+        "code": "canvas_content_at_edge",
+        "severity": "info",
+        "time": 5.155,
+        "selector": "#globe-canvas",
+        "message": "Canvas content touches the frame edge (left, right).",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "containerSelector": "#root",
+        "fixHint": "Keep drawn text inside the visible part of the canvas, or mark intentional full-bleed art with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "dataAttributes": {
+          "data-engine": "three.js r184"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "firstSeen": 5.155,
+        "lastSeen": 5.155,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.155
+        ]
+      }
+    ],
+    "duration": 10.31,
+    "samples": [
+      0.573,
+      1.718,
+      2.864,
+      4.009,
+      5.155,
+      6.301,
+      7.446,
+      8.592,
+      9.737
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 3,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      0.573,
+      2.864,
+      5.155,
+      7.446,
+      9.737
+    ],
+    "checked": 36,
+    "passed": 36
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"No. 001\" renders at 18 px for 2.24 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "No. 001",
+        "selector": "#x01-st > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/x01.html",
+        "bbox": {
+          "x": 511.19,
+          "y": 992.04,
+          "width": 57.62,
+          "height": 22.06
+        },
+        "time": 8.074,
+        "times": [
+          8.074
+        ],
+        "fontPx": 18,
+        "floorPx": 28,
+        "seconds": 2.236,
+        "elements": [
+          {
+            "selector": "#x01-st > text:nth-of-type(2)",
+            "text": "No. 001",
+            "fontPx": 18,
+            "time": 8.074,
+            "seconds": 2.236
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.12400000000000011,
+    "samples": 83
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "48d4833a-e47f-458f-b257-f505530219d5",
+    "revision": "7dcfd00e-4698-44b7-ae9c-8ab5a22ba22a",
+    "report": "/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/tubuh-sains/videos/001-merinding-dengar-lagu/composition/.hyperframes/artifacts/checks/48d4833a-e47f-458f-b257-f505530219d5.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.19",
+    "latestVersion": "0.9.20",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-07T16:58:09.507Z",
+    "skillsOutdated": 0,
+    "skillsMissing": 0
+  }
+}

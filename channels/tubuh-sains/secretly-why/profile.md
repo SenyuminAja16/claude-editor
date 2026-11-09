@@ -22,7 +22,7 @@ Lihat `../style-bible.md` §0. Malam #0B1020 + grid, magenta #FF5FA2 (brand), li
 Bricolage Grotesque / Lexend, **tanpa maskot**, organ tanpa wajah, gerak presisi tanpa pantul, ikon Tabler.
 
 ## Brand
-- Logo: reticle magenta dengan titik lime di tengah (`brand/final/`, belum dibuat).
+- Logo/foto profil: reticle magenta (lingkaran konsentris + braket sudut) dengan titik lime di tengah, di atas grid malam (ilustrasi Codex varian A — dipilih pemilik, `brand/final/logo.png`, 2026-11-08). Banner & sampul FB: nama channel + slogan umum, **tanpa nama seri**. Nama, deskripsi, bio & pengaturan platform: `brand/final/about.md`.
 - Kicker: label HUD mono dengan titik status lime. CTA: "Send this to someone who…", "Save this — you might need it."
 
 ## Aturan khusus channel
@@ -30,6 +30,8 @@ Bricolage Grotesque / Lexend, **tanpa maskot**, organ tanpa wajah, gerak presisi
 - `#shorts #science` di deskripsi, bukan di judul.
 
 ## Riwayat perubahan
+- 2026-11-08 — varian A (logo & banner) dipilih pemilik ("oke yang A semua").
+- 2026-11-08 — brand dibuat: about.md (nama, deskripsi, 4 platform) + logo/banner/sampul/watermark dari ilustrasi Codex, tanpa nama seri (pemilik: "buatin versi channel yang lain dengan konsep yang sama").
 - 2026-11-07 — speed suara 1.0 → 1.08 (≈2.49 kata/dtk termasuk jeda) agar tempo sesuai target; diukur sebelum produksi percobaan.
 - 2026-11-07 — suara ElevenLabs dipilih pemilik dari tes 24 suara ("scretlywhyy: max"); ditulis juga di `channel.json` → `voice`.
 - 2026-11-07 — v1 dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").

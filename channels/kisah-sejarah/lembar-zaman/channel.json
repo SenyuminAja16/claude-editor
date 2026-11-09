@@ -9,7 +9,10 @@
     "youtube": {
       "handle": "lembarzaman",
       "url": null,
-      "status": "diklaim"
+      "status": "diklaim",
+      "todo": [
+        "buat channel lagi setelah 2026-11-09 (YouTube memblokir 24 jam: 'too many names that can't be used'); nama Lembar Zaman, handle @lembarzaman tersedia"
+      ]
     },
     "tiktok": {
       "handle": "lembarzaman",
@@ -18,13 +21,24 @@
     },
     "instagram": {
       "handle": "lembarzaman",
-      "url": null,
-      "status": "diklaim"
+      "url": "https://www.instagram.com/lembarzaman/",
+      "status": "aktif",
+      "configured": "2026-11-08",
+      "todo": [
+        "emoji di bio + link YouTube/TikTok dari aplikasi HP (web tidak bisa)",
+        "hubungkan ke Page Facebook Lembar Zaman",
+        "Remix nyala, unduh Reels mati, auto-share Reels ke FB mati (aplikasi)",
+        "2FA"
+      ]
     },
     "facebook": {
       "handle": "lembarzaman",
-      "url": null,
-      "status": "diklaim"
+      "url": "https://www.facebook.com/lembarzaman",
+      "status": "aktif",
+      "configured": "2026-11-08",
+      "todo": [
+        "tautan YouTube/TikTok/Instagram setelah akunnya dibuat"
+      ]
     }
   },
   "active_series": [

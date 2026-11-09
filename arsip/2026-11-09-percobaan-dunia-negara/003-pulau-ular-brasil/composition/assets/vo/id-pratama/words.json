@@ -1,0 +1,995 @@
+{
+ "h00": [
+  {
+   "text": "Pulau",
+   "start": 0.0,
+   "end": 0.313
+  },
+  {
+   "text": "di",
+   "start": 0.348,
+   "end": 0.406
+  },
+  {
+   "text": "Brasil",
+   "start": 0.453,
+   "end": 0.72
+  },
+  {
+   "text": "ini",
+   "start": 0.778,
+   "end": 0.917
+  },
+  {
+   "text": "tertutup",
+   "start": 0.975,
+   "end": 1.358
+  },
+  {
+   "text": "untuk",
+   "start": 1.463,
+   "end": 1.718
+  },
+  {
+   "text": "umum.",
+   "start": 1.8,
+   "end": 2.171
+  },
+  {
+   "text": "Tapi",
+   "start": 2.357,
+   "end": 2.659
+  },
+  {
+   "text": "bukan",
+   "start": 2.717,
+   "end": 3.065
+  },
+  {
+   "text": "buat",
+   "start": 3.146,
+   "end": 3.367
+  },
+  {
+   "text": "melindungi",
+   "start": 3.437,
+   "end": 3.866
+  },
+  {
+   "text": "kamu.",
+   "start": 3.913,
+   "end": 4.551
+  }
+ ],
+ "h01": [
+  {
+   "text": "Yang",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "text": "dilindungi",
+   "start": 0.244,
+   "end": 0.673
+  },
+  {
+   "text": "justru",
+   "start": 0.731,
+   "end": 1.022
+  },
+  {
+   "text": "ular-ularnya.",
+   "start": 1.057,
+   "end": 1.718
+  },
+  {
+   "text": "Dari",
+   "start": 1.881,
+   "end": 2.148
+  },
+  {
+   "text": "kita.",
+   "start": 2.194,
+   "end": 2.786
+  }
+ ],
+ "g01": [
+  {
+   "text": "Namanya",
+   "start": 0.0,
+   "end": 0.459
+  },
+  {
+   "text": "Queimada",
+   "start": 0.499,
+   "end": 1.009
+  },
+  {
+   "text": "Grande.",
+   "start": 1.053,
+   "end": 1.512
+  },
+  {
+   "text": "Pulau",
+   "start": 1.552,
+   "end": 1.909
+  },
+  {
+   "text": "43",
+   "start": 1.94,
+   "end": 2.144
+  },
+  {
+   "text": "hektare",
+   "start": 2.162,
+   "end": 2.621
+  },
+  {
+   "text": "di",
+   "start": 2.661,
+   "end": 2.864
+  },
+  {
+   "text": "lepas",
+   "start": 2.882,
+   "end": 3.239
+  },
+  {
+   "text": "pantai",
+   "start": 3.27,
+   "end": 3.678
+  },
+  {
+   "text": "São",
+   "start": 3.714,
+   "end": 3.969
+  },
+  {
+   "text": "Paulo,",
+   "start": 3.991,
+   "end": 4.399
+  },
+  {
+   "text": "satu-satunya",
+   "start": 4.434,
+   "end": 5.148
+  },
+  {
+   "text": "rumah",
+   "start": 5.21,
+   "end": 5.567
+  },
+  {
+   "text": "ular",
+   "start": 5.598,
+   "end": 5.904
+  },
+  {
+   "text": "jararaca-ilhoa.",
+   "start": 5.931,
+   "end": 6.798
+  }
+ ],
+ "s01": [
+  {
+   "text": "Kata",
+   "start": 0.0,
+   "end": 0.221
+  },
+  {
+   "text": "internet,",
+   "start": 0.255,
+   "end": 0.685
+  },
+  {
+   "text": "ada",
+   "start": 0.789,
+   "end": 0.975
+  },
+  {
+   "text": "lima",
+   "start": 1.01,
+   "end": 1.173
+  },
+  {
+   "text": "ular",
+   "start": 1.219,
+   "end": 1.393
+  },
+  {
+   "text": "di",
+   "start": 1.44,
+   "end": 1.509
+  },
+  {
+   "text": "tiap",
+   "start": 1.556,
+   "end": 1.73
+  },
+  {
+   "text": "meter",
+   "start": 1.765,
+   "end": 1.95
+  },
+  {
+   "text": "persegi.",
+   "start": 2.009,
+   "end": 2.485
+  },
+  {
+   "text": "Bisanya",
+   "start": 2.705,
+   "end": 3.193
+  },
+  {
+   "text": "bisa",
+   "start": 3.239,
+   "end": 3.529
+  },
+  {
+   "text": "melelehkan",
+   "start": 3.576,
+   "end": 4.017
+  },
+  {
+   "text": "daging.",
+   "start": 4.052,
+   "end": 4.644
+  }
+ ],
+ "s02": [
+  {
+   "text": "Tahun",
+   "start": 0.0,
+   "end": 0.441
+  },
+  {
+   "text": "2026,",
+   "start": 0.479,
+   "end": 0.92
+  },
+  {
+   "text": "peneliti",
+   "start": 0.958,
+   "end": 1.588
+  },
+  {
+   "text": "Brasil",
+   "start": 1.643,
+   "end": 2.147
+  },
+  {
+   "text": "mengecek",
+   "start": 2.191,
+   "end": 2.82
+  },
+  {
+   "text": "230",
+   "start": 2.875,
+   "end": 3.19
+  },
+  {
+   "text": "sumber",
+   "start": 3.217,
+   "end": 3.721
+  },
+  {
+   "text": "online",
+   "start": 3.765,
+   "end": 4.269
+  },
+  {
+   "text": "soal",
+   "start": 4.313,
+   "end": 4.691
+  },
+  {
+   "text": "pulau",
+   "start": 4.724,
+   "end": 5.164
+  },
+  {
+   "text": "ini.",
+   "start": 5.203,
+   "end": 5.581
+  },
+  {
+   "text": "94",
+   "start": 5.613,
+   "end": 5.865
+  },
+  {
+   "text": "persen",
+   "start": 5.887,
+   "end": 6.391
+  },
+  {
+   "text": "berisi",
+   "start": 6.435,
+   "end": 6.939
+  },
+  {
+   "text": "info",
+   "start": 6.983,
+   "end": 7.36
+  },
+  {
+   "text": "salah.",
+   "start": 7.393,
+   "end": 7.897
+  }
+ ],
+ "s03": [
+  {
+   "text": "Faktanya,",
+   "start": 0.0,
+   "end": 0.669
+  },
+  {
+   "text": "ularnya",
+   "start": 0.727,
+   "end": 1.275
+  },
+  {
+   "text": "cuma",
+   "start": 1.322,
+   "end": 1.687
+  },
+  {
+   "text": "sekitar",
+   "start": 1.719,
+   "end": 2.267
+  },
+  {
+   "text": "2.400",
+   "start": 2.314,
+   "end": 2.74
+  },
+  {
+   "text": "sampai",
+   "start": 2.777,
+   "end": 3.264
+  },
+  {
+   "text": "2.900",
+   "start": 3.306,
+   "end": 3.732
+  },
+  {
+   "text": "ekor.",
+   "start": 3.769,
+   "end": 4.195
+  },
+  {
+   "text": "Padat,",
+   "start": 4.232,
+   "end": 4.718
+  },
+  {
+   "text": "tapi",
+   "start": 4.761,
+   "end": 5.126
+  },
+  {
+   "text": "jauh",
+   "start": 5.157,
+   "end": 5.522
+  },
+  {
+   "text": "dari",
+   "start": 5.554,
+   "end": 5.919
+  },
+  {
+   "text": "lima",
+   "start": 5.951,
+   "end": 6.316
+  },
+  {
+   "text": "per",
+   "start": 6.347,
+   "end": 6.652
+  },
+  {
+   "text": "meter",
+   "start": 6.678,
+   "end": 7.104
+  },
+  {
+   "text": "persegi.",
+   "start": 7.141,
+   "end": 7.749
+  }
+ ],
+ "s04": [
+  {
+   "text": "Bisanya",
+   "start": 0.0,
+   "end": 0.337
+  },
+  {
+   "text": "berbahaya,",
+   "start": 0.372,
+   "end": 0.929
+  },
+  {
+   "text": "tapi",
+   "start": 0.975,
+   "end": 1.231
+  },
+  {
+   "text": "bukan",
+   "start": 1.277,
+   "end": 1.486
+  },
+  {
+   "text": "yang",
+   "start": 1.521,
+   "end": 1.614
+  },
+  {
+   "text": "terkuat,",
+   "start": 1.66,
+   "end": 2.101
+  },
+  {
+   "text": "bahkan",
+   "start": 2.287,
+   "end": 2.543
+  },
+  {
+   "text": "di",
+   "start": 2.566,
+   "end": 2.612
+  },
+  {
+   "text": "Brasil.",
+   "start": 2.647,
+   "end": 3.088
+  },
+  {
+   "text": "Kata",
+   "start": 3.495,
+   "end": 3.692
+  },
+  {
+   "text": "peneliti,",
+   "start": 3.727,
+   "end": 4.226
+  },
+  {
+   "text": "antibisa",
+   "start": 4.249,
+   "end": 4.83
+  },
+  {
+   "text": "Bothrops",
+   "start": 4.888,
+   "end": 5.341
+  },
+  {
+   "text": "biasa",
+   "start": 5.399,
+   "end": 5.77
+  },
+  {
+   "text": "pun",
+   "start": 5.828,
+   "end": 6.002
+  },
+  {
+   "text": "bisa",
+   "start": 6.06,
+   "end": 6.281
+  },
+  {
+   "text": "menetralkannya.",
+   "start": 6.339,
+   "end": 7.384
+  }
+ ],
+ "s05": [
+  {
+   "text": "Tapi",
+   "start": 0.0,
+   "end": 0.255
+  },
+  {
+   "text": "tunggu.",
+   "start": 0.29,
+   "end": 0.697
+  },
+  {
+   "text": "Kenapa",
+   "start": 1.103,
+   "end": 1.405
+  },
+  {
+   "text": "ular",
+   "start": 1.451,
+   "end": 1.625
+  },
+  {
+   "text": "ini",
+   "start": 1.672,
+   "end": 1.788
+  },
+  {
+   "text": "cuma",
+   "start": 1.834,
+   "end": 2.009
+  },
+  {
+   "text": "ada",
+   "start": 2.055,
+   "end": 2.194
+  },
+  {
+   "text": "di",
+   "start": 2.229,
+   "end": 2.287
+  },
+  {
+   "text": "sini?",
+   "start": 2.322,
+   "end": 2.879
+  }
+ ],
+ "s06": [
+  {
+   "text": "Ribuan",
+   "start": 0.0,
+   "end": 0.325
+  },
+  {
+   "text": "tahun",
+   "start": 0.36,
+   "end": 0.522
+  },
+  {
+   "text": "lalu,",
+   "start": 0.546,
+   "end": 0.906
+  },
+  {
+   "text": "laut",
+   "start": 0.975,
+   "end": 1.161
+  },
+  {
+   "text": "naik.",
+   "start": 1.219,
+   "end": 1.498
+  },
+  {
+   "text": "Pulau",
+   "start": 1.788,
+   "end": 2.009
+  },
+  {
+   "text": "ini",
+   "start": 2.055,
+   "end": 2.171
+  },
+  {
+   "text": "terpisah",
+   "start": 2.206,
+   "end": 2.589
+  },
+  {
+   "text": "dari",
+   "start": 2.624,
+   "end": 2.786
+  },
+  {
+   "text": "daratan,",
+   "start": 2.833,
+   "end": 3.286
+  },
+  {
+   "text": "dan",
+   "start": 3.309,
+   "end": 3.448
+  },
+  {
+   "text": "ularnya",
+   "start": 3.553,
+   "end": 3.913
+  },
+  {
+   "text": "terjebak.",
+   "start": 3.947,
+   "end": 4.644
+  }
+ ],
+ "s07": [
+  {
+   "text": "Di",
+   "start": 0.0,
+   "end": 0.128
+  },
+  {
+   "text": "sini",
+   "start": 0.163,
+   "end": 0.313
+  },
+  {
+   "text": "nggak",
+   "start": 0.348,
+   "end": 0.522
+  },
+  {
+   "text": "ada",
+   "start": 0.569,
+   "end": 0.685
+  },
+  {
+   "text": "tikus.",
+   "start": 0.72,
+   "end": 1.115
+  },
+  {
+   "text": "Jadi",
+   "start": 1.254,
+   "end": 1.416
+  },
+  {
+   "text": "mereka",
+   "start": 1.463,
+   "end": 1.73
+  },
+  {
+   "text": "berburu",
+   "start": 1.765,
+   "end": 2.067
+  },
+  {
+   "text": "burung",
+   "start": 2.101,
+   "end": 2.31
+  },
+  {
+   "text": "kecil",
+   "start": 2.334,
+   "end": 2.577
+  },
+  {
+   "text": "yang",
+   "start": 2.624,
+   "end": 2.717
+  },
+  {
+   "text": "mampir",
+   "start": 2.775,
+   "end": 3.135
+  },
+  {
+   "text": "saat",
+   "start": 3.193,
+   "end": 3.448
+  },
+  {
+   "text": "bermigrasi.",
+   "start": 3.495,
+   "end": 4.365
+  }
+ ],
+ "s08": [
+  {
+   "text": "Salah",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "text": "satu",
+   "start": 0.255,
+   "end": 0.453
+  },
+  {
+   "text": "dugaan",
+   "start": 0.499,
+   "end": 0.743
+  },
+  {
+   "text": "peneliti:",
+   "start": 0.789,
+   "end": 1.335
+  },
+  {
+   "text": "bisanya",
+   "start": 1.498,
+   "end": 1.823
+  },
+  {
+   "text": "bukan",
+   "start": 1.858,
+   "end": 2.067
+  },
+  {
+   "text": "makin",
+   "start": 2.113,
+   "end": 2.334
+  },
+  {
+   "text": "kuat,",
+   "start": 2.392,
+   "end": 2.694
+  },
+  {
+   "text": "tapi",
+   "start": 2.728,
+   "end": 2.995
+  },
+  {
+   "text": "makin",
+   "start": 3.053,
+   "end": 3.286
+  },
+  {
+   "text": "lemah",
+   "start": 3.332,
+   "end": 3.564
+  },
+  {
+   "text": "buat",
+   "start": 3.611,
+   "end": 3.762
+  },
+  {
+   "text": "mamalia.",
+   "start": 3.808,
+   "end": 4.272
+  },
+  {
+   "text": "Di",
+   "start": 4.458,
+   "end": 4.563
+  },
+  {
+   "text": "sini",
+   "start": 4.598,
+   "end": 4.772
+  },
+  {
+   "text": "kan",
+   "start": 4.807,
+   "end": 4.923
+  },
+  {
+   "text": "nggak",
+   "start": 4.957,
+   "end": 5.143
+  },
+  {
+   "text": "ada",
+   "start": 5.166,
+   "end": 5.306
+  },
+  {
+   "text": "mamalia.",
+   "start": 5.352,
+   "end": 6.037
+  }
+ ],
+ "s09": [
+  {
+   "text": "Yang",
+   "start": 0.0,
+   "end": 0.324
+  },
+  {
+   "text": "nyata",
+   "start": 0.352,
+   "end": 0.73
+  },
+  {
+   "text": "justru",
+   "start": 0.762,
+   "end": 1.194
+  },
+  {
+   "text": "ini:",
+   "start": 1.232,
+   "end": 1.555
+  },
+  {
+   "text": "ular",
+   "start": 1.583,
+   "end": 1.907
+  },
+  {
+   "text": "ini",
+   "start": 1.935,
+   "end": 2.205
+  },
+  {
+   "text": "terancam",
+   "start": 2.229,
+   "end": 2.768
+  },
+  {
+   "text": "punah,",
+   "start": 2.815,
+   "end": 3.247
+  },
+  {
+   "text": "status",
+   "start": 3.284,
+   "end": 3.716
+  },
+  {
+   "text": "kritis.",
+   "start": 3.753,
+   "end": 4.239
+  },
+  {
+   "text": "Pemburu",
+   "start": 4.281,
+   "end": 4.767
+  },
+  {
+   "text": "liar",
+   "start": 4.809,
+   "end": 5.133
+  },
+  {
+   "text": "datang",
+   "start": 5.161,
+   "end": 5.593
+  },
+  {
+   "text": "diam-diam,",
+   "start": 5.63,
+   "end": 6.278
+  },
+  {
+   "text": "satu",
+   "start": 6.334,
+   "end": 6.658
+  },
+  {
+   "text": "ekor",
+   "start": 6.686,
+   "end": 7.01
+  },
+  {
+   "text": "bisa",
+   "start": 7.038,
+   "end": 7.361
+  },
+  {
+   "text": "laku",
+   "start": 7.39,
+   "end": 7.713
+  },
+  {
+   "text": "sampai",
+   "start": 7.741,
+   "end": 8.173
+  },
+  {
+   "text": "30.000",
+   "start": 8.211,
+   "end": 8.642
+  },
+  {
+   "text": "dolar.",
+   "start": 8.68,
+   "end": 9.111
+  }
+ ],
+ "s10": [
+  {
+   "text": "Kata",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "text": "peneliti,",
+   "start": 0.267,
+   "end": 0.906
+  },
+  {
+   "text": "mitos",
+   "start": 1.01,
+   "end": 1.254
+  },
+  {
+   "text": "seram",
+   "start": 1.277,
+   "end": 1.486
+  },
+  {
+   "text": "itu",
+   "start": 1.544,
+   "end": 1.846
+  },
+  {
+   "text": "malah",
+   "start": 1.95,
+   "end": 2.159
+  },
+  {
+   "text": "bisa",
+   "start": 2.194,
+   "end": 2.403
+  },
+  {
+   "text": "ikut",
+   "start": 2.461,
+   "end": 2.67
+  },
+  {
+   "text": "menaikkan",
+   "start": 2.728,
+   "end": 3.077
+  },
+  {
+   "text": "perdagangan",
+   "start": 3.135,
+   "end": 3.576
+  },
+  {
+   "text": "ilegalnya.",
+   "start": 3.634,
+   "end": 4.458
+  }
+ ],
+ "x01": [
+  {
+   "text": "Kamu",
+   "start": 0.0,
+   "end": 0.255
+  },
+  {
+   "text": "pernah",
+   "start": 0.279,
+   "end": 0.476
+  },
+  {
+   "text": "dengar",
+   "start": 0.511,
+   "end": 0.755
+  },
+  {
+   "text": "mitos",
+   "start": 0.813,
+   "end": 1.033
+  },
+  {
+   "text": "pulau",
+   "start": 1.091,
+   "end": 1.277
+  },
+  {
+   "text": "ini",
+   "start": 1.335,
+   "end": 1.463
+  },
+  {
+   "text": "yang",
+   "start": 1.486,
+   "end": 1.591
+  },
+  {
+   "text": "mana?",
+   "start": 1.625,
+   "end": 1.916
+  },
+  {
+   "text": "Tulis",
+   "start": 1.95,
+   "end": 2.206
+  },
+  {
+   "text": "di",
+   "start": 2.241,
+   "end": 2.299
+  },
+  {
+   "text": "komentar.",
+   "start": 2.334,
+   "end": 3.111
+  }
+ ]
+}

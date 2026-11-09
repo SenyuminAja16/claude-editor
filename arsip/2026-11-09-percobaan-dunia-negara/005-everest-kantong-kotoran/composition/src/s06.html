@@ -1,0 +1,37 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920">
+    <div class="stage" id="s06-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+<g id="s06-doc" transform="rotate(-3 540 900)"><rect x="200" y="620" width="680" height="560" rx="22" fill="#FFFFFF" stroke="#1D3557" stroke-width="6"/>
+  <rect x="200" y="620" width="680" height="90" rx="22" fill="#1D3557"/>
+  <text x="540" y="680" text-anchor="middle" font-family="Mono" font-weight="700" font-size="36" fill="#FFFFFF" letter-spacing="3">EVEREST RULES · 2026</text>
+  <g fill="#A7B0BC"><rect x="260" y="770" width="520" height="22" rx="11"/><rect x="260" y="830" width="460" height="22" rx="11"/><rect x="260" y="890" width="500" height="22" rx="11"/></g></g>
+<g transform="translate(560 1060) rotate(-8)"><g id="s06-st"><rect x="-220.0" y="-65.0" width="440" height="130" rx="10" fill="none" stroke="#D62828" stroke-width="10"/><rect x="-208.0" y="-53.0" width="416" height="106" rx="6" fill="none" stroke="#D62828" stroke-width="3"/><text y="24" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="66" fill="#D62828" letter-spacing="4">STRICTER</text></g></g>
+      </svg>
+      <div class="head"><div class="ttl" id="s06-t">{{T}} <span class="emph" id="s06-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s06-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s06-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s06-doc", { x: 0, y: 80, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 0.05);
+      tl.fromTo("#s06-st", { scale: 2.3, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, 1.2);
+      tl.fromTo("#s06-stage", { x: 0 }, { x: 6, duration: 0.05, yoyo: true, repeat: 3, ease: "sine.inOut" }, 1.42);
+      tl.to("#s06-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s06"] = tl;
+    })();
+  </script>
+</template>

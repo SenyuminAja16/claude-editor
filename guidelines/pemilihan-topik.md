@@ -3,6 +3,29 @@
 Tujuan: setiap episode harus membuat orang berhenti scroll **karena topiknya**, bukan hanya karena hook-nya.
 Bank topik per pilar ada di `channels/<pilar>/bank-topik.md`. Tidak ada topik yang masuk produksi tanpa skor.
 
+## Pertanyaan pertama: "Kenapa saya harus tahu ini?"
+Permintaan pemilik 2026-11-09 (setelah menonton 6 video percobaan Dunia & Negara: topiknya terasa **random** bagi penonton awam Indonesia).
+Topik yang baik membuat penonton **merasa ilmunya bertambah dan ingin menceritakannya ke orang lain** — itulah yang membuat orang
+menonton sampai habis dan membagikan. Sebelum menskor, jawab dua pertanyaan sebagai penonton awam (bukan sebagai peneliti):
+1. **"Terus, apa hubungannya sama saya?"** — topik menyentuh sesuatu yang penonton pakai, alami, percayai, takuti, atau
+   lihat di sekitarnya (benda sehari-hari, tubuh, makanan, uang, keselamatan, mitos yang beredar di WA/TikTok, tempat/berita yang mereka kenal).
+2. **"Besok saya cerita apa ke teman?"** — ada satu kalimat "tahu nggak…" yang bikin orang lain kaget, dan terasa berguna atau
+   mengubah cara melihat sesuatu (bukan sekadar trivia aneh).
+Kalau jawabannya hanya "karena aneh" → topik itu trivia; buang, atau cari sisi yang menyentuh penonton dulu.
+**Uji judul "kita":** bisakah topik ditulis sebagai judul ≤ 8 kata yang memuat penonton ("Apa Jadinya Kalau Kita…", "Kenapa Kipas di Rumahmu…")?
+Lima video teratas Kok Bisa? (5–7 jt views) berpola begini; label "fakta/edukasi" saja justru masuk klaster keterlibatan rendah (studi UNESA 2026, 11.191 video).
+Sumber `reports/Framework struktur konten video pendek.md`.
+
+**Pola topik yang lolos untuk awam** (contoh arah, bukan daftar wajib):
+- **Benda/kebiasaan sehari-hari dengan mekanisme mengejutkan** ("kenapa kipas angin…", "kenapa nasi basi lebih cepat di…").
+- **Indonesia di mata dunia**: yang biasa di sini tapi dilarang/aneh di negara lain, dan sebaliknya (durian dilarang di MRT Singapura).
+- **Mitos yang dipercaya di Indonesia** dibongkar dengan sumber (bekal paling gampang diceritakan ulang).
+- **Taruhan yang bisa terjadi pada penonton**: keselamatan, kesehatan, uang, perjalanan/umrah/kerja ke luar negeri.
+- **Tempat/kejadian asing** hanya bila dibuka dari sisi yang menyentuh penonton (pembanding Indonesia di 3 detik pertama),
+  bukan dari nama tempatnya.
+**EN:** target global lebih luas, topik asing lebih diterima; tetap jawab pertanyaan 2 (bekal cerita), pertanyaan 1 lebih longgar.
+Video 001–006 Dunia & Negara dibiarkan apa adanya; kriteria ini diuji mulai putaran topik berikutnya.
+
 ## Temuan dasar
 - **Emosi berintensitas tinggi** (takjub, kaget, cemas, geram) membuat konten dibagikan; emosi pasif tidak. [B: Berger & Milkman, di `reports/Tema konten motion graphic storytelling.md`]
 - **Taruhan (stakes) lebih penting daripada "keanehan".** Cek permintaan YouTube 2026-11-07 (`tools/cek_topik.py`):
@@ -14,18 +37,19 @@ Bank topik per pilar ada di `channels/<pilar>/bank-topik.md`. Tidak ada topik ya
 - Banyak channel faceless "fakta" ber-views puluhan: topik bagus tidak cukup tanpa eksekusi dan sudut segar.
 - Rasa penasaran wajib dibayar lunas (lihat `naskah-dan-hook.md`).
 
-## Rubrik skor (maks. 23)
+## Rubrik skor (maks. 29)
 | Kode | Kriteria | Skor | Bobot |
 |---|---|---|---|
 | A | **Celah "kok bisa"**: bisa dikatakan ≤ 8 kata dan orang langsung bertanya "kenapa?" | 0–3 | ×2 |
 | B | **Taruhan**: bahaya, bertahan hidup, uang, tubuh, rekor/skala, atau ketidakadilan | 0–3 | ×2 |
 | C | **Permintaan terbukti** (`cek_topik.py`, kueri EN + ID): 0 = semua < 50 rb · 1 = ada ≥ 100 rb · 2 = 1–2 video ≥ 1 jt · 3 = ≥ 3 video ≥ 1 jt | 0–3 | ×1 |
-| D | **Jembatan ID**: ada pembanding di kehidupan penonton Indonesia ("kalau di sini…") | 0–2 | ×1 |
+| D | **Jembatan ID**: ada pembanding di kehidupan penonton Indonesia ("kalau di sini…"). **2 hanya bila** ada keyakinan, kebiasaan, atau benda penonton ID yang bisa dibantah/dibuka di kalimat pertama | 0–2 | ×1 |
 | E | **Jembatan EN**: relevan untuk penonton global (AS/UK/India/Filipina) | 0–2 | ×1 |
 | F | **Bisa digambar 2D**: ada benda, peta, atau proses yang bisa dianimasikan (bukan cuma angka) | 0–2 | ×1 |
 | G | **Sudut segar**: kita punya sudut/twist yang tidak dipakai video teratas di hasil cek | 0–2 | ×1 |
+| H | **Bekal cerita** ("kenapa saya harus tahu ini?", lihat atas): 0 = trivia tanpa hubungan ke penonton · 1 = menarik tapi "terus kenapa?" · 2 = bisa diceritakan ulang dalam satu kalimat dan bikin orang lain kaget · 3 = itu **plus** berguna/mengubah cara melihat sesuatu di hidup penonton | 0–3 | ×2 |
 
-**Ambang:** ≥ 18 produksi · 15–17 boleh kalau sudutnya diperkuat (naikkan B atau G) · < 15 dibuang atau digabung
+**Ambang:** ≥ 23 produksi · 19–22 boleh kalau sudutnya diperkuat (naikkan B, G, atau H) · < 19 dibuang atau digabung
 jadi episode kompilasi ("3 aturan hewan teraneh").
 
 **Gerbang (lulus/gagal, di luar skor):**
@@ -34,6 +58,7 @@ jadi episode kompilasi ("3 aturan hewan teraneh").
 2. **Kepatuhan** (`kepatuhan.md`): tragedi, masyarakat adat, agama, dan politik hanya dengan sudut hormat; tanpa sensasi.
 3. **Jarak**: negara yang sama tidak muncul di dua episode berurutan; ≥ 3 episode jarak untuk satu negara.
 4. **Belum pernah dibuat**: `python3 tools/cek_duplikat.py --topik "<topik>" --negara <iso2>`. Kalau sudah ada → ikuti "Topik ulang".
+5. **Uji teman awam (channel ID)**: H ≥ 2. Topik dengan H ≤ 1 tidak masuk antrean ID walau total tinggi. (EN: H ≥ 1.)
 
 ## Isi harus menarik (panduan, bukan gerbang)
 Permintaan pemilik 2026-11-07: topik sebaiknya tidak sekadar trivia yang sudah beredar di kompilasi "fakta unik", tapi
@@ -64,15 +89,18 @@ Topik yang sudah tayang **boleh dibuat lagi** (mis. karena performanya bagus), a
 - `tools/produce.sh` menjalankan `tools/cek_duplikat.py` otomatis; GAGAL memblokir render penuh (laporan: `renders/duplikat.md`).
 
 ## Proses
-1. Tulis kandidat sebagai **satu kalimat janji** ("Swiss punya bunker nuklir untuk seluruh penduduknya. Kenapa?")
+1. Tulis kandidat sebagai **satu kalimat janji** + **satu kalimat bekal** ("besok penonton cerita: …") ("Swiss punya bunker nuklir untuk seluruh penduduknya. Kenapa?")
    + (opsional) momen "oh, ternyata" yang akan dibayar di naskah.
 2. Jalankan `python3 tools/cek_topik.py "<kueri EN>" "<kueri ID>"`. Catat median dan jumlah video ≥ 1 jt.
    Lihat judul teratas: kalau satu sudut sudah dipakai video ≥ 1 jt, cari sudut lain (G).
 3. Beri skor di `bank-topik.md` pilar. Skor dari data, bukan selera.
-4. Susun antrean mengikuti pola tayang seri pilar (`rencana-konten.md`; Dunia & Negara: rotasi bergantian).
+4. Susun antrean mengikuti pola tayang seri pilar (`rencana-konten.md`; Dunia & Negara: rotasi bergantian), **3 topik ≥ 23 per seri per channel**; sisanya di baris "Cadangan".
 5. Setelah tayang, bandingkan views & retensi dengan skor. Sesuaikan bobot rubrik tiap evaluasi 1–2 bulan.
 
 ## Riwayat perubahan
+- 2026-11-09 — D dipertajam (keyakinan/kebiasaan yang bisa dibantah), uji judul "kita" (riset struktur konten; pemilik "implementasikan").
+- 2026-11-09 — "Kenapa saya harus tahu ini?": kriteria H bekal cerita (×2, maks. 29, ambang 23), gerbang uji teman awam untuk ID, pola topik untuk awam (pemilik: topik video percobaan "terlalu random" bagi awam Indonesia; ingin penonton merasa ilmunya bertambah dan menceritakannya ke orang lain).
+- 2026-11-08 — antrean 3 topik per seri per channel (pemilik).
 - 2026-11-07 — prinsip "objeknya harus menarik" (familiar ATAU memikat dengan sendirinya) (pemilik: "gunakan topik yang familiar juga", lalu "tidak semua berlaku gitu … objeknya saja dipastikan harus menarik").
 - 2026-11-07 — "Topik per channel": default ID ≠ EN, D/E untuk topik satu channel, bawa pemenang menyeberang (pemilik).
 - 2026-11-07 — panduan "Isi harus menarik" (pemilik: topik menambah wawasan; lalu dilonggarkan: "jangan terlalu ketat dan pastikan saja isinya menarik").

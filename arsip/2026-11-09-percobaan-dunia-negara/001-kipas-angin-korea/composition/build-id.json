@@ -1,0 +1,579 @@
+{
+ "lang": "id",
+ "voice": "id-pratama",
+ "total": 94.52,
+ "timing": [
+  {
+   "id": "h00",
+   "start": 0.0,
+   "dur": 6.86
+  },
+  {
+   "id": "h01",
+   "start": 6.86,
+   "dur": 5.24
+  },
+  {
+   "id": "g01",
+   "start": 12.1,
+   "dur": 7.23
+  },
+  {
+   "id": "s01",
+   "start": 19.33,
+   "dur": 8.3
+  },
+  {
+   "id": "s02",
+   "start": 27.63,
+   "dur": 11.51
+  },
+  {
+   "id": "s03",
+   "start": 39.14,
+   "dur": 3.15
+  },
+  {
+   "id": "s04",
+   "start": 42.29,
+   "dur": 9.04
+  },
+  {
+   "id": "s05",
+   "start": 51.33,
+   "dur": 8.44
+  },
+  {
+   "id": "s06",
+   "start": 59.77,
+   "dur": 2.54
+  },
+  {
+   "id": "s07",
+   "start": 62.31,
+   "dur": 12.84
+  },
+  {
+   "id": "s08",
+   "start": 75.15,
+   "dur": 7.47
+  },
+  {
+   "id": "s09",
+   "start": 82.62,
+   "dur": 6.44
+  },
+  {
+   "id": "x01",
+   "start": 89.06,
+   "dur": 5.46
+  }
+ ],
+ "missing_vo": [],
+ "series": "cuma-di-negara-ini",
+ "music": "cn-happy-acoustic-guitar-fs713738.mp3",
+ "scenes": [
+  {
+   "id": "h00",
+   "type": "custom",
+   "dur": 6.86,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "h01",
+   "type": "custom",
+   "dur": 5.24,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:classical-building",
+    "fluent:older-person"
+   ]
+  },
+  {
+   "id": "g01",
+   "type": "world",
+   "dur": 7.23,
+   "variant": 0,
+   "enter": 3,
+   "icons": []
+  },
+  {
+   "id": "s01",
+   "type": "timeline",
+   "dur": 8.3,
+   "variant": 1,
+   "enter": 3,
+   "icons": []
+  },
+  {
+   "id": "s02",
+   "type": "doc",
+   "dur": 11.51,
+   "variant": 0,
+   "enter": 2,
+   "icons": []
+  },
+  {
+   "id": "s03",
+   "type": "custom",
+   "dur": 3.15,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:magnifying-glass-tilted-left"
+   ]
+  },
+  {
+   "id": "s04",
+   "type": "custom",
+   "dur": 9.04,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:droplet",
+    "fluent:thermometer"
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "custom",
+   "dur": 8.44,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:detective"
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "custom",
+   "dur": 2.54,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s07",
+   "type": "counter",
+   "dur": 12.84,
+   "variant": 0,
+   "enter": 0,
+   "icons": []
+  },
+  {
+   "id": "s08",
+   "type": "custom",
+   "dur": 7.47,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:older-person",
+    "fluent:sun"
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "custom",
+   "dur": 6.44,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:dashing-away"
+   ]
+  },
+  {
+   "id": "x01",
+   "type": "outro",
+   "dur": 5.46,
+   "variant": "passport",
+   "enter": 0,
+   "icons": []
+  }
+ ],
+ "hook": "Di sini, kipas angin cuma dituduh bikin masuk angin. Di Korea? Kipas angin dituduh bisa membunuh.",
+ "captions": [
+  {
+   "start": 0.15,
+   "end": 0.838,
+   "text": "Di sini,"
+  },
+  {
+   "start": 0.858,
+   "end": 1.953,
+   "text": "kipas angin cuma dituduh"
+  },
+  {
+   "start": 1.973,
+   "end": 3.218,
+   "text": "bikin masuk angin."
+  },
+  {
+   "start": 3.238,
+   "end": 4.368,
+   "text": "Di Korea?"
+  },
+  {
+   "start": 4.388,
+   "end": 5.529,
+   "text": "Kipas angin dituduh"
+  },
+  {
+   "start": 5.549,
+   "end": 6.962,
+   "text": "bisa membunuh."
+  },
+  {
+   "start": 7.01,
+   "end": 8.128,
+   "text": "Dan yang memperingatkannya"
+  },
+  {
+   "start": 8.148,
+   "end": 9.567,
+   "text": "bukan cuma orang tua."
+  },
+  {
+   "start": 9.587,
+   "end": 10.636,
+   "text": "Tapi lembaga resmi yang"
+  },
+  {
+   "start": 10.656,
+   "end": 12.197,
+   "text": "didanai pemerintah."
+  },
+  {
+   "start": 12.25,
+   "end": 13.043,
+   "text": "Di Korea Selatan,"
+  },
+  {
+   "start": 13.063,
+   "end": 14.169,
+   "text": "banyak kipas angin dijual"
+  },
+  {
+   "start": 14.189,
+   "end": 15.156,
+   "text": "lengkap dengan timer"
+  },
+  {
+   "start": 15.176,
+   "end": 16.584,
+   "text": "pemati otomatis."
+  },
+  {
+   "start": 16.604,
+   "end": 17.605,
+   "text": "Buat banyak orang,"
+  },
+  {
+   "start": 17.625,
+   "end": 19.434,
+   "text": "itu fitur keselamatan."
+  },
+  {
+   "start": 19.48,
+   "end": 20.859,
+   "text": "Ketakutan ini sudah"
+  },
+  {
+   "start": 20.879,
+   "end": 21.224,
+   "text": "tua."
+  },
+  {
+   "start": 21.244,
+   "end": 22.076,
+   "text": "Tahun 1927,"
+  },
+  {
+   "start": 22.096,
+   "end": 24.023,
+   "text": "sebuah koran Korea menulis:"
+  },
+  {
+   "start": 24.043,
+   "end": 25.97,
+   "text": "angin kipas bikin paru-paru"
+  },
+  {
+   "start": 25.99,
+   "end": 27.729,
+   "text": "kekurangan oksigen."
+  },
+  {
+   "start": 27.78,
+   "end": 28.534,
+   "text": "Tahun 2006,"
+  },
+  {
+   "start": 28.554,
+   "end": 29.971,
+   "text": "lembaga konsumen Korea"
+  },
+  {
+   "start": 29.991,
+   "end": 31.186,
+   "text": "merilis peringatan."
+  },
+  {
+   "start": 31.206,
+   "end": 32.789,
+   "text": "Sesak napas karena kipas"
+  },
+  {
+   "start": 32.809,
+   "end": 34.115,
+   "text": "dan AC masuk daftar"
+  },
+  {
+   "start": 34.135,
+   "end": 35.608,
+   "text": "kecelakaan musim panas."
+  },
+  {
+   "start": 35.628,
+   "end": 36.216,
+   "text": "Sarannya:"
+  },
+  {
+   "start": 36.236,
+   "end": 37.1,
+   "text": "pasang timer,"
+  },
+  {
+   "start": 37.12,
+   "end": 39.239,
+   "text": "dan biarkan pintu terbuka."
+  },
+  {
+   "start": 39.29,
+   "end": 40.141,
+   "text": "Tapi tunggu."
+  },
+  {
+   "start": 40.161,
+   "end": 41.104,
+   "text": "Kipas angin itu sebenarnya"
+  },
+  {
+   "start": 41.124,
+   "end": 41.441,
+   "text": "ngapain,"
+  },
+  {
+   "start": 41.461,
+   "end": 42.387,
+   "text": "sih?"
+  },
+  {
+   "start": 42.44,
+   "end": 43.546,
+   "text": "Kipas nggak memakan"
+  },
+  {
+   "start": 43.566,
+   "end": 44.208,
+   "text": "oksigen,"
+  },
+  {
+   "start": 44.228,
+   "end": 45.357,
+   "text": "dan nggak bikin ruangan"
+  },
+  {
+   "start": 45.377,
+   "end": 46.367,
+   "text": "lebih dingin."
+  },
+  {
+   "start": 46.387,
+   "end": 47.795,
+   "text": "Kipas cuma memutar udara,"
+  },
+  {
+   "start": 47.815,
+   "end": 48.933,
+   "text": "jadi keringatmu cepat"
+  },
+  {
+   "start": 48.953,
+   "end": 49.525,
+   "text": "menguap."
+  },
+  {
+   "start": 49.545,
+   "end": 51.435,
+   "text": "Makanya terasa sejuk."
+  },
+  {
+   "start": 51.48,
+   "end": 52.458,
+   "text": "Lalu kenapa mitosnya"
+  },
+  {
+   "start": 52.478,
+   "end": 53.26,
+   "text": "awet?"
+  },
+  {
+   "start": 53.28,
+   "end": 54.154,
+   "text": "Kata seorang profesor"
+  },
+  {
+   "start": 54.174,
+   "end": 54.885,
+   "text": "di Seoul:"
+  },
+  {
+   "start": 54.905,
+   "end": 55.802,
+   "text": "ada yang meninggal,"
+  },
+  {
+   "start": 55.822,
+   "end": 57.822,
+   "text": "dan kipasnya masih menyala."
+  },
+  {
+   "start": 57.842,
+   "end": 59.871,
+   "text": "Jadi kipas yang disalahkan."
+  },
+  {
+   "start": 59.92,
+   "end": 60.817,
+   "text": "Tapi mitos ini nggak"
+  },
+  {
+   "start": 60.837,
+   "end": 62.413,
+   "text": "seratus persen salah."
+  },
+  {
+   "start": 62.46,
+   "end": 63.404,
+   "text": "Tahun 2024,"
+  },
+  {
+   "start": 63.424,
+   "end": 64.989,
+   "text": "peneliti menguji 18"
+  },
+  {
+   "start": 65.009,
+   "end": 66.711,
+   "text": "lansia di ruangan 36"
+  },
+  {
+   "start": 66.731,
+   "end": 68.502,
+   "text": "derajat selama delapan"
+  },
+  {
+   "start": 68.522,
+   "end": 68.915,
+   "text": "jam."
+  },
+  {
+   "start": 68.935,
+   "end": 70.844,
+   "text": "Pakai kipas atau tidak,"
+  },
+  {
+   "start": 70.864,
+   "end": 73.048,
+   "text": "suhu tubuh mereka sama-sama"
+  },
+  {
+   "start": 73.068,
+   "end": 75.254,
+   "text": "naik ke 38,3 derajat."
+  },
+  {
+   "start": 75.3,
+   "end": 75.953,
+   "text": "Artinya,"
+  },
+  {
+   "start": 75.973,
+   "end": 77.01,
+   "text": "saat udara sangat panas,"
+  },
+  {
+   "start": 77.03,
+   "end": 78.043,
+   "text": "kipas saja nggak cukup"
+  },
+  {
+   "start": 78.063,
+   "end": 79.564,
+   "text": "mendinginkan tubuh lansia."
+  },
+  {
+   "start": 79.584,
+   "end": 80.621,
+   "text": "Jadi bahayanya bukan"
+  },
+  {
+   "start": 80.641,
+   "end": 81.131,
+   "text": "angin."
+  },
+  {
+   "start": 81.151,
+   "end": 82.716,
+   "text": "Bahayanya panas."
+  },
+  {
+   "start": 82.77,
+   "end": 84.352,
+   "text": "Mirip masuk angin di sini."
+  },
+  {
+   "start": 84.372,
+   "end": 85.316,
+   "text": "Itu juga bukan istilah"
+  },
+  {
+   "start": 85.336,
+   "end": 85.664,
+   "text": "medis,"
+  },
+  {
+   "start": 85.684,
+   "end": 87.301,
+   "text": "cuma sebutan untuk pegal,"
+  },
+  {
+   "start": 87.321,
+   "end": 87.882,
+   "text": "kembung,"
+  },
+  {
+   "start": 87.902,
+   "end": 89.164,
+   "text": "dan pusing."
+  },
+  {
+   "start": 89.21,
+   "end": 89.991,
+   "text": "Kalian pernah dengar"
+  },
+  {
+   "start": 90.011,
+   "end": 91.268,
+   "text": "mitos kipas angin apa?"
+  },
+  {
+   "start": 91.288,
+   "end": 92.818,
+   "text": "Tulis di komentar."
+  }
+ ]
+}

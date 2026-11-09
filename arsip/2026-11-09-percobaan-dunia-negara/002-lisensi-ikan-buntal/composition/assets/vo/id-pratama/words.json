@@ -1,0 +1,992 @@
+{
+ "h00": [
+  {
+   "text": "Di",
+   "start": 0.0,
+   "end": 0.139
+  },
+  {
+   "text": "Jepang,",
+   "start": 0.186,
+   "end": 0.557
+  },
+  {
+   "text": "memotong",
+   "start": 0.639,
+   "end": 1.033
+  },
+  {
+   "text": "ikan",
+   "start": 1.091,
+   "end": 1.265
+  },
+  {
+   "text": "ini",
+   "start": 1.312,
+   "end": 1.428
+  },
+  {
+   "text": "tanpa",
+   "start": 1.486,
+   "end": 1.753
+  },
+  {
+   "text": "lisensi",
+   "start": 1.788,
+   "end": 2.125
+  },
+  {
+   "text": "itu",
+   "start": 2.159,
+   "end": 2.31
+  },
+  {
+   "text": "dilarang.",
+   "start": 2.357,
+   "end": 3.019
+  }
+ ],
+ "h01": [
+  {
+   "text": "Salah",
+   "start": 0.0,
+   "end": 0.267
+  },
+  {
+   "text": "potong",
+   "start": 0.29,
+   "end": 0.546
+  },
+  {
+   "text": "sedikit,",
+   "start": 0.58,
+   "end": 0.975
+  },
+  {
+   "text": "racunnya",
+   "start": 1.08,
+   "end": 1.44
+  },
+  {
+   "text": "bisa",
+   "start": 1.486,
+   "end": 1.683
+  },
+  {
+   "text": "membunuh.",
+   "start": 1.718,
+   "end": 2.136
+  },
+  {
+   "text": "Dan",
+   "start": 2.392,
+   "end": 2.554
+  },
+  {
+   "text": "sampai",
+   "start": 2.624,
+   "end": 2.972
+  },
+  {
+   "text": "sekarang,",
+   "start": 3.007,
+   "end": 3.483
+  },
+  {
+   "text": "nggak",
+   "start": 3.622,
+   "end": 3.831
+  },
+  {
+   "text": "ada",
+   "start": 3.866,
+   "end": 4.017
+  },
+  {
+   "text": "penawarnya.",
+   "start": 4.075,
+   "end": 4.923
+  }
+ ],
+ "g01": [
+  {
+   "text": "Ikan",
+   "start": 0.0,
+   "end": 0.221
+  },
+  {
+   "text": "itu",
+   "start": 0.267,
+   "end": 0.395
+  },
+  {
+   "text": "fugu,",
+   "start": 0.453,
+   "end": 0.801
+  },
+  {
+   "text": "alias",
+   "start": 0.836,
+   "end": 1.091
+  },
+  {
+   "text": "ikan",
+   "start": 1.149,
+   "end": 1.347
+  },
+  {
+   "text": "buntal.",
+   "start": 1.393,
+   "end": 1.823
+  },
+  {
+   "text": "Dua",
+   "start": 2.009,
+   "end": 2.183
+  },
+  {
+   "text": "miligram",
+   "start": 2.229,
+   "end": 2.554
+  },
+  {
+   "text": "racunnya",
+   "start": 2.601,
+   "end": 2.926
+  },
+  {
+   "text": "diperkirakan",
+   "start": 2.961,
+   "end": 3.495
+  },
+  {
+   "text": "bisa",
+   "start": 3.553,
+   "end": 3.727
+  },
+  {
+   "text": "mematikan.",
+   "start": 3.773,
+   "end": 4.551
+  }
+ ],
+ "s01": [
+  {
+   "text": "Dan",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "text": "racunnya",
+   "start": 0.244,
+   "end": 0.522
+  },
+  {
+   "text": "nggak",
+   "start": 0.546,
+   "end": 0.685
+  },
+  {
+   "text": "hilang,",
+   "start": 0.72,
+   "end": 1.161
+  },
+  {
+   "text": "walau",
+   "start": 1.347,
+   "end": 1.544
+  },
+  {
+   "text": "dimasak",
+   "start": 1.567,
+   "end": 1.881
+  },
+  {
+   "text": "sekalipun.",
+   "start": 1.916,
+   "end": 2.601
+  }
+ ],
+ "s02": [
+  {
+   "text": "Makanya",
+   "start": 0.0,
+   "end": 0.383
+  },
+  {
+   "text": "di",
+   "start": 0.418,
+   "end": 0.488
+  },
+  {
+   "text": "Tokyo",
+   "start": 0.522,
+   "end": 0.813
+  },
+  {
+   "text": "ada",
+   "start": 0.871,
+   "end": 1.057
+  },
+  {
+   "text": "ujiannya.",
+   "start": 1.103,
+   "end": 1.625
+  },
+  {
+   "text": "Tes",
+   "start": 1.846,
+   "end": 2.009
+  },
+  {
+   "text": "tulis,",
+   "start": 2.043,
+   "end": 2.38
+  },
+  {
+   "text": "lalu",
+   "start": 2.438,
+   "end": 2.67
+  },
+  {
+   "text": "praktik:",
+   "start": 2.717,
+   "end": 3.146
+  },
+  {
+   "text": "kenali",
+   "start": 3.251,
+   "end": 3.564
+  },
+  {
+   "text": "5",
+   "start": 3.611,
+   "end": 3.796
+  },
+  {
+   "text": "ekor",
+   "start": 3.831,
+   "end": 4.029
+  },
+  {
+   "text": "fugu",
+   "start": 4.075,
+   "end": 4.249
+  },
+  {
+   "text": "asli",
+   "start": 4.307,
+   "end": 4.528
+  },
+  {
+   "text": "dalam",
+   "start": 4.586,
+   "end": 4.783
+  },
+  {
+   "text": "3",
+   "start": 4.841,
+   "end": 5.062
+  },
+  {
+   "text": "menit.",
+   "start": 5.108,
+   "end": 5.619
+  }
+ ],
+ "s03": [
+  {
+   "text": "Lalu",
+   "start": 0.0,
+   "end": 0.287
+  },
+  {
+   "text": "dalam",
+   "start": 0.312,
+   "end": 0.648
+  },
+  {
+   "text": "18",
+   "start": 0.677,
+   "end": 0.868
+  },
+  {
+   "text": "menit,",
+   "start": 0.885,
+   "end": 1.268
+  },
+  {
+   "text": "pisahkan",
+   "start": 1.301,
+   "end": 1.78
+  },
+  {
+   "text": "yang",
+   "start": 1.822,
+   "end": 2.109
+  },
+  {
+   "text": "boleh",
+   "start": 2.134,
+   "end": 2.469
+  },
+  {
+   "text": "dimakan,",
+   "start": 2.499,
+   "end": 2.978
+  },
+  {
+   "text": "dan",
+   "start": 3.019,
+   "end": 3.259
+  },
+  {
+   "text": "buang",
+   "start": 3.279,
+   "end": 3.615
+  },
+  {
+   "text": "bagian",
+   "start": 3.644,
+   "end": 4.027
+  },
+  {
+   "text": "beracunnya.",
+   "start": 4.06,
+   "end": 4.683
+  }
+ ],
+ "s04": [
+  {
+   "text": "Hati",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "text": "fugu",
+   "start": 0.29,
+   "end": 0.476
+  },
+  {
+   "text": "dilarang",
+   "start": 0.511,
+   "end": 0.801
+  },
+  {
+   "text": "dijual.",
+   "start": 0.824,
+   "end": 1.277
+  },
+  {
+   "text": "Melanggar?",
+   "start": 1.533,
+   "end": 2.055
+  },
+  {
+   "text": "Penjara",
+   "start": 2.694,
+   "end": 3.007
+  },
+  {
+   "text": "sampai",
+   "start": 3.042,
+   "end": 3.239
+  },
+  {
+   "text": "3",
+   "start": 3.262,
+   "end": 3.448
+  },
+  {
+   "text": "tahun,",
+   "start": 3.495,
+   "end": 3.866
+  },
+  {
+   "text": "atau",
+   "start": 3.924,
+   "end": 4.156
+  },
+  {
+   "text": "denda",
+   "start": 4.191,
+   "end": 4.423
+  },
+  {
+   "text": "sampai",
+   "start": 4.47,
+   "end": 4.702
+  },
+  {
+   "text": "3",
+   "start": 4.737,
+   "end": 4.923
+  },
+  {
+   "text": "juta",
+   "start": 4.969,
+   "end": 5.178
+  },
+  {
+   "text": "yen.",
+   "start": 5.236,
+   "end": 5.666
+  }
+ ],
+ "s05": [
+  {
+   "text": "Tapi",
+   "start": 0.0,
+   "end": 0.255
+  },
+  {
+   "text": "tunggu.",
+   "start": 0.29,
+   "end": 0.708
+  },
+  {
+   "text": "Aturan",
+   "start": 0.871,
+   "end": 1.173
+  },
+  {
+   "text": "seketat",
+   "start": 1.207,
+   "end": 1.521
+  },
+  {
+   "text": "ini,",
+   "start": 1.579,
+   "end": 1.846
+  },
+  {
+   "text": "berhasil",
+   "start": 2.009,
+   "end": 2.334
+  },
+  {
+   "text": "nggak,",
+   "start": 2.357,
+   "end": 2.531
+  },
+  {
+   "text": "sih?",
+   "start": 2.554,
+   "end": 3.019
+  }
+ ],
+ "s06": [
+  {
+   "text": "Dalam",
+   "start": 0.0,
+   "end": 0.464
+  },
+  {
+   "text": "10",
+   "start": 0.505,
+   "end": 0.77
+  },
+  {
+   "text": "tahun,",
+   "start": 0.793,
+   "end": 1.324
+  },
+  {
+   "text": "116",
+   "start": 1.37,
+   "end": 1.702
+  },
+  {
+   "text": "dari",
+   "start": 1.731,
+   "end": 2.129
+  },
+  {
+   "text": "137",
+   "start": 2.163,
+   "end": 2.495
+  },
+  {
+   "text": "kasus",
+   "start": 2.524,
+   "end": 2.988
+  },
+  {
+   "text": "keracunan",
+   "start": 3.028,
+   "end": 3.758
+  },
+  {
+   "text": "fugu",
+   "start": 3.822,
+   "end": 4.22
+  },
+  {
+   "text": "di",
+   "start": 4.254,
+   "end": 4.52
+  },
+  {
+   "text": "Jepang",
+   "start": 4.543,
+   "end": 5.073
+  },
+  {
+   "text": "terjadi",
+   "start": 5.119,
+   "end": 5.717
+  },
+  {
+   "text": "di",
+   "start": 5.768,
+   "end": 6.034
+  },
+  {
+   "text": "rumah.",
+   "start": 6.057,
+   "end": 6.588
+  },
+  {
+   "text": "Bukan",
+   "start": 6.634,
+   "end": 7.098
+  },
+  {
+   "text": "di",
+   "start": 7.138,
+   "end": 7.404
+  },
+  {
+   "text": "restoran.",
+   "start": 7.427,
+   "end": 8.157
+  }
+ ],
+ "s07": [
+  {
+   "text": "Makanya",
+   "start": 0.0,
+   "end": 0.337
+  },
+  {
+   "text": "Kemenkes",
+   "start": 0.372,
+   "end": 0.697
+  },
+  {
+   "text": "Jepang",
+   "start": 0.755,
+   "end": 1.01
+  },
+  {
+   "text": "berpesan:",
+   "start": 1.033,
+   "end": 1.614
+  },
+  {
+   "text": "jangan",
+   "start": 1.869,
+   "end": 2.218
+  },
+  {
+   "text": "sekali-kali",
+   "start": 2.276,
+   "end": 2.844
+  },
+  {
+   "text": "masak",
+   "start": 2.902,
+   "end": 3.123
+  },
+  {
+   "text": "sendiri",
+   "start": 3.17,
+   "end": 3.518
+  },
+  {
+   "text": "fugu",
+   "start": 3.576,
+   "end": 3.843
+  },
+  {
+   "text": "hasil",
+   "start": 3.901,
+   "end": 4.11
+  },
+  {
+   "text": "mancing,",
+   "start": 4.168,
+   "end": 4.586
+  },
+  {
+   "text": "atau",
+   "start": 4.644,
+   "end": 5.016
+  },
+  {
+   "text": "pemberian",
+   "start": 5.097,
+   "end": 5.515
+  },
+  {
+   "text": "kenalan.",
+   "start": 5.561,
+   "end": 6.223
+  }
+ ],
+ "s08": [
+  {
+   "text": "Dan",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "text": "yang",
+   "start": 0.221,
+   "end": 0.325
+  },
+  {
+   "text": "paling",
+   "start": 0.36,
+   "end": 0.58
+  },
+  {
+   "text": "aneh:",
+   "start": 0.627,
+   "end": 0.987
+  },
+  {
+   "text": "fugu",
+   "start": 1.207,
+   "end": 1.463
+  },
+  {
+   "text": "nggak",
+   "start": 1.486,
+   "end": 1.637
+  },
+  {
+   "text": "lahir",
+   "start": 1.672,
+   "end": 1.858
+  },
+  {
+   "text": "beracun.",
+   "start": 1.904,
+   "end": 2.31
+  },
+  {
+   "text": "Racunnya",
+   "start": 2.949,
+   "end": 3.297
+  },
+  {
+   "text": "dibuat",
+   "start": 3.332,
+   "end": 3.599
+  },
+  {
+   "text": "bakteri",
+   "start": 3.646,
+   "end": 3.947
+  },
+  {
+   "text": "laut,",
+   "start": 3.994,
+   "end": 4.354
+  },
+  {
+   "text": "masuk",
+   "start": 4.4,
+   "end": 4.737
+  },
+  {
+   "text": "lewat",
+   "start": 4.783,
+   "end": 5.004
+  },
+  {
+   "text": "makanannya.",
+   "start": 5.062,
+   "end": 5.898
+  }
+ ],
+ "s09": [
+  {
+   "text": "Lebih",
+   "start": 0.0,
+   "end": 0.33
+  },
+  {
+   "text": "dari",
+   "start": 0.359,
+   "end": 0.641
+  },
+  {
+   "text": "6.000",
+   "start": 0.666,
+   "end": 0.996
+  },
+  {
+   "text": "fugu",
+   "start": 1.025,
+   "end": 1.307
+  },
+  {
+   "text": "ternak",
+   "start": 1.332,
+   "end": 1.709
+  },
+  {
+   "text": "berpakan",
+   "start": 1.742,
+   "end": 2.213
+  },
+  {
+   "text": "bebas",
+   "start": 2.254,
+   "end": 2.584
+  },
+  {
+   "text": "racun",
+   "start": 2.613,
+   "end": 2.942
+  },
+  {
+   "text": "diperiksa.",
+   "start": 2.971,
+   "end": 3.537
+  },
+  {
+   "text": "Semuanya",
+   "start": 3.586,
+   "end": 4.057
+  },
+  {
+   "text": "nggak",
+   "start": 4.098,
+   "end": 4.428
+  },
+  {
+   "text": "beracun.",
+   "start": 4.457,
+   "end": 4.928
+  }
+ ],
+ "s10": [
+  {
+   "text": "Tapi",
+   "start": 0.0,
+   "end": 0.279
+  },
+  {
+   "text": "hatinya",
+   "start": 0.325,
+   "end": 0.627
+  },
+  {
+   "text": "tetap",
+   "start": 0.662,
+   "end": 0.882
+  },
+  {
+   "text": "dilarang.",
+   "start": 0.94,
+   "end": 1.405
+  },
+  {
+   "text": "Saga",
+   "start": 1.66,
+   "end": 1.939
+  },
+  {
+   "text": "dua",
+   "start": 1.985,
+   "end": 2.136
+  },
+  {
+   "text": "kali",
+   "start": 2.183,
+   "end": 2.392
+  },
+  {
+   "text": "minta",
+   "start": 2.438,
+   "end": 2.659
+  },
+  {
+   "text": "izin.",
+   "start": 2.717,
+   "end": 3.146
+  },
+  {
+   "text": "Jawabannya:",
+   "start": 3.495,
+   "end": 4.168
+  },
+  {
+   "text": "keamanannya",
+   "start": 4.307,
+   "end": 4.807
+  },
+  {
+   "text": "belum",
+   "start": 4.853,
+   "end": 5.062
+  },
+  {
+   "text": "bisa",
+   "start": 5.097,
+   "end": 5.271
+  },
+  {
+   "text": "dipastikan.",
+   "start": 5.317,
+   "end": 6.13
+  }
+ ],
+ "s11": [
+  {
+   "text": "Buntal",
+   "start": 0.0,
+   "end": 0.402
+  },
+  {
+   "text": "juga",
+   "start": 0.437,
+   "end": 0.739
+  },
+  {
+   "text": "ada",
+   "start": 0.765,
+   "end": 1.016
+  },
+  {
+   "text": "di",
+   "start": 1.038,
+   "end": 1.239
+  },
+  {
+   "text": "laut",
+   "start": 1.257,
+   "end": 1.558
+  },
+  {
+   "text": "kita.",
+   "start": 1.584,
+   "end": 1.936
+  },
+  {
+   "text": "Tahun",
+   "start": 1.967,
+   "end": 2.319
+  },
+  {
+   "text": "2024",
+   "start": 2.349,
+   "end": 2.651
+  },
+  {
+   "text": "di",
+   "start": 2.677,
+   "end": 2.878
+  },
+  {
+   "text": "Pinrang,",
+   "start": 2.896,
+   "end": 3.398
+  },
+  {
+   "text": "lima",
+   "start": 3.442,
+   "end": 3.743
+  },
+  {
+   "text": "nelayan",
+   "start": 3.77,
+   "end": 4.222
+  },
+  {
+   "text": "keracunan",
+   "start": 4.261,
+   "end": 4.814
+  },
+  {
+   "text": "buntal",
+   "start": 4.862,
+   "end": 5.264
+  },
+  {
+   "text": "tangkapan",
+   "start": 5.299,
+   "end": 5.852
+  },
+  {
+   "text": "sendiri.",
+   "start": 5.9,
+   "end": 6.403
+  },
+  {
+   "text": "Satu",
+   "start": 6.447,
+   "end": 6.748
+  },
+  {
+   "text": "meninggal.",
+   "start": 6.774,
+   "end": 7.378
+  }
+ ],
+ "x01": [
+  {
+   "text": "Menurutmu,",
+   "start": 0.0,
+   "end": 0.639
+  },
+  {
+   "text": "Indonesia",
+   "start": 0.697,
+   "end": 1.08
+  },
+  {
+   "text": "perlu",
+   "start": 1.126,
+   "end": 1.3
+  },
+  {
+   "text": "lisensi",
+   "start": 1.347,
+   "end": 1.66
+  },
+  {
+   "text": "kayak",
+   "start": 1.707,
+   "end": 1.834
+  },
+  {
+   "text": "gini",
+   "start": 1.858,
+   "end": 2.02
+  },
+  {
+   "text": "juga?",
+   "start": 2.055,
+   "end": 2.426
+  },
+  {
+   "text": "Tulis",
+   "start": 2.612,
+   "end": 2.844
+  },
+  {
+   "text": "di",
+   "start": 2.891,
+   "end": 2.937
+  },
+  {
+   "text": "komentar.",
+   "start": 2.972,
+   "end": 3.669
+  }
+ ]
+}

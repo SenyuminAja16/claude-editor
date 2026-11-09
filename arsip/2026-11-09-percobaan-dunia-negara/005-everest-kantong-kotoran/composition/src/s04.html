@@ -1,0 +1,51 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920">
+    <div class="stage" id="s04-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+<g transform="translate(260 900) scale(1.25)"><g id="s04-b">
+  <path d="M-80 -70 L80 -70 L95 110 Q0 130 -95 110 Z" fill="#C9B6E4" stroke="#1D3557" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M-80 -70 Q-60 -110 -30 -80 Q0 -120 30 -80 Q60 -110 80 -70" fill="#C9B6E4" stroke="#1D3557" stroke-width="6" stroke-linejoin="round"/>
+  <rect x="-62" y="-10" width="124" height="44" rx="6" fill="#FFFFFF" stroke="#1D3557" stroke-width="4"/>
+  <text y="20" text-anchor="middle" font-family="Mono" font-weight="700" font-size="30" fill="#1D3557">POWDER</text>
+</g></g>
+<g id="s04-pw"><circle cx="220" cy="700" r="9" fill="#FFE066" stroke="#1D3557" stroke-width="3"/><circle cx="257" cy="753" r="9" fill="#FFE066" stroke="#1D3557" stroke-width="3"/><circle cx="294" cy="716" r="9" fill="#FFE066" stroke="#1D3557" stroke-width="3"/><circle cx="241" cy="769" r="9" fill="#FFE066" stroke="#1D3557" stroke-width="3"/><circle cx="278" cy="732" r="9" fill="#FFE066" stroke="#1D3557" stroke-width="3"/><circle cx="225" cy="785" r="9" fill="#FFE066" stroke="#1D3557" stroke-width="3"/><circle cx="262" cy="748" r="9" fill="#FFE066" stroke="#1D3557" stroke-width="3"/><circle cx="299" cy="711" r="9" fill="#FFE066" stroke="#1D3557" stroke-width="3"/></g>
+<path id="s04-ar" d="M440 900 L540 900" stroke="#1D3557" stroke-width="10" stroke-linecap="round"/>
+<path id="s04-arh" d="M518 878 L544 900 L518 922" fill="none" stroke="#1D3557" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="s04-bl"><rect x="600" y="780" width="220" height="200" rx="18" fill="#B07A4A" stroke="#1D3557" stroke-width="6"/>
+  <text x="710" y="895" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="44" fill="#FFFFFF">SOLID</text></g>
+<g id="s04-no">{{ICON "fluent:nose", 920, 800, 110}}</g><g transform="translate(930 900)"><g id="s04-ok"><path d="M-27.0 0 L-7.5 19.5 L30 -19.5" fill="none" stroke="#2A9D8F" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text x="840" y="1060" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="46" fill="#1D3557">almost odourless</text>
+<g id="s04-n"><g id="s04-nc"><rect x="280.0" y="1138.0" width="520" height="84" rx="42.0" fill="#FFE066" stroke="#1D3557" stroke-width="5"/><text x="540" y="1195" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="42" fill="#1D3557">≈ 8,000 bags ordered</text></g></g>
+      </svg>
+      <div class="head"><div class="ttl" id="s04-t">{{T}} <span class="emph" id="s04-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s04-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s04-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s04-b", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.1);
+      tl.fromTo("#s04-pw", { y: -120, opacity: 0 }, { y: 0, opacity: 1, duration: 0.6, ease: "power1.in" }, 0.5);
+      tl.fromTo("#s04-ar", { drawSVG: "0% 0%" }, { drawSVG: "0% 100%", duration: 0.3 }, 1.4);
+      tl.fromTo("#s04-arh", { opacity: 0 }, { opacity: 1, duration: 0.1 }, 1.65);
+      tl.fromTo("#s04-bl", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 1.8);
+      tl.fromTo("#s04-no", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 2.6);
+      tl.fromTo("#s04-ok", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 3.0);
+      tl.fromTo("#s04-n", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, D * 0.72);
+      tl.to("#s04-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s04"] = tl;
+    })();
+  </script>
+</template>

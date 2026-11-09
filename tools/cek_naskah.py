@@ -7,6 +7,8 @@ Kontrak script.json (lihat skill /naskah):
   "hook_bank": {"id": "TT-1", "en": "TT-1"}       baris bank hook di hooks.md tiap channel
   tiap adegan ber-"vo": "klaim": [3, 4]            nomor klaim di research.md yang mendukung kalimatnya
                         "klaim": "cta" | "transisi" | "pertanyaan"   (sengaja tanpa fakta)
+                        "beat": "hook"|"janji"|"kira"|"tapi"|"maka"|"twist"|"jawaban"|"bekal"  (+ "kuis", "cta")
+                        struktur beat: guidelines/naskah-dan-hook.md; cek struktur = PERINGATAN/INFO (tidak memblokir).
 meta.json "legacy": true → aturan sumber & hook bank hanya PERINGATAN (video lama sebelum aturan ini).
 """
 import re, sys
@@ -18,6 +20,13 @@ OPENERS_BAN = [r"^(halo|hai|hallo)\b", r"^assalamu", r"^(hi|hello|hey) (guys|eve
                r"^di video (kali )?ini", r"^in this video"]
 OPENERS_LIMIT = [r"^tau (gak|nggak|ga) sih", r"^did you know"]   # maks. 1 dari 5 episode
 NOFACT = {"cta", "transisi", "pertanyaan"}
+BEATS = ["hook", "janji", "kira", "tapi", "maka", "twist", "jawaban", "bekal"]   # urutan kanonik (reports/Framework struktur konten video pendek.md)
+EXTRA = {"kuis", "cta"}
+# kata sambung: rantai sebab ("tapi/makanya") vs daftar ("lalu/terus") — South Park/ABT
+BUT = {"id": r"\b(tapi|tetapi|namun|padahal|makanya|jadi|karena itu|sehingga|akibatnya|ternyata)\b",
+       "en": r"\b(but|yet|however|so|therefore|which means|that's why|turns out)\b"}
+AND = {"id": r"\b(lalu|terus|kemudian|selain itu|juga)\b", "en": r"\b(and then|then|also|plus|next)\b"}
+YOU_ID = r"\b(kamu|kalian|kita|anda|di sini|indonesia|orang kita)\b|\w+(mu|nya kita)\b"
 
 
 def nums(t):
@@ -116,6 +125,7 @@ def main(a):
                     lp = hook_rows(hf).get(last["cfg"]["hook_bank"][lang])
                     if lp == bank[code]:
                         add(soft, f"{H}: pola {lp} sama dengan episode sebelumnya `{last['name']}` (gilir pola).")
+        struktur(ordered(cfg, lang), lang, H, v["build"][lang], rate, add)
     if len(pats) == 2:
         if pats["id"] == pats["en"]:
             add(soft, f"pola hook ID dan EN sama ({pats['id']}); wajib beda pola, bukan terjemahan.")
@@ -127,6 +137,69 @@ def main(a):
     if not any(lv == "GAGAL" for lv, _ in rows):
         add("OK", f"{len(claims)} klaim research, semua adegan bernarasi punya rujukan.")
     return finish(v, rows, strict)
+
+
+def struktur(scenes, lang, H, b, rate, add):
+    """Struktur beat (guidelines/naskah-dan-hook.md → Struktur dasar). Semua PERINGATAN/INFO: tidak memblokir render."""
+    sc = [s for s in scenes if L(s.get("vo", {}), lang) or s.get("dur")]
+    tm = {x["id"]: x for x in (b.get("timing") or [])}
+    t, T = 0.0, {}
+    for s in sc:                                              # waktu: terukur (build) atau perkiraan kata
+        if s["id"] in tm:
+            T[s["id"]] = (tm[s["id"]]["start"], tm[s["id"]]["dur"])
+        else:
+            d = len(words(L(s.get("vo", {}), lang))) / rate or float(s.get("dur", 2))
+            T[s["id"]] = (t, d)
+        t = T[s["id"]][0] + T[s["id"]][1]
+    total = t
+    beats = [(s, s.get("beat")) for s in sc]
+    if not any(bt for _, bt in beats):
+        add("PERINGATAN", f"{H}: belum ada `\"beat\"` per adegan — tandai {'/'.join(BEATS)} (cek struktur dilewati sebagian).")
+    else:
+        bad = sorted({bt for _, bt in beats if bt and bt not in BEATS and bt not in EXTRA})
+        if bad:
+            add("PERINGATAN", f"{H}: beat tidak dikenal {bad} (pakai {BEATS} + {sorted(EXTRA)}).")
+        got = [bt for _, bt in beats if bt in BEATS]
+        miss = [x for x in ("hook", "janji", "jawaban", "bekal") if x not in got]
+        if miss:
+            add("PERINGATAN", f"{H}: beat wajib belum ada: {miss}.")
+        if "kira" not in got or "tapi" not in got:
+            add("PERINGATAN", f"{H}: tidak ada pasangan `kira` → `tapi` (sebut anggapan penonton lalu bantah — Muller 2008, efek terkuat).")
+        first = [x for x in dict.fromkeys(got)]
+        order = [x for x in BEATS if x in first]
+        if first != order:
+            add("PERINGATAN", f"{H}: urutan beat {' → '.join(first)}; urutan baku {' → '.join(order)}.")
+        at = lambda name, last=False: next((T[s["id"]] for s, bt in (reversed(beats) if last else beats) if bt == name), None)
+        j = at("janji")
+        if j and j[0] > 8:
+            add("PERINGATAN", f"{H}: janji jawaban baru mulai dtk {j[0]:.0f} (target ≤ 8).")
+        jw = at("jawaban", last=True)
+        if jw:
+            tail = total - (jw[0] + jw[1])
+            if tail > 8:
+                add("PERINGATAN", f"{H}: {tail:.1f} dtk setelah jawaban (target ≤ 8: bekal lalu berhenti).")
+        bk = [s for s, bt in beats if bt == "bekal"]
+        if bk and len(re.split(r"(?<=[.?!])\s+", L(bk[0].get("vo", {}), lang).strip())) > 2:
+            add("PERINGATAN", f"{H}: kalimat bekal `{bk[0]['id']}` lebih dari 2 kalimat (harus satu kalimat yang enak diulang).")
+        # pemicu rasa ingin tahu: pertanyaan / beat pembuka celah; jarak antar-pemicu ≤ 20 dtk
+        hooks = [T[s["id"]][0] for s, bt in beats if bt in ("hook", "janji", "tapi", "twist", "kuis") or "?" in L(s.get("vo", {}), lang)]
+        gaps = [b_ - a_ for a_, b_ in zip(hooks, hooks[1:] + [total])]
+        if gaps and max(gaps) > 20:
+            add("PERINGATAN", f"{H}: {max(gaps):.0f} dtk tanpa pertanyaan/re-hook (target ≤ 20).")
+    cta = [s for s in sc if (s.get("klaim") == "cta" or s.get("beat") == "cta") and L(s.get("vo", {}), lang)]
+    if cta:
+        add("PERINGATAN", f"{H}: CTA bersuara `{cta[-1]['id']}` — uji 2026-11: CTA hanya teks layar ≤ 2 dtk + komentar sematan, atau lebur ke kalimat bekal.")
+    q = next((T[s["id"]][0] for s in sc if "?" in L(s.get("vo", {}), lang)), None)
+    if lang == "id":
+        opening = " ".join(L(s.get("vo", {}), lang) for s in sc if T[s["id"]][0] < 8).lower()
+        if opening and not re.search(YOU_ID, opening):
+            add("PERINGATAN", f"{H}: 8 dtk pertama tidak menyapa penonton (kamu/kita/di sini/Indonesia…) — pintu masuk dari hidup penonton.")
+    longs = [f"`{s['id']}` {T[s['id']][1]:.0f}" for s in sc if T[s["id"]][1] > 8.5]
+    if longs:
+        add("PERINGATAN", f"{H}: adegan > 8,5 dtk tanpa ganti visual: {', '.join(longs)} dtk — pecah adegan, atau (adegan src) beri gerak kedua di tengah, mis. pop pada `D * 0.5`.")
+    txt = " ".join(L(s.get("vo", {}), lang) for s in sc).lower()
+    nb, na = len(re.findall(BUT[lang], txt)), len(re.findall(AND[lang], txt))
+    add("INFO", f"{H}: kata sambung sebab/bantah {nb} vs urutan {na}" + (f"; pertanyaan pertama dtk {q:.0f}" if q is not None else "; tanpa pertanyaan") + ".")
 
 
 def finish(v, rows, strict):

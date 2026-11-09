@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s09" data-width="1080" data-height="1920">
+    <div class="stage" id="s09-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+<g transform="translate(120 1000) rotate(-12.1)"><g id="s09-b"><path d="M0 -75.0 L709.0692637965811 -75.0 L859.0692637965811 0 L709.0692637965811 75.0 L0 75.0 Z" fill="#EAF4F7" stroke="#0B1D2E" stroke-width="6" stroke-linejoin="round"/><path d="M0 -25.0 L754.0692637965811 -25.0" stroke="#BCD3DC" stroke-width="30" stroke-linecap="round"/></g></g>
+<g transform="translate(560 900)"><g id="s09-mg"><circle r="150" fill="none" stroke="#0B1D2E" stroke-width="20"/><circle r="150" fill="none" stroke="#F6EFE3" stroke-width="8"/>
+  <path d="M106 106 L210 210" stroke="#0B1D2E" stroke-width="34" stroke-linecap="round"/></g></g>
+<g id="s09-mi">{{ICON "fluent:microbe", 560, 900, 150}}</g>
+<g id="s09-t"><g id="s09-c"><rect x="90.0" y="1140.0" width="900" height="80" rx="40.0" fill="#F6EFE3" stroke="#0B1D2E" stroke-width="5"/><text x="540" y="1194" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="38" fill="#0B1D2E">≤ 50,000 years? · not peer-reviewed</text></g></g>
+      </svg>
+      <div class="head"><div class="ttl" id="s09-t">{{T}} <span class="emph" id="s09-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s09-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s09-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s09-b", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.1);
+      tl.fromTo("#s09-mg", { x: -200, y: 0, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 0.5);
+      tl.fromTo("#s09-mi", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.2);
+      tl.fromTo("#s09-mi", { rotation: -10 }, { rotation: 10, duration: 0.4, yoyo: true, repeat: 3, ease: "sine.inOut", transformOrigin: "50% 50%" }, 1.6);
+      tl.fromTo("#s09-t", { x: 0, y: 50, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, D * 0.6);
+      tl.to("#s09-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s09"] = tl;
+    })();
+  </script>
+</template>

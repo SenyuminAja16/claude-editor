@@ -1,0 +1,282 @@
+{
+  "episode": "006",
+  "pillar": "dunia-negara",
+  "series": "tempat-misterius",
+  "country": {
+    "iso2": "mx",
+    "num": "484",
+    "lat": 27.85,
+    "lon": -105.5,
+    "name_id": "Meksiko",
+    "name_en": "Mexico"
+  },
+  "default_voice": {
+    "en": "en"
+  },
+  "voices": {
+    "en": {
+      "engine": "elevenlabs",
+      "voice_id": "q0IMILNRPxOgtBTS4taI",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.0
+    },
+    "id-pratama": {
+      "engine": "elevenlabs",
+      "voice_id": "q8qwd1jY2jS3AWOBeq25",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.1
+    }
+  },
+  "order": {
+    "en": [
+      "h00",
+      "h01",
+      "g01",
+      "s01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s08",
+      "s09",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "lang": "en",
+      "dur": 4,
+      "vo": {
+        "en": "There's a cave where scientists could only stay ten minutes."
+      },
+      "text": {
+        "en": "10 minutes.",
+        "emph_en": "MAX."
+      },
+      "klaim": [
+        3
+      ]
+    },
+    {
+      "id": "h01",
+      "lang": "en",
+      "dur": 4,
+      "vo": {
+        "en": "Not because of the crystals. In there, your sweat stops cooling you."
+      },
+      "text": {
+        "en": "Your sweat",
+        "emph_en": "STOPS WORKING"
+      },
+      "klaim": [
+        3
+      ]
+    },
+    {
+      "id": "g01",
+      "type": "globe",
+      "dur": 5.5,
+      "vo": {
+        "en": "It's in Naica, Mexico. In 2000, miners broke into it, 290 metres underground."
+      },
+      "say": {
+        "en": "It's in Naica, Mexico. In two thousand, miners broke into it, two hundred and ninety metres underground."
+      },
+      "text": {
+        "en": "Naica, Mexico",
+        "src_en": "ACS Central Science 2018",
+        "stamp_en": "MEXICO"
+      },
+      "klaim": [
+        1
+      ]
+    },
+    {
+      "id": "s01",
+      "dur": 5.5,
+      "vo": {
+        "en": "Inside: crystals nearly 12 metres long. Bigger than telephone poles."
+      },
+      "say": {
+        "en": "Inside: crystals nearly twelve metres long. Bigger than telephone poles."
+      },
+      "text": {
+        "en": "Crystals",
+        "emph_en": "≈ 12 m",
+        "src_en": "ACS Central Science 2018 · NBC 2011"
+      },
+      "klaim": [
+        1
+      ]
+    },
+    {
+      "id": "s02",
+      "dur": 6,
+      "vo": {
+        "en": "It's about 50 degrees, with over 90 percent humidity. Sweat can't evaporate, so it can't cool you."
+      },
+      "say": {
+        "en": "It's about fifty degrees, with over ninety percent humidity. Sweat can't evaporate, so it can't cool you."
+      },
+      "text": {
+        "en": "50 °C +",
+        "emph_en": "90% humidity",
+        "src_en": "ACS Central Science 2018"
+      },
+      "klaim": [
+        3
+      ]
+    },
+    {
+      "id": "s03",
+      "dur": 3,
+      "vo": {
+        "en": "But the real mystery: how did they get this big?"
+      },
+      "text": {
+        "en": "How did they get",
+        "emph_en": "THIS BIG?"
+      },
+      "klaim": "transisi"
+    },
+    {
+      "id": "s04",
+      "dur": 6,
+      "vo": {
+        "en": "The cave was once full of hot mineral water. It cooled very slowly, just below 58 degrees. So a few crystals formed, and kept growing."
+      },
+      "say": {
+        "en": "The cave was once full of hot mineral water. It cooled very slowly, just below fifty-eight degrees. So a few crystals formed, and kept growing."
+      },
+      "text": {
+        "en": "Hot water,",
+        "emph_en": "cooling slowly",
+        "src_en": "ACS Central Science 2018 · PNAS 2011"
+      },
+      "klaim": [
+        5
+      ]
+    },
+    {
+      "id": "s05",
+      "type": "counter",
+      "dur": 5,
+      "p": {
+        "to": 14,
+        "from": 0,
+        "suffix": " fm/s",
+        "unit": {
+          "en": "femtometres per second"
+        },
+        "icon": "fluent:hourglass-not-done",
+        "v": 2
+      },
+      "vo": {
+        "en": "Scientists measured it. The slowest crystal growth ever recorded."
+      },
+      "text": {
+        "en": "Growth speed",
+        "src_en": "Van Driessche et al., PNAS 2011"
+      },
+      "klaim": [
+        6
+      ]
+    },
+    {
+      "id": "s06",
+      "dur": 5.5,
+      "vo": {
+        "en": "That's like adding one sheet of paper every 200 years. A metre-thick crystal? Nearly a million years."
+      },
+      "say": {
+        "en": "That's like adding one sheet of paper every two hundred years. A metre-thick crystal? Nearly a million years."
+      },
+      "text": {
+        "en": "1 sheet of paper /",
+        "emph_en": "200 years",
+        "src_en": "ACS Central Science 2018"
+      },
+      "klaim": [
+        6
+      ]
+    },
+    {
+      "id": "s07",
+      "dur": 6,
+      "vo": {
+        "en": "The twist? We only saw it because the mine pumped water out. An Olympic pool every 40 minutes."
+      },
+      "say": {
+        "en": "The twist? We only saw it because the mine pumped water out. An Olympic pool every forty minutes."
+      },
+      "text": {
+        "en": "1 Olympic pool /",
+        "emph_en": "40 min",
+        "src_en": "ACS Central Science 2018"
+      },
+      "klaim": [
+        4
+      ]
+    },
+    {
+      "id": "s08",
+      "dur": 5,
+      "vo": {
+        "en": "Around 2015, a leak beat the pumps. The route closed, and the water started coming back."
+      },
+      "say": {
+        "en": "Around twenty fifteen, a leak beat the pumps. The route closed, and the water started coming back."
+      },
+      "text": {
+        "en": "2015:",
+        "emph_en": "water wins",
+        "src_en": "ACS Central Science 2018"
+      },
+      "klaim": [
+        8
+      ]
+    },
+    {
+      "id": "s09",
+      "dur": 5.5,
+      "vo": {
+        "en": "In 2017, a NASA scientist reported microbes in the crystals. Maybe 50,000 years old. Not yet peer-reviewed."
+      },
+      "say": {
+        "en": "In twenty seventeen, a NASA scientist reported microbes in the crystals. Maybe fifty thousand years old. Not yet peer-reviewed."
+      },
+      "text": {
+        "en": "Microbes inside?",
+        "emph_en": "maybe",
+        "src_en": "P. Boston, AAAS 2017 · CS Monitor"
+      },
+      "klaim": [
+        7
+      ]
+    },
+    {
+      "id": "x01",
+      "type": "outro",
+      "dur": 4,
+      "vo": {
+        "en": "So, would you go in for ten minutes?"
+      },
+      "text": {
+        "en": "10 minutes inside? ✓/✗"
+      },
+      "klaim": "cta"
+    }
+  ],
+  "bahasa": [
+    "en"
+  ],
+  "nomor": {
+    "en": "003"
+  },
+  "hook_bank": {
+    "en": "7"
+  }
+}

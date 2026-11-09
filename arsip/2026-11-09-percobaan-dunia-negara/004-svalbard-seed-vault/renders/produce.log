@@ -1,0 +1,28 @@
+=== 004-svalbard-seed-vault (preview, en)
+  tts en/h00 (elevenlabs)
+  note h00.mp3: say-text differs, caption tokens spread
+  tts en/h01 (elevenlabs)
+  tts en/g01 (elevenlabs)
+  note g01.mp3: say-text differs, caption tokens spread
+  tts en/s01 (elevenlabs)
+  tts en/s02 (elevenlabs)
+  tts en/s03 (elevenlabs)
+  tts en/s04 (elevenlabs)
+  note s04.mp3: say-text differs, caption tokens spread
+  tts en/s05 (elevenlabs)
+  note s05.mp3: say-text differs, caption tokens spread
+  tts en/s06 (elevenlabs)
+  tts en/s07 (elevenlabs)
+  tts en/s08 (elevenlabs)
+  note s08.mp3: say-text differs, caption tokens spread
+  tts en/s09 (elevenlabs)
+  tts en/x01 (elevenlabs)
+en q0IMILNRPxOgtBTS4taI speech 70.9s (baru 1153 karakter)
+  kuota ElevenLabs (creator): 3769/131000 karakter terpakai
+  check en: 0 error, 19 warning
+  sheet renders/004-en.sheet.jpg
+=== 004-svalbard-seed-vault (preview, en)
+en q0IMILNRPxOgtBTS4taI speech 70.9s (baru 0 karakter)
+  kuota ElevenLabs (creator): 4276/131000 karakter terpakai
+  check en: 0 error, 19 warning
+  sheet renders/004-en.sheet.jpg

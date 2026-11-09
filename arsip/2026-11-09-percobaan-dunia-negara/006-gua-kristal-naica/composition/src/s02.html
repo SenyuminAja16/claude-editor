@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920">
+    <div class="stage" id="s02-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+<rect x="70" y="620" width="440" height="400" rx="22" fill="#F6EFE3" stroke="#0B1D2E" stroke-width="6"/>
+<g id="s02-th">{{ICON "fluent:thermometer", 290, 770, 150}}</g><text x="290" y="960" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="64" fill="#0B1D2E">≈ 50 °C</text>
+<rect x="570" y="620" width="440" height="400" rx="22" fill="#F6EFE3" stroke="#0B1D2E" stroke-width="6"/>
+<g id="s02-dr">{{ICON "fluent:sweat-droplets", 790, 770, 150}}</g><text x="790" y="960" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="60" fill="#0B1D2E">90%+ humid</text>
+<g id="s02-ev"><rect x="70" y="1060" width="940" height="160" rx="22" fill="#F6EFE3" stroke="#0B1D2E" stroke-width="6"/>
+  <path d="M170 1180 q-20 -30 0 -60 q20 -30 0 -60" fill="none" stroke="#8FB8C9" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
+  <text x="590" y="1158" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="50" fill="#0B1D2E">sweat can't evaporate</text></g>
+<g transform="translate(170 1130)"><g id="s02-x"><path d="M-34 -34 L34 34 M34 -34 L-34 34" stroke="#E4572E" stroke-width="12" stroke-linecap="round"/></g></g>
+      </svg>
+      <div class="head"><div class="ttl" id="s02-t">{{T}} <span class="emph" id="s02-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s02-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s02-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s02-th", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.2);
+      tl.fromTo("#s02-th", { y: 0 }, { y: -12, duration: 0.2, yoyo: true, repeat: 3 }, 0.6);
+      tl.fromTo("#s02-dr", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 1.4);
+      tl.fromTo("#s02-ev", { x: 0, y: 60, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, D * 0.55);
+      tl.fromTo("#s02-x", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, D * 0.55 + 0.5);
+      tl.to("#s02-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

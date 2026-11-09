@@ -3,10 +3,14 @@
 - **GAGAL** ID `h00`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
 - **GAGAL** ID `g01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
 - **GAGAL** ID `x01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
-- **PERINGATAN** ID: durasi 3 dtk di luar format seri 35–55 dtk (perkiraan 8 kata ÷ 2.37).
+- **PERINGATAN** ID: durasi 10 dtk di luar format seri 35–55 dtk (terukur (build)).
 - **GAGAL** ID: `hook_bank.id` kosong — pilih baris dari `channels/tubuh-sains/ngeh-sains/hooks.md`.
-- **GAGAL** EN `h0e`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
+- **PERINGATAN** ID: belum ada `"beat"` per adegan — tandai hook/janji/kira/tapi/maka/twist/jawaban/bekal (cek struktur dilewati sebagian).
+- **PERINGATAN** ID: 8 dtk pertama tidak menyapa penonton (kamu/kita/di sini/Indonesia…) — pintu masuk dari hidup penonton.
+- **INFO** ID: kata sambung sebab/bantah 0 vs urutan 0; tanpa pertanyaan.
 - **GAGAL** EN `g01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
 - **GAGAL** EN `x01`: tidak ada `"klaim"` (nomor klaim research.md, atau "cta"/"transisi"/"pertanyaan").
-- **PERINGATAN** EN: durasi 2 dtk di luar format seri 35–55 dtk (perkiraan 6 kata ÷ 2.91).
+- **PERINGATAN** EN: durasi 1 dtk di luar format seri 35–55 dtk (perkiraan 2 kata ÷ 2.49 kata/dtk).
 - **GAGAL** EN: `hook_bank.en` kosong — pilih baris dari `channels/tubuh-sains/secretly-why/hooks.md`.
+- **PERINGATAN** EN: belum ada `"beat"` per adegan — tandai hook/janji/kira/tapi/maka/twist/jawaban/bekal (cek struktur dilewati sebagian).
+- **INFO** EN: kata sambung sebab/bantah 0 vs urutan 0; tanpa pertanyaan.

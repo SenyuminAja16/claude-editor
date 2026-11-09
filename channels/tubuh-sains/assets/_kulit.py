@@ -24,16 +24,17 @@ def pool(code):
         return []
 
 
-def theme(code, kicker, stamp, stamp_text, bg, focus, focus_en, scan=False):
+def theme(code, kicker, stamp, stamp_text, bg, focus, focus_en, scan=False, accent=CORAL, accent_en="#FF5FA2", tape="#E63E58"):
+    """accent/tape/accent_en = warna pembeda seri (judul kata kunci, pita kicker, aksen EN); tape harus kontras ≥ 4,5:1 dengan putih."""
     colors = {
-        "paper": bg, "ink": GRAPE, "title": TITLE, "card": CARD, "card_ink": CARD_INK, "accent": CORAL, "stamp": GRAPE,
+        "paper": bg, "ink": GRAPE, "title": TITLE, "card": CARD, "card_ink": CARD_INK, "accent": accent, "stamp": GRAPE,
         "hi": SUN, "focus": focus, "sea": "#A7D8FF", "land": "#FFF4D6", "muted": "#8C7FA8", "muted_text": "#5B4D78",
         "good": "#2BB673", "bad": "#E63946", "washi": PINK,
     }
     dots = ''.join(f'<circle cx="{x}" cy="{y}" r="{6 + (x + y) % 5}" fill="{GRAPE}" opacity="0.07"/>'
                    for x in range(40, 1080, 60) for y in range(1540, 1920, 60) if (x // 60 + y // 60) % 2 == 0)
     pal_en = {bg: NIGHT, GRAPE: "#C9D3F2", TITLE: "#FFFFFF", CARD_INK: "#FFFFFF", CARD: PANEL, CORAL: "#FF5FA2", SUN: "#5B3FD9",
-              PINK: "#13708A", focus: focus_en, "#A7D8FF": GRID, "#8C7FA8": "#4A5A8A",
+              PINK: "#13708A", focus: focus_en, accent: accent_en, "#A7D8FF": GRID, "#8C7FA8": "#4A5A8A",
               "#5B4D78": "#8FA0D0", "#2BB673": "#B6FF5C", "#E63946": "#FF6B6B"}
     return {
         "kicker": kicker,
@@ -63,7 +64,7 @@ def theme(code, kicker, stamp, stamp_text, bg, focus, focus_en, scan=False):
                 "cap_on": {"color": SUN, "webkitTextStroke": f"9px {GRAPE}", "scale": 1.08, "rotation": -3},
                 "cap_off": {"color": "#FFFFFF", "webkitTextStroke": f"9px {GRAPE}", "scale": 1, "rotation": 0},
                 "chrome_css": f"""    #kick {{ position: absolute; left: 80px; top: 210px; }}
-    .tape {{ display: flex; align-items: center; gap: 12px; padding: 12px 24px 14px; background: #E63E58; border: 6px solid {GRAPE};  /* coral lebih gelap: kontras teks putih 4,0:1 (CORAL 2,97 gagal check) */
+    .tape {{ display: flex; align-items: center; gap: 12px; padding: 12px 24px 14px; background: {tape}; border: 6px solid {GRAPE};  /* coral lebih gelap: kontras teks putih 4,0:1 (CORAL 2,97 gagal check) */
       border-radius: 22px; font: 400 34px/1 var(--font); letter-spacing: 0.06em; color: #FFFFFF; -webkit-text-stroke: 0;
       box-shadow: 7px 7px 0 {GRAPE}; transform: rotate(-3deg); }}
     .tape img {{ display: none; }}
@@ -85,7 +86,7 @@ def theme(code, kicker, stamp, stamp_text, bg, focus, focus_en, scan=False):
                               + "".join(f'<line x1="0" y1="{y}" x2="1080" y2="{y}" stroke="{GRID}" stroke-width="2" opacity="0.4"/>' for y in range(0, 1920, 40))
                               + "".join(f'<line x1="{x}" y1="0" x2="{x}" y2="1920" stroke="{GRID}" stroke-width="2" opacity="0.4"/>' for x in range(0, 1080, 40))
                               + '<rect width="1080" height="1920" fill="url(#vg)"/>'
-                              + "".join(f'<path d="M{x} {y} h{dx} M{x} {y} v{dy}" stroke="#FF5FA2" stroke-width="4" fill="none" opacity="0.8"/>'
+                              + "".join(f'<path d="M{x} {y} h{dx} M{x} {y} v{dy}" stroke="{accent_en}" stroke-width="4" fill="none" opacity="0.8"/>'
                                         for x, y, dx, dy in ((60, 180, 50, 50), (1020, 180, -50, 50), (60, 1740, 50, -50), (1020, 1740, -50, -50)))),
                 "cap_split": (3, 16),
                 "cap_css": """    .cw { position: relative; display: inline-block; padding: 2px 8px 6px; font: 600 68px/1.12 var(--cap-font); }
@@ -94,11 +95,11 @@ def theme(code, kicker, stamp, stamp_text, bg, focus, focus_en, scan=False):
                 "cap_on": {"color": "#B6FF5C", "textShadow": "0 0 18px rgba(182,255,92,0.55)"},
                 "cap_off": {"color": "#FFFFFF", "textShadow": "none"},
                 "chrome_css": """    #kick { position: absolute; left: 80px; top: 212px; }
-    .tape { display: flex; align-items: center; gap: 12px; padding: 10px 20px; border: 3px solid #FF5FA2; background: rgba(11,16,32,0.75);
-      font: 700 28px/1 "SpaceG", monospace; letter-spacing: 0.22em; color: #FF5FA2; }
+    .tape { display: flex; align-items: center; gap: 12px; padding: 10px 20px; border: 3px solid {accent_en}; background: rgba(11,16,32,0.75);
+      font: 700 28px/1 "SpaceG", monospace; letter-spacing: 0.22em; color: {accent_en}; }
     .tape::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: #B6FF5C; box-shadow: 0 0 12px #B6FF5C; }
     .tape img { display: none; }
-    #handle { position: absolute; right: 110px; top: 226px; font: 500 28px/1 "SpaceG", monospace; color: #C9D3F2; opacity: 0.7; letter-spacing: 0.08em; }""",
+    #handle { position: absolute; right: 110px; top: 226px; font: 500 28px/1 "SpaceG", monospace; color: #C9D3F2; opacity: 0.7; letter-spacing: 0.08em; }""".replace("{accent_en}", accent_en),
             },
         },
     }

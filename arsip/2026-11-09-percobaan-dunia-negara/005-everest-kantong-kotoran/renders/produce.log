@@ -1,0 +1,37 @@
+=== 005-everest-kantong-kotoran (preview, en)
+  tts en/h00 (elevenlabs)
+  tts en/h01 (elevenlabs)
+  tts en/g01 (elevenlabs)
+  note g01.mp3: say-text differs, caption tokens spread
+  tts en/s01 (elevenlabs)
+  tts en/s02 (elevenlabs)
+  tts en/s03 (elevenlabs)
+  tts en/s04 (elevenlabs)
+  note s04.mp3: say-text differs, caption tokens spread
+  tts en/s05 (elevenlabs)
+  note s05.mp3: say-text differs, caption tokens spread
+  tts en/s06 (elevenlabs)
+  tts en/s07 (elevenlabs)
+  note s07.mp3: say-text differs, caption tokens spread
+  tts en/s08 (elevenlabs)
+  tts en/x01 (elevenlabs)
+en q0IMILNRPxOgtBTS4taI speech 66.0s (baru 1080 karakter)
+  kuota ElevenLabs (creator): 4276/131000 karakter terpakai
+  check en: 0 error, 19 warning
+  sheet renders/005-en.sheet.jpg
+  variasi: - **PERINGATAN** ikon sudah dipakai di episode terakhir: `fluent:snow-capped-mountain` (004). Ganti dengan ikon lain.
+  variasi: - **PERINGATAN** tata letak sama dengan episode 004: outro#0. Paksa varian lain dengan `"v"` di `p`.
+=== 005-everest-kantong-kotoran (preview, en)
+en q0IMILNRPxOgtBTS4taI speech 66.0s (baru 0 karakter)
+  kuota ElevenLabs (creator): 4753/131000 karakter terpakai
+  check en: 0 error, 19 warning
+  sheet renders/005-en.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 004: outro#0. Paksa varian lain dengan `"v"` di `p`.
+=== 005-everest-kantong-kotoran (preview, en)
+  naskah: - **PERINGATAN** EN: belum ada `"beat"` per adegan — tandai hook/janji/kira/tapi/maka/twist/jawaban/bekal (cek struktur dilewati sebagian).
+  naskah: - **PERINGATAN** EN: CTA bersuara `x01` — uji 2026-11: CTA hanya teks layar ≤ 2 dtk + komentar sematan, atau lebur ke kalimat bekal.
+  naskah: - **PERINGATAN** EN: adegan > 8,5 dtk tanpa ganti visual: `g01` 10, `s04` 10, `s07` 9 dtk — pecah adegan, atau (adegan src) beri gerak kedua di tengah, mis. pop pada `D * 0.5`.
+en q0IMILNRPxOgtBTS4taI speech 66.0s (baru 0 karakter)
+  kuota ElevenLabs (creator): 5252/131000 karakter terpakai
+  check en: 0 error, 18 warning
+  sheet renders/005-en.sheet.jpg

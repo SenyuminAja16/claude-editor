@@ -8,23 +8,46 @@
   "platforms": {
     "youtube": {
       "handle": "selayangbumi",
-      "url": null,
-      "status": "diklaim"
+      "url": "https://www.youtube.com/channel/UCzgd1ipSW_filFfFB2E22NQ",
+      "status": "aktif",
+      "configured": "2026-11-08",
+      "todo": [
+        "link ke Facebook & TikTok channel ini (akun sudah ada) + Instagram setelah dibuat",
+        "verifikasi nomor HP",
+        "email bisnis di Kontak",
+        "playlist per seri"
+      ]
     },
     "tiktok": {
       "handle": "selayangbumi",
-      "url": null,
-      "status": "diklaim"
+      "url": "https://www.tiktok.com/@selayangbumi",
+      "status": "aktif",
+      "configured": "2026-11-08",
+      "todo": [
+        "dari aplikasi HP: Unduh video Off, Duet & Stitch Semua orang, filter kata kunci komentar, tautkan Instagram & YouTube, verifikasi 2 langkah"
+      ]
     },
     "instagram": {
       "handle": "selayangbumi",
-      "url": null,
-      "status": "diklaim"
+      "url": "https://www.instagram.com/selayangbumi/",
+      "status": "aktif",
+      "configured": "2026-11-08",
+      "todo": [
+        "emoji di bio + link YouTube/TikTok dari aplikasi HP (web tidak bisa)",
+        "hubungkan ke Page Facebook Selayang Bumi",
+        "Remix nyala, unduh Reels mati, auto-share Reels ke FB mati (aplikasi)",
+        "2FA"
+      ]
     },
     "facebook": {
       "handle": "selayangbumi",
-      "url": null,
-      "status": "diklaim"
+      "url": "https://www.facebook.com/selayangbumi",
+      "status": "aktif",
+      "configured": "2026-11-08",
+      "todo": [
+        "hubungkan Instagram setelah akunnya dibuat",
+        "verifikasi 2 langkah di profil pemilik"
+      ]
     }
   },
   "active_series": [

@@ -8,8 +8,16 @@
   "platforms": {
     "youtube": {
       "handle": "ngehsains",
-      "url": null,
-      "status": "diklaim"
+      "url": "https://www.youtube.com/channel/UCf3CKvBt8pdfA49HKcDSkbw",
+      "status": "aktif",
+      "configured": "2026-11-08",
+      "todo": [
+        "link TikTok & Instagram setelah akunnya dibuat (Facebook sudah)",
+        "verifikasi nomor HP",
+        "email bisnis di Kontak",
+        "playlist per seri",
+        "2FA akun Google"
+      ]
     },
     "tiktok": {
       "handle": "ngehsains",
@@ -18,13 +26,24 @@
     },
     "instagram": {
       "handle": "ngehsains",
-      "url": null,
-      "status": "diklaim"
+      "url": "https://www.instagram.com/ngehsains/",
+      "status": "aktif",
+      "configured": "2026-11-08",
+      "todo": [
+        "emoji di bio + link YouTube/TikTok dari aplikasi HP (web tidak bisa)",
+        "hubungkan ke Page Facebook Ngeh Sains",
+        "Remix nyala, unduh Reels mati, auto-share Reels ke FB mati (aplikasi)",
+        "2FA"
+      ]
     },
     "facebook": {
       "handle": "ngehsains",
-      "url": null,
-      "status": "diklaim"
+      "url": "https://www.facebook.com/ngehsains",
+      "status": "aktif",
+      "configured": "2026-11-08",
+      "todo": [
+        "tautan YouTube (channel sudah ada) + TikTok/Instagram setelah dibuat"
+      ]
     }
   },
   "active_series": [

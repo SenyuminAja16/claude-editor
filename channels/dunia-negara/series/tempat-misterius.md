@@ -25,8 +25,8 @@ Draf v1 (2026-11-07) dari `reports/Style bible dan hook Selayang Bumi.md`. DNA 1
 
 ## Format (diisi setelah pilot)
 - Durasi:
-- Struktur beat:
-- Elemen pengenal seri (pembuka/penutup/cap visual):
+- Struktur beat: template 8 beat (`guidelines/naskah-dan-hook.md`). `kira` = mitos/klaim viral tentang tempat itu; `tapi` = data penelitian; `twist` = yang ternyata lebih aneh dari mitosnya. Tanpa nada horor.
+- Elemen pengenal seri (pembuka/penutup/cap visual): penanda lokasi = peta `world` gaya **radar** (gelap + ping), globe 3D malam boleh sebagai variasi; penutup `trail` (peta ekspedisi, titik berikutnya "?").
 - Pola judul ID / EN:
 
 ## Daftar episode
@@ -34,6 +34,9 @@ Draf v1 (2026-11-07) dari `reports/Style bible dan hook Selayang Bumi.md`. DNA 1
 |---|---|---|---|---|
 
 ## Riwayat perubahan
+- 2026-11-09 — penanda lokasi = peta dunia 2D gaya seri (pemilik: variasikan globe).
+- 2026-11-09 — penutup khas seri (pemilik: bedakan outro per seri).
+- 2026-11-09 — struktur beat = template 8 beat umum (riset struktur konten; pemilik "implementasikan").
 - 2026-11-07 — tema seri dibuat (`assets/tempat-misterius/theme.py`); Space Mono via @font-face.
 - 2026-11-07 — tautan ke bank topik berskor (permintaan pemilik).
 - 2026-11-07 — gaya visual seri diisi draf v1 dari deep research.

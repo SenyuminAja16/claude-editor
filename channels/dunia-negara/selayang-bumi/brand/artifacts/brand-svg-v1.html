@@ -1,0 +1,131 @@
+<!doctype html>
+<!-- Sumber brand Selayang Bumi. Render: python3 tools/render_brand.py channels/dunia-negara/selayang-bumi
+     Aset dipilih lewat hash: #logo #watermark #banner #fbcover -->
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:PJS;font-weight:800;src:url(../../../../../library/hf-base/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2)}
+@font-face{font-family:PJS;font-weight:700;src:url(../../../../../library/hf-base/assets/fonts/plus-jakarta-sans-latin-700-normal.woff2)}
+html,body{margin:0;background:transparent;overflow:hidden}
+svg{display:block}
+</style></head><body>
+<svg id="s" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+const C={navy:'#14213D',cream:'#F6EFE3',orange:'#E4572E',yellow:'#FFC93C',sea:'#9ED8E6',land:'#2A9D8F',
+  guil:'#E7D8BF',purple:'#7B2CBF',night:'#0B3954',cyan:'#5EEAD4'};
+const SIZES={logo:[800,800],watermark:[300,300],banner:[2560,1440],fbcover:[1640,624]};
+const A=(location.hash||'#logo').slice(1);
+const [W,H]=SIZES[A];
+const svg=document.getElementById('s');
+svg.setAttribute('width',W);svg.setAttribute('height',H);svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+
+// Emblem in an 800x800 box: stamp ring + globe + plane.
+function emblem(p,{paper=true}={}){
+  return `
+  <defs><clipPath id="${p}g"><circle cx="400" cy="400" r="230"/></clipPath>
+    <path id="${p}t" d="M 80,400 A 320,320 0 0 1 720,400"/>
+    <path id="${p}b" d="M 53,400 A 347,347 0 0 0 747,400"/></defs>
+  ${paper?`<circle cx="400" cy="400" r="372" fill="${C.cream}"/>`:''}
+  <circle cx="400" cy="400" r="360" fill="none" stroke="${C.orange}" stroke-width="20"/>
+  <circle cx="400" cy="400" r="314" fill="none" stroke="${C.orange}" stroke-width="6"/>
+  <g font-family="PJS" font-weight="800" font-size="38" fill="${C.orange}" letter-spacing="7">
+    <text><textPath href="#${p}t" startOffset="50%" text-anchor="middle">SELAYANG BUMI</textPath></text>
+    <text><textPath href="#${p}b" startOffset="50%" text-anchor="middle">FAKTA NEGARA DUNIA</textPath></text>
+  </g>
+  ${star(66,400,14,C.orange)}${star(734,400,14,C.orange)}
+  <g clip-path="url(#${p}g)">
+    <circle cx="400" cy="400" r="230" fill="${C.sea}"/>
+    <g fill="none" stroke="${C.navy}" stroke-opacity=".22" stroke-width="5">
+      <ellipse cx="400" cy="400" rx="85" ry="230"/><ellipse cx="400" cy="400" rx="170" ry="230"/>
+      <path d="M 160 400 H 640"/><path d="M 175 290 Q 400 320 625 290"/><path d="M 175 510 Q 400 540 625 510"/>
+    </g>
+    <g fill="${C.land}" stroke="${C.navy}" stroke-width="9" stroke-linejoin="round">
+      <path d="M 190 300 C 220 225 330 205 372 248 C 412 290 362 330 332 362 C 300 394 248 402 216 380 C 186 360 176 332 190 300 Z"/>
+      <path d="M 468 222 C 522 200 606 236 626 298 C 644 356 604 380 562 370 C 520 360 500 330 480 302 C 460 280 446 240 468 222 Z"/>
+      <path d="M 528 452 C 578 432 648 462 638 524 C 628 584 566 604 524 584 C 492 566 486 472 528 452 Z"/>
+      <ellipse cx="300" cy="478" rx="50" ry="17" transform="rotate(-10 300 478)"/>
+      <ellipse cx="380" cy="505" rx="32" ry="13" transform="rotate(-6 380 505)"/>
+      <ellipse cx="438" cy="522" rx="22" ry="11"/>
+      <ellipse cx="262" cy="540" rx="28" ry="12" transform="rotate(8 262 540)"/>
+    </g>
+    <path d="M 252 262 A 205 205 0 0 1 352 200" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="16" stroke-linecap="round"/>
+  </g>
+  <circle cx="400" cy="400" r="230" fill="none" stroke="${C.navy}" stroke-width="14"/>
+  <path d="M 269 627 A 262 262 0 0 0 640 296" fill="none" stroke="${C.navy}" stroke-width="8" stroke-dasharray="20 16" stroke-linecap="round"/>
+  ${plane(652,292,-112,1)}`;
+}
+function plane(x,y,rot,s){
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})" stroke="${C.navy}" stroke-width="7" stroke-linejoin="round">
+    <path d="M 0 0 L -100 -42 L -70 0 L -100 42 Z" fill="${C.yellow}"/><path d="M 0 0 L -70 0 L -86 22" fill="none"/></g>`;
+}
+function star(x,y,r,fill){
+  let pts=[];for(let i=0;i<10;i++){const a=-Math.PI/2+i*Math.PI/5,rr=i%2?r*.45:r;pts.push((x+rr*Math.cos(a)).toFixed(1)+','+(y+rr*Math.sin(a)).toFixed(1));}
+  return `<polygon points="${pts.join(' ')}" fill="${fill}"/>`;
+}
+function guilloche(w,h){
+  let out='';
+  for(let k=0;k<2;k++)for(let i=-2;i<Math.ceil(h/38)+2;i++){
+    let d='',y0=i*38;
+    for(let x=0;x<=w;x+=16){const y=y0+22*Math.sin(x/(k?95:130)+i*.55+(k?Math.PI:0));d+=(x?'L':'M')+x+' '+y.toFixed(1);}
+    out+=`<path d="${d}" fill="none" stroke="${C.guil}" stroke-width="2.4"/>`;
+  }
+  return out;
+}
+// Series stamps (shapes from series/*.md): circle = Cuma di Negara Ini, rect = Aturan Teraneh, jagged oval = Tempat Misterius.
+function stampCircle(x,y,s,rot){
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})" fill="none" stroke="${C.orange}" opacity=".9">
+    <circle r="130" stroke-width="10"/><circle r="108" stroke-width="4"/>
+    <g fill="${C.orange}" stroke="none" font-family="PJS" font-weight="800" text-anchor="middle">
+      <text y="-22" font-size="34" letter-spacing="2">CUMA DI</text><text y="20" font-size="30" letter-spacing="1">NEGARA INI</text>
+      <text y="62" font-size="24" letter-spacing="3">No. 001</text></g></g>`;
+}
+function stampRect(x,y,s,rot){
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})" fill="none" stroke="${C.purple}" opacity=".88">
+    <rect x="-190" y="-80" width="380" height="160" rx="10" stroke-width="10"/><rect x="-172" y="-62" width="344" height="124" rx="4" stroke-width="4"/>
+    <g fill="${C.purple}" stroke="none" font-family="PJS" font-weight="800" text-anchor="middle">
+      <text y="-6" font-size="40" letter-spacing="4">ATURAN</text><text y="38" font-size="40" letter-spacing="4">TERANEH</text></g></g>`;
+}
+function stampOval(x,y,s,rot){
+  let d='';for(let i=0;i<=72;i++){const a=i/72*2*Math.PI,r=i%2?1:1.06;d+=(i?'L':'M')+(200*r*Math.cos(a)).toFixed(1)+' '+(105*r*Math.sin(a)).toFixed(1);}
+  return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${s})" fill="none" stroke="${C.night}" opacity=".88">
+    <path d="${d}Z" stroke-width="8"/><ellipse rx="170" ry="80" stroke-width="4"/>
+    <g fill="${C.night}" stroke="none" font-family="PJS" font-weight="800" text-anchor="middle">
+      <text y="-6" font-size="38" letter-spacing="3">TEMPAT</text><text y="36" font-size="34" letter-spacing="3">MISTERIUS</text></g></g>`;
+}
+
+function banner(sx,sy,sw,sh,withLogo){
+  let s=`<rect width="${W}" height="${H}" fill="${C.cream}"/>${guilloche(W,H)}`;
+  const side=sx, ds=Math.min(1.25,side/440);       // stamp scale for side areas
+  const lx=side/2, rx=sx+sw+side/2, cy=sy+sh/2;
+  s+=stampCircle(lx+20*ds,cy-10*ds,ds,-12);
+  s+=`<path d="M ${lx-170*ds} ${cy+160*ds} Q ${lx+60*ds} ${cy+190*ds} ${sx-40} ${cy-150*ds}" fill="none" stroke="${C.navy}" stroke-width="${8*ds}" stroke-dasharray="${20*ds} ${16*ds}" stroke-linecap="round"/>`;
+  s+=plane(sx-40,cy-150*ds,-60,ds*.9);
+  s+=stampRect(rx-20*ds,cy-70*ds,ds*.9,7);
+  s+=stampOval(rx+10*ds,cy+110*ds,ds*.85,-6);
+  let tx=sx, tw=sw;
+  if(withLogo){const ls=sh/800; s+=`<g transform="translate(${sx} ${sy}) scale(${ls})">${emblem('b')}</g>`; tx=sx+sh+sh*.12; tw=sx+sw-tx;}
+  s+=`<g id="txt"><text id="wm" font-family="PJS" font-weight="800" font-size="200" fill="${C.navy}" letter-spacing="-2">Selayang Bumi</text>
+      <rect id="pill" fill="${C.yellow}" stroke="${C.navy}" stroke-width="5"/>
+      <text id="tag" font-family="PJS" font-weight="700" font-size="60" fill="${C.navy}">Satu negara, satu cerita · tiap hari</text></g>`;
+  svg.innerHTML=s;
+  // fit text block into [tx, tx+tw] x [sy, sy+sh]
+  const wm=document.getElementById('wm'),tag=document.getElementById('tag'),pill=document.getElementById('pill');
+  let f=200; wm.setAttribute('font-size',f);
+  f=Math.min(f*tw/wm.getBBox().width, sh*.52/0.75); wm.setAttribute('font-size',f);
+  let tf=f*.33; tag.setAttribute('font-size',tf);
+  const padX=tf*.6, tagW=tag.getBBox().width+2*padX; if(tagW>tw){tf*=tw/tagW;tag.setAttribute('font-size',tf);}
+  const wmH=f*.74, pillH=tf*1.7, gap=f*.16, blockH=wmH+gap+pillH, top=sy+(sh-blockH)/2;
+  const wmW=wm.getBBox().width, x0=withLogo?tx:tx+(tw-wmW)/2;
+  wm.setAttribute('x',x0); wm.setAttribute('y',top+wmH);
+  const tagBW=tag.getBBox().width, pw=tagBW+2*tf*.6, px=withLogo?x0:tx+(tw-pw)/2, py=top+wmH+gap;
+  pill.setAttribute('x',px);pill.setAttribute('y',py);pill.setAttribute('width',pw);pill.setAttribute('height',pillH);pill.setAttribute('rx',pillH/2);
+  tag.setAttribute('x',px+tf*.6);tag.setAttribute('y',py+pillH/2+tf*.36);
+}
+
+document.fonts.load('800 40px PJS').then(()=>document.fonts.load('700 40px PJS')).then(()=>{
+  if(A==='logo') svg.innerHTML=`<rect width="800" height="800" fill="${C.cream}"/>`+emblem('l');
+  if(A==='watermark') svg.innerHTML=`<g transform="scale(${300/800})">${emblem('w')}</g>`;
+  if(A==='banner') banner(662,551,1235,338,true);      // YouTube: safe area 1235x338 di tengah 2560x1440
+  if(A==='fbcover') banner(400,170,840,250,false);     // FB: konten di tengah (HP memotong sisi kiri-kanan)
+  document.title='ready';
+});
+</script></body></html>

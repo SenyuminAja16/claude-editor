@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920">
+    <div class="stage" id="s05-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+<g id="s05-doc" transform="rotate(-3 540 900)"><rect x="230" y="600" width="620" height="600" rx="22" fill="#FFFFFF" stroke="#1D3557" stroke-width="6"/>
+  <rect x="230" y="600" width="620" height="90" rx="22" fill="#1D3557"/>
+  <text x="540" y="660" text-anchor="middle" font-family="Mono" font-weight="700" font-size="36" fill="#FFFFFF" letter-spacing="3">ATURAN FUGU</text>
+  <g fill="#A7B0BC"><rect x="290" y="750" width="440" height="20" rx="10"/><rect x="290" y="805" width="380" height="20" rx="10"/><rect x="290" y="860" width="410" height="20" rx="10"/></g>
+  <text id="s05-q" x="540" y="1130" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="230" fill="#FFE066" stroke="#1D3557" stroke-width="8" paint-order="stroke">?</text></g>
+<g id="s05-mag">{{ICON "fluent:face-with-monocle", 830, 1050, 200}}</g>
+      </svg>
+      <div class="head"><div class="ttl" id="s05-t">{{T}} <span class="emph" id="s05-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s05-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s05-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s05-doc", { x: 0, y: 80, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 0.05);
+      tl.fromTo("#s05-q", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.6);
+      tl.fromTo("#s05-mag", { x: 200, opacity: 0 }, { x: 0, opacity: 1, duration: 0.4, ease: "back.out(1.6)" }, 0.9);
+      tl.to("#s05-mag", { x: -60, y: -40, duration: 0.5, yoyo: true, repeat: 1, ease: "sine.inOut" }, 1.4);
+      tl.to("#s05-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

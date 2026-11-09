@@ -32,11 +32,11 @@ Status: **draf v1 (2026-11-07)** dari `reports/Style bible dan hook Selayang Bum
 - Build: `tools/build.py id` (kulit default).
 
 ## Brand (lapisan di atas master visual)
-- **Avatar:** ikon cincin stempel + globe ("pandang"), berwarna hangat. Wordmark hanya di banner & kartu penutup. [U]
+- **Avatar:** globe teal dalam cincin perangko oranye bergerigi + pesawat kertas kuning (ilustrasi Codex varian A — dipilih pemilik, `brand/final/logo.png`, 2026-11-08). Brand umum, tanpa nama seri. Wordmark Plus Jakarta Sans 800 hanya di banner & sampul.
 - **Warna aksen channel:** hangat (usulan: oranye DNA #E4572E). → **Perlu diputuskan**, lihat catatan di bawah. [U]
 - **Teks stempel:** "SELAYANG [NEGARA]" (mis. "SELAYANG JEPANG"). [U]
 - **Sting:** ≤ 1 dtk, "thunk" stempel + motif khas ID. [U]
-- **Bio TikTok (≤ 80):** "Selayang pandang keunikan dunia 🌏 Cerita negara tiap hari. EN: @passportdoodle" (hitung ulang; emoji = 2). [U]
+- **Nama tampilan, deskripsi & bio tiap platform + pengaturan akun:** `brand/final/about.md` (final 2026-11-08).
 
 ## Aturan khusus channel
 - Jadwal unggah tidak bersamaan dengan Passport Doodle. Ekspor master bersih per platform. [U]
@@ -48,6 +48,10 @@ Status: **draf v1 (2026-11-07)** dari `reports/Style bible dan hook Selayang Bum
   Usulan: Selayang Bumi memakai oranye DNA, Passport Doodle memakai aksen kontras. Diputuskan setelah tes visual pilot.
 
 ## Riwayat perubahan
+- 2026-11-08 — varian A (logo & banner) dipilih pemilik ("oke saya suka opsi A").
+- 2026-11-08 — brand v2: ilustrasi Codex, tanpa nama seri (pemilik: "jangan terlalu dikunci … buat secara umum saja").
+- 2026-11-08 — avatar, banner, sampul FB & watermark dibuat (`brand/final/`, permintaan pemilik).
+- 2026-11-08 — bio dipindah ke `brand/final/about.md` beserta deskripsi & pengaturan 4 platform (permintaan pemilik).
 - 2026-11-07 — speed suara 1.05 → 1.1 (≈2.52 kata/dtk termasuk jeda) agar tempo sesuai target; diukur sebelum produksi percobaan.
 - 2026-11-07 — suara ElevenLabs dipilih pemilik dari tes 24 suara ("selayang bumi: pratama"); ditulis juga di `channel.json` → `voice`.
 - 2026-11-07 — dibuat.

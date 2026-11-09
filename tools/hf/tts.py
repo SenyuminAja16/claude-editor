@@ -5,7 +5,9 @@ A set whose name starts with 'id' speaks the 'id' text. Scenes are cached: uncha
 Voice set in script.json → "voices":
   Edge (default):  {"voice": "id-ID-ArdiNeural", "rate": "+18%"}
   ElevenLabs:      {"engine": "elevenlabs", "voice_id": "<id>", "model": "eleven_multilingual_v2",
-                    "speed": 1.1, "stability": 0.5, "similarity": 0.75, "style": 0.0}
+                    "speed": 1.1, "stability": 0.5, "similarity": 0.75, "style": 0.0, "context": true}
+  "context": true → kalimat adegan sebelum/sesudah dikirim sebagai previous_text/next_text agar intonasi menyambung
+  (tidak dipakai untuk eleven_v3, yang tidak mendukungnya; di v3 penekanan lewat tanda baca di "say").
   ElevenLabs key: env ELEVENLABS_API_KEY, else ~/.config/elevenlabs/env (line ELEVENLABS_API_KEY=...). Never in the repo."""
 import asyncio, base64, json, os, pathlib, re, sys, time, urllib.error, urllib.request
 ROOT = pathlib.Path(sys.argv[1]).resolve()
@@ -73,10 +75,12 @@ def el_words(al):
     return words
 
 
-def el_one(text, v, lang, out, say=None):
+def el_one(text, v, lang, out, say=None, ctx=(None, None)):
     body = {"text": say or text, "model_id": v.get("model", "eleven_multilingual_v2"),
             "voice_settings": {"stability": v.get("stability", 0.5), "similarity_boost": v.get("similarity", 0.75),
                                "style": v.get("style", 0.0), "use_speaker_boost": True, "speed": v.get("speed", 1.0)}}
+    if ctx[0]: body["previous_text"] = ctx[0]
+    if ctx[1]: body["next_text"] = ctx[1]
     if v.get("language_code", True): body["language_code"] = lang  # some models reject it → set "language_code": false
     req = urllib.request.Request(f"{EL_URL}/text-to-speech/{v['voice_id']}/with-timestamps?output_format=mp3_44100_128",
                                  data=json.dumps(body).encode(), method="POST",
@@ -125,8 +129,13 @@ def normalize(mp3):
 def voice_key(v):
     if v.get("engine") == "elevenlabs":
         return ["elevenlabs", v["voice_id"], v.get("model", "eleven_multilingual_v2"), v.get("speed", 1.0),
-                v.get("stability", 0.5), v.get("similarity", 0.75), v.get("style", 0.0), f"norm{VO_LUFS:g}"]
+                v.get("stability", 0.5), v.get("similarity", 0.75), v.get("style", 0.0), f"norm{VO_LUFS:g}"] + \
+               (["ctx"] if uses_ctx(v) else [])
     return [v["voice"], v.get("rate"), f"norm{VO_LUFS:g}"]
+
+
+def uses_ctx(v):
+    return v.get("engine") == "elevenlabs" and v.get("context") and "v3" not in v.get("model", "")
 
 
 async def main():
@@ -141,16 +150,19 @@ async def main():
         old = json.loads((d / "words.json").read_text()) if (d / "words.json").exists() else {}
         cache = json.loads(cache_f.read_text()) if cache_f.exists() else {}
         new_cache, chars = {}, 0
-        for s in cfg["scenes"]:
-            if s.get("lang", lang) != lang or not s.get("vo", {}).get(lang): continue
+        by_id = {s["id"]: s for s in cfg["scenes"] if s.get("lang", lang) == lang and s.get("vo", {}).get(lang)}
+        seq = [by_id[i] for i in cfg.get("order", {}).get(lang, list(by_id)) if i in by_id]   # urutan tayang (untuk konteks)
+        spoken = [s.get("say", {}).get(lang) or s["vo"][lang] for s in seq]
+        for n, s in enumerate(seq):
             text, say = s["vo"][lang], s.get("say", {}).get(lang)
-            key = json.dumps([text, say, *voice_key(v)], ensure_ascii=False)
+            ctx = (spoken[n - 1] if n else None, spoken[n + 1] if n + 1 < len(seq) else None) if uses_ctx(v) else (None, None)
+            key = json.dumps([text, say, *voice_key(v)] + (list(ctx) if uses_ctx(v) else []), ensure_ascii=False)   # tanpa konteks: kunci lama tetap
             mp3 = d / f"{s['id']}.mp3"
             if cache.get(s["id"]) == key and s["id"] in old and mp3.exists():
                 res[s["id"]] = old[s["id"]]
             else:
                 print(f"  tts {vs}/{s['id']}" + (" (elevenlabs)" if el else ""))
-                raw = el_one(text, v, lang, mp3, say) if el else await edge_one(text, v, mp3, say)
+                raw = el_one(text, v, lang, mp3, say, ctx) if el else await edge_one(text, v, mp3, say)
                 normalize(mp3)
                 chars += len(say or text)
                 res[s["id"]], spread = caption_words(text, raw)

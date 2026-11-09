@@ -1,0 +1,37 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920">
+    <div class="stage" id="s08-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+<rect x="140" y="640" width="800" height="580" rx="22" fill="#3A506B" stroke="#0B1D2E" stroke-width="6"/>
+<rect id="s08-w" x="146" y="646" width="788" height="568" fill="#3D7EA6" opacity="0.9"/>
+<g transform="translate(180 1180) rotate(-31.3)"><g id="s08-b1"><path d="M0 -23.0 L492.5164807134504 -23.0 L538.5164807134504 0 L492.5164807134504 23.0 L0 23.0 Z" fill="#EAF4F7" stroke="#0B1D2E" stroke-width="6" stroke-linejoin="round"/><path d="M0 -7.666666666666667 L506.3164807134504 -7.666666666666667" stroke="#BCD3DC" stroke-width="9" stroke-linecap="round"/></g></g><g transform="translate(900 1180) rotate(-146.3)"><g id="s08-b2"><path d="M0 -20.0 L320.5551275463989 -20.0 L360.5551275463989 0 L320.5551275463989 20.0 L0 20.0 Z" fill="#EAF4F7" stroke="#0B1D2E" stroke-width="6" stroke-linejoin="round"/><path d="M0 -6.666666666666667 L332.5551275463989 -6.666666666666667" stroke="#BCD3DC" stroke-width="8" stroke-linecap="round"/></g></g>
+<g transform="translate(540 760)"><g id="s08-door"><rect x="-150" y="-80" width="300" height="120" rx="12" fill="#F6EFE3" stroke="#0B1D2E" stroke-width="6"/>
+  <text y="2" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="56" fill="#E4572E">CLOSED</text></g></g>
+      </svg>
+      <div class="head"><div class="ttl" id="s08-t">{{T}} <span class="emph" id="s08-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s08-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s08-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s08-w", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 0.75, duration: D * 0.8, ease: "sine.inOut" }, 0.3);
+      tl.fromTo("#s08-door", { scale: 2.3, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, 1.4);
+      tl.fromTo("#s08-stage", { x: 0 }, { x: 5, duration: 0.05, yoyo: true, repeat: 3, ease: "sine.inOut" }, 1.62);
+      tl.to("#s08-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s08"] = tl;
+    })();
+  </script>
+</template>

@@ -9,6 +9,11 @@ yang tetap memakai DNA pilar (font, caption, logo, perangkat pengenal) supaya ch
   (globe, planet, organ sederhana). Tokoh tetap 2D. **Tidak memakai AI video generator.**
 - **Safe zone:** semua teks & wajah tokoh harus berada di dalam safe zone keempat platform.
   Cek dengan `library/vendor/safezone.js` (`?safezones`) dan lembar QA `*.qa.png`.
+- **Zona vertikal (1080×1920):** isi adegan y 520–1265 · **caption y 1280–1440** (mesin, sejak 2026-11-08) · di bawah 1440 = tombol platform. Adegan buatan sendiri tidak boleh menaruh teks di bawah y 1265.
+- **Judul + sumber** di adegan `src/` ditumpuk dalam satu blok (judul bisa 2 baris); teks terkecil 28 px (batas baca ponsel).
+- **Adegan hook (frame 0):** judul & kata kunci sudah tampil di t = 0 — animasi hanya "punch" skala, jangan fade-in dari nol.
+- **Teks di dalam gambar** (unggahan di ponsel, catatan list): ukur panjangnya — butir list ≤ 18 karakter, teks di bingkai ponsel ≤ lebar bingkai − 40 px; cek lembar kontak.
+- **Tema gelap:** teks terang di atas peta/globe diberi halo warna kertas (mesin sudah untuk judul globe).
 - **Caption:** lebar maks. 770 px (x 150–920) agar tidak masuk zona tombol kanan. Karaoke dengan highlight kata. Gaya warna per channel. Maksimal 2 baris, ≤ 6 kata per baris.
 - **Aset:** cari di `library/` dulu (bendera, Humaaans, Open Peeps, Kenney). Semua aset baru wajib berlisensi
   komersial dan dicatat di `CREDITS.md` video.
@@ -47,7 +52,15 @@ Penonton harus merasa tiap episode baru, bukan template yang diganti teksnya. Di
   cek luminans latar, font, warna tanda tangan, tokoh, dan gerak terhadap kelima kulit lain. Stempel = milik Dunia & Negara.
 - Warna di adegan baru: pakai warna tema seri (`theme.py` → `colors`), bukan hex bebas, agar kulit EN bisa memetakan palet.
 
+## Brand channel (avatar, banner, sampul, watermark)
+- **Umum, tidak dikunci ke seri.** Avatar, banner, dan sampul tidak menulis nama seri (seri bisa berganti). Isinya cukup: nama channel, slogan umum, dan ilustrasi tema pilar. Seri diperkenalkan lewat playlist dan video, bukan banner.
+- **Ilustrasi boleh dibuat Codex (image generation)**, tanpa teks di gambar. Nama channel & slogan ditumpuk sendiri dengan font channel, supaya ejaannya pasti benar. Gaya & palet mengikuti `profile.md` channel.
+- Alur: tulis `brand/artifacts/codex/prompt.md` (gaya & palet channel, "no text", pita tengah kosong) → `tools/codex_images.sh <dir>` (2 varian avatar + 2 banner) → `brand/artifacts/brand.html` + `tools/brand_compose.js` → `python3 tools/render_brand.py <channel-dir>`. Hasil di `brand/final/`.
+
 ## Riwayat perubahan
+- 2026-11-08 — batas teks dalam gambar, halo tema gelap (temuan agen di 003 Pulau Ular).
+- 2026-11-08 — zona vertikal (caption y 1280), judul+sumber bertumpuk, hook tampil di frame 0 (temuan agen di 001 kipas angin Korea).
+- 2026-11-08 — bagian "Brand channel": umum tanpa nama seri, ilustrasi boleh dari Codex (pemilik: "jangan terlalu dikunci … buat secara umum saja … codex anda bisa menyuruhnya membuatkan yang lebih bagus").
 - 2026-11-07 — 16 font OFL baru + aturan enam kulit (permintaan pemilik: terapkan ke pilar lain; deep research `reports/Style bible pilar Sains dan Sejarah.md`).
 - 2026-11-07 — aturan variasi antar-episode + pustaka ikon + cek otomatis (permintaan pemilik: episode jangan terlalu sama, ikon bervariasi).
 - 2026-11-07 — font Mono (Space Mono) kini tersedia via @font-face; adegan memakai warna tema (mesin produksi bersama).

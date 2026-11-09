@@ -1,0 +1,37 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .ttl { position: absolute; left: 80px; right: 140px; top: 316px; font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .num { position: absolute; left: 160px; width: 760px; top: 700px; text-align: center; font: 800 150px/1 var(--font); color: var(--card-ink); letter-spacing: -0.03em; font-variant-numeric: tabular-nums; }
+    .unit { position: absolute; left: 240px; width: 600px; top: 880px; text-align: center; font: 700 44px/1.15 var(--font); color: var(--card-ink); opacity: 0.85; }
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920">
+    <div class="stage" id="s02-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+        <circle cx="540" cy="830" r="330" fill="#F6EFE3" stroke="#0B1D2E" stroke-width="6"/>
+        <circle id="s02-ring" data-norough cx="540" cy="830" r="296" fill="none" stroke="#5EEAD4" stroke-width="34" stroke-linecap="round" transform="rotate(-90 540 830)"/>
+      </svg>
+      <div class="num" id="s02-n">0%</div><div class="unit" id="s02-u">dari 230 sumber online: berisi info salah</div>
+      <div class="ttl" id="s02-t">Info salah</div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = 8.4;
+      const tl = gsap.timeline({ paused: true });
+      
+      const el = document.querySelector("#s02-n"), pre = "", suf = "%";
+      const fmt = v => { const [i, f] = v.toFixed(0).split("."); return i.replace(/\B(?=(\d{3})+(?!\d))/g, ".") + (f ? "," + f : ""); };
+      const o = { v: 0.0 };
+      tl.fromTo("#s02-ring", { drawSVG: "0%" }, { drawSVG: "100%", duration: Math.min(2.2, D * 0.5), ease: "power2.out" }, 0.2);
+      tl.fromTo(o, { v: 0.0 }, { v: 94.0, duration: Math.min(2.2, D * 0.5), ease: "power2.out", onUpdate: () => { el.textContent = pre + fmt(o.v) + suf; } }, 0.2);
+      tl.fromTo("#s02-u", { opacity: 0, y: 20 }, { opacity: 0.85, y: 0, duration: 0.35 }, 0.6);
+      tl.fromTo("#s02-n", { scale: 1 }, { scale: 1.08, duration: 0.15, yoyo: true, repeat: 1, ease: "sine.inOut" }, 0.2 + Math.min(2.2, D * 0.5));
+      tl.fromTo("#s02-t", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(2)" }, 0.05);
+      tl.to("#s02-stage", { opacity: 0, duration: 0.25, ease: "power2.in" }, D - 0.25);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

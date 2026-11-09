@@ -1,0 +1,650 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 1245 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/001-kipas-angin-korea/composition/compositions/captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      }
+    ],
+    "filesScanned": 16
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 13,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-h00\" is 6.36s but its slot (data-duration) is 6.66s — the slot is shortened to the media length when rendered. Set data-duration to ~6.36s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "94.52",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-h01\" is 4.74s but its slot (data-duration) is 5.04s — the slot is shortened to the media length when rendered. Set data-duration to ~4.74s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "94.52",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-g01\" is 6.73s but its slot (data-duration) is 7.03s — the slot is shortened to the media length when rendered. Set data-duration to ~6.73s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "94.52",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s01\" is 7.85s but its slot (data-duration) is 8.10s — the slot is shortened to the media length when rendered. Set data-duration to ~7.85s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "94.52",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s02\" is 11.05s but its slot (data-duration) is 11.31s — the slot is shortened to the media length when rendered. Set data-duration to ~11.05s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "94.52",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s03\" is 2.65s but its slot (data-duration) is 2.95s — the slot is shortened to the media length when rendered. Set data-duration to ~2.65s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "94.52",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s04\" is 8.54s but its slot (data-duration) is 8.85s — the slot is shortened to the media length when rendered. Set data-duration to ~8.54s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "94.52",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s05\" is 7.94s but its slot (data-duration) is 8.24s — the slot is shortened to the media length when rendered. Set data-duration to ~7.94s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "94.52",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s06\" is 2.04s but its slot (data-duration) is 2.34s — the slot is shortened to the media length when rendered. Set data-duration to ~2.04s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "94.52",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s07\" is 12.40s but its slot (data-duration) is 12.64s — the slot is shortened to the media length when rendered. Set data-duration to ~12.40s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "94.52",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s08\" is 6.97s but its slot (data-duration) is 7.27s — the slot is shortened to the media length when rendered. Set data-duration to ~6.97s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "94.52",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s09\" is 5.94s but its slot (data-duration) is 6.24s — the slot is shortened to the media length when rendered. Set data-duration to ~5.94s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "94.52",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-x01\" is 3.16s but its slot (data-duration) is 3.46s — the slot is shortened to the media length when rendered. Set data-duration to ~3.16s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "94.52",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 6,
+    "findings": [
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.251,
+        "selector": "#h00-zoom > text:nth-of-type(1)",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -230.5,
+          "top": 510.9,
+          "right": -109.26,
+          "bottom": 585.7,
+          "width": 121.24,
+          "height": 74.8
+        },
+        "containerSelector": "#root",
+        "text": "di sini",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 230.5
+        },
+        "dataAttributes": {},
+        "sourceFile": "compositions/h00.html",
+        "bbox": {
+          "x": -230.5,
+          "y": 510.9,
+          "width": 121.24,
+          "height": 74.8
+        },
+        "firstSeen": 5.251,
+        "lastSeen": 5.251,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.251
+        ]
+      },
+      {
+        "code": "text_box_overflow",
+        "severity": "info",
+        "time": 5.251,
+        "selector": "#h00-ma",
+        "message": "Text extends outside its nearest visual/container box.",
+        "rect": {
+          "left": -128.59,
+          "top": 639.6,
+          "right": 129.59,
+          "bottom": 688,
+          "width": 258.18,
+          "height": 48.4
+        },
+        "containerSelector": "#h00-stage > svg:nth-of-type(1)",
+        "text": "masuk angin~",
+        "fixHint": "Text is 258px x 48px inside 1080px x 1920px and overflows by up to 129px; widen the container to at least ~1209px, or allow wrapping with max-width/fitTextFontSize.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 128.59
+        },
+        "dataAttributes": {
+          "data-svg-origin": "301.34832763671875 673.5"
+        },
+        "sourceFile": "compositions/h00.html",
+        "bbox": {
+          "x": -128.59,
+          "y": 639.6,
+          "width": 258.18,
+          "height": 48.4
+        },
+        "firstSeen": 5.251,
+        "lastSeen": 5.251,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.251
+        ]
+      },
+      {
+        "code": "canvas_overflow",
+        "severity": "info",
+        "time": 5.251,
+        "selector": "#h00-ma",
+        "message": "Text extends outside the composition canvas.",
+        "rect": {
+          "left": -128.59,
+          "top": 624.2,
+          "right": 129.59,
+          "bottom": 693.5,
+          "width": 258.18,
+          "height": 69.3
+        },
+        "containerSelector": "#root",
+        "text": "masuk angin~",
+        "fixHint": "Move the text inward, reduce its size, or mark intentional off-canvas animation with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 128.59
+        },
+        "dataAttributes": {
+          "data-svg-origin": "301.34832763671875 673.5"
+        },
+        "sourceFile": "compositions/h00.html",
+        "bbox": {
+          "x": -128.59,
+          "y": 624.2,
+          "width": 258.18,
+          "height": 69.3
+        },
+        "firstSeen": 5.251,
+        "lastSeen": 5.251,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.251
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 5.251,
+        "selector": "#h00-zoom",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -274.5,
+          "top": 490,
+          "right": 803.5,
+          "bottom": 1150,
+          "width": 1078,
+          "height": 660
+        },
+        "containerSelector": "#h00-stage > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 274.5
+        },
+        "dataAttributes": {
+          "data-svg-origin": "795 820"
+        },
+        "sourceFile": "compositions/h00.html",
+        "bbox": {
+          "x": -274.5,
+          "y": 490,
+          "width": 1078,
+          "height": 660
+        },
+        "firstSeen": 5.251,
+        "lastSeen": 5.251,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.251
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 9.558,
+        "selector": "#h01-bub > text:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 417.05,
+          "top": 648,
+          "right": 702.95,
+          "bottom": 728,
+          "width": 285.9,
+          "height": 80
+        },
+        "containerSelector": "#h01-doc > text:nth-of-type(1)",
+        "text": "\"Awas kipas!\"",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/h01.html",
+        "bbox": {
+          "x": 417.05,
+          "y": 648,
+          "width": 285.9,
+          "height": 80
+        },
+        "firstSeen": 9.558,
+        "lastSeen": 9.558,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          9.558
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 57.349,
+        "selector": "#s05-tag > text:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 496.34,
+          "top": 469.15,
+          "right": 783.97,
+          "bottom": 551.51,
+          "width": 287.63,
+          "height": 82.36
+        },
+        "containerSelector": "#s05-stage > div:nth-of-type(1) > div:nth-of-type(2)",
+        "text": "TERSANGKA?",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s05.html",
+        "bbox": {
+          "x": 496.34,
+          "y": 469.15,
+          "width": 287.63,
+          "height": 82.36
+        },
+        "firstSeen": 57.349,
+        "lastSeen": 57.349,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          57.349
+        ]
+      }
+    ],
+    "duration": 94.52,
+    "samples": [
+      5.251,
+      15.753,
+      26.256,
+      36.758,
+      47.26,
+      57.762,
+      68.264,
+      78.767,
+      89.269
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 6,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      5.251,
+      26.256,
+      47.26,
+      68.264,
+      89.269
+    ],
+    "checked": 25,
+    "passed": 25
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "step": 0.15800000000000125,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "93ec9a63-fcd0-4e4b-9609-a3b1fee30054",
+    "revision": "894ba7b9-4b66-4ab2-9a09-e73274d0c88e",
+    "report": "/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/001-kipas-angin-korea/composition/.hyperframes/artifacts/checks/93ec9a63-fcd0-4e4b-9609-a3b1fee30054.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.19",
+    "latestVersion": "0.9.26",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-09T02:10:10.929Z",
+    "skillsOutdated": 0,
+    "skillsMissing": 0
+  }
+}

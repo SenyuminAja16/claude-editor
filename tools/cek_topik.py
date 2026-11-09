@@ -6,6 +6,7 @@ Pakai:
   python3 tools/cek_topik.py --batch kandidat.txt [--json hasil.json] [-n 15]
       kandidat.txt: satu topik per baris →  KODE | kueri EN | kueri ID   (baris '#' diabaikan)
       Hasil batch: tabel ringkas + skor C rubrik (guidelines/pemilihan-topik.md) per topik.
+      --judul 3 → tampilkan 3 judul teratas per kueri; skor C otomatis bisa tertipu hasil tak relevan.
   --segar   abaikan cache (default: hasil disimpan 14 hari di tools/.cache/cek_topik/)
 
 Untuk tiap kueri: daftar hasil teratas (views, channel, judul) + ringkasan median & jumlah video ≥ 1 jt.
@@ -62,6 +63,8 @@ def main():
     ap.add_argument("queries", nargs="*")
     ap.add_argument("-n", type=int, default=15)
     ap.add_argument("--batch"); ap.add_argument("--json"); ap.add_argument("--segar", action="store_true")
+    ap.add_argument("--judul", type=int, default=0, metavar="K",
+                    help="batch: cetak K judul teratas per kueri (cek relevansi sebelum memakai skor C)")
     a = ap.parse_args()
     if not a.batch:
         for q in a.queries:
@@ -80,6 +83,9 @@ def main():
         print(f"{code:10} C={res[-1]['C']}  " + "  ·  ".join(
             f"{q[:30]!r}: med {s['median']:,}, ≥1jt {s['n1m']}, top {s['top'][0]['views'] if s['top'] else 0:,}"
             for q, s in sums.items()), flush=True)
+        for q, s in sums.items() if a.judul else []:
+            for t in [t for t in (s["top"] or []) if t][:a.judul]:
+                print(f"{'':10}   {t.get('views') or 0:>11,}  {str(t.get('title') or '')[:64]} | {str(t.get('channel') or '')[:18]}")
     if a.json:
         pathlib.Path(a.json).write_text(json.dumps(res, ensure_ascii=False, indent=1))
         print(f"→ {a.json}")

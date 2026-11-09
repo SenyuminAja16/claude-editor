@@ -1,0 +1,311 @@
+{
+  "episode": "001",
+  "pillar": "dunia-negara",
+  "series": "cuma-di-negara-ini",
+  "country": {
+    "iso2": "kr",
+    "num": "410",
+    "lat": 36,
+    "lon": 128,
+    "name_id": "Korea Selatan",
+    "name_en": "South Korea"
+  },
+  "default_voice": {
+    "id": "id-pratama"
+  },
+  "voices": {
+    "en": {
+      "engine": "elevenlabs",
+      "voice_id": "q0IMILNRPxOgtBTS4taI",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.0
+    },
+    "id-pratama": {
+      "engine": "elevenlabs",
+      "voice_id": "q8qwd1jY2jS3AWOBeq25",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.1
+    }
+  },
+  "order": {
+    "id": [
+      "h00",
+      "h01",
+      "g01",
+      "s01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s08",
+      "s09",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "lang": "id",
+      "dur": 5.5,
+      "vo": {
+        "id": "Di sini, kipas angin cuma dituduh bikin masuk angin. Di Korea? Kipas angin dituduh bisa membunuh."
+      },
+      "text": {
+        "id": "Kipas angin =",
+        "emph_id": "PEMBUNUH?"
+      },
+      "klaim": [
+        1,
+        15
+      ]
+    },
+    {
+      "id": "h01",
+      "lang": "id",
+      "dur": 4,
+      "vo": {
+        "id": "Dan yang memperingatkannya bukan cuma orang tua. Tapi lembaga resmi yang didanai pemerintah."
+      },
+      "text": {
+        "id": "Peringatan",
+        "emph_id": "RESMI",
+        "src_id": "Korea Consumer Protection Board, 2006"
+      },
+      "klaim": [
+        5
+      ]
+    },
+    {
+      "id": "g01",
+      "type": "world",
+      "dur": 6,
+      "vo": {
+        "id": "Di Korea Selatan, banyak kipas angin dijual lengkap dengan timer pemati otomatis. Buat banyak orang, itu fitur keselamatan."
+      },
+      "text": {
+        "id": "Kipas + TIMER",
+        "src_id": "The Korea Times 2026 · Slate 2013",
+        "stamp_id": "SELAYANG KOREA"
+      },
+      "klaim": [
+        2
+      ],
+      "p": {
+        "v": 1
+      }
+    },
+    {
+      "id": "s01",
+      "type": "timeline",
+      "dur": 7,
+      "p": {
+        "nodes": [
+          {
+            "label": "1927",
+            "note": {
+              "id": "koran"
+            }
+          },
+          {
+            "label": "2006",
+            "note": {
+              "id": "peringatan"
+            },
+            "hi": true
+          },
+          {
+            "label": "2024",
+            "note": {
+              "id": "uji ilmiah"
+            }
+          }
+        ]
+      },
+      "vo": {
+        "id": "Ketakutan ini sudah tua. Tahun 1927, sebuah koran Korea menulis: angin kipas bikin paru-paru kekurangan oksigen."
+      },
+      "say": {
+        "id": "Ketakutan ini sudah tua. Tahun seribu sembilan ratus dua puluh tujuh, sebuah koran Korea menulis: angin kipas bikin paru-paru kekurangan oksigen."
+      },
+      "text": {
+        "id": "Sejak 1927",
+        "src_id": "Jungoe Ilbo, 31 Jul 1927 (via YTN & Slate)"
+      },
+      "klaim": [
+        3
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "doc",
+      "dur": 8,
+      "p": {
+        "head": {
+          "id": "PERINGATAN MUSIM PANAS · 2006"
+        },
+        "lines": {
+          "id": [
+            "Sesak napas: kipas & AC",
+            "Pasang timer",
+            "Biarkan pintu terbuka"
+          ]
+        },
+        "hl": 0,
+        "stamp": {
+          "id": "RESMI"
+        }
+      },
+      "vo": {
+        "id": "Tahun 2006, lembaga konsumen Korea merilis peringatan. Sesak napas karena kipas dan AC masuk daftar kecelakaan musim panas. Sarannya: pasang timer, dan biarkan pintu terbuka."
+      },
+      "say": {
+        "id": "Tahun dua ribu enam, lembaga konsumen Korea merilis peringatan. Sesak napas karena kipas dan AC masuk daftar kecelakaan musim panas. Sarannya: pasang timer, dan biarkan pintu terbuka."
+      },
+      "text": {
+        "id": "Masuk daftar RESMI",
+        "src_id": "KCPB, 18 Jul 2006"
+      },
+      "klaim": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "s03",
+      "dur": 3,
+      "vo": {
+        "id": "Tapi tunggu. Kipas angin itu sebenarnya ngapain, sih?"
+      },
+      "text": {
+        "id": "Kipas itu",
+        "emph_id": "NGAPAIN?"
+      },
+      "klaim": "pertanyaan"
+    },
+    {
+      "id": "s04",
+      "dur": 8,
+      "vo": {
+        "id": "Kipas nggak memakan oksigen, dan nggak bikin ruangan lebih dingin. Kipas cuma memutar udara, jadi keringatmu cepat menguap. Makanya terasa sejuk."
+      },
+      "text": {
+        "id": "Cuma",
+        "emph_id": "MEMUTAR udara",
+        "src_id": "Meade dkk., Lancet Planetary Health 2024"
+      },
+      "klaim": [
+        7
+      ]
+    },
+    {
+      "id": "s05",
+      "dur": 6,
+      "vo": {
+        "id": "Lalu kenapa mitosnya awet? Kata seorang profesor di Seoul: ada yang meninggal, dan kipasnya masih menyala. Jadi kipas yang disalahkan."
+      },
+      "say": {
+        "id": "Lalu kenapa mitosnya awet? Kata seorang profesor di Seul: ada yang meninggal, dan kipasnya masih menyala. Jadi kipas yang disalahkan."
+      },
+      "text": {
+        "id": "Kipas yang",
+        "emph_id": "DISALAHKAN",
+        "src_id": "Prof. Yoo Tai-woo · Reuters 2007"
+      },
+      "klaim": [
+        9
+      ]
+    },
+    {
+      "id": "s06",
+      "dur": 3,
+      "vo": {
+        "id": "Tapi mitos ini nggak seratus persen salah."
+      },
+      "text": {
+        "id": "Nggak 100%",
+        "emph_id": "SALAH"
+      },
+      "klaim": "transisi"
+    },
+    {
+      "id": "s07",
+      "type": "counter",
+      "dur": 9,
+      "p": {
+        "to": 38.3,
+        "from": 36,
+        "decimals": 1,
+        "suffix": "°C",
+        "unit": {
+          "id": "suhu tubuh lansia, pakai kipas atau tidak"
+        }
+      },
+      "vo": {
+        "id": "Tahun 2024, peneliti menguji 18 lansia di ruangan 36 derajat selama delapan jam. Pakai kipas atau tidak, suhu tubuh mereka sama-sama naik ke 38,3 derajat."
+      },
+      "say": {
+        "id": "Tahun dua ribu dua puluh empat, peneliti menguji delapan belas lansia di ruangan tiga puluh enam derajat selama delapan jam. Pakai kipas atau tidak, suhu tubuh mereka sama-sama naik ke tiga puluh delapan koma tiga derajat."
+      },
+      "text": {
+        "id": "Kipas atau tidak: SAMA",
+        "src_id": "O'Connor dkk., JAMA 2024"
+      },
+      "klaim": [
+        12
+      ]
+    },
+    {
+      "id": "s08",
+      "dur": 5,
+      "vo": {
+        "id": "Artinya, saat udara sangat panas, kipas saja nggak cukup mendinginkan tubuh lansia. Jadi bahayanya bukan angin. Bahayanya panas."
+      },
+      "text": {
+        "id": "Bahayanya",
+        "emph_id": "PANAS"
+      },
+      "klaim": [
+        12,
+        13
+      ]
+    },
+    {
+      "id": "s09",
+      "dur": 7,
+      "vo": {
+        "id": "Mirip masuk angin di sini. Itu juga bukan istilah medis, cuma sebutan untuk pegal, kembung, dan pusing."
+      },
+      "text": {
+        "id": "Sama-sama",
+        "emph_id": "angin yang disalahkan",
+        "src_id": "Alodokter · RRI"
+      },
+      "klaim": [
+        15
+      ]
+    },
+    {
+      "id": "x01",
+      "type": "outro",
+      "dur": 5,
+      "vo": {
+        "id": "Kalian pernah dengar mitos kipas angin apa? Tulis di komentar."
+      },
+      "text": {
+        "id": "Mitos kipas versimu?"
+      },
+      "klaim": "cta"
+    }
+  ],
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "001"
+  },
+  "hook_bank": {
+    "id": "1"
+  }
+}

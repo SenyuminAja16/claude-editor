@@ -1,0 +1,361 @@
+{
+  "episode": "002",
+  "pillar": "dunia-negara",
+  "series": "aturan-teraneh",
+  "country": {
+    "iso2": "jp",
+    "num": "392",
+    "lat": 36,
+    "lon": 138,
+    "name_id": "Jepang",
+    "name_en": "Japan"
+  },
+  "default_voice": {
+    "id": "id-pratama"
+  },
+  "voices": {
+    "en": {
+      "engine": "elevenlabs",
+      "voice_id": "q0IMILNRPxOgtBTS4taI",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.0
+    },
+    "id-pratama": {
+      "engine": "elevenlabs",
+      "voice_id": "q8qwd1jY2jS3AWOBeq25",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.1
+    }
+  },
+  "order": {
+    "id": [
+      "h00",
+      "h01",
+      "g01",
+      "s01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s08",
+      "s09",
+      "s10",
+      "s11",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "lang": "id",
+      "dur": 4,
+      "vo": {
+        "id": "Di Jepang, memotong ikan ini tanpa lisensi itu dilarang."
+      },
+      "text": {
+        "id": "Potong ikan ini?",
+        "emph_id": "WAJIB LISENSI"
+      },
+      "klaim": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "h01",
+      "lang": "id",
+      "dur": 4.5,
+      "vo": {
+        "id": "Salah potong sedikit, racunnya bisa membunuh. Dan sampai sekarang, nggak ada penawarnya."
+      },
+      "text": {
+        "id": "Penawarnya?",
+        "emph_id": "NGGAK ADA",
+        "src_id": "Noguchi & Arakawa, Marine Drugs 2008"
+      },
+      "klaim": [
+        5
+      ]
+    },
+    {
+      "id": "g01",
+      "type": "globe",
+      "dur": 5.5,
+      "vo": {
+        "id": "Ikan itu fugu, alias ikan buntal. Dua miligram racunnya diperkirakan bisa mematikan."
+      },
+      "text": {
+        "id": "FUGU = ikan buntal",
+        "src_id": "Noguchi & Arakawa, Marine Drugs 2008",
+        "stamp_id": "SELAYANG JEPANG"
+      },
+      "klaim": [
+        5
+      ]
+    },
+    {
+      "id": "s01",
+      "dur": 3.5,
+      "vo": {
+        "id": "Dan racunnya nggak hilang, walau dimasak sekalipun."
+      },
+      "text": {
+        "id": "Dimasak pun",
+        "emph_id": "TETAP BERACUN",
+        "src_id": "Kemenkes Jepang (MHLW)"
+      },
+      "klaim": [
+        6
+      ]
+    },
+    {
+      "id": "s02",
+      "type": "doc",
+      "dur": 6.5,
+      "p": {
+        "head": {
+          "id": "UJIAN LISENSI FUGU · TOKYO"
+        },
+        "lines": {
+          "id": [
+            "Tes tulis · 35 soal",
+            "Kenali 5 fugu · 3 menit",
+            "Pilah & buang racun · 18 menit"
+          ]
+        },
+        "hl": 1,
+        "stamp": {
+          "id": "WAJIB"
+        }
+      },
+      "vo": {
+        "id": "Makanya di Tokyo ada ujiannya. Tes tulis, lalu praktik: kenali 5 ekor fugu asli dalam 3 menit."
+      },
+      "say": {
+        "id": "Makanya di Tokyo ada ujiannya. Tes tulis, lalu praktik: kenali lima ekor fugu asli dalam tiga menit."
+      },
+      "text": {
+        "id": "Ujian lisensi fugu",
+        "src_id": "Pemerintah Metropolitan Tokyo, 2025"
+      },
+      "klaim": [
+        1
+      ]
+    },
+    {
+      "id": "s03",
+      "dur": 5,
+      "vo": {
+        "id": "Lalu dalam 18 menit, pisahkan yang boleh dimakan, dan buang bagian beracunnya."
+      },
+      "say": {
+        "id": "Lalu dalam delapan belas menit, pisahkan yang boleh dimakan, dan buang bagian beracunnya."
+      },
+      "text": {
+        "id": "18 menit:",
+        "emph_id": "PILAH RACUN",
+        "src_id": "Pemerintah Metropolitan Tokyo, 2025"
+      },
+      "klaim": [
+        1
+      ]
+    },
+    {
+      "id": "s04",
+      "type": "compare",
+      "dur": 6,
+      "p": {
+        "left": {
+          "label": {
+            "id": "PENJARA"
+          },
+          "value": {
+            "id": "≤ 3 tahun"
+          },
+          "icon": "fluent:locked"
+        },
+        "right": {
+          "label": {
+            "id": "DENDA"
+          },
+          "value": {
+            "id": "≤ ¥3 juta"
+          },
+          "icon": "fluent:money-bag",
+          "hi": true
+        },
+        "vs": false
+      },
+      "vo": {
+        "id": "Hati fugu dilarang dijual. Melanggar? Penjara sampai 3 tahun, atau denda sampai 3 juta yen."
+      },
+      "say": {
+        "id": "Hati fugu dilarang dijual. Melanggar? Penjara sampai tiga tahun, atau denda sampai tiga juta yen."
+      },
+      "text": {
+        "id": "Jual hati fugu?",
+        "src_id": "UU Sanitasi Pangan Jepang · MHLW"
+      },
+      "klaim": [
+        4
+      ]
+    },
+    {
+      "id": "s05",
+      "dur": 3,
+      "vo": {
+        "id": "Tapi tunggu. Aturan seketat ini, berhasil nggak, sih?"
+      },
+      "text": {
+        "id": "Berhasil",
+        "emph_id": "NGGAK?"
+      },
+      "klaim": "pertanyaan"
+    },
+    {
+      "id": "s06",
+      "type": "counter",
+      "dur": 6.5,
+      "p": {
+        "to": 116,
+        "from": 0,
+        "unit": {
+          "id": "dari 137 kasus terjadi di rumah"
+        },
+        "icon": "fluent:house",
+        "grid": 10,
+        "ratio": 0.85,
+        "v": 1
+      },
+      "vo": {
+        "id": "Dalam 10 tahun, 116 dari 137 kasus keracunan fugu di Jepang terjadi di rumah. Bukan di restoran."
+      },
+      "say": {
+        "id": "Dalam sepuluh tahun, seratus enam belas dari seratus tiga puluh tujuh kasus keracunan fugu di Jepang terjadi di rumah. Bukan di restoran."
+      },
+      "text": {
+        "id": "Keracunan fugu? Di RUMAH",
+        "src_id": "MHLW, statistik 2016–2025"
+      },
+      "klaim": [
+        8
+      ]
+    },
+    {
+      "id": "s07",
+      "dur": 6,
+      "vo": {
+        "id": "Makanya Kemenkes Jepang berpesan: jangan sekali-kali masak sendiri fugu hasil mancing, atau pemberian kenalan."
+      },
+      "text": {
+        "id": "Jangan masak",
+        "emph_id": "SENDIRI",
+        "src_id": "MHLW (Kemenkes Jepang)"
+      },
+      "klaim": [
+        9
+      ]
+    },
+    {
+      "id": "s08",
+      "dur": 6,
+      "vo": {
+        "id": "Dan yang paling aneh: fugu nggak lahir beracun. Racunnya dibuat bakteri laut, masuk lewat makanannya."
+      },
+      "text": {
+        "id": "Nggak lahir",
+        "emph_id": "BERACUN",
+        "src_id": "Noguchi & Arakawa, Marine Drugs 2008"
+      },
+      "klaim": [
+        10
+      ]
+    },
+    {
+      "id": "s09",
+      "dur": 5,
+      "vo": {
+        "id": "Lebih dari 6.000 fugu ternak berpakan bebas racun diperiksa. Semuanya nggak beracun."
+      },
+      "say": {
+        "id": "Lebih dari enam ribu fugu ternak berpakan bebas racun diperiksa. Semuanya nggak beracun."
+      },
+      "text": {
+        "id": "Fugu ternak:",
+        "emph_id": "NGGAK BERACUN",
+        "src_id": "Noguchi & Arakawa 2008"
+      },
+      "klaim": [
+        10
+      ]
+    },
+    {
+      "id": "s10",
+      "dur": 6.5,
+      "vo": {
+        "id": "Tapi hatinya tetap dilarang. Saga dua kali minta izin. Jawabannya: keamanannya belum bisa dipastikan."
+      },
+      "text": {
+        "id": "Tetap",
+        "emph_id": "DILARANG",
+        "src_id": "Komisi Keamanan Pangan Jepang, 2017"
+      },
+      "klaim": [
+        11
+      ]
+    },
+    {
+      "id": "s11",
+      "type": "map",
+      "dur": 6.5,
+      "p": {
+        "iso": "id",
+        "pins": [
+          {
+            "lon": 119.65,
+            "lat": -3.79,
+            "label": {
+              "id": "Pinrang, 2024"
+            }
+          }
+        ]
+      },
+      "vo": {
+        "id": "Buntal juga ada di laut kita. Tahun 2024 di Pinrang, lima nelayan keracunan buntal tangkapan sendiri. Satu meninggal."
+      },
+      "say": {
+        "id": "Buntal juga ada di laut kita. Tahun dua ribu dua puluh empat di Pinrang, lima nelayan keracunan buntal tangkapan sendiri. Satu meninggal."
+      },
+      "text": {
+        "id": "Di Indonesia juga",
+        "src_id": "detikSulsel, 10 Okt 2024"
+      },
+      "klaim": [
+        12
+      ]
+    },
+    {
+      "id": "x01",
+      "type": "outro",
+      "dur": 4.5,
+      "vo": {
+        "id": "Menurutmu, Indonesia perlu lisensi kayak gini juga? Tulis di komentar."
+      },
+      "text": {
+        "id": "Masuk akal? ✓/✗"
+      },
+      "klaim": "cta"
+    }
+  ],
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "002"
+  },
+  "hook_bank": {
+    "id": "7"
+  }
+}

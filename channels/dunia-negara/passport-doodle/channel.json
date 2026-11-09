@@ -8,23 +8,46 @@
   "platforms": {
     "youtube": {
       "handle": "passportdoodle",
-      "url": null,
-      "status": "diklaim"
+      "url": "https://www.youtube.com/channel/UC9pCIkI78BgPTIOwqLciGsA",
+      "status": "aktif",
+      "configured": "2026-11-08",
+      "todo": [
+        "link ke Facebook & TikTok channel ini (akun sudah ada) + Instagram setelah dibuat",
+        "verifikasi nomor HP",
+        "email bisnis di Kontak",
+        "playlist per seri"
+      ]
     },
     "tiktok": {
       "handle": "passportdoodle",
-      "url": null,
-      "status": "diklaim"
+      "url": "https://www.tiktok.com/@passportdoodle",
+      "status": "aktif",
+      "configured": "2026-11-08",
+      "todo": [
+        "dari aplikasi HP: Unduh video Off, Duet & Stitch Everyone, filter kata kunci komentar, tautkan Instagram & YouTube, verifikasi 2 langkah"
+      ]
     },
     "instagram": {
       "handle": "passportdoodle",
-      "url": null,
-      "status": "diklaim"
+      "url": "https://www.instagram.com/passportdoodle/",
+      "status": "aktif",
+      "configured": "2026-11-08",
+      "todo": [
+        "emoji di bio + link YouTube/TikTok dari aplikasi HP (web tidak bisa)",
+        "hubungkan ke Page Facebook Passport Doodle",
+        "Remix nyala, unduh Reels mati, auto-share Reels ke FB mati (aplikasi)",
+        "2FA"
+      ]
     },
     "facebook": {
       "handle": "passportdoodle",
-      "url": null,
-      "status": "diklaim"
+      "url": "https://www.facebook.com/passportdoodle",
+      "status": "aktif",
+      "configured": "2026-11-08",
+      "todo": [
+        "hubungkan Instagram setelah akunnya dibuat",
+        "verifikasi 2 langkah di profil pemilik"
+      ]
     }
   },
   "active_series": [
