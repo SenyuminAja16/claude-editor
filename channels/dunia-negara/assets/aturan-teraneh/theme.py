@@ -7,6 +7,7 @@ INK = "#1D3557"
 THEME = {
     "kicker": {"id": "ATURAN TERANEH", "en": "WEIRDEST LAWS"},
     "stamp": "rect",
+    "skin": "en",   # Selayang Bumi memakai kulit sketsa doodle eks-Passport Doodle (keputusan 2026-11-09, sementara per seri)
     "outro": "rulebook",   # penutup per seri (tools/hf/scenes.py OUTRO_KINDS)
     "world": "dossier",   # gaya peta dunia 2D (tools/hf/scenes.py t_world)
     "stamp_text": {"id": "DILARANG", "en": "BANNED"},
@@ -59,7 +60,7 @@ THEME = {
                     "#DCE6F2": "#D6F0FF", "#E7E1D6": "#F4F2EC", "#C9B6E4": "#B9E3FF"},
             "cap_split": (3, 16),
             "cap_css": """    .cw { position: relative; display: inline-block; padding: 0 12px 6px; font: 700 70px/1.1 var(--font); }
-    .cw b { position: absolute; inset: 14px -2px 6px; background: #FF9EB5; border-radius: 4px 14px 6px 16px; opacity: 0; }
+    .cw b { position: absolute; inset: 0 -10px 0; background: #FF9EB5; border-radius: 4px 14px 6px 16px; opacity: 0; }
     .cw span { position: relative; color: #FFFFFF; -webkit-text-stroke: 7px #1D3557; paint-order: stroke fill; }""",
             "cap_on": {"color": "#1D3557", "webkitTextStroke": "0px #1D3557"},
             "cap_off": {"color": "#FFFFFF", "webkitTextStroke": "8px #1D3557"},

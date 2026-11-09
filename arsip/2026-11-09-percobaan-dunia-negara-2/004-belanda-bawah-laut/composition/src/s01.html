@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920">
+    <div class="stage" id="s01-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <rect x="60" y="1200" width="960" height="60" rx="10" fill="#D9CBB3" stroke="#14213D" stroke-width="6"/>
+  <g id="s01-w"><rect x="60" y="860" width="400" height="340" fill="#5FA8D3" stroke="#14213D" stroke-width="6"/></g>
+  <g id="s01-d"><path d="M370.0 1200 L436.6666666666667 820 L503.3333333333333 820 L570.0 1200 Z" fill="#9CC17A" stroke="#14213D" stroke-width="6" stroke-linejoin="round"/></g>
+  <g id="s01-house">{{ICON "fluent:house-with-garden", 790, 1110, 170}}</g>
+  <g id="s01-a1"><path d="M250 1060 L250 940 M215 975 L250 940 L285 975" fill="none" stroke="#14213D" stroke-width="10" stroke-linecap="round"/></g>
+  <g id="s01-a2"><path d="M600 960 L600 830 M565 865 L600 830 L635 865" fill="none" stroke="#2A9D8F" stroke-width="10" stroke-linecap="round"/></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s01-t">{{T}} <span class="emph" id="s01-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s01-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s01-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s01-house", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.0);
+      tl.fromTo("#s01-w", { scaleY: 0.5, transformOrigin: "50% 100%" }, { scaleY: 0.75, duration: 0.6 }, 0.4);
+      tl.fromTo("#s01-d", { scaleY: 0.55, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.01, ease: "back.out(1.6)" }, 0.4);
+      tl.fromTo("#s01-d", { scaleY: 0.55, transformOrigin: "50% 100%" }, { scaleY: 0.8, duration: 0.5, ease: "back.out(2)" }, 1.1);
+      tl.to("#s01-w", { scaleY: 1, duration: 0.6 }, 2.0);
+      tl.to("#s01-d", { scaleY: 1, duration: 0.5, ease: "back.out(2)" }, 2.7);
+      tl.fromTo("#s01-a1", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.5);
+      tl.fromTo("#s01-a2", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.1);
+      tl.to("#s01-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s01"] = tl;
+    })();
+  </script>
+</template>

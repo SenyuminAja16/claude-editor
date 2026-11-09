@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920">
+    <div class="stage" id="s06-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <rect x="60" y="1200" width="960" height="60" rx="10" fill="#D9CBB3" stroke="#14213D" stroke-width="6"/>
+  <g id="s06-w"><rect x="390" y="760" width="300" height="440" fill="#5FA8D3" stroke="#14213D" stroke-width="6"/></g>
+  <g id="s06-dl"><path d="M220.0 1200 L293.3333333333333 740 L366.6666666666667 740 L440.0 1200 Z" fill="#9CC17A" stroke="#14213D" stroke-width="6" stroke-linejoin="round"/></g><g id="s06-dr"><path d="M640.0 1200 L713.3333333333334 740 L786.6666666666666 740 L860.0 1200 Z" fill="#9CC17A" stroke="#14213D" stroke-width="6" stroke-linejoin="round"/></g>
+  <g id="s06-up"><path d="M540 1120 L540 880 M490 930 L540 880 L590 930" fill="none" stroke="#D62828" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <g id="s06-a"><path d="M150 1000 L280 1000 M250 970 L280 1000 L250 1030" fill="none" stroke="#14213D" stroke-width="10" stroke-linecap="round"/>
+    <path d="M930 1000 L800 1000 M830 970 L800 1000 L830 1030" fill="none" stroke="#14213D" stroke-width="10" stroke-linecap="round"/></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s06-t">{{T}} <span class="emph" id="s06-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s06-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s06-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s06-a", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.3);
+      tl.fromTo("#s06-w", { scaleY: 0.4, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 2.2, ease: "sine.inOut" }, 0.8);
+      tl.fromTo("#s06-up", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.6);
+      tl.to("#s06-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s06"] = tl;
+    })();
+  </script>
+</template>

@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s10" data-width="1080" data-height="1920">
+    <div class="stage" id="s10-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <rect x="60" y="760" width="960" height="460" rx="14" fill="#3A506B" stroke="#F6EFE3" stroke-width="5"/>
+  <g id="s10-tun"><rect x="360" y="980" width="600" height="130" rx="60" fill="#2B3E56" stroke="#F6EFE3" stroke-width="5"/>
+    <rect x="430" y="1010" width="80" height="70" rx="10" fill="#8FB8C9" stroke="#0B1D2E" stroke-width="4"/><rect x="560" y="1010" width="80" height="70" rx="10" fill="#8FB8C9" stroke="#0B1D2E" stroke-width="4"/><rect x="690" y="1010" width="80" height="70" rx="10" fill="#8FB8C9" stroke="#0B1D2E" stroke-width="4"/><rect x="820" y="1010" width="80" height="70" rx="10" fill="#8FB8C9" stroke="#0B1D2E" stroke-width="4"/></g>
+  <g id="s10-sh"><rect x="380" y="760" width="50" height="220" fill="#2B3E56" stroke="#F6EFE3" stroke-width="4"/></g>
+  <g id="s10-ok"><g id="s10-c"><rect x="90.0" y="840.0" width="260" height="80" rx="40.0" fill="#FFD166" stroke="#0B1D2E" stroke-width="5"/><text x="220" y="896" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="44" fill="#0B1D2E">Oklo →</text></g></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s10-t">{{T}} <span class="emph" id="s10-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s10-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s10-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s10-sh", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.0);
+      tl.fromTo("#s10-tun", { x: -200, y: 0, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 0.4);
+      tl.fromTo("#s10-ok", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 1.8);
+      tl.to("#s10-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s10"] = tl;
+    })();
+  </script>
+</template>

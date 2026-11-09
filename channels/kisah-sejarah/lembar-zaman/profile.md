@@ -1,6 +1,6 @@
 # Profil channel — Lembar Zaman (`@lembarzaman`)
 
-Bahasa: **Indonesia** · Pilar: Kisah & Sejarah · Channel saudara: Kronika Tales. Juga rumah seri musiman **Kisah Islami**.
+Bahasa: **Indonesia** · Pilar: Kisah & Sejarah · Channel EN saudara (Kronika Tales) diarsip 2026-11-09.
 Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md`. [T] bersumber · [U] usulan.
 
 ## Identitas
@@ -24,6 +24,7 @@ Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md
 - **Suara brand: ElevenLabs Putra** (`RWiGLY9uXI70QL540WNd`, `eleven_multilingual_v2`, speed 1.05) — pilihan pemilik 2026-11-07, dipakai otomatis oleh `init_comp.py` dari `channel.json`. Cadangan: Edge id-ID-ArdiNeural. Putra = halus & ekspresif, cocok untuk timing komedi dan juga untuk mode tenang.
 
 ## Gaya visual channel — kulit "Poster Sablon & Lembar Arsip"
+- **Sejak 2026-11-09:** kulit di bawah = kulit default seri. Seri **Misteri Sejarah** memakai kulit **Engraved Storybook** eks-Kronika Tales (`../style-bible.md` → Keputusan 2026-11-09). Brand (handle, avatar, CTA, suara) tetap satu untuk semua seri.
 `../style-bible.md` §0: bidang warna pekat, potongan koran #EFE6CF, halftone, sobekan kertas, Alfa Slab One / Staatliches / Archivo, ikon Phosphor fill. Kisah Islami: mode tenang (`series/kisah-islami.md`).
 
 ## Brand
@@ -35,6 +36,7 @@ Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md
 - Topik sensitif yang **tidak** masuk: 1965/PKI, SARA, Timor Timur, Papua kontemporer, "sejarah yang ditutupi".
 
 ## Riwayat perubahan
+- 2026-11-09 — channel EN diarsip; seri Misteri Sejarah pakai kulit Engraved Storybook (pemilik: "saya akan befokus kepada channel indonesia saja … style yang ada di channel inggris bisa di masukan semua ke channel indo"; per seri "sementara").
 - 2026-11-08 — varian A (logo & banner) dipilih pemilik ("oke yang A semua").
 - 2026-11-08 — brand dibuat: about.md (nama, deskripsi, 4 platform) + logo/banner/sampul/watermark dari ilustrasi Codex, tanpa nama seri (pemilik: "buatin versi channel yang lain dengan konsep yang sama").
 - 2026-11-07 — speed suara 1.0 → 1.05 (≈2.26 kata/dtk termasuk jeda) agar tempo sesuai target; diukur sebelum produksi percobaan.

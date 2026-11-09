@@ -59,7 +59,7 @@ THEME = {
                     "#9ED8E6": "#B9E3FF", "#bfe3ec": "#D6F0FF", "#c94a25": "#E0577A", "#D9A53A": "#F2D14C", "#E9B949": "#FFE66D"},
             "cap_split": (3, 16),
             "cap_css": """    .cw { position: relative; display: inline-block; padding: 0 12px 6px; font: 700 70px/1.1 var(--font); }
-    .cw b { position: absolute; inset: 14px -2px 6px; background: #FFE66D; border-radius: 4px 14px 6px 16px; opacity: 0; }
+    .cw b { position: absolute; inset: 0 -10px 0; background: #FFE66D; border-radius: 4px 14px 6px 16px; opacity: 0; }
     .cw span { position: relative; color: #FFFFFF; -webkit-text-stroke: 7px #14213D; paint-order: stroke fill; }""",
             "cap_on": {"color": "#14213D", "webkitTextStroke": "0px #14213D"},
             "cap_off": {"color": "#FFFFFF", "webkitTextStroke": "8px #14213D"},

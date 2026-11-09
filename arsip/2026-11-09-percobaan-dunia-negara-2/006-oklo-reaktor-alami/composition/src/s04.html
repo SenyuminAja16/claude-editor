@@ -1,0 +1,49 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920">
+    <div class="stage" id="s04-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g id="s04"><path d="M60 760 Q540 730 1020 760 L1020 870 Q540 840 60 870 Z" fill="#3A506B" stroke="#F6EFE3" stroke-width="4"/><path d="M60 870 Q540 840 1020 870 L1020 980 Q540 950 60 980 Z" fill="#2B3E56" stroke="#F6EFE3" stroke-width="4"/><path d="M60 980 Q540 950 1020 980 L1020 1090 Q540 1060 60 1090 Z" fill="#3A506B" stroke="#F6EFE3" stroke-width="4"/><path d="M60 1090 Q540 1060 1020 1090 L1020 1200 Q540 1170 60 1200 Z" fill="#2B3E56" stroke="#F6EFE3" stroke-width="4"/>
+    <g id="s04-glow" opacity="0"><ellipse cx="540" cy="1000" rx="300" ry="120" fill="#FFD166" opacity="0.45"/></g>
+    <g id="s04-ore"><path d="M330 1000 Q380 930 540 935 Q700 930 750 1000 Q700 1070 540 1065 Q380 1070 330 1000 Z" fill="#B5D86A" stroke="#F6EFE3" stroke-width="5"/>
+      <text x="540" y="1015" text-anchor="middle" font-family="Mono" font-weight="700" font-size="34" fill="#0B1D2E">URANIUM ORE</text></g></g>
+  <g id="s04-d0"><path d="M380 720 q-18 30 0 44 q18 -14 0 -44 Z" fill="#4F9BD9" stroke="#F6EFE3" stroke-width="3"/></g><g id="s04-d1"><path d="M460 720 q-18 30 0 44 q18 -14 0 -44 Z" fill="#4F9BD9" stroke="#F6EFE3" stroke-width="3"/></g><g id="s04-d2"><path d="M540 720 q-18 30 0 44 q18 -14 0 -44 Z" fill="#4F9BD9" stroke="#F6EFE3" stroke-width="3"/></g><g id="s04-d3"><path d="M620 720 q-18 30 0 44 q18 -14 0 -44 Z" fill="#4F9BD9" stroke="#F6EFE3" stroke-width="3"/></g><g id="s04-d4"><path d="M700 720 q-18 30 0 44 q18 -14 0 -44 Z" fill="#4F9BD9" stroke="#F6EFE3" stroke-width="3"/></g>
+  <circle id="s04-n0" cx="420" cy="990" r="12" fill="#5EEAD4"/><circle id="s04-n1" cx="490" cy="1020" r="12" fill="#5EEAD4"/><circle id="s04-n2" cx="560" cy="990" r="12" fill="#5EEAD4"/><circle id="s04-n3" cx="630" cy="1020" r="12" fill="#5EEAD4"/><circle id="s04-n4" cx="700" cy="990" r="12" fill="#5EEAD4"/>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s04-t">{{T}} <span class="emph" id="s04-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s04-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s04-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s04", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "power2.out" }, 0.0);
+      tl.fromTo("#s04-d0", { x: 0, y: -120, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.4);
+      tl.fromTo("#s04-d1", { x: 0, y: -120, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.6000000000000001);
+      tl.fromTo("#s04-d2", { x: 0, y: -120, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.8);
+      tl.fromTo("#s04-d3", { x: 0, y: -120, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 1.0);
+      tl.fromTo("#s04-d4", { x: 0, y: -120, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 1.2000000000000002);
+      tl.fromTo("#s04-n0", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 2.6);
+      tl.fromTo("#s04-n1", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 2.75);
+      tl.fromTo("#s04-n2", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 2.9);
+      tl.fromTo("#s04-n3", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 3.05);
+      tl.fromTo("#s04-n4", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 3.2);
+      tl.fromTo("#s04-glow", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 3.6);
+      tl.to("#s04-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s04"] = tl;
+    })();
+  </script>
+</template>

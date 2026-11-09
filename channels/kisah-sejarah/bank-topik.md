@@ -1,4 +1,4 @@
-# Bank topik — Kisah & Sejarah (Lembar Zaman + Kronika Tales)
+# Bank topik — Kisah & Sejarah (Lembar Zaman)
 
 Rubrik & ambang: `guidelines/pemilihan-topik.md` (maks. 23; ≥ 18 produksi). Cek duplikat: `python3 tools/cek_duplikat.py --topik "…"`.
 Data permintaan: `tools/cek_topik.py`, 2026-11-07 (10 hasil teratas YouTube per kueri; **tanpa TikTok/IG** → skor C sementara).
@@ -8,7 +8,7 @@ Seri: **KN** = Kisah Nyata Luar Biasa · **MS** = Misteri Sejarah · **SJ** = Se
 
 ## Antrean per channel (rotasi KN → MS → SJ di kedua channel; 1 video/hari/channel)
 
-**Model antrean (pemilik 2026-11-07):** tiap channel punya antrean sendiri; **default topik ID ≠ EN** walau pilar & seri sama (lebih banyak peluang viral). Satu topik untuk dua channel tetap boleh bila kuat di dua pasar (`new_video.py --bahasa id,en`). Topik yang meledak di satu channel → kandidat untuk channel lain (sudut & narasi baru). No = urutan tayang di channel itu, bukan nomor folder. Tandai baris yang sudah jadi video: `✓ videos/<NNN-slug>`.
+**Model antrean (2026-11-09):** studio fokus channel Indonesia; channel EN diarsip (`arsip/2026-11-09-channel-en/`). Satu antrean ID per pilar. Topik eks-EN ada di bagian "Kandidat eks-antrean EN" (skor ulang dulu). No = urutan tayang, bukan nomor folder. Tandai baris yang sudah jadi video: `✓ videos/<NNN-slug>`.
 
 ### Lembar Zaman (ID)
 | No | Seri | Kode | Topik | Skor | Alasan / catatan | Sudut menarik (opsional) |
@@ -27,7 +27,14 @@ Seri: **KN** = Kisah Nyata Luar Biasa · **MS** = Misteri Sejarah · **SJ** = Se
 Dilepas karena AM nonaktif: AM1 Indomie (20) → bisa dihidupkan lagi bila seri AM kembali.
 | 006 | SJ | SJ2 | Krakatau, suara terkeras yang tercatat | 22 | ≥ 3 episode dari Tambora; video "suara asli 1883" butuh sumber bantahan | gelombang tekanan Krakatau tercatat barometer di seluruh dunia, mengelilingi bumi beberapa kali ⚠️ |
 
-### Kronika Tales (EN)
+**Ditahan:** AM14 Gojek (pendiri divonis 10 th 30 Jun 2026, banding berjalan) · KN10 Aron Ralston (amputasi diri) · KN9 Mauro Prosperi (percobaan bunuh diri) · SJ13 "Majapahit ditutup-tutupi" (konspirasi/SARA).
+**Jenuh (hanya dengan sudut baru):** Juliane Koepcke (KN5), Perang Emu (SJ7), Coca-Cola & kokain (AM7).
+**Merek Indonesia lemah permintaannya** (Kopiko, Teh Botol, Sido Muncul < 310 rb) → jadikan MITOS/FAKTA atau kompilasi.
+
+## Kandidat eks-antrean EN (channel Kronika Tales diarsip 2026-11-09)
+**Bukan antrean.** Topik ini dipilih untuk penonton global. Boleh dipakai Lembar Zaman setelah skor ulang untuk pasar ID
+(rubrik `guidelines/pemilihan-topik.md`, H ≥ 2) + cek permintaan ID (`tools/cek_topik.py`); naskah ditulis baru, bukan terjemahan.
+
 | No | Seri | Kode | Topik | Skor | Alasan / catatan | Sudut menarik (opsional) |
 |---|---|---|---|---|---|---|
 | 001 | KN | KN2 | Tsutomu Yamaguchi, selamat dari dua bom atom | 21 | jembatan ID: Agustus 1945; tanpa gambaran luka | Yamaguchi satu-satunya yang diakui resmi, padahal ada puluhan–ratusan penyintas ganda lain ⚠️ |
@@ -43,10 +50,6 @@ Dilepas karena AM nonaktif: AM1 Indomie (20) → bisa dihidupkan lagi bila seri 
 
 **Cadangan MS (≥ 18, belum dijadwalkan):** MS2 Roanoke (20) · MS12 Flight 19 (19, jarak dari Bermuda lintas pilar) · MS5 Flannan Isles (19) · MS8 Franklin (19) · MS13 Pangeran di Menara (19) · MS16 Flor de la Mar (19, permintaan lemah, jembatan ID kuat). Perkuat dulu: MS7 Wow! (17), MS9 Legiun IX (17). Bukan MS: MS6 Antikythera (16, lebih cocok SJ).
 | 006 | SJ | — | **kandidat baru** (isi lewat `/cari-topik`) | — | slot kosong setelah antrean dipisah per channel |  |
-
-**Ditahan:** AM14 Gojek (pendiri divonis 10 th 30 Jun 2026, banding berjalan) · KN10 Aron Ralston (amputasi diri) · KN9 Mauro Prosperi (percobaan bunuh diri) · SJ13 "Majapahit ditutup-tutupi" (konspirasi/SARA).
-**Jenuh (hanya dengan sudut baru):** Juliane Koepcke (KN5), Perang Emu (SJ7), Coca-Cola & kokain (AM7).
-**Merek Indonesia lemah permintaannya** (Kopiko, Teh Botol, Sido Muncul < 310 rb) → jadikan MITOS/FAKTA atau kompilasi.
 
 ## Skor lengkap
 | Kode | Seri | Janji topik (klaim belum diverifikasi) | Permintaan (YouTube) | Sumber awal | A | B | C | D | E | F | G | Total | Catatan sudut / risiko |
@@ -114,6 +117,7 @@ Dilepas karena AM nonaktif: AM1 Indomie (20) → bisa dihidupkan lagi bila seri 
 | SJ13 | SJ | Majapahit "ditutup-tutupi"? / Sejarah "kekejian yang disembunyikan". | ID 2,03 jt; 1,64 jt; 1,14 jt |  | – | – | – | – | – | – | – | — | **Ditahan**: framing konspirasi/nasionalisme/SARA; hanya dengan sumber akademik dan sudut netral |
 
 ## Riwayat perubahan
+- 2026-11-09 — fokus channel ID: antrean EN dipindah ke "Kandidat eks-antrean EN" (pemilik: "saya akan befokus kepada channel indonesia saja").
 - 2026-11-07 — AM nonaktif, MS juga di Lembar Zaman; kandidat MS15–MS21 (jembatan ID) dinilai; antrean LZ 002/005/008/011 diisi (pemilik: "asal usul merek juga diganti saja deh yang indo").
 - 2026-11-07 — 14 kandidat Misteri Sejarah (MS1–MS14) dinilai; 11 lolos ≥ 18; antrean Kronika 002/005/008/011 diisi (pemilik: "gass … deep research … untuk memenuhi seri ini").
 - 2026-11-07 — Kronika Tales: Asal-Usul Merek diganti seri Misteri Sejarah (pemilik: "… bagus jika memang membahas misteri" → "gass b").

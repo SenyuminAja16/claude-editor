@@ -8,3 +8,4 @@ THEME = K["theme"]("kk", {"id": "KALAU KAMU MENGALAMI INI", "en": "IF THIS EVER 
                    accent="#D9480F", accent_en="#FF9F43", tape="#B8360B")   # oranye darurat (pembeda seri)
 THEME["colors"]["sea"] = "#7FC4FF"  # bg langit sudah #A7D8FF
 THEME["outro"] = "checklist"   # penutup per seri (tools/hf/scenes.py OUTRO_KINDS)
+THEME["skin"] = "en"   # channel ID memakai kulit Night Scan eks-Secretly Why (keputusan 2026-11-09, sementara per seri)

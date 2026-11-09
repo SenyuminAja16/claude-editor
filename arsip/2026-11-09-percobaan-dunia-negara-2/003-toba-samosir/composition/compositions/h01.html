@@ -1,0 +1,48 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="h01" data-width="1080" data-height="1920">
+    <div class="stage" id="h01-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <defs><clipPath id="h01-clip"><rect x="40" y="560" width="1000" height="702"/></clipPath></defs>
+  <g clip-path="url(#h01-clip)"><g id="h01">
+    <path d="M232 900 L848 900 Q780 1196 540 1196 Q300 1196 232 900 Z" fill="#1F6F95"/>
+    <g id="h01-isl"><path d="M380 1500 L430 1080 Q540 1030 650 1080 L700 1500 Z" fill="#C9A66B" stroke="#F6EFE3" stroke-width="5"/><path d="M430 1080 L650 1080" stroke="#0B1D2E" stroke-width="4" opacity="0.35"/><path d="M436 1114 L644 1114" stroke="#0B1D2E" stroke-width="4" opacity="0.35"/><path d="M442 1148 L638 1148" stroke="#0B1D2E" stroke-width="4" opacity="0.35"/><path d="M448 1182 L632 1182" stroke="#0B1D2E" stroke-width="4" opacity="0.35"/><path d="M454 1216 L626 1216" stroke="#0B1D2E" stroke-width="4" opacity="0.35"/><circle cx="460" cy="1095" r="5" fill="#5EEAD4" opacity="0.7"/><circle cx="497" cy="1118" r="5" fill="#5EEAD4" opacity="0.7"/><circle cx="534" cy="1141" r="5" fill="#5EEAD4" opacity="0.7"/><circle cx="571" cy="1164" r="5" fill="#5EEAD4" opacity="0.7"/><circle cx="608" cy="1187" r="5" fill="#5EEAD4" opacity="0.7"/><circle cx="475" cy="1210" r="5" fill="#5EEAD4" opacity="0.7"/><circle cx="512" cy="1113" r="5" fill="#5EEAD4" opacity="0.7"/><circle cx="549" cy="1136" r="5" fill="#5EEAD4" opacity="0.7"/><circle cx="586" cy="1159" r="5" fill="#5EEAD4" opacity="0.7"/></g>
+    <path d="M40 760 L210 760 Q290 1215 540 1215 Q790 1215 870 760 L1040 760 L1040 1262 L40 1262 Z" fill="#3A506B" stroke="#F6EFE3" stroke-width="5"/>
+    <path id="h01-surf" d="M232 900 L848 900" stroke="#5EEAD4" stroke-width="6" stroke-dasharray="26 16"/>
+    
+  </g></g>
+  <circle id="h01-b0" cx="500" cy="1010" r="10" fill="none" stroke="#F6EFE3" stroke-width="4"/><circle id="h01-b1" cx="540" cy="980" r="13" fill="none" stroke="#F6EFE3" stroke-width="4"/><circle id="h01-b2" cx="580" cy="950" r="16" fill="none" stroke="#F6EFE3" stroke-width="4"/>
+  <text id="h01-h" x="820" y="700" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="64" fill="#FFD166">dulu di sini</text>
+  <path id="h01-arr" d="M760 720 Q660 820 600 1010" fill="none" stroke="#FFD166" stroke-width="8" stroke-linecap="round" stroke-dasharray="18 14"/>
+
+      </svg>
+      <div class="head"><div class="ttl" id="h01-t">Dulu di <span class="emph" id="h01-e">DASAR DANAU</span></div><div class="src">de Silva dkk. 2015</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = 3.7;
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#h01-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#h01-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#h01", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "power2.out" }, 0.0);
+      tl.fromTo("#h01-b0", { x: 0, y: 60, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 0.5);
+      tl.fromTo("#h01-b1", { x: 0, y: 60, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 0.8);
+      tl.fromTo("#h01-b2", { x: 0, y: 60, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.6, ease: "power3.out" }, 1.1);
+      tl.fromTo("#h01-h", { x: 40, y: 0, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 1.2);
+      tl.fromTo("#h01-arr", { drawSVG: "0% 0%" }, { drawSVG: "0% 100%", duration: 0.5 }, 1.5);
+      tl.to("#h01-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["h01"] = tl;
+    })();
+  </script>
+</template>

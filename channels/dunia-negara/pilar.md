@@ -1,25 +1,22 @@
 # Pilar Dunia & Negara
 
-Pasangan channel: **Selayang Bumi** (ID, `@selayangbumi`) + **Passport Doodle** (EN, `@passportdoodle`).
-Keduanya berbagi **DNA pilar** (`style-bible.md`, seri, aturan). **Topik default berbeda per channel** (antrean sendiri di `bank-topik.md`;
-satu topik untuk dua channel hanya bila kuat di dua pasar). Yang juga berbeda per channel: kulit visual, brand, hook, tone narasi
-(lihat `selayang-bumi/` dan `passport-doodle/`). Tahap peluncuran: **1** (lihat `rencana-konten.md`).
+Channel: **Turis Apes** (ID, `@turisapes`; YouTube + Facebook saja). Menggantikan Selayang Bumi sejak rombak 2026-11-09
+(arsip: `arsip/2026-11-09-selayang-bumi/`, rancangan: `docs/rombak-2026-11.md`). Channel EN Passport Doodle diarsip di `arsip/2026-11-09-channel-en/`.
 
-## Seri aktif
-| Urutan rotasi | Seri (ID / EN) | No. di rencana |
-|---|---|---|
-| 1 (pembuka) | [Cuma di Negara Ini](series/cuma-di-negara-ini.md) / *Only in This Country* | #1 |
-| 2 | [Aturan Teraneh di Dunia](series/aturan-teraneh.md) / *World's Weirdest Laws* | #6 |
-| 3 | [Tempat Paling Misterius](series/tempat-misterius.md) / *The World's Most Mysterious Places* | #3 |
+## Format (tanpa seri)
+Pemilik 2026-11-09: "tidak perlu seri pokoknya fakta saja". Semua episode memakai format tunggal **[Fakta](series/fakta.md)**:
+satu fakta unik/lucu tentang satu kota, daerah, atau negara (termasuk Indonesia), dialami tokoh **Om Apes** (`tools/om_apes.py`), diselipi
+lelucon nyeleneh "kehidupan di Indo". Tone, tokoh, dan aturan lelucon: `turis-apes/profile.md`. Antrean: `bank-topik.md` (tanpa rotasi seri;
+yang digilir: benua/wilayah, jenis fakta (aturan, tempat, makanan, kebiasaan, alam), dan pola hook).
 
-**1 video per hari, seri bergantian per hari:** hari 1 seri 1 → hari 2 seri 2 → hari 3 seri 3 → hari 4 ulang dari seri 1 (pemilik 2026-11-07). Antrean: `bank-topik.md`.
-
-Cadangan: #2 Tradisi Teraneh, #4 Asal-Usul Nama & Simbol, #5 Indonesia Ternyata…, #7 Asal-Usul Makanan, #8 Kota Paling Ekstrem.
+Seri lama **Cuma di Negara Ini**, **Aturan Teraneh**, **Tempat Misterius** nonaktif (file dibiarkan untuk video 001–006 yang ditahan).
 
 ## Aturan khusus pilar
 - (diisi seiring produksi)
 
 ## Riwayat perubahan
+- 2026-11-09 — rombak: Selayang Bumi → Turis Apes, tanpa seri (format `fakta`), tokoh Om Apes, YouTube + Facebook saja (pemilik: "tidak perlu seri pokoknya fakta saja", "gass Turis Apes", "rencana hanya youtube dan facebook saja").
+- 2026-11-09 — fokus channel ID, Passport Doodle diarsip, kulit eks-EN dipakai seri Aturan Teraneh (pemilik: "saya akan befokus kepada channel indonesia saja … style yang ada di channel inggris bisa di masukan semua ke channel indo"; per seri "sementara").
 - 2026-11-07 — topik default berbeda per channel, antrean per channel (pemilik: "walaupun tema sama topiknya berbeda").
 - 2026-11-07 — seri aktif jadi rotasi bergantian (permintaan pemilik).
 - 2026-11-07 — dibuat.

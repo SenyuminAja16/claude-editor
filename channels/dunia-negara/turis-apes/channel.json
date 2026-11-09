@@ -1,0 +1,74 @@
+{
+  "slug": "turis-apes",
+  "name": "Turis Apes",
+  "handle": "@turisapes",
+  "language": "id",
+  "pillar": "dunia-negara",
+  "sister_channel": null,
+  "renamed_from": "Selayang Bumi (@selayangbumi), arsip/2026-11-09-selayang-bumi/",
+  "platforms": {
+    "youtube": {
+      "handle": "turisapes",
+      "url": "https://www.youtube.com/@TurisApes",
+      "status": "aktif & dikonfigurasi",
+      "configured": "2026-11-09",
+      "todo": [
+        "verifikasi nomor HP",
+        "2FA akun Google",
+        "email bisnis (opsional)"
+      ],
+      "old_url": "https://www.youtube.com/channel/UCzgd1ipSW_filFfFB2E22NQ",
+      "channel_id": "UCkmFYpFE2C0_ci0VilzMcKg",
+      "done": [
+        "nama & handle @TurisApes",
+        "deskripsi",
+        "banner, foto profil, watermark (seluruh video)",
+        "negara Indonesia + 11 kata kunci",
+        "bukan untuk anak",
+        "default upload: Pribadi, Pendidikan, bahasa Indonesia, komentar nyala + moderasi Basic",
+        "link Facebook → facebook.com/turisapes"
+      ]
+    },
+    "facebook": {
+      "handle": "turisapes",
+      "url": "https://www.facebook.com/turisapes",
+      "status": "aktif & dikonfigurasi",
+      "todo": [
+        "2FA profil pemilik"
+      ],
+      "old_url": "https://www.facebook.com/selayangbumi",
+      "page_id": "61596281885601",
+      "done": [
+        "Page baru Turis Apes (Page Selayang Bumi lama tidak diubah)",
+        "kategori Kreator digital",
+        "bio",
+        "foto profil logo.png",
+        "sampul fbcover.png (teks di atas, bebas dari foto profil)",
+        "situs web = YouTube @TurisApes",
+        "WhatsApp & undang teman dilewati; email marketing Meta mati",
+        "username turisapes"
+      ],
+      "configured": "2026-11-09"
+    }
+  },
+  "platforms_dropped": {
+    "tiktok": "tidak dipakai (pemilik 2026-11-09: hanya YouTube & Facebook)",
+    "instagram": "tidak dipakai (pemilik 2026-11-09)"
+  },
+  "active_series": [
+    "fakta"
+  ],
+  "voice": {
+    "engine": "elevenlabs",
+    "name": "Putra",
+    "voice_id": "RWiGLY9uXI70QL540WNd",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.05,
+    "chosen": "2026-11-09",
+    "fallback_edge": "id-ID-ArdiNeural",
+    "final": "suara sendiri / kloning (belum)",
+    "wps": 2.26,
+    "note": "juga suara Lembar Zaman — putuskan saat rombak pilar 3"
+  },
+  "created": "2026-11-09"
+}

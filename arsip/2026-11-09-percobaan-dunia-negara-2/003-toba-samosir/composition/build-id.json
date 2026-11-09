@@ -1,0 +1,579 @@
+{
+ "lang": "id",
+ "voice": "id-pratama",
+ "total": 78.79,
+ "timing": [
+  {
+   "id": "h00",
+   "start": 0.0,
+   "dur": 3.38
+  },
+  {
+   "id": "h01",
+   "start": 3.38,
+   "dur": 3.7
+  },
+  {
+   "id": "g01",
+   "start": 7.08,
+   "dur": 6.58
+  },
+  {
+   "id": "s01",
+   "start": 13.66,
+   "dur": 5.0
+  },
+  {
+   "id": "s02",
+   "start": 18.66,
+   "dur": 3.7
+  },
+  {
+   "id": "s03",
+   "start": 22.36,
+   "dur": 4.4
+  },
+  {
+   "id": "s04",
+   "start": 26.76,
+   "dur": 4.08
+  },
+  {
+   "id": "s05",
+   "start": 30.84,
+   "dur": 4.49
+  },
+  {
+   "id": "s06",
+   "start": 35.33,
+   "dur": 4.63
+  },
+  {
+   "id": "s07",
+   "start": 39.96,
+   "dur": 6.17
+  },
+  {
+   "id": "s08",
+   "start": 46.13,
+   "dur": 6.58
+  },
+  {
+   "id": "s09",
+   "start": 52.71,
+   "dur": 5.66
+  },
+  {
+   "id": "s10",
+   "start": 58.37,
+   "dur": 6.4
+  },
+  {
+   "id": "s11",
+   "start": 64.77,
+   "dur": 4.77
+  },
+  {
+   "id": "s12",
+   "start": 69.54,
+   "dur": 4.26
+  },
+  {
+   "id": "x01",
+   "start": 73.8,
+   "dur": 4.99
+  }
+ ],
+ "missing_vo": [],
+ "series": "tempat-misterius",
+ "music": "tm-egypt-detective-flute-orcher-fs609748.mp3",
+ "scenes": [
+  {
+   "id": "h00",
+   "type": "custom",
+   "dur": 3.38,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "h01",
+   "type": "custom",
+   "dur": 3.7,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "g01",
+   "type": "world",
+   "dur": 6.58,
+   "variant": 0,
+   "enter": 3,
+   "icons": []
+  },
+  {
+   "id": "s01",
+   "type": "custom",
+   "dur": 5.0,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:fish"
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "custom",
+   "dur": 3.7,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:books",
+    "fluent:droplet"
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "custom",
+   "dur": 4.4,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s04",
+   "type": "custom",
+   "dur": 4.08,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:cloud-with-rain"
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "custom",
+   "dur": 4.49,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:1st-place-medal"
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "custom",
+   "dur": 4.63,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s07",
+   "type": "custom",
+   "dur": 6.17,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:microscope"
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "counter",
+   "dur": 6.58,
+   "variant": 0,
+   "enter": 1,
+   "icons": []
+  },
+  {
+   "id": "s09",
+   "type": "timeline",
+   "dur": 5.66,
+   "variant": 1,
+   "enter": 0,
+   "icons": []
+  },
+  {
+   "id": "s10",
+   "type": "custom",
+   "dur": 6.4,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s11",
+   "type": "custom",
+   "dur": 4.77,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s12",
+   "type": "custom",
+   "dur": 4.26,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "x01",
+   "type": "outro",
+   "dur": 4.99,
+   "variant": "trail",
+   "enter": 2,
+   "icons": []
+  }
+ ],
+ "hook": "Pulau Samosir di Danau Toba ternyata bukan pulau biasa.",
+ "captions": [
+  {
+   "start": 0.15,
+   "end": 1.14,
+   "text": "Pulau Samosir di Danau"
+  },
+  {
+   "start": 1.16,
+   "end": 2.15,
+   "text": "Toba ternyata bukan"
+  },
+  {
+   "start": 2.17,
+   "end": 3.479,
+   "text": "pulau biasa."
+  },
+  {
+   "start": 3.53,
+   "end": 4.137,
+   "text": "Dulu,"
+  },
+  {
+   "start": 4.157,
+   "end": 5.089,
+   "text": "tanah yang kamu injak"
+  },
+  {
+   "start": 5.109,
+   "end": 6.099,
+   "text": "di sana ada di dasar"
+  },
+  {
+   "start": 6.119,
+   "end": 7.184,
+   "text": "danau."
+  },
+  {
+   "start": 7.23,
+   "end": 8.429,
+   "text": "Ini Danau Toba di Sumatra"
+  },
+  {
+   "start": 8.449,
+   "end": 9.184,
+   "text": "Utara."
+  },
+  {
+   "start": 9.204,
+   "end": 10.38,
+   "text": "Gimana dasar danau bisa"
+  },
+  {
+   "start": 10.4,
+   "end": 11.413,
+   "text": "naik jadi pulau?"
+  },
+  {
+   "start": 11.433,
+   "end": 12.434,
+   "text": "Dan kenapa ceritanya"
+  },
+  {
+   "start": 12.454,
+   "end": 13.764,
+   "text": "belum selesai?"
+  },
+  {
+   "start": 13.81,
+   "end": 15.206,
+   "text": "Kita kenal legendanya."
+  },
+  {
+   "start": 15.226,
+   "end": 16.275,
+   "text": "Toba melanggar janji,"
+  },
+  {
+   "start": 16.295,
+   "end": 16.901,
+   "text": "air meluap,"
+  },
+  {
+   "start": 16.921,
+   "end": 18.765,
+   "text": "dan Samosir jadi pulau."
+  },
+  {
+   "start": 18.81,
+   "end": 19.881,
+   "text": "Tapi geologi punya versi"
+  },
+  {
+   "start": 19.901,
+   "end": 20.172,
+   "text": "lain."
+  },
+  {
+   "start": 20.192,
+   "end": 20.729,
+   "text": "Anehnya,"
+  },
+  {
+   "start": 20.749,
+   "end": 22.464,
+   "text": "sama-sama soal air."
+  },
+  {
+   "start": 22.51,
+   "end": 24.046,
+   "text": "Sekitar 74.000 tahun"
+  },
+  {
+   "start": 24.066,
+   "end": 24.487,
+   "text": "lalu,"
+  },
+  {
+   "start": 24.507,
+   "end": 25.369,
+   "text": "Gunung Toba meletus"
+  },
+  {
+   "start": 25.389,
+   "end": 26.861,
+   "text": "super dahsyat."
+  },
+  {
+   "start": 26.91,
+   "end": 27.819,
+   "text": "Gunungnya runtuh jadi"
+  },
+  {
+   "start": 27.839,
+   "end": 28.806,
+   "text": "lubang raksasa,"
+  },
+  {
+   "start": 28.826,
+   "end": 29.885,
+   "text": "lalu terisi air jadi"
+  },
+  {
+   "start": 29.905,
+   "end": 30.936,
+   "text": "danau."
+  },
+  {
+   "start": 30.99,
+   "end": 32.224,
+   "text": "Panjangnya sekitar 100"
+  },
+  {
+   "start": 32.244,
+   "end": 33.048,
+   "text": "kilometer."
+  },
+  {
+   "start": 33.068,
+   "end": 34.221,
+   "text": "Danau vulkanik terbesar"
+  },
+  {
+   "start": 34.241,
+   "end": 35.434,
+   "text": "di dunia."
+  },
+  {
+   "start": 35.48,
+   "end": 36.458,
+   "text": "Tapi magma di bawahnya"
+  },
+  {
+   "start": 36.478,
+   "end": 37.167,
+   "text": "belum habis."
+  },
+  {
+   "start": 37.187,
+   "end": 37.84,
+   "text": "Pelan-pelan,"
+  },
+  {
+   "start": 37.86,
+   "end": 38.722,
+   "text": "dia mendorong dasar"
+  },
+  {
+   "start": 38.742,
+   "end": 40.063,
+   "text": "danau ke atas."
+  },
+  {
+   "start": 40.11,
+   "end": 41.205,
+   "text": "Buktinya apa?"
+  },
+  {
+   "start": 41.225,
+   "end": 42.447,
+   "text": "Lumpur dasar danau ditemukan"
+  },
+  {
+   "start": 42.467,
+   "end": 43.329,
+   "text": "di bukit Samosir,"
+  },
+  {
+   "start": 43.349,
+   "end": 45.198,
+   "text": "setinggi sekitar 1.600"
+  },
+  {
+   "start": 45.218,
+   "end": 46.226,
+   "text": "meter."
+  },
+  {
+   "start": 46.28,
+   "end": 47.549,
+   "text": "Padahal permukaan danaunya"
+  },
+  {
+   "start": 47.569,
+   "end": 49.511,
+   "text": "cuma sekitar 900 meter."
+  },
+  {
+   "start": 49.531,
+   "end": 50.753,
+   "text": "Artinya Samosir naik"
+  },
+  {
+   "start": 50.773,
+   "end": 52.814,
+   "text": "kira-kira 700 meter."
+  },
+  {
+   "start": 52.86,
+   "end": 53.78,
+   "text": "Bahkan Tuktuk,"
+  },
+  {
+   "start": 53.8,
+   "end": 54.558,
+   "text": "yang sekarang ramai"
+  },
+  {
+   "start": 54.578,
+   "end": 55.081,
+   "text": "turis,"
+  },
+  {
+   "start": 55.101,
+   "end": 56.068,
+   "text": "baru muncul dari air"
+  },
+  {
+   "start": 56.088,
+   "end": 57.414,
+   "text": "sekitar 8.000 tahun"
+  },
+  {
+   "start": 57.434,
+   "end": 58.465,
+   "text": "lalu."
+  },
+  {
+   "start": 58.52,
+   "end": 59.406,
+   "text": "Tapi tunggu."
+  },
+  {
+   "start": 59.426,
+   "end": 60.985,
+   "text": "Gunung Toba belum mati."
+  },
+  {
+   "start": 61.005,
+   "end": 61.937,
+   "text": "Kata peneliti,"
+  },
+  {
+   "start": 61.957,
+   "end": 63.179,
+   "text": "sistem magmanya masih"
+  },
+  {
+   "start": 63.199,
+   "end": 64.868,
+   "text": "hidup sampai sekarang."
+  },
+  {
+   "start": 64.92,
+   "end": 66.003,
+   "text": "Jadi Samosir bukan pulau"
+  },
+  {
+   "start": 66.023,
+   "end": 66.932,
+   "text": "yang terpisah."
+  },
+  {
+   "start": 66.952,
+   "end": 68.371,
+   "text": "Dia dasar danau yang didorong"
+  },
+  {
+   "start": 68.391,
+   "end": 69.642,
+   "text": "magma naik."
+  },
+  {
+   "start": 69.69,
+   "end": 70.785,
+   "text": "Kalau nanti ke Samosir,"
+  },
+  {
+   "start": 70.805,
+   "end": 71.284,
+   "text": "ingat."
+  },
+  {
+   "start": 71.304,
+   "end": 72.236,
+   "text": "Kamu berdiri di atas"
+  },
+  {
+   "start": 72.256,
+   "end": 73.902,
+   "text": "dasar danau purba."
+  },
+  {
+   "start": 73.95,
+   "end": 74.778,
+   "text": "Kalian sudah pernah"
+  },
+  {
+   "start": 74.798,
+   "end": 75.567,
+   "text": "ke Samosir?"
+  },
+  {
+   "start": 75.587,
+   "end": 77.094,
+   "text": "Tulis di komentar."
+  }
+ ]
+}

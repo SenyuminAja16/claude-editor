@@ -1,0 +1,1032 @@
+{
+ "h00": [
+  {
+   "text": "A",
+   "start": 0.0,
+   "end": 0.093
+  },
+  {
+   "text": "quarter",
+   "start": 0.209,
+   "end": 0.604
+  },
+  {
+   "text": "of",
+   "start": 0.662,
+   "end": 0.72
+  },
+  {
+   "text": "the",
+   "start": 0.789,
+   "end": 0.859
+  },
+  {
+   "text": "Netherlands",
+   "start": 0.929,
+   "end": 1.416
+  },
+  {
+   "text": "is",
+   "start": 1.463,
+   "end": 1.556
+  },
+  {
+   "text": "below",
+   "start": 1.625,
+   "end": 1.962
+  },
+  {
+   "text": "sea",
+   "start": 2.078,
+   "end": 2.276
+  },
+  {
+   "text": "level.",
+   "start": 2.322,
+   "end": 2.694
+  },
+  {
+   "text": "You'd",
+   "start": 2.868,
+   "end": 3.077
+  },
+  {
+   "text": "expect",
+   "start": 3.111,
+   "end": 3.518
+  },
+  {
+   "text": "higher",
+   "start": 3.599,
+   "end": 3.936
+  },
+  {
+   "text": "walls.",
+   "start": 4.017,
+   "end": 4.783
+  }
+ ],
+ "h01": [
+  {
+   "text": "Instead,",
+   "start": 0.0,
+   "end": 0.522
+  },
+  {
+   "text": "the",
+   "start": 0.546,
+   "end": 0.627
+  },
+  {
+   "text": "Dutch",
+   "start": 0.697,
+   "end": 0.964
+  },
+  {
+   "text": "are",
+   "start": 1.022,
+   "end": 1.173
+  },
+  {
+   "text": "letting",
+   "start": 1.219,
+   "end": 1.498
+  },
+  {
+   "text": "the",
+   "start": 1.544,
+   "end": 1.614
+  },
+  {
+   "text": "water",
+   "start": 1.672,
+   "end": 1.974
+  },
+  {
+   "text": "in.",
+   "start": 2.055,
+   "end": 2.264
+  },
+  {
+   "text": "On",
+   "start": 2.345,
+   "end": 2.508
+  },
+  {
+   "text": "purpose.",
+   "start": 2.566,
+   "end": 3.297
+  }
+ ],
+ "g01": [
+  {
+   "text": "Why",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "text": "would",
+   "start": 0.29,
+   "end": 0.441
+  },
+  {
+   "text": "a",
+   "start": 0.464,
+   "end": 0.488
+  },
+  {
+   "text": "country",
+   "start": 0.546,
+   "end": 0.871
+  },
+  {
+   "text": "this",
+   "start": 0.917,
+   "end": 1.068
+  },
+  {
+   "text": "low",
+   "start": 1.184,
+   "end": 1.474
+  },
+  {
+   "text": "give",
+   "start": 1.649,
+   "end": 1.858
+  },
+  {
+   "text": "land",
+   "start": 1.916,
+   "end": 2.159
+  },
+  {
+   "text": "back",
+   "start": 2.218,
+   "end": 2.403
+  },
+  {
+   "text": "to",
+   "start": 2.45,
+   "end": 2.508
+  },
+  {
+   "text": "its",
+   "start": 2.577,
+   "end": 2.694
+  },
+  {
+   "text": "rivers?",
+   "start": 2.752,
+   "end": 3.17
+  },
+  {
+   "text": "Let's",
+   "start": 3.216,
+   "end": 3.448
+  },
+  {
+   "text": "go.",
+   "start": 3.495,
+   "end": 3.994
+  }
+ ],
+ "s01": [
+  {
+   "text": "For",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "text": "centuries",
+   "start": 0.255,
+   "end": 0.708
+  },
+  {
+   "text": "the",
+   "start": 0.755,
+   "end": 0.824
+  },
+  {
+   "text": "plan",
+   "start": 0.859,
+   "end": 1.138
+  },
+  {
+   "text": "was",
+   "start": 1.196,
+   "end": 1.3
+  },
+  {
+   "text": "simple.",
+   "start": 1.358,
+   "end": 1.811
+  },
+  {
+   "text": "Water",
+   "start": 2.02,
+   "end": 2.368
+  },
+  {
+   "text": "rises,",
+   "start": 2.438,
+   "end": 2.995
+  },
+  {
+   "text": "build",
+   "start": 3.077,
+   "end": 3.379
+  },
+  {
+   "text": "the",
+   "start": 3.425,
+   "end": 3.495
+  },
+  {
+   "text": "dike",
+   "start": 3.553,
+   "end": 3.831
+  },
+  {
+   "text": "higher.",
+   "start": 3.889,
+   "end": 4.598
+  }
+ ],
+ "s02": [
+  {
+   "text": "Then",
+   "start": 0.0,
+   "end": 0.209
+  },
+  {
+   "text": "in",
+   "start": 0.267,
+   "end": 0.325
+  },
+  {
+   "text": "nineteen",
+   "start": 0.372,
+   "end": 0.743
+  },
+  {
+   "text": "fifty-three,",
+   "start": 0.789,
+   "end": 1.44
+  },
+  {
+   "text": "a",
+   "start": 1.474,
+   "end": 1.544
+  },
+  {
+   "text": "storm",
+   "start": 1.66,
+   "end": 2.043
+  },
+  {
+   "text": "surge",
+   "start": 2.125,
+   "end": 2.473
+  },
+  {
+   "text": "broke",
+   "start": 2.508,
+   "end": 2.786
+  },
+  {
+   "text": "through.",
+   "start": 2.821,
+   "end": 3.146
+  },
+  {
+   "text": "More",
+   "start": 3.204,
+   "end": 3.367
+  },
+  {
+   "text": "than",
+   "start": 3.402,
+   "end": 3.541
+  },
+  {
+   "text": "eighteen",
+   "start": 3.692,
+   "end": 4.18
+  },
+  {
+   "text": "hundred",
+   "start": 4.261,
+   "end": 4.563
+  },
+  {
+   "text": "people",
+   "start": 4.609,
+   "end": 4.911
+  },
+  {
+   "text": "died.",
+   "start": 4.946,
+   "end": 5.619
+  }
+ ],
+ "s03": [
+  {
+   "text": "So",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "text": "they",
+   "start": 0.244,
+   "end": 0.36
+  },
+  {
+   "text": "built",
+   "start": 0.43,
+   "end": 0.708
+  },
+  {
+   "text": "the",
+   "start": 0.755,
+   "end": 0.848
+  },
+  {
+   "text": "Delta",
+   "start": 0.929,
+   "end": 1.312
+  },
+  {
+   "text": "Works.",
+   "start": 1.382,
+   "end": 1.811
+  },
+  {
+   "text": "Giant",
+   "start": 1.927,
+   "end": 2.31
+  },
+  {
+   "text": "dams",
+   "start": 2.357,
+   "end": 2.682
+  },
+  {
+   "text": "and",
+   "start": 2.717,
+   "end": 2.798
+  },
+  {
+   "text": "storm",
+   "start": 2.856,
+   "end": 3.158
+  },
+  {
+   "text": "barriers,",
+   "start": 3.204,
+   "end": 3.657
+  },
+  {
+   "text": "finished",
+   "start": 3.692,
+   "end": 4.017
+  },
+  {
+   "text": "in",
+   "start": 4.063,
+   "end": 4.133
+  },
+  {
+   "text": "nineteen",
+   "start": 4.191,
+   "end": 4.574
+  },
+  {
+   "text": "ninety-seven.",
+   "start": 4.621,
+   "end": 5.619
+  }
+ ],
+ "s04": [
+  {
+   "text": "The",
+   "start": 0.0,
+   "end": 0.139
+  },
+  {
+   "text": "sea",
+   "start": 0.197,
+   "end": 0.372
+  },
+  {
+   "text": "was",
+   "start": 0.418,
+   "end": 0.534
+  },
+  {
+   "text": "handled.",
+   "start": 0.592,
+   "end": 1.045
+  },
+  {
+   "text": "But",
+   "start": 1.254,
+   "end": 1.428
+  },
+  {
+   "text": "the",
+   "start": 1.463,
+   "end": 1.533
+  },
+  {
+   "text": "next",
+   "start": 1.591,
+   "end": 1.834
+  },
+  {
+   "text": "threat",
+   "start": 1.881,
+   "end": 2.136
+  },
+  {
+   "text": "came",
+   "start": 2.194,
+   "end": 2.38
+  },
+  {
+   "text": "from",
+   "start": 2.415,
+   "end": 2.531
+  },
+  {
+   "text": "behind.",
+   "start": 2.589,
+   "end": 3.344
+  }
+ ],
+ "s05": [
+  {
+   "text": "In",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "text": "nineteen",
+   "start": 0.232,
+   "end": 0.604
+  },
+  {
+   "text": "ninety-five,",
+   "start": 0.65,
+   "end": 1.393
+  },
+  {
+   "text": "the",
+   "start": 1.567,
+   "end": 1.683
+  },
+  {
+   "text": "rivers",
+   "start": 1.753,
+   "end": 2.067
+  },
+  {
+   "text": "rose",
+   "start": 2.148,
+   "end": 2.438
+  },
+  {
+   "text": "so",
+   "start": 2.496,
+   "end": 2.752
+  },
+  {
+   "text": "high",
+   "start": 2.844,
+   "end": 3.146
+  },
+  {
+   "text": "that",
+   "start": 3.193,
+   "end": 3.332
+  },
+  {
+   "text": "two",
+   "start": 3.379,
+   "end": 3.576
+  },
+  {
+   "text": "hundred",
+   "start": 3.669,
+   "end": 3.982
+  },
+  {
+   "text": "fifty",
+   "start": 4.063,
+   "end": 4.423
+  },
+  {
+   "text": "thousand",
+   "start": 4.481,
+   "end": 4.853
+  },
+  {
+   "text": "people",
+   "start": 4.899,
+   "end": 5.213
+  },
+  {
+   "text": "had",
+   "start": 5.271,
+   "end": 5.445
+  },
+  {
+   "text": "to",
+   "start": 5.48,
+   "end": 5.526
+  },
+  {
+   "text": "leave",
+   "start": 5.584,
+   "end": 5.793
+  },
+  {
+   "text": "home.",
+   "start": 5.84,
+   "end": 6.502
+  }
+ ],
+ "s06": [
+  {
+   "text": "Why's",
+   "start": 0.0,
+   "end": 0.279
+  },
+  {
+   "text": "that",
+   "start": 0.302,
+   "end": 0.406
+  },
+  {
+   "text": "a",
+   "start": 0.453,
+   "end": 0.476
+  },
+  {
+   "text": "problem?",
+   "start": 0.511,
+   "end": 0.929
+  },
+  {
+   "text": "Squeeze",
+   "start": 1.103,
+   "end": 1.544
+  },
+  {
+   "text": "a",
+   "start": 1.579,
+   "end": 1.602
+  },
+  {
+   "text": "river",
+   "start": 1.683,
+   "end": 1.927
+  },
+  {
+   "text": "between",
+   "start": 1.985,
+   "end": 2.31
+  },
+  {
+   "text": "dikes,",
+   "start": 2.368,
+   "end": 2.763
+  },
+  {
+   "text": "and",
+   "start": 2.81,
+   "end": 2.949
+  },
+  {
+   "text": "it",
+   "start": 2.995,
+   "end": 3.065
+  },
+  {
+   "text": "just",
+   "start": 3.111,
+   "end": 3.274
+  },
+  {
+   "text": "climbs",
+   "start": 3.332,
+   "end": 3.762
+  },
+  {
+   "text": "higher.",
+   "start": 3.82,
+   "end": 4.505
+  }
+ ],
+ "s07": [
+  {
+   "text": "So",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "text": "they",
+   "start": 0.255,
+   "end": 0.372
+  },
+  {
+   "text": "flipped",
+   "start": 0.441,
+   "end": 0.766
+  },
+  {
+   "text": "the",
+   "start": 0.801,
+   "end": 0.871
+  },
+  {
+   "text": "plan.",
+   "start": 0.917,
+   "end": 1.37
+  },
+  {
+   "text": "It's",
+   "start": 1.463,
+   "end": 1.637
+  },
+  {
+   "text": "called",
+   "start": 1.66,
+   "end": 1.881
+  },
+  {
+   "text": "Room",
+   "start": 1.962,
+   "end": 2.194
+  },
+  {
+   "text": "for",
+   "start": 2.287,
+   "end": 2.392
+  },
+  {
+   "text": "the",
+   "start": 2.438,
+   "end": 2.508
+  },
+  {
+   "text": "River.",
+   "start": 2.566,
+   "end": 3.204
+  }
+ ],
+ "s08": [
+  {
+   "text": "Wait,",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "text": "it",
+   "start": 0.325,
+   "end": 0.43
+  },
+  {
+   "text": "gets",
+   "start": 0.476,
+   "end": 0.639
+  },
+  {
+   "text": "better.",
+   "start": 0.685,
+   "end": 0.998
+  },
+  {
+   "text": "In",
+   "start": 1.173,
+   "end": 1.312
+  },
+  {
+   "text": "Nijmegen,",
+   "start": 1.382,
+   "end": 2.009
+  },
+  {
+   "text": "they",
+   "start": 2.067,
+   "end": 2.218
+  },
+  {
+   "text": "moved",
+   "start": 2.276,
+   "end": 2.485
+  },
+  {
+   "text": "a",
+   "start": 2.531,
+   "end": 2.554
+  },
+  {
+   "text": "dike",
+   "start": 2.624,
+   "end": 2.902
+  },
+  {
+   "text": "back",
+   "start": 2.949,
+   "end": 3.158
+  },
+  {
+   "text": "three",
+   "start": 3.228,
+   "end": 3.553
+  },
+  {
+   "text": "hundred",
+   "start": 3.611,
+   "end": 3.878
+  },
+  {
+   "text": "fifty",
+   "start": 3.924,
+   "end": 4.18
+  },
+  {
+   "text": "metres.",
+   "start": 4.238,
+   "end": 4.83
+  }
+ ],
+ "s09": [
+  {
+   "text": "In",
+   "start": 0.0,
+   "end": 0.151
+  },
+  {
+   "text": "the",
+   "start": 0.186,
+   "end": 0.255
+  },
+  {
+   "text": "Noordwaard,",
+   "start": 0.302,
+   "end": 0.964
+  },
+  {
+   "text": "they",
+   "start": 1.01,
+   "end": 1.149
+  },
+  {
+   "text": "lowered",
+   "start": 1.219,
+   "end": 1.509
+  },
+  {
+   "text": "a",
+   "start": 1.544,
+   "end": 1.567
+  },
+  {
+   "text": "dike",
+   "start": 1.637,
+   "end": 1.916
+  },
+  {
+   "text": "so",
+   "start": 1.962,
+   "end": 2.125
+  },
+  {
+   "text": "farmland",
+   "start": 2.241,
+   "end": 2.798
+  },
+  {
+   "text": "floods",
+   "start": 2.856,
+   "end": 3.193
+  },
+  {
+   "text": "when",
+   "start": 3.216,
+   "end": 3.344
+  },
+  {
+   "text": "the",
+   "start": 3.367,
+   "end": 3.437
+  },
+  {
+   "text": "river",
+   "start": 3.471,
+   "end": 3.704
+  },
+  {
+   "text": "overflows.",
+   "start": 3.773,
+   "end": 4.83
+  }
+ ],
+ "s10": [
+  {
+   "text": "More",
+   "start": 0.0,
+   "end": 0.325
+  },
+  {
+   "text": "space,",
+   "start": 0.372,
+   "end": 0.906
+  },
+  {
+   "text": "lower",
+   "start": 1.184,
+   "end": 1.486
+  },
+  {
+   "text": "water.",
+   "start": 1.556,
+   "end": 1.939
+  },
+  {
+   "text": "In",
+   "start": 2.02,
+   "end": 2.194
+  },
+  {
+   "text": "Nijmegen,",
+   "start": 2.264,
+   "end": 2.798
+  },
+  {
+   "text": "about",
+   "start": 2.821,
+   "end": 3.042
+  },
+  {
+   "text": "thirty-five",
+   "start": 3.123,
+   "end": 3.773
+  },
+  {
+   "text": "centimetres",
+   "start": 3.808,
+   "end": 4.319
+  },
+  {
+   "text": "lower.",
+   "start": 4.377,
+   "end": 5.016
+  }
+ ],
+ "s11": [
+  {
+   "text": "Sometimes",
+   "start": 0.0,
+   "end": 0.488
+  },
+  {
+   "text": "the",
+   "start": 0.511,
+   "end": 0.58
+  },
+  {
+   "text": "best",
+   "start": 0.627,
+   "end": 0.824
+  },
+  {
+   "text": "flood",
+   "start": 0.871,
+   "end": 1.126
+  },
+  {
+   "text": "wall",
+   "start": 1.161,
+   "end": 1.382
+  },
+  {
+   "text": "is",
+   "start": 1.474,
+   "end": 1.567
+  },
+  {
+   "text": "a",
+   "start": 1.625,
+   "end": 1.649
+  },
+  {
+   "text": "field",
+   "start": 1.73,
+   "end": 2.02
+  },
+  {
+   "text": "you're",
+   "start": 2.078,
+   "end": 2.264
+  },
+  {
+   "text": "willing",
+   "start": 2.299,
+   "end": 2.601
+  },
+  {
+   "text": "to",
+   "start": 2.647,
+   "end": 2.705
+  },
+  {
+   "text": "lose.",
+   "start": 2.775,
+   "end": 3.437
+  }
+ ],
+ "x01": [
+  {
+   "text": "Would",
+   "start": 0.0,
+   "end": 0.221
+  },
+  {
+   "text": "you",
+   "start": 0.244,
+   "end": 0.313
+  },
+  {
+   "text": "live",
+   "start": 0.36,
+   "end": 0.511
+  },
+  {
+   "text": "next",
+   "start": 0.546,
+   "end": 0.731
+  },
+  {
+   "text": "to",
+   "start": 0.755,
+   "end": 0.813
+  },
+  {
+   "text": "a",
+   "start": 0.906,
+   "end": 0.929
+  },
+  {
+   "text": "field",
+   "start": 0.998,
+   "end": 1.289
+  },
+  {
+   "text": "that",
+   "start": 1.335,
+   "end": 1.463
+  },
+  {
+   "text": "floods",
+   "start": 1.521,
+   "end": 1.892
+  },
+  {
+   "text": "on",
+   "start": 1.939,
+   "end": 2.032
+  },
+  {
+   "text": "purpose?",
+   "start": 2.101,
+   "end": 2.601
+  },
+  {
+   "text": "Tell",
+   "start": 2.81,
+   "end": 3.042
+  },
+  {
+   "text": "me",
+   "start": 3.088,
+   "end": 3.158
+  },
+  {
+   "text": "in",
+   "start": 3.216,
+   "end": 3.286
+  },
+  {
+   "text": "the",
+   "start": 3.32,
+   "end": 3.39
+  },
+  {
+   "text": "comments.",
+   "start": 3.425,
+   "end": 4.226
+  }
+ ]
+}

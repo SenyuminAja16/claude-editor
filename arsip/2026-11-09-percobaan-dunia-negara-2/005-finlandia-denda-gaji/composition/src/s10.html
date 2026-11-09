@@ -1,0 +1,37 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s10" data-width="1080" data-height="1920">
+    <div class="stage" id="s10-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g id="s10-s">{{ICON "fluent:balance-scale", 540, 960, 380}}</g>
+  <g id="s10-a"><rect x="160.0" y="1150.0" width="280" height="80" rx="40.0" fill="#FFE066" stroke="#1D3557" stroke-width="5"/><text x="300" y="1204" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="40" fill="#1D3557">% of pay</text></g><g id="s10-b"><rect x="640.0" y="1150.0" width="280" height="80" rx="40.0" fill="#FFE066" stroke="#1D3557" stroke-width="5"/><text x="780" y="1204" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="40" fill="#1D3557">% of pay</text></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s10-t">{{T}} <span class="emph" id="s10-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s10-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s10-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s10-s", { rotation: -10, transformOrigin: "50% 30%" }, { rotation: 0, duration: 1.2, ease: "elastic.out(1, 0.4)" }, 0.2);
+      tl.fromTo("#s10-s", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.0);
+      tl.fromTo("#s10-a", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.2);
+      tl.fromTo("#s10-b", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.5);
+      tl.to("#s10-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s10"] = tl;
+    })();
+  </script>
+</template>

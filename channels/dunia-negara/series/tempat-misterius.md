@@ -1,5 +1,8 @@
 # Seri: Tempat Paling Misterius / The World's Most Mysterious Places
 
+> **NONAKTIF sejak 2026-11-09** — channel Dunia & Negara menjadi Turis Apes tanpa seri (format tunggal `fakta.md`, pemilik: "tidak perlu seri").
+> File & tema dibiarkan agar video lama (001–006, ditahan) tetap bisa di-build. Jangan dipakai untuk episode baru.
+
 Peran: **rotasi** (bergantian, lihat `../pilar.md`) · No. di rencana: #3
 
 ## Konsep

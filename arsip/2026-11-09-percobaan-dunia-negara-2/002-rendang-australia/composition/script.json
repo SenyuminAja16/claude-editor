@@ -1,0 +1,380 @@
+{
+  "episode": "002",
+  "pillar": "dunia-negara",
+  "series": "aturan-teraneh",
+  "country": {
+    "iso2": "au",
+    "num": "036",
+    "lat": -25.27,
+    "lon": 133.77,
+    "name_id": "Australia",
+    "name_en": "Australia"
+  },
+  "default_voice": {
+    "id": "id-pratama"
+  },
+  "voices": {
+    "en": {
+      "engine": "elevenlabs",
+      "voice_id": "q0IMILNRPxOgtBTS4taI",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.0
+    },
+    "id-pratama": {
+      "engine": "elevenlabs",
+      "voice_id": "q8qwd1jY2jS3AWOBeq25",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.1
+    }
+  },
+  "order": {
+    "id": [
+      "h00",
+      "h01",
+      "g01",
+      "s01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s08",
+      "s09",
+      "s10",
+      "s11",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "beat": "hook",
+      "dur": 5,
+      "vo": {
+        "id": "Bawa rendang ke Australia? Tahun 2022, satu orang didenda sekitar 26 juta rupiah."
+      },
+      "say": {
+        "id": "Bawa rendang ke Australia? Tahun dua ribu dua puluh dua, satu orang didenda sekitar dua puluh enam juta rupiah."
+      },
+      "text": {
+        "id": "Rendang =",
+        "emph_id": "Rp26 JUTA",
+        "src_id": "detik, 2022"
+      },
+      "klaim": [
+        1
+      ]
+    },
+    {
+      "id": "h01",
+      "beat": "hook",
+      "dur": 3.5,
+      "vo": {
+        "id": "Visanya dibatalkan, dan dia dipulangkan ke Indonesia."
+      },
+      "text": {
+        "id": "Visa",
+        "emph_id": "DIBATALKAN",
+        "src_id": "SBS · detik, 2022"
+      },
+      "klaim": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "g01",
+      "beat": "janji",
+      "type": "world",
+      "dur": 5,
+      "p": {
+        "v": 0
+      },
+      "vo": {
+        "id": "Ini Australia. Kenapa sepotong rendang dihukum segitu? Dan gimana caranya kamu aman?"
+      },
+      "text": {
+        "id": "Australia",
+        "src_id": "",
+        "stamp_id": "AUSTRALIA"
+      },
+      "klaim": [
+        9
+      ]
+    },
+    {
+      "id": "s01",
+      "beat": "kira",
+      "dur": 4,
+      "vo": {
+        "id": "Mungkin kamu mikir, rendang kan sudah dimasak lama. Bahayanya di mana?"
+      },
+      "text": {
+        "id": "Sudah dimasak,",
+        "emph_id": "kok bahaya?"
+      },
+      "klaim": "pertanyaan"
+    },
+    {
+      "id": "s02",
+      "beat": "tapi",
+      "dur": 5.5,
+      "vo": {
+        "id": "Tapi yang ditakuti bukan rendangnya. Yang ditakuti virus penyakit mulut dan kuku, atau PMK."
+      },
+      "say": {
+        "id": "Tapi yang ditakuti bukan rendangnya. Yang ditakuti virus penyakit mulut dan kuku, atau pe em ka."
+      },
+      "text": {
+        "id": "Yang ditakuti:",
+        "emph_id": "VIRUS PMK",
+        "src_id": "SBS · Coconuts"
+      },
+      "klaim": [
+        8
+      ]
+    },
+    {
+      "id": "s03",
+      "beat": "tapi",
+      "type": "doc",
+      "dur": 4.5,
+      "p": {
+        "head": {
+          "id": "BIOSEKURITI · AUSTRALIA"
+        },
+        "lines": {
+          "id": [
+            "Daging segar & beku",
+            "Daging masak & kering",
+            "Daging kalengan"
+          ]
+        },
+        "hl": 1,
+        "stamp": {
+          "id": "DILARANG"
+        },
+        "v": 1
+      },
+      "vo": {
+        "id": "Makanya hampir semua daging dilarang masuk, termasuk yang dimasak atau dikalengkan."
+      },
+      "text": {
+        "id": "Daging masak pun",
+        "emph_id": "DILARANG",
+        "src_id": "SBS"
+      },
+      "klaim": [
+        8
+      ]
+    },
+    {
+      "id": "s04",
+      "beat": "maka",
+      "type": "timeline",
+      "dur": 5,
+      "p": {
+        "nodes": [
+          {
+            "label": "1872",
+            "note": {
+              "id": "wabah terakhir"
+            },
+            "hi": true
+          },
+          {
+            "label": "2022",
+            "note": {
+              "id": "PMK di Indonesia"
+            }
+          },
+          {
+            "label": "2026",
+            "note": {
+              "id": "masih bebas"
+            }
+          }
+        ]
+      },
+      "vo": {
+        "id": "Soalnya Australia bebas PMK sejak tahun 1872. Sudah lebih dari 150 tahun."
+      },
+      "say": {
+        "id": "Soalnya Australia bebas pe em ka sejak tahun seribu delapan ratus tujuh puluh dua. Sudah lebih dari seratus lima puluh tahun."
+      },
+      "text": {
+        "id": "Bebas PMK",
+        "emph_id": "SEJAK 1872",
+        "src_id": "Animal Health Australia"
+      },
+      "klaim": [
+        4
+      ]
+    },
+    {
+      "id": "s05",
+      "beat": "maka",
+      "type": "counter",
+      "dur": 5,
+      "p": {
+        "to": 80,
+        "from": 0,
+        "decimals": 0,
+        "suffix": " M",
+        "unit": {
+          "id": "miliar dolar Australia, perkiraan kerugian"
+        },
+        "v": 0
+      },
+      "vo": {
+        "id": "Kalau virus ini masuk, kerugiannya bisa sampai 80 miliar dolar Australia."
+      },
+      "say": {
+        "id": "Kalau virus ini masuk, kerugiannya bisa sampai delapan puluh miliar dolar Australia."
+      },
+      "text": {
+        "id": "Kerugian",
+        "emph_id": "A$80 MILIAR",
+        "src_id": "ABARES via Animal Health Australia"
+      },
+      "klaim": [
+        5
+      ]
+    },
+    {
+      "id": "s06",
+      "beat": "maka",
+      "dur": 5.5,
+      "vo": {
+        "id": "Apa hubungannya sama kita? Tahun 2022, PMK masuk Indonesia, padahal kita bebas sejak 1986."
+      },
+      "say": {
+        "id": "Apa hubungannya sama kita? Tahun dua ribu dua puluh dua, pe em ka masuk Indonesia, padahal kita bebas sejak seribu sembilan ratus delapan puluh enam."
+      },
+      "text": {
+        "id": "2022: PMK masuk INDONESIA",
+        "src_id": "Mongabay · Fortune IDN, 2022"
+      },
+      "klaim": [
+        6
+      ],
+      "type": "map",
+      "p": {
+        "iso": "id",
+        "pins": [
+          {
+            "lon": 112.65,
+            "lat": -7.16,
+            "label": {
+              "id": "Gresik, Apr 2022"
+            }
+          }
+        ],
+        "v": 0
+      }
+    },
+    {
+      "id": "s07",
+      "beat": "maka",
+      "dur": 5,
+      "vo": {
+        "id": "Wabahnya sampai ke Bali. Penumpang dari Indonesia pun disuruh jalan di atas keset sanitasi."
+      },
+      "text": {
+        "id": "Keset",
+        "emph_id": "SANITASI",
+        "src_id": "Beef Central · Asia Times, 2022"
+      },
+      "klaim": [
+        7
+      ]
+    },
+    {
+      "id": "s08",
+      "beat": "maka",
+      "dur": 5.5,
+      "vo": {
+        "id": "Seorang turis dari Bali bahkan didenda gara-gara dua roti sarapan berisi sosis. Yang menemukan: anjing pelacak."
+      },
+      "text": {
+        "id": "Roti sosis →",
+        "emph_id": "DENDA",
+        "src_id": "Travel Weekly · The New Daily, 2022"
+      },
+      "klaim": [
+        3
+      ]
+    },
+    {
+      "id": "s09",
+      "beat": "twist",
+      "dur": 5,
+      "vo": {
+        "id": "Tapi tunggu. Pria di Perth itu didenda bukan karena bawa daging. Tapi karena menjawab tidak."
+      },
+      "text": {
+        "id": "Didenda karena",
+        "emph_id": "BOHONG",
+        "src_id": "SBS, 2022"
+      },
+      "klaim": [
+        1,
+        9
+      ]
+    },
+    {
+      "id": "s10",
+      "beat": "jawaban",
+      "dur": 5,
+      "vo": {
+        "id": "Menurut aturannya, kalau kamu melapor, barangnya bisa disita, tapi kamu nggak didenda."
+      },
+      "text": {
+        "id": "Lapor =",
+        "emph_id": "NGGAK DIDENDA",
+        "src_id": "DAFF Australia"
+      },
+      "klaim": [
+        9
+      ]
+    },
+    {
+      "id": "s11",
+      "beat": "bekal",
+      "dur": 4,
+      "vo": {
+        "id": "Jadi ke Australia: lapor nggak didenda. Yang didenda itu yang bohong."
+      },
+      "text": {
+        "id": "Lapor aman,",
+        "emph_id": "bohong didenda"
+      },
+      "klaim": [
+        9
+      ]
+    },
+    {
+      "id": "x01",
+      "beat": "cta",
+      "type": "outro",
+      "dur": 4.5,
+      "vo": {
+        "id": "Kalian biasanya bawa oleh-oleh makanan apa ke luar negeri? Tulis di komentar."
+      },
+      "text": {
+        "id": "Oleh-olehmu apa?"
+      },
+      "klaim": "cta"
+    }
+  ],
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "002"
+  },
+  "hook_bank": {
+    "id": "8"
+  }
+}

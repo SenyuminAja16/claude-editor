@@ -1,9 +1,8 @@
 # Pilar Kisah & Sejarah
 
-Pasangan channel: **Lembar Zaman** (ID, `@lembarzaman`) + **Kronika Tales** (EN, `@kronikatales`).
-Keduanya berbagi **DNA pilar** (`style-bible.md`, seri, aturan). **Topik default berbeda per channel** (antrean sendiri di `bank-topik.md`;
-satu topik untuk dua channel hanya bila kuat di dua pasar). Yang juga berbeda per channel: kulit visual, brand, hook, tone narasi
-(lihat `lembar-zaman/` dan `kronika-tales/`). Tahap peluncuran: **3** (lihat `rencana-konten.md`).
+Channel: **Lembar Zaman** (ID, `@lembarzaman`). Sejak 2026-11-09 studio fokus channel Indonesia; channel EN **Kronika Tales** (`@kronikatales`)
+diarsip di `arsip/2026-11-09-channel-en/`. DNA pilar (`style-bible.md`, seri, aturan) kini milik Lembar Zaman saja.
+Kulit visual dipilih **per seri** (sementara, seri akan dirombak): seri **Misteri Sejarah** memakai kulit Engraved Storybook eks-Kronika Tales (`assets/misteri-sejarah/theme.py` → `"skin": "en"`), seri lain kulit Lembar Zaman. Tahap peluncuran: **3** (lihat `rencana-konten.md`).
 
 ## Seri aktif
 | Urutan rotasi | Seri (ID / EN) | No. di rencana |
@@ -26,6 +25,7 @@ Misteri Sejarah menggantikan Asal-Usul Merek di **kedua** channel (pemilik 2026-
 - Kisah Islami = sisipan musiman di luar rotasi, aturan ketat di `series/kisah-islami.md`. **Tenggat: Isra Mi'raj 5 Jan 2027.**
 
 ## Riwayat perubahan
+- 2026-11-09 — fokus channel ID, Kronika Tales diarsip, kulit eks-EN dipakai seri Misteri Sejarah (pemilik: "saya akan befokus kepada channel indonesia saja … style yang ada di channel inggris bisa di masukan semua ke channel indo"; per seri "sementara").
 - 2026-11-07 — Lembar Zaman: Asal-Usul Merek juga diganti Misteri Sejarah (pemilik: "yang asal usul merek juga diganti saja deh yang indo" → pilih Misteri Sejarah).
 - 2026-11-07 — Kronika Tales: Asal-Usul Merek diganti seri Misteri Sejarah (pemilik: "… bagus jika memang membahas misteri" → "gass b").
 - 2026-11-07 — topik default berbeda per channel, antrean per channel (pemilik: "walaupun tema sama topiknya berbeda").

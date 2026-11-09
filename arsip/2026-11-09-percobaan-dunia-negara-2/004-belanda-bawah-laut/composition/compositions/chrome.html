@@ -1,0 +1,20 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    #kick { position: absolute; left: 70px; top: 206px; }
+    .tape { display: flex; align-items: center; gap: 14px; padding: 10px 26px 12px 18px; background: rgba(255,230,109,0.92);
+      font: 700 38px/1 var(--font); color: #1D3557; transform: rotate(-2.5deg); clip-path: polygon(1% 4%, 99% 0, 100% 96%, 0 100%); }
+    .tape img { width: 44px; height: 32px; border-radius: 3px; border: 3px solid #1D3557; display: block; }
+    #handle { position: absolute; right: 110px; top: 222px; font: 700 32px/1 var(--font); color: #1D3557; opacity: 0.6; }
+  </style>
+  <div id="root" data-composition-id="chrome" data-width="1080" data-height="1920">
+    <div id="kick"><div class="tape"><img src="assets/flags/nl.svg" alt="" /><span>ONLY IN THIS COUNTRY</span></div></div>
+    <div id="handle">@passportdoodle</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#kick", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.35, ease: "back.out(2)" }, 0.05);
+    tl.fromTo("#handle", { opacity: 0 }, { opacity: 0.55, duration: 0.4 }, 0.3);
+    window.__timelines["chrome"] = tl;
+  </script>
+</template>

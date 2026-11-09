@@ -1,7 +1,11 @@
-# Style bible — Tubuh & Sains (bersama Ngeh Sains + Secretly Why)
+# Style bible — Tubuh & Sains (Ngeh Sains)
 
 Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md`. [T] = temuan bersumber · [U] = usulan (belum diuji).
 Kode tema: `assets/_kulit.py` (DNA kedua kulit) + `assets/<seri>/theme.py`. Lab uji semua seri × 2 bahasa sudah lolos `check`.
+
+## Keputusan 2026-11-09: satu channel, kulit per seri
+Channel EN Secretly Why diarsip. Kedua kulit di bawah **tetap ada** dan kini dipakai Ngeh Sains, dipilih per seri di `assets/<seri>/theme.py` → `"skin"` (`"id"` = kulit Ngeh Sains, `"en"` = kulit Night Scan eks-Secretly Why; default = `"id"`).
+Sementara (seri akan dirombak pemilik): **Kalau Kamu Mengalami Ini → Night Scan**; seri lain → kulit Ngeh Sains. Alasan "ID dan EN tidak boleh kembar" (deteksi duplikat) tidak berlaku lagi; yang berlaku sekarang: tiap seri konsisten dengan satu kulit, brand channel (handle, avatar, CTA) sama di semua seri.
 
 ## 0. Prinsip: satu struktur, dua kulit yang beda luminans
 - Dipakai bersama: **struktur** (urutan adegan, timing, geometri layout, posisi caption, aturan kartu sumber).
@@ -63,6 +67,7 @@ Satu objek tubuh besar + 2–4 kata. ID: stiker di bidang pastel; EN: objek berc
 Gore/visual medis nyata, dosis/merek obat/suplemen, karakter berjas dokter, warna sebagai satu-satunya pembawa makna, aset/warna khas Dunia & Negara.
 
 ## Riwayat perubahan
+- 2026-11-09 — kulit per seri, bukan per channel (pemilik: "saya akan befokus kepada channel indonesia saja … style yang ada di channel inggris bisa di masukan semua ke channel indo"; per seri "sementara").
 - 2026-11-07 — diisi dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").
 - 2026-11-07 — jadi DNA bersama; gaya visual dipindah per seri (permintaan pemilik).
 - 2026-11-07 — dibuat (kerangka).

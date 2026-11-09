@@ -4,7 +4,7 @@
   "handle": "@ngehsains",
   "language": "id",
   "pillar": "tubuh-sains",
-  "sister_channel": "secretly-why",
+  "sister_channel": null,
   "platforms": {
     "youtube": {
       "handle": "ngehsains",
@@ -62,5 +62,6 @@
     "final": "suara sendiri / kloning (belum)",
     "wps": 2.37
   },
-  "created": "2026-11-07"
+  "created": "2026-11-07",
+  "sister_channel_archived": "Secretly Why (arsip/2026-11-09-channel-en/)"
 }

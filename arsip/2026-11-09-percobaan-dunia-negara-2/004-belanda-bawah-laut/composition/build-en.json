@@ -1,0 +1,569 @@
+{
+ "lang": "en",
+ "voice": "en",
+ "total": 76.98,
+ "timing": [
+  {
+   "id": "h00",
+   "start": 0.0,
+   "dur": 5.28
+  },
+  {
+   "id": "h01",
+   "start": 5.28,
+   "dur": 3.8
+  },
+  {
+   "id": "g01",
+   "start": 9.08,
+   "dur": 4.49
+  },
+  {
+   "id": "s01",
+   "start": 13.57,
+   "dur": 5.1
+  },
+  {
+   "id": "s02",
+   "start": 18.67,
+   "dur": 6.12
+  },
+  {
+   "id": "s03",
+   "start": 24.79,
+   "dur": 6.0
+  },
+  {
+   "id": "s04",
+   "start": 30.79,
+   "dur": 3.84
+  },
+  {
+   "id": "s05",
+   "start": 34.63,
+   "dur": 7.0
+  },
+  {
+   "id": "s06",
+   "start": 41.63,
+   "dur": 5.0
+  },
+  {
+   "id": "s07",
+   "start": 46.63,
+   "dur": 3.7
+  },
+  {
+   "id": "s08",
+   "start": 50.33,
+   "dur": 5.33
+  },
+  {
+   "id": "s09",
+   "start": 55.66,
+   "dur": 5.33
+  },
+  {
+   "id": "s10",
+   "start": 60.99,
+   "dur": 5.52
+  },
+  {
+   "id": "s11",
+   "start": 66.51,
+   "dur": 3.94
+  },
+  {
+   "id": "x01",
+   "start": 70.45,
+   "dur": 6.53
+  }
+ ],
+ "missing_vo": [],
+ "series": "cuma-di-negara-ini",
+ "music": "cn-cute-happy-background-music-fs666720.mp3",
+ "scenes": [
+  {
+   "id": "h00",
+   "type": "custom",
+   "dur": 5.28,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:house"
+   ]
+  },
+  {
+   "id": "h01",
+   "type": "custom",
+   "dur": 3.8,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "g01",
+   "type": "world",
+   "dur": 4.49,
+   "variant": 0,
+   "enter": 1,
+   "icons": []
+  },
+  {
+   "id": "s01",
+   "type": "custom",
+   "dur": 5.1,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:house-with-garden"
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "custom",
+   "dur": 6.12,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:cloud-with-lightning-and-rain",
+    "fluent:derelict-house"
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "timeline",
+   "dur": 6.0,
+   "variant": 1,
+   "enter": 1,
+   "icons": []
+  },
+  {
+   "id": "s04",
+   "type": "custom",
+   "dur": 3.84,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s05",
+   "type": "counter",
+   "dur": 7.0,
+   "variant": 0,
+   "enter": 3,
+   "icons": []
+  },
+  {
+   "id": "s06",
+   "type": "custom",
+   "dur": 5.0,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s07",
+   "type": "custom",
+   "dur": 3.7,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s08",
+   "type": "custom",
+   "dur": 5.33,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:houses"
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "custom",
+   "dur": 5.33,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:house",
+    "fluent:tractor"
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "custom",
+   "dur": 5.52,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s11",
+   "type": "custom",
+   "dur": 3.94,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:cow"
+   ]
+  },
+  {
+   "id": "x01",
+   "type": "outro",
+   "dur": 6.53,
+   "variant": "passport",
+   "enter": 0,
+   "icons": []
+  }
+ ],
+ "hook": "A quarter of the Netherlands is below sea level. You'd expect higher walls.",
+ "captions": [
+  {
+   "start": 0.15,
+   "end": 1.593,
+   "text": "A quarter of the Netherlands"
+  },
+  {
+   "start": 1.613,
+   "end": 2.998,
+   "text": "is below sea level."
+  },
+  {
+   "start": 3.018,
+   "end": 4.147,
+   "text": "You'd expect higher"
+  },
+  {
+   "start": 4.167,
+   "end": 5.383,
+   "text": "walls."
+  },
+  {
+   "start": 5.43,
+   "end": 5.956,
+   "text": "Instead,"
+  },
+  {
+   "start": 5.976,
+   "end": 6.629,
+   "text": "the Dutch are"
+  },
+  {
+   "start": 6.649,
+   "end": 7.755,
+   "text": "letting the water in."
+  },
+  {
+   "start": 7.775,
+   "end": 9.177,
+   "text": "On purpose."
+  },
+  {
+   "start": 9.23,
+   "end": 10.127,
+   "text": "Why would a country"
+  },
+  {
+   "start": 10.147,
+   "end": 10.859,
+   "text": "this low"
+  },
+  {
+   "start": 10.879,
+   "end": 11.66,
+   "text": "give land back"
+  },
+  {
+   "start": 11.68,
+   "end": 12.426,
+   "text": "to its rivers?"
+  },
+  {
+   "start": 12.446,
+   "end": 13.674,
+   "text": "Let's go."
+  },
+  {
+   "start": 13.72,
+   "end": 14.896,
+   "text": "For centuries the plan"
+  },
+  {
+   "start": 14.916,
+   "end": 15.72,
+   "text": "was simple."
+  },
+  {
+   "start": 15.74,
+   "end": 16.777,
+   "text": "Water rises,"
+  },
+  {
+   "start": 16.797,
+   "end": 18.768,
+   "text": "build the dike higher."
+  },
+  {
+   "start": 18.82,
+   "end": 20.274,
+   "text": "Then in 1953,"
+  },
+  {
+   "start": 20.294,
+   "end": 21.308,
+   "text": "a storm surge"
+  },
+  {
+   "start": 21.328,
+   "end": 22.004,
+   "text": "broke through."
+  },
+  {
+   "start": 22.024,
+   "end": 22.492,
+   "text": "More than"
+  },
+  {
+   "start": 22.512,
+   "end": 24.889,
+   "text": "1,800 people died."
+  },
+  {
+   "start": 24.94,
+   "end": 25.675,
+   "text": "So they built"
+  },
+  {
+   "start": 25.695,
+   "end": 26.847,
+   "text": "the Delta Works."
+  },
+  {
+   "start": 26.867,
+   "end": 28.124,
+   "text": "Giant dams and storm"
+  },
+  {
+   "start": 28.144,
+   "end": 28.612,
+   "text": "barriers,"
+  },
+  {
+   "start": 28.632,
+   "end": 30.895,
+   "text": "finished in 1997."
+  },
+  {
+   "start": 30.94,
+   "end": 32.174,
+   "text": "The sea was handled."
+  },
+  {
+   "start": 32.194,
+   "end": 32.801,
+   "text": "But the next"
+  },
+  {
+   "start": 32.821,
+   "end": 33.509,
+   "text": "threat came from"
+  },
+  {
+   "start": 33.529,
+   "end": 34.734,
+   "text": "behind."
+  },
+  {
+   "start": 34.78,
+   "end": 36.327,
+   "text": "In 1995,"
+  },
+  {
+   "start": 36.347,
+   "end": 37.256,
+   "text": "the rivers rose"
+  },
+  {
+   "start": 37.276,
+   "end": 38.139,
+   "text": "so high that"
+  },
+  {
+   "start": 38.159,
+   "end": 39.659,
+   "text": "250,000"
+  },
+  {
+   "start": 39.679,
+   "end": 40.6,
+   "text": "people had to leave"
+  },
+  {
+   "start": 40.62,
+   "end": 41.732,
+   "text": "home."
+  },
+  {
+   "start": 41.78,
+   "end": 42.863,
+   "text": "Why's that a problem?"
+  },
+  {
+   "start": 42.883,
+   "end": 43.745,
+   "text": "Squeeze a river"
+  },
+  {
+   "start": 43.765,
+   "end": 44.57,
+   "text": "between dikes,"
+  },
+  {
+   "start": 44.59,
+   "end": 45.092,
+   "text": "and it just"
+  },
+  {
+   "start": 45.112,
+   "end": 46.735,
+   "text": "climbs higher."
+  },
+  {
+   "start": 46.78,
+   "end": 47.561,
+   "text": "So they flipped"
+  },
+  {
+   "start": 47.581,
+   "end": 48.223,
+   "text": "the plan."
+  },
+  {
+   "start": 48.243,
+   "end": 49.047,
+   "text": "It's called Room"
+  },
+  {
+   "start": 49.067,
+   "end": 50.434,
+   "text": "for the River."
+  },
+  {
+   "start": 50.48,
+   "end": 50.785,
+   "text": "Wait,"
+  },
+  {
+   "start": 50.805,
+   "end": 51.633,
+   "text": "it gets better."
+  },
+  {
+   "start": 51.653,
+   "end": 52.527,
+   "text": "In Nijmegen,"
+  },
+  {
+   "start": 52.547,
+   "end": 53.409,
+   "text": "they moved a dike"
+  },
+  {
+   "start": 53.429,
+   "end": 55.76,
+   "text": "back 350 metres."
+  },
+  {
+   "start": 55.81,
+   "end": 56.8,
+   "text": "In the Noordwaard,"
+  },
+  {
+   "start": 56.82,
+   "end": 57.752,
+   "text": "they lowered a dike"
+  },
+  {
+   "start": 57.772,
+   "end": 59.006,
+   "text": "so farmland floods"
+  },
+  {
+   "start": 59.026,
+   "end": 59.563,
+   "text": "when the river"
+  },
+  {
+   "start": 59.583,
+   "end": 61.09,
+   "text": "overflows."
+  },
+  {
+   "start": 61.14,
+   "end": 62.304,
+   "text": "More space,"
+  },
+  {
+   "start": 62.324,
+   "end": 63.14,
+   "text": "lower water."
+  },
+  {
+   "start": 63.16,
+   "end": 63.941,
+   "text": "In Nijmegen,"
+  },
+  {
+   "start": 63.961,
+   "end": 65.497,
+   "text": "about 35 centimetres"
+  },
+  {
+   "start": 65.517,
+   "end": 66.606,
+   "text": "lower."
+  },
+  {
+   "start": 66.66,
+   "end": 67.511,
+   "text": "Sometimes the best"
+  },
+  {
+   "start": 67.531,
+   "end": 68.265,
+   "text": "flood wall is"
+  },
+  {
+   "start": 68.285,
+   "end": 68.939,
+   "text": "a field you're"
+  },
+  {
+   "start": 68.959,
+   "end": 70.547,
+   "text": "willing to lose."
+  },
+  {
+   "start": 70.6,
+   "end": 71.126,
+   "text": "Would you live"
+  },
+  {
+   "start": 71.146,
+   "end": 71.915,
+   "text": "next to a field"
+  },
+  {
+   "start": 71.935,
+   "end": 73.39,
+   "text": "that floods on purpose?"
+  },
+  {
+   "start": 73.41,
+   "end": 75.276,
+   "text": "Tell me in the comments."
+  }
+ ]
+}

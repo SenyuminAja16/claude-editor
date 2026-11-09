@@ -1,7 +1,11 @@
-# Style bible — Kisah & Sejarah (bersama Lembar Zaman + Kronika Tales)
+# Style bible — Kisah & Sejarah (Lembar Zaman)
 
 Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md`. [T] = temuan bersumber · [U] = usulan.
 Kode tema: `assets/_kulit.py` + `assets/<seri>/theme.py`. Lab uji semua seri × 2 bahasa sudah lolos `check`.
+
+## Keputusan 2026-11-09: satu channel, kulit per seri
+Channel EN Kronika Tales diarsip. Kedua kulit di bawah **tetap ada** dan kini dipakai Lembar Zaman, dipilih per seri di `assets/<seri>/theme.py` → `"skin"` (`"id"` = kulit Lembar Zaman, `"en"` = kulit Engraved Storybook eks-Kronika Tales; default = `"id"`).
+Sementara (seri akan dirombak pemilik): **Misteri Sejarah → Engraved Storybook**; seri lain → kulit Lembar Zaman. Alasan "ID dan EN tidak boleh kembar" (deteksi duplikat) tidak berlaku lagi; yang berlaku sekarang: tiap seri konsisten dengan satu kulit, brand channel (handle, avatar, CTA) sama di semua seri.
 
 ## 0. Prinsip: dipisah lewat teknik cetak + luminans
 | | **Lembar Zaman (ID) — "Poster Sablon & Lembar Arsip"** | **Kronika Tales (EN) — "Engraved Storybook"** |
@@ -43,6 +47,7 @@ Tekstur tipis saja: grain ≤ 3–5%, halftone 12–18% (kompresi). [T praktisi]
 ## 12. Kisah Islami (mode tenang, khusus Lembar Zaman) → `series/kisah-islami.md`
 
 ## Riwayat perubahan
+- 2026-11-09 — kulit per seri, bukan per channel (pemilik: "saya akan befokus kepada channel indonesia saja … style yang ada di channel inggris bisa di masukan semua ke channel indo"; per seri "sementara").
 - 2026-11-07 — penyesuaian sisa setelah AM → MS (cek pemilik: "apakah sudah disesuaikan semuanya?").
 - 2026-11-07 — Kronika Tales: Asal-Usul Merek diganti seri Misteri Sejarah (pemilik: "… bagus jika memang membahas misteri" → "gass b").
 - 2026-11-07 — diisi dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").

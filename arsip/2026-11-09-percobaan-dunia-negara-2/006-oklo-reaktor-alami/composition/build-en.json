@@ -1,0 +1,579 @@
+{
+ "lang": "en",
+ "voice": "en",
+ "total": 81.42,
+ "timing": [
+  {
+   "id": "h00",
+   "start": 0.0,
+   "dur": 5.1
+  },
+  {
+   "id": "h01",
+   "start": 5.1,
+   "dur": 3.66
+  },
+  {
+   "id": "g01",
+   "start": 8.76,
+   "dur": 5.0
+  },
+  {
+   "id": "s01",
+   "start": 13.76,
+   "dur": 4.54
+  },
+  {
+   "id": "s02",
+   "start": 18.3,
+   "dur": 9.55
+  },
+  {
+   "id": "s03",
+   "start": 27.85,
+   "dur": 7.28
+  },
+  {
+   "id": "s04",
+   "start": 35.13,
+   "dur": 6.86
+  },
+  {
+   "id": "s05",
+   "start": 41.99,
+   "dur": 5.66
+  },
+  {
+   "id": "s06",
+   "start": 47.65,
+   "dur": 4.63
+  },
+  {
+   "id": "s07",
+   "start": 52.28,
+   "dur": 4.87
+  },
+  {
+   "id": "s08",
+   "start": 57.15,
+   "dur": 3.75
+  },
+  {
+   "id": "s09",
+   "start": 60.9,
+   "dur": 3.94
+  },
+  {
+   "id": "s10",
+   "start": 64.84,
+   "dur": 5.14
+  },
+  {
+   "id": "s11",
+   "start": 69.98,
+   "dur": 4.96
+  },
+  {
+   "id": "x01",
+   "start": 74.94,
+   "dur": 6.48
+  }
+ ],
+ "missing_vo": [],
+ "series": "tempat-misterius",
+ "music": "tm-suspenseful-strings-music-01-fs475737.mp3",
+ "scenes": [
+  {
+   "id": "h00",
+   "type": "custom",
+   "dur": 5.1,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "h01",
+   "type": "custom",
+   "dur": 3.66,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:hourglass-not-done"
+   ]
+  },
+  {
+   "id": "g01",
+   "type": "world",
+   "dur": 5.0,
+   "variant": 0,
+   "enter": 3,
+   "icons": []
+  },
+  {
+   "id": "s01",
+   "type": "custom",
+   "dur": 4.54,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:gear",
+    "fluent:test-tube"
+   ]
+  },
+  {
+   "id": "s02",
+   "type": "custom",
+   "dur": 9.55,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s03",
+   "type": "custom",
+   "dur": 7.28,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s04",
+   "type": "custom",
+   "dur": 6.86,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s05",
+   "type": "custom",
+   "dur": 5.66,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s06",
+   "type": "custom",
+   "dur": 4.63,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s07",
+   "type": "custom",
+   "dur": 4.87,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s08",
+   "type": "custom",
+   "dur": 3.75,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:locked"
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "custom",
+   "dur": 3.94,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s10",
+   "type": "custom",
+   "dur": 5.14,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s11",
+   "type": "custom",
+   "dur": 4.96,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:atom-symbol"
+   ]
+  },
+  {
+   "id": "x01",
+   "type": "outro",
+   "dur": 6.48,
+   "variant": "trail",
+   "enter": 0,
+   "icons": []
+  }
+ ],
+ "hook": "In 1972, France found uranium that had already been used.",
+ "captions": [
+  {
+   "start": 0.15,
+   "end": 1.639,
+   "text": "In 1972,"
+  },
+  {
+   "start": 1.659,
+   "end": 3.067,
+   "text": "France found uranium"
+  },
+  {
+   "start": 3.087,
+   "end": 3.834,
+   "text": "that had already"
+  },
+  {
+   "start": 3.854,
+   "end": 5.198,
+   "text": "been used."
+  },
+  {
+   "start": 5.25,
+   "end": 6.043,
+   "text": "Not stolen."
+  },
+  {
+   "start": 6.063,
+   "end": 6.623,
+   "text": "Used."
+  },
+  {
+   "start": 6.643,
+   "end": 7.552,
+   "text": "About two billion"
+  },
+  {
+   "start": 7.572,
+   "end": 8.858,
+   "text": "years ago."
+  },
+  {
+   "start": 8.91,
+   "end": 9.587,
+   "text": "The ore came"
+  },
+  {
+   "start": 9.607,
+   "end": 10.318,
+   "text": "from Oklo,"
+  },
+  {
+   "start": 10.338,
+   "end": 11.015,
+   "text": "in Gabon."
+  },
+  {
+   "start": 11.035,
+   "end": 11.491,
+   "text": "So how does"
+  },
+  {
+   "start": 11.511,
+   "end": 12.083,
+   "text": "a rock run"
+  },
+  {
+   "start": 12.103,
+   "end": 13.865,
+   "text": "a nuclear reactor?"
+  },
+  {
+   "start": 13.91,
+   "end": 14.9,
+   "text": "You'd think a reactor"
+  },
+  {
+   "start": 14.92,
+   "end": 15.852,
+   "text": "needs engineers,"
+  },
+  {
+   "start": 15.872,
+   "end": 17.327,
+   "text": "pumps and control rods."
+  },
+  {
+   "start": 17.347,
+   "end": 18.4,
+   "text": "Right?"
+  },
+  {
+   "start": 18.45,
+   "end": 18.894,
+   "text": "But look at"
+  },
+  {
+   "start": 18.914,
+   "end": 19.44,
+   "text": "the numbers."
+  },
+  {
+   "start": 19.46,
+   "end": 20.833,
+   "text": "Uranium everywhere"
+  },
+  {
+   "start": 20.853,
+   "end": 22.795,
+   "text": "is 0.720"
+  },
+  {
+   "start": 22.815,
+   "end": 25.036,
+   "text": "percent U-235."
+  },
+  {
+   "start": 25.056,
+   "end": 27.948,
+   "text": "This ore had 0.717."
+  },
+  {
+   "start": 28.0,
+   "end": 28.99,
+   "text": "Back then,"
+  },
+  {
+   "start": 29.01,
+   "end": 30.639,
+   "text": "U-235"
+  },
+  {
+   "start": 30.659,
+   "end": 31.567,
+   "text": "was about 3"
+  },
+  {
+   "start": 31.587,
+   "end": 32.659,
+   "text": "percent of uranium."
+  },
+  {
+   "start": 32.679,
+   "end": 33.564,
+   "text": "Close to modern"
+  },
+  {
+   "start": 33.584,
+   "end": 35.23,
+   "text": "reactor fuel."
+  },
+  {
+   "start": 35.28,
+   "end": 36.258,
+   "text": "Then groundwater"
+  },
+  {
+   "start": 36.278,
+   "end": 36.897,
+   "text": "seeped in."
+  },
+  {
+   "start": 36.917,
+   "end": 38.116,
+   "text": "Why does that matter?"
+  },
+  {
+   "start": 38.136,
+   "end": 39.579,
+   "text": "Water slows neutrons,"
+  },
+  {
+   "start": 39.599,
+   "end": 40.287,
+   "text": "so a chain"
+  },
+  {
+   "start": 40.307,
+   "end": 42.092,
+   "text": "reaction started."
+  },
+  {
+   "start": 42.14,
+   "end": 43.014,
+   "text": "The heat boiled"
+  },
+  {
+   "start": 43.034,
+   "end": 43.734,
+   "text": "the water off,"
+  },
+  {
+   "start": 43.754,
+   "end": 44.535,
+   "text": "and the reaction"
+  },
+  {
+   "start": 44.555,
+   "end": 45.104,
+   "text": "stopped."
+  },
+  {
+   "start": 45.124,
+   "end": 46.021,
+   "text": "Water returned,"
+  },
+  {
+   "start": 46.041,
+   "end": 47.745,
+   "text": "and it restarted."
+  },
+  {
+   "start": 47.8,
+   "end": 48.256,
+   "text": "Want to know"
+  },
+  {
+   "start": 48.276,
+   "end": 48.813,
+   "text": "the rhythm?"
+  },
+  {
+   "start": 48.833,
+   "end": 50.148,
+   "text": "About 30 minutes on,"
+  },
+  {
+   "start": 50.168,
+   "end": 51.054,
+   "text": "then two and a half"
+  },
+  {
+   "start": 51.074,
+   "end": 52.383,
+   "text": "hours off."
+  },
+  {
+   "start": 52.43,
+   "end": 53.118,
+   "text": "It ran like"
+  },
+  {
+   "start": 53.138,
+   "end": 53.85,
+   "text": "that for hundreds"
+  },
+  {
+   "start": 53.87,
+   "end": 55.278,
+   "text": "of thousands of years,"
+  },
+  {
+   "start": 55.298,
+   "end": 57.245,
+   "text": "in a dozen spots."
+  },
+  {
+   "start": 57.3,
+   "end": 58.325,
+   "text": "And here's the strangest"
+  },
+  {
+   "start": 58.345,
+   "end": 58.604,
+   "text": "part."
+  },
+  {
+   "start": 58.624,
+   "end": 59.532,
+   "text": "Some of the waste"
+  },
+  {
+   "start": 59.552,
+   "end": 61.001,
+   "text": "never left."
+  },
+  {
+   "start": 61.05,
+   "end": 61.97,
+   "text": "Minerals trapped"
+  },
+  {
+   "start": 61.99,
+   "end": 62.516,
+   "text": "it right where"
+  },
+  {
+   "start": 62.536,
+   "end": 63.004,
+   "text": "it formed,"
+  },
+  {
+   "start": 63.024,
+   "end": 64.937,
+   "text": "for two billion years."
+  },
+  {
+   "start": 64.99,
+   "end": 65.968,
+   "text": "That's why scientists"
+  },
+  {
+   "start": 65.988,
+   "end": 67.269,
+   "text": "study Oklo to plan"
+  },
+  {
+   "start": 67.289,
+   "end": 68.012,
+   "text": "how we bury"
+  },
+  {
+   "start": 68.032,
+   "end": 70.084,
+   "text": "our own nuclear waste."
+  },
+  {
+   "start": 70.13,
+   "end": 71.027,
+   "text": "The first nuclear"
+  },
+  {
+   "start": 71.047,
+   "end": 72.026,
+   "text": "reactor wasn't built"
+  },
+  {
+   "start": 72.046,
+   "end": 72.699,
+   "text": "by people."
+  },
+  {
+   "start": 72.719,
+   "end": 73.512,
+   "text": "It was a rock"
+  },
+  {
+   "start": 73.532,
+   "end": 75.038,
+   "text": "and some water."
+  },
+  {
+   "start": 75.09,
+   "end": 75.987,
+   "text": "What's the strangest"
+  },
+  {
+   "start": 76.007,
+   "end": 76.719,
+   "text": "thing you've seen"
+  },
+  {
+   "start": 76.739,
+   "end": 77.845,
+   "text": "nature do?"
+  },
+  {
+   "start": 77.865,
+   "end": 79.72,
+   "text": "Tell me in the comments."
+  }
+ ]
+}

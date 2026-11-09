@@ -1,13 +1,16 @@
 # Channels
 
+Sejak 2026-11-09 studio fokus **channel Indonesia saja** (satu channel per pilar). Channel EN diarsip di
+`arsip/2026-11-09-channel-en/` (akun platform tetap ada); kulit visual mereka dipakai seri ID, dipilih per seri di `theme.py` → `"skin"`.
+
 ```
 channels/
   _template/video/            template folder video (dipakai tools/new_video.py)
-  <pilar>/                    pasangan ID+EN yang berbagi master visual
+  <pilar>/                    satu channel ID + DNA pilar
     pilar.md                  ringkasan pilar, seri aktif, aturan khusus pilar
-    style-bible.md            gaya visual bersama
-    series/<seri>.md          format tiap seri (judul ID/EN, struktur, daftar episode)
-    assets/                   aset khusus pilar (karakter tetap, palet, tekstur globe, musik seri)
+    style-bible.md            gaya visual pilar (kulit "id" dan kulit "en" eks-channel Inggris)
+    series/<seri>.md          format tiap seri (judul, struktur, daftar episode, kulit yang dipakai)
+    assets/                   aset khusus pilar; assets/<seri>/theme.py = palet, kulit, "skin" seri
     <channel>/                lapisan channel
       channel.json            handle, platform, seri aktif, suara
       profile.md              penonton, tone, brand
@@ -16,8 +19,8 @@ channels/
     videos/<NNN-slug>/        satu video (lihat guidelines/produksi.md)
 ```
 
-| Pilar | ID | EN | Tahap |
-|---|---|---|---|
-| `dunia-negara` | `selayang-bumi` (@selayangbumi) | `passport-doodle` (@passportdoodle) | 1 |
-| `tubuh-sains` | `ngeh-sains` (@ngehsains) | `secretly-why` (@secretlywhy) | 2 |
-| `kisah-sejarah` | `lembar-zaman` (@lembarzaman) | `kronika-tales` (@kronikatales) | 3 |
+| Pilar | Channel ID | Seri berkulit eks-EN (sementara) | EN (diarsip) | Tahap |
+|---|---|---|---|---|
+| `dunia-negara` | `turis-apes` (@turisapes; YT + FB) — rombak 2026-11-09, tanpa seri (format `fakta`) | — (kulit sendiri `assets/fakta`) | Passport Doodle | 1 |
+| `tubuh-sains` | `ngeh-sains` (@ngehsains) | Kalau Kamu Mengalami Ini → Night Scan | Secretly Why | 2 |
+| `kisah-sejarah` | `lembar-zaman` (@lembarzaman) | Misteri Sejarah → Engraved Storybook | Kronika Tales | 3 |

@@ -1,0 +1,111 @@
+=== 001-indomie-nigeria (animatic, id)
+  naskah: - **PERINGATAN** ID: janji jawaban baru mulai dtk 9 (target ≤ 8).
+  naskah: - **PERINGATAN** ID: 21 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+  ! tanpa narasi (durasi dari 'dur'): h00, h02, g01, s01, s02, s03, s04, s05, s06, s07, s08, s09, s10, s10b, s11, x01
+  check id: 1 error, 6 warning
+  !! GAGAL: 001-indomie-nigeria
+=== 001-indomie-nigeria (animatic, id)
+  naskah: - **PERINGATAN** ID: 9.3 dtk setelah jawaban (target ≤ 8: bekal lalu berhenti).
+  naskah: - **PERINGATAN** ID: 22 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+  ! tanpa narasi (durasi dari 'dur'): h00, h02, g01, s01, s02, s03, s04, s05, s06, s07, s08, s09, s10, s10b, s11, x01
+  check id: 0 error, 3 warning
+  sheet renders/001-id.sheet.jpg
+  variasi: - **PERINGATAN** adegan dari pustaka 53% durasi (target ≤ 50%).
+=== 001-indomie-nigeria (animatic, id)
+  naskah: - **PERINGATAN** ID: 9.3 dtk setelah jawaban (target ≤ 8: bekal lalu berhenti).
+  naskah: - **PERINGATAN** ID: 22 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+s10: unexpanded ['{{ drawSVG: "0% 0%" }}', '{{ drawSVG: "0% 100%", duration: 0.5 }}']
+  !! GAGAL: 001-indomie-nigeria
+=== 001-indomie-nigeria (animatic, id)
+  naskah: - **PERINGATAN** ID: 9.3 dtk setelah jawaban (target ≤ 8: bekal lalu berhenti).
+  naskah: - **PERINGATAN** ID: 22 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+  ! tanpa narasi (durasi dari 'dur'): h00, h02, g01, s01, s02, s03, s04, s05, s06, s07, s08, s09, s10, s10b, s11, x01
+  check id: 0 error, 1 warning
+  sheet renders/001-id.sheet.jpg
+=== 001-indomie-nigeria (preview, id)
+  naskah: - **PERINGATAN** ID: 8.8 dtk setelah jawaban (target ≤ 8: bekal lalu berhenti).
+  naskah: - **PERINGATAN** ID: 22 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+  tts id-pratama/h00 (elevenlabs)
+  tts id-pratama/h02 (elevenlabs)
+  tts id-pratama/g01 (elevenlabs)
+  tts id-pratama/s01 (elevenlabs)
+  tts id-pratama/s02 (elevenlabs)
+  tts id-pratama/s03 (elevenlabs)
+  note s03.mp3: say-text differs, caption tokens spread
+  tts id-pratama/s04 (elevenlabs)
+  tts id-pratama/s05 (elevenlabs)
+  tts id-pratama/s06 (elevenlabs)
+  note s06.mp3: say-text differs, caption tokens spread
+  tts id-pratama/s07 (elevenlabs)
+  tts id-pratama/s08 (elevenlabs)
+  tts id-pratama/s09 (elevenlabs)
+  note s09.mp3: say-text differs, caption tokens spread
+  tts id-pratama/s10 (elevenlabs)
+  tts id-pratama/s10b (elevenlabs)
+  tts id-pratama/s11 (elevenlabs)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 67.7s (baru 1247 karakter)
+  kuota ElevenLabs (creator): 9864/131000 karakter terpakai
+  ! tanpa narasi (durasi dari 'dur'): x01
+  check id: 0 error, 19 warning
+  sheet renders/001-id.sheet.jpg
+  variasi: - **PERINGATAN** adegan dari pustaka 50% durasi (target ≤ 50%).
+=== 001-indomie-nigeria (preview, id)
+  naskah: - **PERINGATAN** ID: janji jawaban baru mulai dtk 9 (target ≤ 8).
+  naskah: - **PERINGATAN** ID: 8.7 dtk setelah jawaban (target ≤ 8: bekal lalu berhenti).
+  naskah: - **PERINGATAN** ID: 22 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+  tts id-pratama/g01 (elevenlabs)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 70.7s (baru 106 karakter)
+  kuota ElevenLabs (creator): 10412/131000 karakter terpakai
+  ! tanpa narasi (durasi dari 'dur'): x01
+  check id: 0 error, 16 warning
+  sheet renders/001-id.sheet.jpg
+  variasi: - **PERINGATAN** adegan dari pustaka 52% durasi (target ≤ 50%).
+=== 001-indomie-nigeria (preview, id)
+  naskah: - **PERINGATAN** ID: janji jawaban baru mulai dtk 9 (target ≤ 8).
+  naskah: - **PERINGATAN** ID: 8.7 dtk setelah jawaban (target ≤ 8: bekal lalu berhenti).
+  naskah: - **PERINGATAN** ID: CTA bersuara `x01` — uji 2026-11: CTA hanya teks layar ≤ 2 dtk + komentar sematan, atau lebur ke kalimat bekal.
+  tts id-pratama/x01 (elevenlabs)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 75.0s (baru 91 karakter)
+  kuota ElevenLabs (creator): 10459/131000 karakter terpakai
+  check id: 0 error, 17 warning
+  sheet renders/001-id.sheet.jpg
+  variasi: - **PERINGATAN** adegan dari pustaka 54% durasi (target ≤ 50%).
+=== 001-indomie-nigeria (full, id)
+  naskah: - **PERINGATAN** ID: janji jawaban baru mulai dtk 9 (target ≤ 8).
+  naskah: - **PERINGATAN** ID: 11.5 dtk setelah jawaban (target ≤ 8: bekal lalu berhenti).
+  naskah: - **PERINGATAN** ID: CTA bersuara `x01` — uji 2026-11: CTA hanya teks layar ≤ 2 dtk + komentar sematan, atau lebur ke kalimat bekal.
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 75.0s (baru 0 karakter)
+  kuota ElevenLabs (creator): 10499/131000 karakter terpakai
+  check id: 0 error, 17 warning
+  sheet renders/001-id.sheet.jpg
+  variasi: - **PERINGATAN** adegan dari pustaka 54% durasi (target ≤ 50%).
+  Lint: 0 error(s), 1 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+  ✅ duration        84.90s (limit 3-120s; >90 s may not post as a Facebook Reel via API)
+  ✅ loudness        -14.7 LUFS (target -14)
+  ✅ true peak       -2.0 dBTP (max -1)
+  ✅ loudness range  2.9 LU
+  PASS: 0 fail, 1 warn  ·  safe-zone sheet: /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/001-indomie-nigeria/renders/001-id.qa.png
+  final/selayang-bumi: video.mp4 10.6 MB, 71 caption, thumbnail @ 4.57s
+=== 001-indomie-nigeria (full, id)
+  naskah: - **PERINGATAN** ID: janji jawaban baru mulai dtk 9 (target ≤ 8).
+  tts id-pratama/s03 (elevenlabs)
+  note s03.mp3: say-text differs, caption tokens spread
+  tts id-pratama/s06 (elevenlabs)
+  note s06.mp3: say-text differs, caption tokens spread
+  tts id-pratama/s07 (elevenlabs)
+  tts id-pratama/s09 (elevenlabs)
+  note s09.mp3: say-text differs, caption tokens spread
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 74.8s (baru 420 karakter)
+  kuota ElevenLabs (creator): 11356/131000 karakter terpakai
+  check id: 0 error, 17 warning
+  sheet renders/001-id.sheet.jpg
+  variasi: - **PERINGATAN** adegan dari pustaka 53% durasi (target ≤ 50%).
+  Lint: 0 error(s), 1 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+  ✅ duration        84.60s (limit 3-120s; >90 s may not post as a Facebook Reel via API)
+  ✅ loudness        -14.7 LUFS (target -14)
+  ✅ true peak       -1.5 dBTP (max -1)
+  ✅ loudness range  2.8 LU
+  PASS: 0 fail, 1 warn  ·  safe-zone sheet: /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/001-indomie-nigeria/renders/001-id.qa.png
+  final/selayang-bumi: video.mp4 10.6 MB, 71 caption, thumbnail @ 4.57s

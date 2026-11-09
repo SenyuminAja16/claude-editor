@@ -1,4 +1,4 @@
-# Style bible — Dunia & Negara (DNA bersama Selayang Bumi + Passport Doodle)
+# Style bible — Dunia & Negara (Turis Apes)
 
 Status: **draf v1 (2026-11-07) dari deep research** (`reports/Style bible dan hook Selayang Bumi.md`).
 Label: **[B]** bersumber · **[U]** usulan belum diuji. Ubah [U] → [B] hanya setelah pilot/verifikasi.
@@ -7,7 +7,30 @@ File ini berisi **DNA bersama** yang sama di semua seri pilar ini dan di kedua c
 (palet sekunder, tekstur, bentuk stempel, font aksen, easing) ada di `series/<seri>.md` → "Gaya visual seri".
 Lapisan brand per channel (warna aksen, teks stempel, sting, avatar) ada di `profile.md` channel.
 
-## Keputusan 2026-11-07: kulit visual per channel
+## ★ Rombak 2026-11-09: DNA Turis Apes (berlaku di atas semua bagian lama di bawah)
+Channel jadi **Turis Apes**, tanpa seri (format `series/fakta.md`). Bila bertentangan dengan §0–§5 dan §10 lama, bagian ini yang berlaku.
+Yang tetap berlaku dari bagian lama: §6 gerak (kecuali stop-motion doodle), §7 peta, §8 layout & safe zone, §11 yang dilarang, §12 anti-template.
+
+**Tujuh elemen DNA (wajib di detik pertama):**
+1. **Om Apes** sudah terlihat dan bereaksi di frame 0 (`tools/om_apes.py`; ciri tetap topi pancing biru, kumis, hidung merah, celana pendek, sandal jepit).
+2. **Foto/video asli berlisensi** tempat itu sebagai latar, bergerak pelan (Ken Burns), bukan kertas polos. Sumber hanya lewat API resmi:
+   Wikimedia Commons, Openverse, Pexels, Pixabay. Tanpa gambar AI. Lisensi & kredit dicatat per file.
+3. **Caption Kalam 700** putih ber-stroke navy #1D3557, kata aktif stabilo kuning #FFE66D.
+4. **Selotip kicker kuning** "📍 [TEMPAT]" kiri atas.
+5. **Coretan doodle** (lingkaran, panah, catatan tangan putih/kuning) yang menunjuk detail di foto, digambar dengan stroke-dashoffset.
+6. **Sonic logo** "thunk" (dipertahankan) + SFX komedi pendek pada punchline (boing, rekaman jangkrik, "ting").
+7. **Brand layer**: handle `@turisapes` kanan atas, CTA penutup grup WA.
+
+**Gerak tokoh:** mulut ikut narasi (timing kata TTS), kedip 2–4 dtk, ganti ekspresi per beat, napas (scale 1→1.01), lompat kaget,
+topi terbang. Barang & baju berganti tiap episode (kombinasi tidak sama 5 episode terakhir).
+**Palet aksen:** biru topi #3E6FB8, merah hidung/stempel #E2443B, kuning stabilo #FFE66D, navy #1D3557.
+**Thumbnail/cover:** wajah Om Apes ekspresi ekstrem (kaget/nangis) besar + foto tempat + ≤4 kata.
+
+## Keputusan 2026-11-09 (pagi, digantikan rombak di atas): satu channel, kulit per seri
+Channel EN Passport Doodle diarsip. Kedua kulit di bawah **tetap ada** dan kini dipakai Selayang Bumi, dipilih per seri di `assets/<seri>/theme.py` → `"skin"` (`"id"` = kulit Selayang Bumi, `"en"` = kulit buku sketsa doodle eks-Passport Doodle; default = `"id"`).
+Sementara (seri akan dirombak pemilik): **Aturan Teraneh → buku sketsa doodle**; seri lain → kulit Selayang Bumi. Alasan "ID dan EN tidak boleh kembar" (deteksi duplikat) tidak berlaku lagi; yang berlaku sekarang: tiap seri konsisten dengan satu kulit, brand channel (handle, avatar, CTA) sama di semua seri.
+
+## Keputusan 2026-11-07: kulit visual per channel (diganti 2026-11-09 → kulit per seri, lihat di atas)
 Riset `reports/Visual beda penonton ID dan EN.md`: versi ID dan EN **tidak boleh kembar secara visual** (deteksi
 duplikat Meta/TikTok). Naskah, riset, struktur adegan, dan timing tetap satu sumber; **kulit visual** (gaya render,
 palet, kertas, font, caption, tokoh) ditentukan di `profile.md` channel → "Gaya visual channel":
@@ -94,6 +117,8 @@ Perangkat berulang (globe → stempel, kartu seri) ≤ 10–15% durasi, hanya di
 Batas terukur & cek otomatis: `guidelines/visual.md` → "Variasi antar-episode" (`tools/hf/variasi.py`).
 
 ## Riwayat perubahan
+- 2026-11-09 — DNA Turis Apes (rombak pemilik: tanpa seri, Om Apes semi-realistis, latar foto asli berlisensi, "jangan bergantung ke codex").
+- 2026-11-09 — kulit per seri, bukan per channel (pemilik: "saya akan befokus kepada channel indonesia saja … style yang ada di channel inggris bisa di masukan semua ke channel indo"; per seri "sementara").
 - 2026-11-07 — §12 ditautkan ke aturan variasi terukur (permintaan pemilik).
 - 2026-11-07 — dibuat (kerangka).
 - 2026-11-07 — jadi DNA bersama; gaya visual dipindah per seri (permintaan pemilik).

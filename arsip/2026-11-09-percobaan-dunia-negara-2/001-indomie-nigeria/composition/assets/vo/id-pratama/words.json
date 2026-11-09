@@ -1,0 +1,1079 @@
+{
+ "h00": [
+  {
+   "text": "Kamu",
+   "start": 0.0,
+   "end": 0.255
+  },
+  {
+   "text": "kira",
+   "start": 0.29,
+   "end": 0.441
+  },
+  {
+   "text": "Indomie",
+   "start": 0.464,
+   "end": 0.743
+  },
+  {
+   "text": "cuma",
+   "start": 0.766,
+   "end": 0.94
+  },
+  {
+   "text": "punya",
+   "start": 0.975,
+   "end": 1.184
+  },
+  {
+   "text": "kita?",
+   "start": 1.231,
+   "end": 1.649
+  },
+  {
+   "text": "Di",
+   "start": 1.997,
+   "end": 2.113
+  },
+  {
+   "text": "Nigeria,",
+   "start": 2.171,
+   "end": 2.798
+  },
+  {
+   "text": "banyak",
+   "start": 2.937,
+   "end": 3.286
+  },
+  {
+   "text": "yang",
+   "start": 3.344,
+   "end": 3.448
+  },
+  {
+   "text": "yakin",
+   "start": 3.506,
+   "end": 3.727
+  },
+  {
+   "text": "itu",
+   "start": 3.773,
+   "end": 3.913
+  },
+  {
+   "text": "makanan",
+   "start": 3.971,
+   "end": 4.249
+  },
+  {
+   "text": "mereka.",
+   "start": 4.284,
+   "end": 4.876
+  }
+ ],
+ "h02": [
+  {
+   "text": "Padahal",
+   "start": 0.0,
+   "end": 0.395
+  },
+  {
+   "text": "Indomie",
+   "start": 0.453,
+   "end": 0.72
+  },
+  {
+   "text": "dari",
+   "start": 0.755,
+   "end": 0.882
+  },
+  {
+   "text": "Indonesia",
+   "start": 0.906,
+   "end": 1.277
+  },
+  {
+   "text": "dilarang",
+   "start": 1.324,
+   "end": 1.649
+  },
+  {
+   "text": "masuk",
+   "start": 1.683,
+   "end": 1.892
+  },
+  {
+   "text": "ke",
+   "start": 1.916,
+   "end": 1.974
+  },
+  {
+   "text": "sana.",
+   "start": 2.02,
+   "end": 2.647
+  }
+ ],
+ "g01": [
+  {
+   "text": "Ini",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "text": "Nigeria,",
+   "start": 0.232,
+   "end": 0.801
+  },
+  {
+   "text": "negara",
+   "start": 0.871,
+   "end": 1.161
+  },
+  {
+   "text": "di",
+   "start": 1.196,
+   "end": 1.254
+  },
+  {
+   "text": "Afrika",
+   "start": 1.3,
+   "end": 1.579
+  },
+  {
+   "text": "Barat,",
+   "start": 1.625,
+   "end": 1.985
+  },
+  {
+   "text": "jauh",
+   "start": 2.02,
+   "end": 2.287
+  },
+  {
+   "text": "sekali",
+   "start": 2.31,
+   "end": 2.635
+  },
+  {
+   "text": "dari",
+   "start": 2.694,
+   "end": 2.856
+  },
+  {
+   "text": "sini.",
+   "start": 2.902,
+   "end": 3.286
+  },
+  {
+   "text": "Gimana",
+   "start": 3.692,
+   "end": 4.017
+  },
+  {
+   "text": "mi",
+   "start": 4.075,
+   "end": 4.226
+  },
+  {
+   "text": "dari",
+   "start": 4.296,
+   "end": 4.458
+  },
+  {
+   "text": "dapur",
+   "start": 4.505,
+   "end": 4.714
+  },
+  {
+   "text": "kita",
+   "start": 4.76,
+   "end": 5.004
+  },
+  {
+   "text": "jadi",
+   "start": 5.062,
+   "end": 5.248
+  },
+  {
+   "text": "makanan",
+   "start": 5.306,
+   "end": 5.619
+  },
+  {
+   "text": "mereka?",
+   "start": 5.654,
+   "end": 6.269
+  }
+ ],
+ "s01": [
+  {
+   "text": "Wajar",
+   "start": 0.0,
+   "end": 0.337
+  },
+  {
+   "text": "kalau",
+   "start": 0.395,
+   "end": 0.557
+  },
+  {
+   "text": "kita",
+   "start": 0.58,
+   "end": 0.766
+  },
+  {
+   "text": "kira",
+   "start": 0.813,
+   "end": 0.998
+  },
+  {
+   "text": "Indomie",
+   "start": 1.057,
+   "end": 1.382
+  },
+  {
+   "text": "dikirim",
+   "start": 1.405,
+   "end": 1.741
+  },
+  {
+   "text": "dari",
+   "start": 1.788,
+   "end": 1.939
+  },
+  {
+   "text": "sini.",
+   "start": 1.985,
+   "end": 2.554
+  }
+ ],
+ "s02": [
+  {
+   "text": "Tapi",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "text": "di",
+   "start": 0.313,
+   "end": 0.372
+  },
+  {
+   "text": "Nigeria,",
+   "start": 0.418,
+   "end": 0.987
+  },
+  {
+   "text": "mi",
+   "start": 1.045,
+   "end": 1.138
+  },
+  {
+   "text": "instan",
+   "start": 1.196,
+   "end": 1.416
+  },
+  {
+   "text": "masuk",
+   "start": 1.474,
+   "end": 1.707
+  },
+  {
+   "text": "daftar",
+   "start": 1.753,
+   "end": 2.009
+  },
+  {
+   "text": "larangan",
+   "start": 2.032,
+   "end": 2.345
+  },
+  {
+   "text": "impor.",
+   "start": 2.403,
+   "end": 2.798
+  },
+  {
+   "text": "Yang",
+   "start": 3.088,
+   "end": 3.32
+  },
+  {
+   "text": "boleh",
+   "start": 3.367,
+   "end": 3.541
+  },
+  {
+   "text": "dijual",
+   "start": 3.564,
+   "end": 3.971
+  },
+  {
+   "text": "cuma",
+   "start": 4.052,
+   "end": 4.4
+  },
+  {
+   "text": "buatan",
+   "start": 4.447,
+   "end": 4.725
+  },
+  {
+   "text": "pabrik",
+   "start": 4.772,
+   "end": 5.016
+  },
+  {
+   "text": "di",
+   "start": 5.05,
+   "end": 5.097
+  },
+  {
+   "text": "sana.",
+   "start": 5.143,
+   "end": 5.712
+  }
+ ],
+ "s03": [
+  {
+   "text": "Makanya",
+   "start": 0.0,
+   "end": 0.325
+  },
+  {
+   "text": "kisahnya",
+   "start": 0.348,
+   "end": 0.662
+  },
+  {
+   "text": "mulai",
+   "start": 0.697,
+   "end": 0.894
+  },
+  {
+   "text": "akhir",
+   "start": 0.94,
+   "end": 1.149
+  },
+  {
+   "text": "1980-an.",
+   "start": 1.207,
+   "end": 2.297
+  },
+  {
+   "text": "Perusahaan",
+   "start": 2.856,
+   "end": 3.228
+  },
+  {
+   "text": "Singapura",
+   "start": 3.274,
+   "end": 3.704
+  },
+  {
+   "text": "membawa",
+   "start": 3.727,
+   "end": 4.029
+  },
+  {
+   "text": "Indomie",
+   "start": 4.087,
+   "end": 4.435
+  },
+  {
+   "text": "ke",
+   "start": 4.493,
+   "end": 4.586
+  },
+  {
+   "text": "Nigeria.",
+   "start": 4.644,
+   "end": 5.387
+  }
+ ],
+ "s04": [
+  {
+   "text": "Tapi",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "text": "orang",
+   "start": 0.267,
+   "end": 0.418
+  },
+  {
+   "text": "di",
+   "start": 0.441,
+   "end": 0.488
+  },
+  {
+   "text": "sana",
+   "start": 0.522,
+   "end": 0.72
+  },
+  {
+   "text": "belum",
+   "start": 0.766,
+   "end": 0.929
+  },
+  {
+   "text": "pernah",
+   "start": 0.964,
+   "end": 1.184
+  },
+  {
+   "text": "lihat",
+   "start": 1.219,
+   "end": 1.44
+  },
+  {
+   "text": "mi",
+   "start": 1.498,
+   "end": 1.567
+  },
+  {
+   "text": "instan.",
+   "start": 1.614,
+   "end": 2.067
+  },
+  {
+   "text": "Ada",
+   "start": 2.357,
+   "end": 2.543
+  },
+  {
+   "text": "yang",
+   "start": 2.577,
+   "end": 2.694
+  },
+  {
+   "text": "kabur,",
+   "start": 2.717,
+   "end": 3.135
+  },
+  {
+   "text": "mengira",
+   "start": 3.193,
+   "end": 3.495
+  },
+  {
+   "text": "disuguhi",
+   "start": 3.553,
+   "end": 3.936
+  },
+  {
+   "text": "cacing.",
+   "start": 3.982,
+   "end": 4.69
+  }
+ ],
+ "s05": [
+  {
+   "text": "Terus,",
+   "start": 0.0,
+   "end": 0.522
+  },
+  {
+   "text": "gimana",
+   "start": 0.557,
+   "end": 0.813
+  },
+  {
+   "text": "biar",
+   "start": 0.859,
+   "end": 0.987
+  },
+  {
+   "text": "orang",
+   "start": 1.045,
+   "end": 1.231
+  },
+  {
+   "text": "mau",
+   "start": 1.265,
+   "end": 1.335
+  },
+  {
+   "text": "coba?",
+   "start": 1.382,
+   "end": 1.881
+  },
+  {
+   "text": "Mi",
+   "start": 2.101,
+   "end": 2.229
+  },
+  {
+   "text": "dibagikan",
+   "start": 2.264,
+   "end": 2.682
+  },
+  {
+   "text": "gratis",
+   "start": 2.728,
+   "end": 2.984
+  },
+  {
+   "text": "di",
+   "start": 3.019,
+   "end": 3.077
+  },
+  {
+   "text": "keramaian,",
+   "start": 3.111,
+   "end": 3.692
+  },
+  {
+   "text": "dan",
+   "start": 3.773,
+   "end": 3.924
+  },
+  {
+   "text": "rasa",
+   "start": 3.982,
+   "end": 4.191
+  },
+  {
+   "text": "ayam",
+   "start": 4.249,
+   "end": 4.447
+  },
+  {
+   "text": "jadi",
+   "start": 4.505,
+   "end": 4.667
+  },
+  {
+   "text": "andalan.",
+   "start": 4.714,
+   "end": 5.48
+  }
+ ],
+ "s06": [
+  {
+   "text": "Pabriknya",
+   "start": 0.0,
+   "end": 0.372
+  },
+  {
+   "text": "di",
+   "start": 0.395,
+   "end": 0.453
+  },
+  {
+   "text": "mana?",
+   "start": 0.488,
+   "end": 0.824
+  },
+  {
+   "text": "Pertengahan",
+   "start": 0.987,
+   "end": 1.393
+  },
+  {
+   "text": "1990-an,",
+   "start": 1.44,
+   "end": 2.305
+  },
+  {
+   "text": "berdiri",
+   "start": 2.45,
+   "end": 2.798
+  },
+  {
+   "text": "di",
+   "start": 2.833,
+   "end": 2.902
+  },
+  {
+   "text": "Nigeria",
+   "start": 2.961,
+   "end": 3.297
+  },
+  {
+   "text": "sendiri,",
+   "start": 3.344,
+   "end": 3.889
+  },
+  {
+   "text": "patungan",
+   "start": 4.052,
+   "end": 4.47
+  },
+  {
+   "text": "dengan",
+   "start": 4.505,
+   "end": 4.737
+  },
+  {
+   "text": "pemilik",
+   "start": 4.795,
+   "end": 5.097
+  },
+  {
+   "text": "Indomie",
+   "start": 5.155,
+   "end": 5.515
+  },
+  {
+   "text": "dari",
+   "start": 5.55,
+   "end": 5.735
+  },
+  {
+   "text": "Indonesia.",
+   "start": 5.782,
+   "end": 6.594
+  }
+ ],
+ "s07": [
+  {
+   "text": "Hasilnya?",
+   "start": 0.0,
+   "end": 0.604
+  },
+  {
+   "text": "Sekarang",
+   "start": 0.859,
+   "end": 1.231
+  },
+  {
+   "text": "Nigeria",
+   "start": 1.265,
+   "end": 1.591
+  },
+  {
+   "text": "makan",
+   "start": 1.625,
+   "end": 1.823
+  },
+  {
+   "text": "sekitar",
+   "start": 1.858,
+   "end": 2.183
+  },
+  {
+   "text": "3",
+   "start": 2.241,
+   "end": 2.45
+  },
+  {
+   "text": "miliar",
+   "start": 2.496,
+   "end": 2.74
+  },
+  {
+   "text": "porsi",
+   "start": 2.798,
+   "end": 3.065
+  },
+  {
+   "text": "mi",
+   "start": 3.146,
+   "end": 3.251
+  },
+  {
+   "text": "instan",
+   "start": 3.32,
+   "end": 3.622
+  },
+  {
+   "text": "setahun.",
+   "start": 3.669,
+   "end": 4.168
+  },
+  {
+   "text": "Masuk",
+   "start": 4.458,
+   "end": 4.83
+  },
+  {
+   "text": "sepuluh",
+   "start": 4.876,
+   "end": 5.201
+  },
+  {
+   "text": "besar",
+   "start": 5.224,
+   "end": 5.445
+  },
+  {
+   "text": "dunia.",
+   "start": 5.468,
+   "end": 6.084
+  }
+ ],
+ "s08": [
+  {
+   "text": "Saking",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "text": "melekatnya,",
+   "start": 0.325,
+   "end": 0.848
+  },
+  {
+   "text": "mi",
+   "start": 0.964,
+   "end": 1.08
+  },
+  {
+   "text": "merek",
+   "start": 1.138,
+   "end": 1.335
+  },
+  {
+   "text": "apa",
+   "start": 1.393,
+   "end": 1.591
+  },
+  {
+   "text": "pun",
+   "start": 1.637,
+   "end": 1.823
+  },
+  {
+   "text": "di",
+   "start": 1.858,
+   "end": 1.916
+  },
+  {
+   "text": "sana",
+   "start": 1.95,
+   "end": 2.136
+  },
+  {
+   "text": "sering",
+   "start": 2.183,
+   "end": 2.392
+  },
+  {
+   "text": "disebut",
+   "start": 2.426,
+   "end": 2.775
+  },
+  {
+   "text": "Indomie.",
+   "start": 2.833,
+   "end": 3.483
+  }
+ ],
+ "s09": [
+  {
+   "text": "Bahkan",
+   "start": 0.0,
+   "end": 0.279
+  },
+  {
+   "text": "sejak",
+   "start": 0.313,
+   "end": 0.546
+  },
+  {
+   "text": "2008,",
+   "start": 0.604,
+   "end": 1.33
+  },
+  {
+   "text": "ada",
+   "start": 1.44,
+   "end": 1.614
+  },
+  {
+   "text": "penghargaan",
+   "start": 1.66,
+   "end": 2.078
+  },
+  {
+   "text": "anak",
+   "start": 2.136,
+   "end": 2.299
+  },
+  {
+   "text": "pemberani",
+   "start": 2.322,
+   "end": 2.728
+  },
+  {
+   "text": "bernama",
+   "start": 2.786,
+   "end": 3.181
+  },
+  {
+   "text": "Indomie",
+   "start": 3.239,
+   "end": 3.622
+  },
+  {
+   "text": "di",
+   "start": 3.646,
+   "end": 3.715
+  },
+  {
+   "text": "sana.",
+   "start": 3.762,
+   "end": 4.319
+  }
+ ],
+ "s10": [
+  {
+   "text": "Jadi",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "text": "Indomie",
+   "start": 0.279,
+   "end": 0.557
+  },
+  {
+   "text": "di",
+   "start": 0.592,
+   "end": 0.639
+  },
+  {
+   "text": "Nigeria",
+   "start": 0.685,
+   "end": 1.033
+  },
+  {
+   "text": "dibuat",
+   "start": 1.091,
+   "end": 1.37
+  },
+  {
+   "text": "di",
+   "start": 1.393,
+   "end": 1.451
+  },
+  {
+   "text": "Nigeria,",
+   "start": 1.509,
+   "end": 2.043
+  },
+  {
+   "text": "dan",
+   "start": 2.148,
+   "end": 2.299
+  },
+  {
+   "text": "dimasak",
+   "start": 2.345,
+   "end": 2.786
+  },
+  {
+   "text": "ala",
+   "start": 2.891,
+   "end": 3.053
+  },
+  {
+   "text": "Nigeria.",
+   "start": 3.111,
+   "end": 3.855
+  }
+ ],
+ "s10b": [
+  {
+   "text": "Pakai",
+   "start": 0.0,
+   "end": 0.244
+  },
+  {
+   "text": "telur",
+   "start": 0.267,
+   "end": 0.453
+  },
+  {
+   "text": "goreng,",
+   "start": 0.511,
+   "end": 0.906
+  },
+  {
+   "text": "dijual",
+   "start": 0.964,
+   "end": 1.265
+  },
+  {
+   "text": "di",
+   "start": 1.3,
+   "end": 1.358
+  },
+  {
+   "text": "kios",
+   "start": 1.405,
+   "end": 1.591
+  },
+  {
+   "text": "pinggir",
+   "start": 1.649,
+   "end": 1.881
+  },
+  {
+   "text": "jalan.",
+   "start": 1.927,
+   "end": 2.299
+  },
+  {
+   "text": "Wajar",
+   "start": 2.485,
+   "end": 2.833
+  },
+  {
+   "text": "dianggap",
+   "start": 2.891,
+   "end": 3.228
+  },
+  {
+   "text": "milik",
+   "start": 3.286,
+   "end": 3.46
+  },
+  {
+   "text": "sendiri.",
+   "start": 3.495,
+   "end": 4.133
+  }
+ ],
+ "s11": [
+  {
+   "text": "Jadi",
+   "start": 0.0,
+   "end": 0.221
+  },
+  {
+   "text": "kalau",
+   "start": 0.255,
+   "end": 0.43
+  },
+  {
+   "text": "ada",
+   "start": 0.488,
+   "end": 0.673
+  },
+  {
+   "text": "yang",
+   "start": 0.697,
+   "end": 0.789
+  },
+  {
+   "text": "bilang",
+   "start": 0.836,
+   "end": 1.091
+  },
+  {
+   "text": "Indomie",
+   "start": 1.149,
+   "end": 1.486
+  },
+  {
+   "text": "diekspor",
+   "start": 1.521,
+   "end": 1.892
+  },
+  {
+   "text": "ke",
+   "start": 1.939,
+   "end": 1.997
+  },
+  {
+   "text": "Nigeria,",
+   "start": 2.043,
+   "end": 2.589
+  },
+  {
+   "text": "jawab",
+   "start": 2.705,
+   "end": 2.914
+  },
+  {
+   "text": "aja:",
+   "start": 2.984,
+   "end": 3.297
+  },
+  {
+   "text": "justru",
+   "start": 3.402,
+   "end": 3.657
+  },
+  {
+   "text": "dilarang.",
+   "start": 3.704,
+   "end": 4.365
+  }
+ ],
+ "x01": [
+  {
+   "text": "Menurut",
+   "start": 0.0,
+   "end": 0.325
+  },
+  {
+   "text": "kalian,",
+   "start": 0.372,
+   "end": 0.615
+  },
+  {
+   "text": "Indomie",
+   "start": 0.662,
+   "end": 0.987
+  },
+  {
+   "text": "di",
+   "start": 1.022,
+   "end": 1.08
+  },
+  {
+   "text": "Nigeria",
+   "start": 1.115,
+   "end": 1.463
+  },
+  {
+   "text": "rasanya",
+   "start": 1.521,
+   "end": 1.811
+  },
+  {
+   "text": "sama",
+   "start": 1.846,
+   "end": 2.078
+  },
+  {
+   "text": "nggak",
+   "start": 2.101,
+   "end": 2.276
+  },
+  {
+   "text": "dengan",
+   "start": 2.322,
+   "end": 2.566
+  },
+  {
+   "text": "punya",
+   "start": 2.624,
+   "end": 2.833
+  },
+  {
+   "text": "kita?",
+   "start": 2.868,
+   "end": 3.193
+  },
+  {
+   "text": "Tulis",
+   "start": 3.355,
+   "end": 3.576
+  },
+  {
+   "text": "di",
+   "start": 3.611,
+   "end": 3.657
+  },
+  {
+   "text": "komentar.",
+   "start": 3.692,
+   "end": 4.319
+  }
+ ]
+}

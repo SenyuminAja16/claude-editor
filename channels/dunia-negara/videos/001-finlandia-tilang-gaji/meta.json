@@ -1,0 +1,76 @@
+{
+  "id": "001-finlandia-tilang-gaji",
+  "pillar": "dunia-negara",
+  "series": "fakta",
+  "status": "siap-upload",
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "001"
+  },
+  "title": {
+    "id": "Ngebut di Finlandia, Dendanya Bisa Rp2,4 Miliar"
+  },
+  "created": "2026-11-09",
+  "channels": {
+    "turis-apes": {
+      "language": "id",
+      "uploads": {
+        "youtube": {
+          "url": null,
+          "date": null
+        },
+        "facebook": {
+          "url": null,
+          "date": null
+        }
+      },
+      "metrics": {
+        "48h": {},
+        "7d": {}
+      }
+    }
+  },
+  "ulang_dari": "005-finlandia-denda-gaji",
+  "sudut_baru": "Turis Apes: Om Apes kena day-fine, pembanding denda ngebut UU LLAJ Rp500 rb, gaji UMR dimasukkan ke rumus Finlandia; versi EN 005 tidak pernah tayang (channel diarsip)",
+  "history": [
+    {
+      "date": "2026-11-09",
+      "status": "riset",
+      "note": "dibuat"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "naskah",
+      "note": "riset 12 klaim (semua kuat), hook TA-4"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "storyboard",
+      "note": "naskah ID 17 adegan, perkiraan 91 dtk, hook TA-4, 3 lelucon"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "review",
+      "note": "preview draft 114,6 dtk (mesin Turis Apes v1: tools/hf/turis.py)"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "review",
+      "note": "revisi pemilik: naskah ditulis ulang (tanpa rumus, lelucon dark + setup), preview v2 107,5 dtk"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "siap-upload",
+      "note": "disetujui pemilik (v3); final 112,9 dtk, QA PASS, paket final/turis-apes"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "siap-upload",
+      "note": "folder 007 → 001 (percobaan lama 001–006 diarsip ke arsip/2026-11-09-percobaan-dunia-negara-2)"
+    }
+  ],
+  "kode_topik": "AT (eks-EN 002, topik ulang dari 005)",
+  "topik": "Di Finlandia denda ngebut dihitung dari gaji tanpa batas atas (Rp2,4 miliar untuk satu pengusaha), sementara gaji UMR justru kena minimum."
+}

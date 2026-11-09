@@ -1,0 +1,53 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E2443B; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+    .ttl { color: #FFFFFF; -webkit-text-stroke: 14px #1D3557; paint-order: stroke fill; font-weight: 700; }
+    .emph { color: #1D3557; -webkit-text-stroke: 0; padding: 0 14px; background: #FFE66D; border-radius: 6px 18px 8px 20px; }
+    .src { color: #1D3557; opacity: 0.8; font-family: var(--font); font-size: 30px; }
+
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920">
+    <div class="stage" id="s04-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g transform="translate(50 590) rotate(-1.5 490.0 300.0)"><g id="s04-f">
+  <rect x="6" y="10" width="980" height="644" rx="6" fill="#000" opacity="0.18"/>
+  <rect x="0" y="0" width="980" height="644" rx="6" fill="#FFFFFF" stroke="#1D3557" stroke-width="3"/>
+  <clipPath id="s04-f-clip"><rect x="18" y="18" width="944" height="582"/></clipPath>
+  <g clip-path="url(#s04-f-clip)"><g id="s04-f-img"><image href="assets/foto/commons-jugansholmssundet-2022-07-31-image08.jpg" x="18" y="18" width="944" height="582" preserveAspectRatio="xMidYMid slice"/></g></g>
+  <text x="18" y="630" data-layout-ignore="1" font-family="Hand" font-weight="700" font-size="26" fill="#1D3557" opacity="0.75">Foto: Håkan Skogsjö · CC BY-SA 4.0</text>
+  <rect x="400.0" y="-22" width="180" height="46" fill="#FFE66D" opacity="0.92" transform="rotate(-3 490.0 0)"/><g transform="translate(960 52) rotate(4)"><rect x="-230" y="-34" width="230" height="62" rx="8" fill="#FFE66D" stroke="#1D3557" stroke-width="4"/><text x="-115" y="12" text-anchor="middle" font-family="Hand" font-weight="700" font-size="36" fill="#1D3557">FOTO ASLI</text></g>
+</g></g>
+  <g transform="translate(860 860)"><g id="s04-s"><circle r="92" fill="#FFFFFF" stroke="#E2443B" stroke-width="18"/><circle r="101" fill="none" stroke="#1D3557" stroke-width="4"/><text y="33" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="87" fill="#111">50</text></g></g>
+  <path id="s04-c" d="M730 864 C730 722.5 996.5 728.75 990 860 C987.4 997.5 743.0 991.25 740.4 835.0" fill="none" stroke="#E2443B" stroke-width="9" stroke-linecap="round" data-norough="1"/>
+  <g transform="translate(250 1080)"><g id="s04-sp"><rect x="-170" y="-60" width="340" height="120" rx="60" fill="#E2443B" stroke="#1D3557" stroke-width="6"/>
+    <text x="0" y="22" text-anchor="middle" font-family="Hand" font-weight="700" font-size="64" fill="#fff">82 km/jam</text></g></g>
+  <g transform="translate(540 760) rotate(-2)"><text id="s04-n" text-anchor="middle" font-family="Hand" font-weight="700" font-size="44" fill="#FFFFFF" stroke="#1D3557" stroke-width="7" paint-order="stroke fill" stroke-linejoin="round">Kepulauan Åland, Finlandia</text></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s04-t">{{T}} <span class="emph" id="s04-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s04-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s04-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s04-f-img", { scale: 1.0, transformOrigin: "55% 70%" }, { scale: 1.1, duration: D, ease: "none" }, 0);
+      tl.fromTo("#s04-n", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.3);
+      tl.fromTo("#s04-s", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, D * 0.45);
+      tl.fromTo("#s04-c", { drawSVG: "0% 0%" }, { drawSVG: "0% 100%", duration: 0.45, ease: "power2.out" }, D * 0.5);
+      tl.fromTo("#s04-sp", { scale: 2.3, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, D * 0.25);
+      tl.fromTo("#s04-sp", { x: 0 }, { x: 7, duration: 0.05, yoyo: true, repeat: 4, ease: "sine.inOut" }, D * 0.25 + 0.25);
+      tl.to("#s04-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s04"] = tl;
+    })();
+  </script>
+</template>

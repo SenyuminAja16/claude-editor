@@ -18,10 +18,10 @@ Template 8 beat (riset 2026-11-09, `reports/Framework struktur konten video pend
 | 8 | `bekal` | 55–60 | 84–90 | **Satu** kalimat yang enak diceritakan ulang, lalu **berhenti** (idealnya mengalir balik ke hook → ditonton ulang) | STEPPS, Hoyos |
 
 Tambahan opsional: `kuis` (jeda "menurutmu?" 1–1,5 dtk), `cta`. Timing = sintesis riset, disetel ulang lewat `/evaluasi`.
-- **Berhenti setelah jawaban:** ≤ 8 dtk dari akhir `jawaban` ke akhir video. Jangan tutup dengan nada sedih (−16% dibagikan).
-- **CTA (uji mulai putaran berikutnya):** tanpa CTA bersuara. Ajakan komentar → teks layar adegan outro **tanpa `vo`** (`"dur": 2`),
-  caption postingan, dan komentar sematan; atau lebur ke kalimat bekal ("Jadi kalau ada yang bilang…, tanya balik: …?").
-  Bandingkan 6 episode uji vs 6 episode lama lewat "viewed vs swiped" + rata-rata % ditonton (bukan views mentah — Shorts menghitung replay sejak Mar 2025).
+- **Berhenti setelah jawaban:** ≤ 8 dtk dari akhir `jawaban` ke akhir video, **di luar adegan CTA**. Jangan tutup dengan nada sedih (−16% dibagikan).
+- **CTA bersuara wajib** (pemilik 2026-11-09, review 001 Indomie): adegan `outro` (`beat`/`klaim` `"cta"`) diberi `vo` **satu kalimat** ajakan komentar
+  yang terkait isi video (mis. "Menurut kalian, …? Tulis di komentar."), ±4–5 dtk, teks layar ≤ 6 kata. Uji "tanpa CTA bersuara" dihentikan.
+  Ajakan yang sama juga di caption + komentar sematan. Satu ajakan saja (bukan tumpukan like-komen-share).
 - **Checklist manual** (tidak bisa dicek mesin): inti video bisa diucapkan dalam satu kalimat sebelum menulis; satu beat dirancang untuk kagum;
   tiap adegan melayani pertanyaan utama (fakta "seru tapi lepas" dibuang — *seductive details*); klaim abstrak diberi angka/gambar konkret.
 - **Per seri:** Mitos atau Fakta — vonis tetap ≤ dtk 5; `jawaban` = mekanismenya, jeda "menurutmu?" = `kuis`.
@@ -43,10 +43,14 @@ Tambahan opsional: `kuis` (jeda "menurutmu?" 1–1,5 dtk), `cta`. Timing = sinte
 
 ## Bahasa
 - **ID:** santai tapi rapi, kalimat pendek, boleh slang ringan sesuai profil channel. Bukan bahasa baku kaku.
+- **Sebut tempatnya, bukan "di sini" (ID):** Indonesia/daerah disebut namanya: "di Indonesia", "di Jakarta", "orang Surabaya".
+  "Di sini/sini" ambigu bagi penonton (pemilik 2026-11-09, video 001 Finlandia). `cek_naskah` memberi PERINGATAN.
 - **EN:** ditulis ulang untuk penonton global, bukan terjemahan harfiah. Contoh dan perbandingan boleh berbeda.
 - Satu kalimat narasi ≈ satu adegan/caption. Hindari kalimat > 15 kata.
 
 ## Riwayat perubahan
+- 2026-11-09 — sebut "di Indonesia"/nama daerah, bukan "di sini" (pemilik saat review 001 Finlandia: "jangan gunakan kata ganti disini").
+- 2026-11-09 — CTA bersuara kembali jadi default, uji tanpa CTA bersuara dihentikan (pemilik saat review 001 Indomie: "kok outro cta nya ngga ada?").
 - 2026-11-09 — template 8 beat + field `beat` + berhenti setelah jawaban + uji tanpa CTA bersuara (pemilik: "implementasikan" hasil riset struktur konten).
 - 2026-11-09 — pintu masuk dari penonton di 0–3 dtk + kalimat bekal di penutup (pemilik: "kenapa saya harus tahu ini").
 - 2026-11-07 — dibuat.

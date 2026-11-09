@@ -1,0 +1,87 @@
+{
+ "video": "/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/007-finlandia-tilang-gaji/renders/007-id.mp4",
+ "result": "PASS",
+ "checks": [
+  {
+   "status": "OK",
+   "check": "resolution",
+   "detail": "1080x1920"
+  },
+  {
+   "status": "OK",
+   "check": "video codec",
+   "detail": "h264"
+  },
+  {
+   "status": "OK",
+   "check": "pixel format",
+   "detail": "yuv420p"
+  },
+  {
+   "status": "OK",
+   "check": "fps",
+   "detail": "30"
+  },
+  {
+   "status": "OK",
+   "check": "constant fps",
+   "detail": "r=30 avg=30.000"
+  },
+  {
+   "status": "WARN",
+   "check": "keyframe gap",
+   "detail": "max 8.33s (15 keyframes)"
+  },
+  {
+   "status": "OK",
+   "check": "audio codec",
+   "detail": "aac"
+  },
+  {
+   "status": "OK",
+   "check": "sample rate",
+   "detail": "48000"
+  },
+  {
+   "status": "OK",
+   "check": "channels",
+   "detail": "2"
+  },
+  {
+   "status": "WARN",
+   "check": "duration",
+   "detail": "112.90s (limit 3-120s; >90 s may not post as a Facebook Reel via API)"
+  },
+  {
+   "status": "OK",
+   "check": "faststart",
+   "detail": "moov before mdat"
+  },
+  {
+   "status": "OK",
+   "check": "loudness",
+   "detail": "-14.4 LUFS (target -14)"
+  },
+  {
+   "status": "OK",
+   "check": "true peak",
+   "detail": "-2.2 dBTP (max -1)"
+  },
+  {
+   "status": "OK",
+   "check": "loudness range",
+   "detail": "3.7 LU"
+  },
+  {
+   "status": "OK",
+   "check": "silence",
+   "detail": "none"
+  },
+  {
+   "status": "OK",
+   "check": "black frames",
+   "detail": "none"
+  }
+ ],
+ "sheet": "/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/007-finlandia-tilang-gaji/renders/007-id.qa.png"
+}

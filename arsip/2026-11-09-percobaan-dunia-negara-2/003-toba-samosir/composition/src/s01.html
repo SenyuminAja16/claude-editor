@@ -1,0 +1,46 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s01" data-width="1080" data-height="1920">
+    <div class="stage" id="s01-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g id="s01-book"><rect x="110" y="640" width="860" height="600" rx="22" fill="#F6EFE3" stroke="#0B1D2E" stroke-width="6"/>
+    <line x1="540" y1="660" x2="540" y2="1220" stroke="#0B1D2E" stroke-width="4" opacity="0.3"/></g>
+  <g id="s01-fish">{{ICON "fluent:fish", 330, 820, 190}}</g>
+  <text id="s01-h1" x="330" y="1000" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="54" fill="#0B1D2E">ikan & janji</text>
+  <g id="s01-isl"><path d="M650 1090 Q700 1000 790 1010 Q870 1020 880 1090 Z" fill="#C9A66B" stroke="#0B1D2E" stroke-width="5"/></g>
+  <text id="s01-h2" x="765" y="880" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="58" fill="#0B1D2E">Samosir</text>
+  <path id="s01-w0" d="M140 1150 q50 -24 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0" fill="none" stroke="#5EEAD4" stroke-width="7" opacity="0.9"/><path id="s01-w1" d="M140 1114 q50 -24 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0" fill="none" stroke="#5EEAD4" stroke-width="7" opacity="0.7"/><path id="s01-w2" d="M140 1078 q50 -24 100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0 t100 0" fill="none" stroke="#5EEAD4" stroke-width="7" opacity="0.5"/>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s01-t">{{T}} <span class="emph" id="s01-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s01-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s01-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s01-book", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.5)" }, 0.0);
+      tl.fromTo("#s01-fish", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.5);
+      tl.fromTo("#s01-h1", { x: 0, y: 20, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 0.8);
+      tl.fromTo("#s01-w0", { x: -80, y: 30, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.7, ease: "power3.out" }, 1.8);
+      tl.fromTo("#s01-w1", { x: -80, y: 30, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.7, ease: "power3.out" }, 2.1);
+      tl.fromTo("#s01-w2", { x: -80, y: 30, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.7, ease: "power3.out" }, 2.4);
+      tl.fromTo("#s01-isl", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 2.8);
+      tl.fromTo("#s01-h2", { x: 0, y: 20, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 3.1);
+      tl.to("#s01-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s01"] = tl;
+    })();
+  </script>
+</template>

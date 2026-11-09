@@ -1,4 +1,4 @@
-# Bank topik — Tubuh & Sains (Ngeh Sains + Secretly Why)
+# Bank topik — Tubuh & Sains (Ngeh Sains)
 
 Rubrik & ambang: `guidelines/pemilihan-topik.md` (maks. 23; ≥ 18 produksi). Cek duplikat: `python3 tools/cek_duplikat.py --topik "…"`.
 Data permintaan: `tools/cek_topik.py`, 2026-11-07 (10 hasil teratas YouTube per kueri; **tanpa TikTok/IG** → skor C sementara).
@@ -8,7 +8,7 @@ Seri: **TT** = Tubuhmu Ternyata · **KK** (kode riset KM) = Kalau Kamu Mengalami
 
 ## Antrean per channel (rotasi TT → KK → MF di tiap channel, 1 video/hari/channel)
 
-**Model antrean (pemilik 2026-11-07):** tiap channel punya antrean sendiri; **default topik ID ≠ EN** walau pilar & seri sama (lebih banyak peluang viral). Satu topik untuk dua channel tetap boleh bila kuat di dua pasar (`new_video.py --bahasa id,en`). Topik yang meledak di satu channel → kandidat untuk channel lain (sudut & narasi baru). No = urutan tayang di channel itu, bukan nomor folder. Tandai baris yang sudah jadi video: `✓ videos/<NNN-slug>`.
+**Model antrean (2026-11-09):** studio fokus channel Indonesia; channel EN diarsip (`arsip/2026-11-09-channel-en/`). Satu antrean ID per pilar. Topik eks-EN ada di bagian "Kandidat eks-antrean EN" (skor ulang dulu). No = urutan tayang, bukan nomor folder. Tandai baris yang sudah jadi video: `✓ videos/<NNN-slug>`.
 
 ### Ngeh Sains (ID)
 | No | Seri | Kode | Topik | Skor | Alasan / catatan | Sudut menarik (opsional) |
@@ -20,7 +20,13 @@ Seri: **TT** = Tubuhmu Ternyata · **KK** (kode riset KM) = Kalau Kamu Mengalami
 | 005 | KK | KM4 | Air laut surut tiba-tiba: lari ke tempat tinggi (smong Simeulue / Tilly Smith) | 23 | tragedi 2004 → sudut hormat, tanpa visual korban | smong: pengetahuan lokal yang menyelamatkan hampir satu pulau; tanda alam yang bisa dipakai siapa saja ⚠️ |
 | 006 | MF | — | **kandidat baru** (isi lewat `/cari-topik`) | — | slot kosong setelah antrean dipisah per channel |  |
 
-### Secretly Why (EN)
+**Celah:** stok MF ≥ 18 paling tipis (MF1, MF3; MF11 Pepsi dipindah ke Asal-Usul Merek). Tiap pekan tambah ≥ 2 kandidat MF.
+**Ditahan / hati-hati:** pertolongan pertama (KM7 ular, KM10 tersedak, KM11 heatstroke) hanya dengan kutipan WHO/PMI/Kemenkes kata per kata; TT8 ketindihan (kepercayaan) → hormat.
+
+## Kandidat eks-antrean EN (channel Secretly Why diarsip 2026-11-09)
+**Bukan antrean.** Topik ini dipilih untuk penonton global. Boleh dipakai Ngeh Sains setelah skor ulang untuk pasar ID
+(rubrik `guidelines/pemilihan-topik.md`, H ≥ 2) + cek permintaan ID (`tools/cek_topik.py`); naskah ditulis baru, bukan terjemahan.
+
 | No | Seri | Kode | Topik | Skor | Alasan / catatan | Sudut menarik (opsional) |
 |---|---|---|---|---|---|---|
 | 001 | TT | TT9 | 11 hari tanpa tidur (Randy Gardner) | 20 | jangan menantang penonton meniru | otak "mencuci diri" saat tidur (sistem glimfatik) + microsleep, bukan sekadar rekor 11 hari ⚠️ |
@@ -29,9 +35,6 @@ Seri: **TT** = Tubuhmu Ternyata · **KK** (kode riset KM) = Kalau Kamu Mengalami
 | 004 | TT | — | **kandidat baru** (isi lewat `/cari-topik`) | — | slot kosong setelah antrean dipisah per channel |  |
 | 005 | KK | — | **kandidat baru** (isi lewat `/cari-topik`) | — | slot kosong setelah antrean dipisah per channel |  |
 | 006 | MF | MF10 | Gula bikin anak hiperaktif? Studi buta-ganda | 17+ | cek permintaan dulu; kalau < 18, ganti | efek harapan: orang tua *melihat* hiperaktif karena mengira anaknya makan gula ⚠️ |
-
-**Celah:** stok MF ≥ 18 paling tipis (MF1, MF3; MF11 Pepsi dipindah ke Asal-Usul Merek). Tiap pekan tambah ≥ 2 kandidat MF.
-**Ditahan / hati-hati:** pertolongan pertama (KM7 ular, KM10 tersedak, KM11 heatstroke) hanya dengan kutipan WHO/PMI/Kemenkes kata per kata; TT8 ketindihan (kepercayaan) → hormat.
 
 ## Skor lengkap
 | Kode | Seri | Janji topik (klaim belum diverifikasi) | Permintaan (YouTube) | Sumber awal | A | B | C | D | E | F | G | Total | Catatan sudut / risiko |
@@ -74,6 +77,7 @@ Seri: **TT** = Tubuhmu Ternyata · **KK** (kode riset KM) = Kalau Kamu Mengalami
 | MF8 | MF | Mata kedutan tanda mau dapat rezeki? | ID 564 + 476 rb; EN 1,03 jt | AAO / Cleveland Clinic [kandidat] | 2 | 1 | 1 | 2 | 1 | 1 | 2 | 13 | Kepercayaan → hormat; kompilasi |
 
 ## Riwayat perubahan
+- 2026-11-09 — fokus channel ID: antrean EN dipindah ke "Kandidat eks-antrean EN" (pemilik: "saya akan befokus kepada channel indonesia saja").
 - 2026-11-07 — antrean dipisah per channel, default topik ID ≠ EN; slot kosong untuk /cari-topik (pemilik: "walaupun tema sama topiknya berbeda").
 - 2026-11-07 — kolom "Sudut menarik (opsional)" di antrean (pemilik: isi harus menarik, tanpa aturan ketat).
 - 2026-11-07 — dibuat dari deep research `research_notes/Style bible pilar Sains dan Sejarah/kandidat_topik.md` (permintaan pemilik).

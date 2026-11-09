@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s05" data-width="1080" data-height="1920">
+    <div class="stage" id="s05-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g transform="translate(540 930) scale(0.95) rotate(-35)"><g id="s05-l">
+    <ellipse rx="420" ry="190" fill="#2B3E56" stroke="#F6EFE3" stroke-width="5"/>
+    <ellipse rx="370" ry="150" fill="#1F6F95"/>
+    <g id="s05-l-sam"><path d="M-250 -10 Q-200 -95 -40 -90 Q150 -80 230 -30 Q260 30 150 70 Q0 105 -140 80 Q-260 55 -250 -10 Z" fill="#C9A66B" stroke="#F6EFE3" stroke-width="5"/>
+      <path d="M-120 0 Q-40 -40 60 -10 Q120 10 160 0" fill="none" stroke="#7a9a5a" stroke-width="10" opacity="0.7"/></g>
+  </g></g>
+  <g transform="translate(560 900) rotate(-35)"><g id="s05-rul"><path d="M-330 230 L330 230" stroke="#FFD166" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-330 205 L-330 255 M330 205 L330 255" stroke="#FFD166" stroke-width="8" stroke-linecap="round"/>
+    <text y="300" text-anchor="middle" font-family="Mono" font-weight="700" font-size="52" fill="#FFD166">±100 km</text></g></g>
+  <g id="s05-tr"><g transform="translate(860 700)"><g data-icon="fluent:1st-place-medal"><g transform="rotate(0) scale(4.6875) translate(-16.0 -16.0)"><g fill="none"><path fill="#0074ba" d="m18.768 11.51l-5.22-8.58c-.34-.58-.95-.93-1.62-.93h-6.59c-1.45 0-2.36 1.56-1.65 2.82a16.7 16.7 0 0 0 5.43 5.78c.76.59 1.7.91 2.67.91z"/><path fill="#00a6ed" d="M26.658 2h-6.59c-.67 0-1.28.35-1.62.93l-5.22 8.58h6.99c.97 0 1.9-.32 2.67-.91c2.25-1.46 4.11-3.44 5.43-5.78c.7-1.26-.21-2.82-1.66-2.82"/><path fill="#ffb02e" d="M15.99 30c5.545 0 10.04-4.607 10.04-10.29S21.535 9.42 15.99 9.42S5.95 14.027 5.95 19.71S10.445 30 15.99 30"/><path fill="#6d4534" d="M14.076 16.041a1 1 0 0 1 1-1H16a1 1 0 0 1 1 1V23a1 1 0 1 1-2 0v-5.962a1 1 0 0 1-.924-.997"/><path fill="#fcd53f" d="M16 28.76c-2.36 0-4.58-.94-6.24-2.65a9.1 9.1 0 0 1-2.59-6.4c0-2.42.92-4.69 2.59-6.4a8.69 8.69 0 0 1 12.49 0c3.44 3.53 3.44 9.27 0 12.8c-1.68 1.71-3.9 2.65-6.25 2.65m-.01-16.87c-1.95 0-3.91.76-5.39 2.29a7.87 7.87 0 0 0-2.23 5.53c0 2.09.79 4.05 2.23 5.53a7.48 7.48 0 0 0 5.39 2.29c2.04 0 3.95-.81 5.39-2.29c2.97-3.05 2.97-8.01 0-11.06a7.46 7.46 0 0 0-5.39-2.29"/></g></g></g></g></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s05-t">Danau vulkanik <span class="emph" id="s05-e">TERBESAR</span></div><div class="src">Mongabay · detik</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = 4.49;
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s05-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s05-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s05-l", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.5)" }, 0.0);
+      tl.fromTo("#s05-rul", { scaleX: 0, transformOrigin: "50% 50%" }, { scaleX: 1, duration: 0.6, ease: "power2.out" }, 0.6);
+      tl.fromTo("#s05-tr", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(3)" }, 2.0);
+      tl.to("#s05-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s05"] = tl;
+    })();
+  </script>
+</template>

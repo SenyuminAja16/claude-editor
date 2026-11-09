@@ -1,0 +1,427 @@
+{
+  "episode": "001",
+  "pillar": "dunia-negara",
+  "series": "cuma-di-negara-ini",
+  "country": {
+    "iso2": "ng",
+    "num": "566",
+    "lat": 9.08,
+    "lon": 8.68,
+    "name_id": "Nigeria",
+    "name_en": "Nigeria"
+  },
+  "default_voice": {
+    "id": "id-pratama"
+  },
+  "voices": {
+    "en": {
+      "engine": "elevenlabs",
+      "voice_id": "q0IMILNRPxOgtBTS4taI",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.0
+    },
+    "id-pratama": {
+      "engine": "elevenlabs",
+      "voice_id": "q8qwd1jY2jS3AWOBeq25",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.1
+    }
+  },
+  "order": {
+    "id": [
+      "h00",
+      "h02",
+      "g01",
+      "s01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s08",
+      "s09",
+      "s10",
+      "s10b",
+      "s11",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "beat": "hook",
+      "dur": 5,
+      "vo": {
+        "id": "Kamu kira Indomie cuma punya kita? Di Nigeria, banyak yang yakin itu makanan mereka."
+      },
+      "text": {
+        "id": "Indomie punya",
+        "emph_id": "NIGERIA?",
+        "src_id": "VICE, 2017"
+      },
+      "klaim": [
+        1
+      ]
+    },
+    {
+      "id": "h02",
+      "beat": "hook",
+      "dur": 3,
+      "vo": {
+        "id": "Padahal Indomie dari Indonesia dilarang masuk ke sana."
+      },
+      "text": {
+        "id": "Dari Indonesia?",
+        "emph_id": "DILARANG MASUK",
+        "src_id": "NAFDAC via TheCable, 2023"
+      },
+      "klaim": [
+        4,
+        5
+      ]
+    },
+    {
+      "id": "g01",
+      "beat": "janji",
+      "type": "world",
+      "dur": 4.5,
+      "p": {
+        "v": 1
+      },
+      "vo": {
+        "id": "Ini Nigeria, negara di Afrika Barat, jauh sekali dari sini. Gimana mi dari dapur kita jadi makanan mereka?"
+      },
+      "text": {
+        "id": "Nigeria, Afrika Barat",
+        "src_id": "",
+        "stamp_id": "SELAYANG NIGERIA"
+      },
+      "klaim": "pertanyaan"
+    },
+    {
+      "id": "s01",
+      "beat": "kira",
+      "dur": 4,
+      "vo": {
+        "id": "Wajar kalau kita kira Indomie dikirim dari sini."
+      },
+      "text": {
+        "id": "Dikirim dari sini?",
+        "emph_id": "BUKAN"
+      },
+      "klaim": "pertanyaan"
+    },
+    {
+      "id": "s02",
+      "beat": "tapi",
+      "type": "doc",
+      "dur": 6.5,
+      "p": {
+        "head": {
+          "id": "DAFTAR LARANGAN IMPOR · NIGERIA"
+        },
+        "lines": {
+          "id": [
+            "Mi & spageti (HS 1902)",
+            "Hanya buatan lokal terdaftar",
+            "Impor: disita"
+          ]
+        },
+        "hl": 0,
+        "stamp": {
+          "id": "DILARANG"
+        }
+      },
+      "vo": {
+        "id": "Tapi di Nigeria, mi instan masuk daftar larangan impor. Yang boleh dijual cuma buatan pabrik di sana."
+      },
+      "text": {
+        "id": "Mi impor DILARANG",
+        "src_id": "Bea Cukai Nigeria · NAFDAC 2023 & 2025"
+      },
+      "klaim": [
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": "s03",
+      "beat": "maka",
+      "dur": 5,
+      "vo": {
+        "id": "Makanya kisahnya mulai akhir 1980-an. Perusahaan Singapura membawa Indomie ke Nigeria."
+      },
+      "say": {
+        "id": "Makanya kisahnya mulai akhir tahun delapan puluhan. Perusahaan Singapura membawa Indomie ke Nigeria."
+      },
+      "text": {
+        "id": "Akhir 1980-an",
+        "emph_id": "dibawa dari Singapura",
+        "src_id": "VICE 2017 · Wikipedia"
+      },
+      "klaim": [
+        8
+      ],
+      "type": "timeline",
+      "p": {
+        "nodes": [
+          {
+            "label": "1980-an",
+            "note": {
+              "id": "impor"
+            },
+            "hi": true
+          },
+          {
+            "label": "1990-an",
+            "note": {
+              "id": "pabrik"
+            }
+          },
+          {
+            "label": "kini",
+            "note": {
+              "id": "±3 miliar porsi"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "s04",
+      "beat": "maka",
+      "dur": 5,
+      "vo": {
+        "id": "Tapi orang di sana belum pernah lihat mi instan. Ada yang kabur, mengira disuguhi cacing."
+      },
+      "text": {
+        "id": "Dikira",
+        "emph_id": "CACING",
+        "src_id": "Tolaram via NTU, 2022"
+      },
+      "klaim": [
+        9
+      ]
+    },
+    {
+      "id": "s05",
+      "beat": "maka",
+      "dur": 5.5,
+      "vo": {
+        "id": "Terus, gimana biar orang mau coba? Mi dibagikan gratis di keramaian, dan rasa ayam jadi andalan."
+      },
+      "text": {
+        "id": "Biar orang mau coba",
+        "src_id": "NTU, 2022"
+      },
+      "klaim": [
+        10,
+        11
+      ],
+      "type": "list",
+      "p": {
+        "items": [
+          {
+            "text": {
+              "id": "Sampel gratis"
+            },
+            "icon": "fluent:wrapped-gift"
+          },
+          {
+            "text": {
+              "id": "Di keramaian"
+            },
+            "icon": "fluent:bus"
+          },
+          {
+            "text": {
+              "id": "Rasa ayam ±80%"
+            },
+            "icon": "fluent:poultry-leg"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s06",
+      "beat": "maka",
+      "dur": 5.5,
+      "vo": {
+        "id": "Pabriknya di mana? Pertengahan 1990-an, berdiri di Nigeria sendiri, patungan dengan pemilik Indomie dari Indonesia."
+      },
+      "say": {
+        "id": "Pabriknya di mana? Pertengahan tahun sembilan puluhan, berdiri di Nigeria sendiri, patungan dengan pemilik Indomie dari Indonesia."
+      },
+      "text": {
+        "id": "Pabrik di Nigeria",
+        "src_id": "NTU 2022 · Adexen"
+      },
+      "klaim": [
+        12,
+        13
+      ],
+      "type": "map",
+      "p": {
+        "iso": "ng",
+        "pins": [
+          {
+            "lon": 3.2,
+            "lat": 6.7,
+            "label": {
+              "id": "Ota"
+            }
+          },
+          {
+            "lon": 7.0,
+            "lat": 4.8,
+            "label": {
+              "id": "Port Harcourt"
+            }
+          },
+          {
+            "lon": 7.44,
+            "lat": 10.5,
+            "label": {
+              "id": "Kaduna"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "s07",
+      "beat": "twist",
+      "type": "counter",
+      "dur": 6,
+      "p": {
+        "to": 3,
+        "from": 0,
+        "decimals": 0,
+        "suffix": " miliar",
+        "unit": {
+          "id": "porsi mi instan per tahun, Nigeria 2023"
+        }
+      },
+      "vo": {
+        "id": "Hasilnya? Sekarang Nigeria makan sekitar 3 miliar porsi mi instan setahun. Masuk sepuluh besar dunia."
+      },
+      "say": {
+        "id": "Hasilnya? Sekarang Nigeria makan sekitar tiga miliar porsi mi instan setahun. Masuk sepuluh besar dunia."
+      },
+      "text": {
+        "id": "Porsi mi setahun",
+        "src_id": "WINA via BusinessDay, 2023"
+      },
+      "klaim": [
+        14
+      ]
+    },
+    {
+      "id": "s08",
+      "beat": "twist",
+      "dur": 4,
+      "vo": {
+        "id": "Saking melekatnya, mi merek apa pun di sana sering disebut Indomie."
+      },
+      "text": {
+        "id": "Semua mi =",
+        "emph_id": "INDOMIE",
+        "src_id": "VICE 2017 · The Guardian 2023"
+      },
+      "klaim": [
+        2
+      ]
+    },
+    {
+      "id": "s09",
+      "beat": "twist",
+      "dur": 5,
+      "vo": {
+        "id": "Bahkan sejak 2008, ada penghargaan anak pemberani bernama Indomie di sana."
+      },
+      "say": {
+        "id": "Bahkan sejak dua ribu delapan, ada penghargaan anak pemberani bernama Indomie di sana."
+      },
+      "text": {
+        "id": "Penghargaan anak",
+        "emph_id": "PEMBERANI",
+        "src_id": "Guardian Nigeria · AllAfrica 2025"
+      },
+      "klaim": [
+        18
+      ]
+    },
+    {
+      "id": "s10",
+      "beat": "jawaban",
+      "dur": 4,
+      "vo": {
+        "id": "Jadi Indomie di Nigeria dibuat di Nigeria, dan dimasak ala Nigeria."
+      },
+      "text": {
+        "id": "Dibuat & dimasak",
+        "emph_id": "ALA NIGERIA"
+      },
+      "klaim": [
+        1,
+        6
+      ]
+    },
+    {
+      "id": "s10b",
+      "beat": "jawaban",
+      "dur": 4,
+      "vo": {
+        "id": "Pakai telur goreng, dijual di kios pinggir jalan. Wajar dianggap milik sendiri."
+      },
+      "text": {
+        "id": "Satu Indomie,",
+        "emph_id": "satu telur",
+        "src_id": "OkayAfrica · The Culture Newspaper"
+      },
+      "klaim": [
+        17
+      ]
+    },
+    {
+      "id": "s11",
+      "beat": "bekal",
+      "dur": 5,
+      "vo": {
+        "id": "Jadi kalau ada yang bilang Indomie diekspor ke Nigeria, jawab aja: justru dilarang."
+      },
+      "text": {
+        "id": "Diekspor ke Nigeria?",
+        "emph_id": "JUSTRU DILARANG"
+      },
+      "klaim": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": "x01",
+      "beat": "cta",
+      "type": "outro",
+      "dur": 5,
+      "text": {
+        "id": "Rasanya sama? Tulis di komentar"
+      },
+      "klaim": "cta",
+      "vo": {
+        "id": "Menurut kalian, Indomie di Nigeria rasanya sama nggak dengan punya kita? Tulis di komentar."
+      }
+    }
+  ],
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "001"
+  },
+  "hook_bank": {
+    "id": "6"
+  }
+}

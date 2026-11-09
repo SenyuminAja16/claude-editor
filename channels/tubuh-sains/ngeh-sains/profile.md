@@ -1,6 +1,6 @@
 # Profil channel — Ngeh Sains (`@ngehsains`)
 
-Bahasa: **Indonesia** · Pilar: Tubuh & Sains · Channel saudara: Secretly Why (berbagi struktur, beda kulit).
+Bahasa: **Indonesia** · Pilar: Tubuh & Sains · Channel EN saudara (Secretly Why) diarsip 2026-11-09.
 Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md`. [T] bersumber · [U] usulan.
 
 ## Identitas
@@ -19,6 +19,7 @@ Status: **v1 (2026-11-07)** dari `reports/Style bible pilar Sains dan Sejarah.md
 - Tempo: ±120–135 kata untuk 50 dtk. **Suara brand: ElevenLabs Bian** (`1k39YpzqXZn52BgyLyGO`, `eleven_multilingual_v2`, speed 1.15) — pilihan pemilik 2026-11-07, dipakai otomatis oleh `init_comp.py` dari `channel.json`. Cadangan: Edge id-ID-ArdiNeural.
 
 ## Gaya visual channel — kulit "Stiker Kartun Pop"
+- **Sejak 2026-11-09:** kulit di bawah = kulit default seri. Seri **Kalau Kamu Mengalami Ini** memakai kulit **Night Scan** eks-Secretly Why (`../style-bible.md` → Keputusan 2026-11-09). Brand (handle, avatar, CTA, suara) tetap satu untuk semua seri.
 Lihat `../style-bible.md` §0. Pastel jenuh + garis anggur #2B1A4A, koral #FF5D73, kata aktif kuning #FFD23F (tanpa pill),
 Lilita One / Baloo 2, organ berwajah, maskot **Si Ngeh**, gerak memantul, ikon Fluent.
 
@@ -32,6 +33,7 @@ Lilita One / Baloo 2, organ berwajah, maskot **Si Ngeh**, gerak memantul, ikon F
 - Kepercayaan lokal (masuk angin, kerokan, ketindihan, kedutan) dibahas hormat.
 
 ## Riwayat perubahan
+- 2026-11-09 — channel EN diarsip; seri Kalau Kamu Mengalami Ini pakai kulit Night Scan (pemilik: "saya akan befokus kepada channel indonesia saja … style yang ada di channel inggris bisa di masukan semua ke channel indo"; per seri "sementara").
 - 2026-11-08 — varian A (logo & banner) dipilih pemilik ("oke yang A semua").
 - 2026-11-08 — brand dibuat: about.md (nama, deskripsi, 4 platform) + logo/banner/sampul/watermark dari ilustrasi Codex, tanpa nama seri (pemilik: "buatin versi channel yang lain dengan konsep yang sama").
 - 2026-11-07 — speed suara 1.05 → 1.15 (≈2.37 kata/dtk termasuk jeda) agar tempo sesuai target; diukur sebelum produksi percobaan.

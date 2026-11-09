@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Buat folder video baru dari channels/_template/video.
 
-Pemakaian: python3 tools/new_video.py <pilar> <seri> <slug> --bahasa id|en|id,en [--title "Judul ID"] [--title-en "Title EN"]
-  --bahasa id / en  = video satu channel (default kebijakan: topik ID dan EN berbeda)
-  --bahasa id,en    = satu topik untuk kedua channel (pengecualian: topik kuat di dua pasar)
-Contoh:    python3 tools/new_video.py dunia-negara aturan-teraneh longyearbyen-dilarang-mati --bahasa id
+Pemakaian: python3 tools/new_video.py <pilar> <seri> <slug> [--title "Judul ID"]
+  Sejak 2026-11-09 studio fokus channel Indonesia (channel EN diarsip di arsip/2026-11-09-channel-en/), jadi --bahasa default "id".
+  --bahasa en / id,en hanya jalan bila channel EN pilar itu dihidupkan lagi (channel.json ada di channels/<pilar>/).
+Contoh:    python3 tools/new_video.py dunia-negara aturan-teraneh longyearbyen-dilarang-mati
 Nomor folder unik per pilar; nomor episode tampil (stempel "No. 004") dihitung per channel → script.json "nomor".
 Juga menyiapkan composition/ (aset dasar + script.json kerangka) lewat tools/hf/init_comp.py.
 Lalu: isi script.json → tools/produce.sh --animatic <folder> → --preview → tools/produce.sh <folder>.
@@ -23,8 +23,8 @@ def main():
     ap.add_argument("--negara", default="", help="kode iso2, untuk cek duplikat topik")
     ap.add_argument("--ulang-dari", default="", help="NNN-slug episode lama bila topik sengaja diulang")
     ap.add_argument("--sudut-baru", default="", help="apa yang beda dari episode lama")
-    ap.add_argument("--bahasa", required=True, choices=["id", "en", "id,en", "en,id"],
-                    help="channel tujuan: id, en, atau id,en (satu topik dua channel)")
+    ap.add_argument("--bahasa", default="id", choices=["id", "en", "id,en", "en,id"],
+                    help="channel tujuan (default id; EN diarsip sejak 2026-11-09)")
     a = ap.parse_args()
     pil = CH / a.pilar
     if not (pil / "pilar.md").exists():
@@ -45,13 +45,16 @@ def main():
     langs = sorted(a.bahasa.split(","))
     chans = [c for c in (json.loads(p.read_text()) for p in sorted(pil.glob("*/channel.json"))) if c["language"] in langs]
     by_lang = {c["language"]: c for c in chans}
+    if missing := [l for l in langs if l not in by_lang]:
+        sys.exit(f"tidak ada channel aktif berbahasa {missing} di {a.pilar} (channel EN diarsip 2026-11-09: arsip/2026-11-09-channel-en/)")
     vids = pil / "videos"; vids.mkdir(exist_ok=True)
     nums = [int(m.group(1)) for p in vids.iterdir() if (m := re.match(r"(\d{3})-", p.name))]
     vid = f"{(max(nums) + 1 if nums else 1):03d}-{a.slug}"
-    # nomor episode per channel = 1 + jumlah video pilar ini yang sudah memuat bahasa itu
+    # nomor episode per CHANNEL = 1 + jumlah video pilar ini untuk channel itu (meta.json → channels.<slug>).
+    # Bukan per bahasa: channel baru (Turis Apes, rombak 2026-11-09) mulai dari 001 walau channel lama sebahasa punya video (temuan 001 Finlandia).
     def has(p, lang):
         m = json.loads((p / "meta.json").read_text()) if (p / "meta.json").exists() else {}
-        return lang in m.get("bahasa", ["id", "en"])
+        return by_lang[lang]["slug"] in m.get("channels", {})
     nomor = {l: f"{1 + sum(1 for p in vids.iterdir() if re.match(r'\d{3}-', p.name) and has(p, l)):03d}" for l in langs}
     dst = vids / vid
     shutil.copytree(CH / "_template" / "video", dst)

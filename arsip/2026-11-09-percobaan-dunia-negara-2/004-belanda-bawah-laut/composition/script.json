@@ -1,0 +1,340 @@
+{
+  "episode": "004",
+  "pillar": "dunia-negara",
+  "series": "cuma-di-negara-ini",
+  "country": {
+    "iso2": "nl",
+    "num": "528",
+    "lat": 52.13,
+    "lon": 5.29,
+    "name_id": "Belanda",
+    "name_en": "Netherlands"
+  },
+  "default_voice": {
+    "en": "en"
+  },
+  "voices": {
+    "en": {
+      "engine": "elevenlabs",
+      "voice_id": "q0IMILNRPxOgtBTS4taI",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.0
+    },
+    "id-pratama": {
+      "engine": "elevenlabs",
+      "voice_id": "q8qwd1jY2jS3AWOBeq25",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.1
+    }
+  },
+  "order": {
+    "en": [
+      "h00",
+      "h01",
+      "g01",
+      "s01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s08",
+      "s09",
+      "s10",
+      "s11",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "lang": "en",
+      "beat": "hook",
+      "dur": 4,
+      "vo": {
+        "en": "A quarter of the Netherlands is below sea level. You'd expect higher walls."
+      },
+      "text": {
+        "en": "Higher walls?",
+        "emph_en": "NOPE.",
+        "src_en": "PBL Netherlands"
+      },
+      "klaim": [
+        1
+      ]
+    },
+    {
+      "id": "h01",
+      "lang": "en",
+      "beat": "hook",
+      "dur": 3,
+      "vo": {
+        "en": "Instead, the Dutch are letting the water in. On purpose."
+      },
+      "text": {
+        "en": "Letting the",
+        "emph_en": "WATER IN"
+      },
+      "klaim": [
+        6,
+        8
+      ]
+    },
+    {
+      "id": "g01",
+      "type": "world",
+      "dur": 5,
+      "p": {
+        "v": 1
+      },
+      "beat": "janji",
+      "vo": {
+        "en": "Why would a country this low give land back to its rivers? Let's go."
+      },
+      "text": {
+        "en": "The Netherlands",
+        "src_en": "",
+        "stamp_en": "NETHERLANDS"
+      },
+      "klaim": [
+        6
+      ]
+    },
+    {
+      "id": "s01",
+      "beat": "kira",
+      "dur": 5,
+      "vo": {
+        "en": "For centuries the plan was simple. Water rises, build the dike higher."
+      },
+      "text": {
+        "en": "Water up,",
+        "emph_en": "DIKE UP"
+      },
+      "klaim": "transisi"
+    },
+    {
+      "id": "s02",
+      "beat": "tapi",
+      "dur": 5,
+      "vo": {
+        "en": "Then in 1953, a storm surge broke through. More than 1,800 people died."
+      },
+      "say": {
+        "en": "Then in nineteen fifty-three, a storm surge broke through. More than eighteen hundred people died."
+      },
+      "text": {
+        "en": "1953:",
+        "emph_en": "THE SEA BROKE IN",
+        "src_en": "Britannica · Zeeuwse Ankers"
+      },
+      "klaim": [
+        3
+      ]
+    },
+    {
+      "id": "s03",
+      "beat": "tapi",
+      "type": "timeline",
+      "dur": 5,
+      "p": {
+        "nodes": [
+          {
+            "label": "1953",
+            "note": {
+              "en": "the flood"
+            },
+            "hi": true
+          },
+          {
+            "label": "1997",
+            "note": {
+              "en": "Delta Works done"
+            }
+          }
+        ],
+        "v": 1
+      },
+      "vo": {
+        "en": "So they built the Delta Works. Giant dams and storm barriers, finished in 1997."
+      },
+      "say": {
+        "en": "So they built the Delta Works. Giant dams and storm barriers, finished in nineteen ninety-seven."
+      },
+      "text": {
+        "en": "The Delta Works",
+        "src_en": "Watersnoodmuseum"
+      },
+      "klaim": [
+        4
+      ]
+    },
+    {
+      "id": "s04",
+      "beat": "maka",
+      "dur": 5,
+      "vo": {
+        "en": "The sea was handled. But the next threat came from behind."
+      },
+      "text": {
+        "en": "Threat from",
+        "emph_en": "BEHIND",
+        "src_en": "Rijkswaterstaat"
+      },
+      "klaim": [
+        5
+      ]
+    },
+    {
+      "id": "s05",
+      "beat": "maka",
+      "type": "counter",
+      "dur": 5,
+      "p": {
+        "to": 250000,
+        "from": 0,
+        "decimals": 0,
+        "unit": {
+          "en": "people evacuated, 1995"
+        },
+        "v": 0
+      },
+      "vo": {
+        "en": "In 1995, the rivers rose so high that 250,000 people had to leave home."
+      },
+      "say": {
+        "en": "In nineteen ninety-five, the rivers rose so high that two hundred fifty thousand people had to leave home."
+      },
+      "text": {
+        "en": "1995: river flood",
+        "src_en": "Rijkswaterstaat 2026"
+      },
+      "klaim": [
+        5
+      ]
+    },
+    {
+      "id": "s06",
+      "beat": "maka",
+      "dur": 5.5,
+      "vo": {
+        "en": "Why's that a problem? Squeeze a river between dikes, and it just climbs higher."
+      },
+      "text": {
+        "en": "Squeeze a river,",
+        "emph_en": "IT CLIMBS"
+      },
+      "klaim": [
+        6
+      ]
+    },
+    {
+      "id": "s07",
+      "beat": "maka",
+      "dur": 4,
+      "vo": {
+        "en": "So they flipped the plan. It's called Room for the River."
+      },
+      "text": {
+        "en": "Room for",
+        "emph_en": "THE RIVER",
+        "src_en": "Rijkswaterstaat · OECD"
+      },
+      "klaim": [
+        6
+      ]
+    },
+    {
+      "id": "s08",
+      "beat": "twist",
+      "dur": 5.5,
+      "vo": {
+        "en": "Wait, it gets better. In Nijmegen, they moved a dike back 350 metres."
+      },
+      "say": {
+        "en": "Wait, it gets better. In Nijmegen, they moved a dike back three hundred fifty metres."
+      },
+      "text": {
+        "en": "Dike moved back",
+        "emph_en": "350 m",
+        "src_en": "OiEau · TU Delft"
+      },
+      "klaim": [
+        7
+      ]
+    },
+    {
+      "id": "s09",
+      "beat": "twist",
+      "dur": 5.5,
+      "vo": {
+        "en": "In the Noordwaard, they lowered a dike so farmland floods when the river overflows."
+      },
+      "text": {
+        "en": "Flooded",
+        "emph_en": "ON PURPOSE",
+        "src_en": "Dredging Today 2015"
+      },
+      "klaim": [
+        8
+      ]
+    },
+    {
+      "id": "s10",
+      "beat": "jawaban",
+      "dur": 5,
+      "vo": {
+        "en": "More space, lower water. In Nijmegen, about 35 centimetres lower."
+      },
+      "say": {
+        "en": "More space, lower water. In Nijmegen, about thirty-five centimetres lower."
+      },
+      "text": {
+        "en": "Space =",
+        "emph_en": "−35 cm",
+        "src_en": "OiEau case study"
+      },
+      "klaim": [
+        7
+      ]
+    },
+    {
+      "id": "s11",
+      "beat": "bekal",
+      "dur": 4,
+      "vo": {
+        "en": "Sometimes the best flood wall is a field you're willing to lose."
+      },
+      "text": {
+        "en": "The best wall:",
+        "emph_en": "A FIELD"
+      },
+      "klaim": [
+        8
+      ]
+    },
+    {
+      "id": "x01",
+      "type": "outro",
+      "beat": "cta",
+      "dur": 4.5,
+      "vo": {
+        "en": "Would you live next to a field that floods on purpose? Tell me in the comments."
+      },
+      "text": {
+        "en": "Would you live there?"
+      },
+      "klaim": "cta"
+    }
+  ],
+  "bahasa": [
+    "en"
+  ],
+  "nomor": {
+    "en": "001"
+  },
+  "hook_bank": {
+    "en": "4"
+  }
+}

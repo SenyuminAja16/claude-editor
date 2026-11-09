@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="h00" data-width="1080" data-height="1920">
+    <div class="stage" id="h00-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g transform="translate(540 990) rotate(-4) scale(1.0)"><g id="h00-t">
+  <rect x="-260" y="-200" width="520" height="400" rx="16" fill="#FFFFFF" stroke="#1D3557" stroke-width="7"/>
+  <rect x="-260" y="-200" width="520" height="80" rx="16" fill="#1D3557"/>
+  <text y="-145" text-anchor="middle" font-family="Mono" font-weight="700" font-size="36" fill="#FFFFFF" letter-spacing="3">SPEEDING TICKET</text>
+  <g fill="#A7B0BC"><rect x="-210" y="-80" width="300" height="18" rx="9"/><rect x="-210" y="-40" width="220" height="18" rx="9"/></g>
+  <text y="120" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="104" fill="#D62828">€121,000</text>
+</g></g>
+  <g id="h00-car">{{ICON "fluent:police-car-light", 860, 720, 150}}</g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="h00-t">{{T}} <span class="emph" id="h00-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#h00-e", { scale: 1.25, transformOrigin: "0% 60%" }, { scale: 1, duration: 0.35, ease: "back.out(3)" }, 0.05);
+      tl.fromTo("#h00-car", { rotation: -12 }, { rotation: 12, duration: 0.15, yoyo: true, repeat: 7, transformOrigin: "50% 100%" }, 0.1);
+      tl.fromTo("#h00-t", { scale: 1, transformOrigin: "50% 50%" }, { scale: 1.06, duration: 0.2, yoyo: true, repeat: 1 }, 1.4);
+      tl.fromTo("#h00-t", { x: 0 }, { x: 8, duration: 0.05, yoyo: true, repeat: 4, ease: "sine.inOut" }, 2.2);
+      tl.to("#h00-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["h00"] = tl;
+    })();
+  </script>
+</template>

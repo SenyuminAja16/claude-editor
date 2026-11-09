@@ -35,13 +35,15 @@ def sources():
     r = vid / "research.md"
     if not r.exists():
         return []
-    urls = re.findall(r"https?://[^\s)>\]|]+", r.read_text())
+    txt = r.read_text()
+    txt = txt.split("## Dibuang")[0]          # hanya bagian Klaim (bukan sumber fakta yang dibuang)
+    urls = re.findall(r"https?://[^\s)>\]|]+", txt)
     seen = []
     for u in urls:
         u = u.rstrip(".,;")
         if u not in seen:
             seen.append(u)
-    return seen[:8]
+    return seen[:15]                         # semua sumber klaim (001 Finlandia: batas 8 memotong sumber UU LLAJ)
 
 
 for lang in langs:
@@ -64,21 +66,31 @@ for lang in langs:
                     str(out / "thumbnail.jpg")], check=True)
     title = meta.get("title", {}).get(lang, "")
     hook = next((s["vo"][lang] for s in cfg["scenes"] if s["id"] == first["id"]), "")
+    # CTA bersuara outro = ajakan di caption + komentar sematan (guidelines/naskah-dan-hook.md)
+    cta = next((s["vo"].get(lang, "") for s in cfg["scenes"] if s.get("klaim") == "cta" or s.get("beat") == "cta"), "")
     cname = country.get("name_" + lang, "")
     base = {"id": [tag(ch["name"]), tag(cname) if cname else "", "#faktaunik", "#faktadunia"],
             "en": [tag(ch["name"]), tag(cname) if cname else "", "#didyouknow", "#travelfacts"]}[lang]
     tags = meta.get("hashtags", {}).get(lang) or [t for t in base if t]
     srcs = sources()
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
+    from foto_lisensi import kredit_lines   # kredit foto/video berlisensi (assets/foto/foto.json)
+    fotos = kredit_lines(vid)
     mb = (out / "video.mp4").stat().st_size / 1e6
     L = {"id": {"src": "Sumber", "note": "Catatan unggah", "ai": "Narasi memakai suara sintetis (TTS): ikuti label AI tiap platform."},
          "en": {"src": "Sources", "note": "Upload notes", "ai": "Narration uses a synthetic (TTS) voice: follow each platform's AI label rule."}}[lang]
+    # platform aktif dari channel.json → platforms (tanpa daftar = 4 platform); Turis Apes: YouTube + Facebook saja
+    SOC = {"tiktok": "TikTok", "instagram": "Instagram Reels", "facebook": "Facebook Reels"}
+    social = [k for k in SOC if k in (ch.get("platforms") or SOC)]
     md = [f"# Upload — {ch['name']} ({ch['handle']}) · {meta['id']}", "",
           "> Dibuat otomatis oleh `tools/hf/upload_pack.py`. **Cek dan sunting sebelum unggah.**", "",
           f"- File: `video.mp4` ({mb:.1f} MB, {b['total']:.1f} dtk) · `captions.srt` · `thumbnail.jpg` (frame {at} dtk)",
           f"- Judul (≤ 60 karakter ideal): **{title}** ({len(title)} karakter)", "",
-          "## YouTube Shorts", f"Judul: {title}", "", "Deskripsi:", "```", hook, "", " ".join(tags), "",
-          f"{L['src']}:", *[f"- {u}" for u in srcs], "```", "",
-          "## TikTok / Instagram Reels / Facebook Reels", "Caption:", "```", f"{hook} {' '.join(tags)}", "```", "",
+          "## YouTube Shorts", f"Judul: {title}", "", "Deskripsi:", "```", hook, *(["", cta] if cta else []), "", " ".join(tags), "",
+          f"{L['src']}:", *[f"- {u}" for u in srcs], *(["", "Foto/video:", *fotos] if fotos else []), "```", "",
+          *(["## " + " / ".join(SOC[k] for k in social), "Caption:", "```", hook, *([cta] if cta else []), " ".join(tags), "```",
+             "> Facebook: tambah 1–2 kalimat penjelasan fakta (penonton FB lebih tua, profile.md).", ""] if social else []),
+          *(["## Komentar sematan", "```", cta, "```", ""] if cta else []),
           f"## {L['note']}",
           f"- {L['ai']}",
           "- Jadwal tidak bersamaan dengan channel saudara (lihat profile.md). Tanpa #fyp/#viral/#Shorts.",

@@ -9,3 +9,4 @@ THEME = K["theme"]("ms", {"id": "MISTERI SEJARAH", "en": "UNSOLVED HISTORY"}, "l
 _mystery = ("mystery", "suspense", "detective", "eerie", "lost-memories", "atmosphere")
 THEME["music_pool"] = [f for f in K["pool"]("sj") + K["pool"]("tm") if any(w in f for w in _mystery)]
 THEME["outro"] = "casefile"   # penutup per seri (tools/hf/scenes.py OUTRO_KINDS)
+THEME["skin"] = "en"   # channel ID memakai kulit Engraved Storybook eks-Kronika Tales (keputusan 2026-11-09, sementara per seri)

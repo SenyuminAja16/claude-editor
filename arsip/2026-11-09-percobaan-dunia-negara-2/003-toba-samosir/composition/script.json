@@ -1,0 +1,368 @@
+{
+  "episode": "003",
+  "pillar": "dunia-negara",
+  "series": "tempat-misterius",
+  "country": {
+    "iso2": "id",
+    "num": "360",
+    "lat": 2.62,
+    "lon": 98.83,
+    "name_id": "Danau Toba",
+    "name_en": "Lake Toba"
+  },
+  "default_voice": {
+    "id": "id-pratama"
+  },
+  "voices": {
+    "en": {
+      "engine": "elevenlabs",
+      "voice_id": "q0IMILNRPxOgtBTS4taI",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.0
+    },
+    "id-pratama": {
+      "engine": "elevenlabs",
+      "voice_id": "q8qwd1jY2jS3AWOBeq25",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.1
+    }
+  },
+  "order": {
+    "id": [
+      "h00",
+      "h01",
+      "g01",
+      "s01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s08",
+      "s09",
+      "s10",
+      "s11",
+      "s12",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "beat": "hook",
+      "dur": 3.5,
+      "vo": {
+        "id": "Pulau Samosir di Danau Toba ternyata bukan pulau biasa."
+      },
+      "text": {
+        "id": "Samosir",
+        "emph_id": "BUKAN pulau biasa"
+      },
+      "klaim": [
+        4
+      ]
+    },
+    {
+      "id": "h01",
+      "beat": "hook",
+      "dur": 4,
+      "vo": {
+        "id": "Dulu, tanah yang kamu injak di sana ada di dasar danau."
+      },
+      "text": {
+        "id": "Dulu di",
+        "emph_id": "DASAR DANAU",
+        "src_id": "de Silva dkk. 2015"
+      },
+      "klaim": [
+        5
+      ]
+    },
+    {
+      "id": "g01",
+      "beat": "janji",
+      "type": "world",
+      "dur": 5.5,
+      "p": {
+        "v": 1
+      },
+      "vo": {
+        "id": "Ini Danau Toba di Sumatra Utara. Gimana dasar danau bisa naik jadi pulau? Dan kenapa ceritanya belum selesai?"
+      },
+      "text": {
+        "id": "Danau Toba",
+        "src_id": "",
+        "stamp_id": "TOBA"
+      },
+      "klaim": [
+        4,
+        8
+      ]
+    },
+    {
+      "id": "s01",
+      "beat": "kira",
+      "dur": 5,
+      "vo": {
+        "id": "Kita kenal legendanya. Toba melanggar janji, air meluap, dan Samosir jadi pulau."
+      },
+      "text": {
+        "id": "Legenda",
+        "emph_id": "DANAU TOBA",
+        "src_id": "cerita rakyat Batak"
+      },
+      "klaim": [
+        11
+      ]
+    },
+    {
+      "id": "s02",
+      "beat": "tapi",
+      "dur": 3.5,
+      "vo": {
+        "id": "Tapi geologi punya versi lain. Anehnya, sama-sama soal air."
+      },
+      "text": {
+        "id": "Versi",
+        "emph_id": "GEOLOGI"
+      },
+      "klaim": "transisi"
+    },
+    {
+      "id": "s03",
+      "beat": "tapi",
+      "dur": 4.5,
+      "vo": {
+        "id": "Sekitar 74.000 tahun lalu, Gunung Toba meletus super dahsyat."
+      },
+      "say": {
+        "id": "Sekitar tujuh puluh empat ribu tahun lalu, Gunung Toba meletus super dahsyat."
+      },
+      "text": {
+        "id": "74.000 tahun lalu:",
+        "emph_id": "LETUSAN SUPER",
+        "src_id": "Mucek dkk. 2017"
+      },
+      "klaim": [
+        1
+      ]
+    },
+    {
+      "id": "s04",
+      "beat": "maka",
+      "dur": 4.5,
+      "vo": {
+        "id": "Gunungnya runtuh jadi lubang raksasa, lalu terisi air jadi danau."
+      },
+      "text": {
+        "id": "Runtuh jadi",
+        "emph_id": "KALDERA",
+        "src_id": "de Silva dkk. 2015"
+      },
+      "klaim": [
+        1
+      ]
+    },
+    {
+      "id": "s05",
+      "beat": "maka",
+      "dur": 4.5,
+      "vo": {
+        "id": "Panjangnya sekitar 100 kilometer. Danau vulkanik terbesar di dunia."
+      },
+      "say": {
+        "id": "Panjangnya sekitar seratus kilometer. Danau vulkanik terbesar di dunia."
+      },
+      "text": {
+        "id": "Danau vulkanik",
+        "emph_id": "TERBESAR",
+        "src_id": "Mongabay · detik"
+      },
+      "klaim": [
+        2
+      ]
+    },
+    {
+      "id": "s06",
+      "beat": "maka",
+      "dur": 5,
+      "vo": {
+        "id": "Tapi magma di bawahnya belum habis. Pelan-pelan, dia mendorong dasar danau ke atas."
+      },
+      "text": {
+        "id": "Magma",
+        "emph_id": "MENDORONG",
+        "src_id": "Mucek dkk. 2017"
+      },
+      "klaim": [
+        4,
+        8
+      ]
+    },
+    {
+      "id": "s07",
+      "beat": "maka",
+      "dur": 5,
+      "vo": {
+        "id": "Buktinya apa? Lumpur dasar danau ditemukan di bukit Samosir, setinggi sekitar 1.600 meter."
+      },
+      "say": {
+        "id": "Buktinya apa? Lumpur dasar danau ditemukan di bukit Samosir, setinggi sekitar seribu enam ratus meter."
+      },
+      "text": {
+        "id": "Lumpur danau di",
+        "emph_id": "±1.600 m",
+        "src_id": "de Silva dkk. 2015"
+      },
+      "klaim": [
+        5
+      ]
+    },
+    {
+      "id": "s08",
+      "beat": "maka",
+      "type": "counter",
+      "dur": 5,
+      "p": {
+        "to": 700,
+        "from": 0,
+        "decimals": 0,
+        "suffix": " m",
+        "unit": {
+          "id": "Samosir terangkat"
+        },
+        "v": 0
+      },
+      "vo": {
+        "id": "Padahal permukaan danaunya cuma sekitar 900 meter. Artinya Samosir naik kira-kira 700 meter."
+      },
+      "say": {
+        "id": "Padahal permukaan danaunya cuma sekitar sembilan ratus meter. Artinya Samosir naik kira-kira tujuh ratus meter."
+      },
+      "text": {
+        "id": "Naik",
+        "emph_id": "±700 METER",
+        "src_id": "de Silva dkk. 2015 · Mucek dkk. 2017"
+      },
+      "klaim": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "s09",
+      "beat": "maka",
+      "type": "timeline",
+      "dur": 5,
+      "p": {
+        "nodes": [
+          {
+            "label": "74.000",
+            "note": {
+              "id": "letusan super"
+            }
+          },
+          {
+            "label": "33.000",
+            "note": {
+              "id": "Samosir mulai naik"
+            }
+          },
+          {
+            "label": "8.000",
+            "note": {
+              "id": "Tuktuk muncul"
+            },
+            "hi": true
+          }
+        ],
+        "v": 1
+      },
+      "vo": {
+        "id": "Bahkan Tuktuk, yang sekarang ramai turis, baru muncul dari air sekitar 8.000 tahun lalu."
+      },
+      "say": {
+        "id": "Bahkan Tuktuk, yang sekarang ramai turis, baru muncul dari air sekitar delapan ribu tahun lalu."
+      },
+      "text": {
+        "id": "Tuktuk muncul",
+        "emph_id": "8.000 TH LALU",
+        "src_id": "Mucek dkk. 2017"
+      },
+      "klaim": [
+        6,
+        7
+      ]
+    },
+    {
+      "id": "s10",
+      "beat": "twist",
+      "dur": 5,
+      "vo": {
+        "id": "Tapi tunggu. Gunung Toba belum mati. Kata peneliti, sistem magmanya masih hidup sampai sekarang."
+      },
+      "text": {
+        "id": "Toba",
+        "emph_id": "BELUM MATI",
+        "src_id": "Mucek dkk. 2017"
+      },
+      "klaim": [
+        8
+      ]
+    },
+    {
+      "id": "s11",
+      "beat": "jawaban",
+      "dur": 4.5,
+      "vo": {
+        "id": "Jadi Samosir bukan pulau yang terpisah. Dia dasar danau yang didorong magma naik."
+      },
+      "text": {
+        "id": "Samosir =",
+        "emph_id": "DASAR DANAU NAIK"
+      },
+      "klaim": [
+        4,
+        6
+      ]
+    },
+    {
+      "id": "s12",
+      "beat": "bekal",
+      "dur": 4,
+      "vo": {
+        "id": "Kalau nanti ke Samosir, ingat. Kamu berdiri di atas dasar danau purba."
+      },
+      "text": {
+        "id": "Kamu berdiri di",
+        "emph_id": "DASAR DANAU"
+      },
+      "klaim": [
+        5
+      ]
+    },
+    {
+      "id": "x01",
+      "beat": "cta",
+      "type": "outro",
+      "dur": 4,
+      "vo": {
+        "id": "Kalian sudah pernah ke Samosir? Tulis di komentar."
+      },
+      "text": {
+        "id": "Pernah ke Samosir?"
+      },
+      "klaim": "cta"
+    }
+  ],
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "003"
+  },
+  "hook_bank": {
+    "id": "2"
+  }
+}

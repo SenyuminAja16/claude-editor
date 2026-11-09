@@ -1,0 +1,387 @@
+{
+  "episode": "001",
+  "pillar": "dunia-negara",
+  "series": "fakta",
+  "country": {
+    "iso2": "fi",
+    "num": "246",
+    "lat": 60.17,
+    "lon": 24.94,
+    "name_id": "Finlandia",
+    "name_en": "Finland"
+  },
+  "default_voice": {
+    "id": "id-putra"
+  },
+  "voices": {
+    "id-putra": {
+      "engine": "elevenlabs",
+      "voice_id": "RWiGLY9uXI70QL540WNd",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.05
+    }
+  },
+  "order": {
+    "id": [
+      "h00",
+      "s01",
+      "s01b",
+      "s02",
+      "s03",
+      "g01",
+      "s04",
+      "s05",
+      "s05b",
+      "s06",
+      "s08",
+      "s09",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "beat": "hook",
+      "lang": "id",
+      "dur": 6.0,
+      "vo": {
+        "id": "Rp2,4 miliar. Itu denda ngebut satu orang di Finlandia. Serius."
+      },
+      "say": {
+        "id": "Dua koma empat miliar rupiah. Itu denda ngebut satu orang di Finlandia. Serius."
+      },
+      "text": {
+        "id": "Rp2,4 MILIAR",
+        "emph_id": "= TILANG?!"
+      },
+      "klaim": [
+        1,
+        10
+      ],
+      "visual": "Om Apes kaget, kertas tilang memanjang sampai lantai."
+    },
+    {
+      "id": "s01",
+      "beat": "janji",
+      "dur": 6.5,
+      "vo": {
+        "id": "Masalahnya, Om Apes baru sewa mobil di Helsinki. Dan dia nyetir pakai gaya Indonesia."
+      },
+      "text": {
+        "id": "Nyetir di Helsinki",
+        "emph_id": "GAYA INDONESIA"
+      },
+      "klaim": "transisi",
+      "visual": "SETUP lelucon 1. Foto bandara Helsinki; Om Apes memegang setir doodle, topi tertiup, garis kecepatan; catatan 'GAS TERUS!'."
+    },
+    {
+      "id": "s01b",
+      "beat": "janji",
+      "text": {
+        "id": "Lampu kuning?",
+        "emph_id": "GAS."
+      },
+      "klaim": "transisi",
+      "visual": "LELUCON 1 (kebiasaan di Indonesia, blak-blakan): tiga baris ikon — lampu lalu lintas → GAS, sein kiri → belok KANAN, klakson → SALAM.",
+      "vo": {
+        "id": "Lampu kuning? Gas. Sein kiri? Belok kanan. Klakson? Pengganti salam."
+      },
+      "dur": 5.0
+    },
+    {
+      "id": "s02",
+      "beat": "janji",
+      "dur": 4.0,
+      "vo": {
+        "id": "Belum lima menit, Om Apes sudah disetop polisi."
+      },
+      "text": {
+        "id": "Belum 5 menit,",
+        "emph_id": "DISETOP!"
+      },
+      "klaim": "transisi",
+      "visual": "PUNCHLINE lelucon 1. Ikon lampu polisi berkedip, tangan doodle 'STOP'; Om Apes kaget berkeringat. Tanpa seragam/logo."
+    },
+    {
+      "id": "s03",
+      "beat": "kira",
+      "dur": 7.5,
+      "vo": {
+        "id": "Tenang, Om. Di Indonesia, denda ngebut paling mahal lima ratus ribu. Sultan atau bukan, sama."
+      },
+      "say": {
+        "id": "Tenang, Om. Di Indonesia, denda ngebut paling mahal lima ratus ribu rupiah. Sultan atau bukan, sama."
+      },
+      "text": {
+        "id": "Di Indonesia: maks.",
+        "emph_id": "Rp500 RIBU",
+        "src_id": "UU 22/2009 Pasal 287 (5)"
+      },
+      "klaim": [
+        7
+      ],
+      "visual": "Foto Jakarta + kertas tilang Rp500.000; Om Apes lega (senyum)."
+    },
+    {
+      "id": "g01",
+      "beat": "tapi",
+      "type": "world",
+      "p": {
+        "v": 0
+      },
+      "dur": 5.0,
+      "vo": {
+        "id": "Sayangnya, ini Finlandia. Di sana, besar denda ikut besar gaji kamu."
+      },
+      "text": {
+        "id": "Finlandia",
+        "src_id": "Kementerian Kehakiman Finlandia",
+        "stamp_id": "SERIUS?!"
+      },
+      "klaim": [
+        3
+      ]
+    },
+    {
+      "id": "s04",
+      "beat": "maka",
+      "dur": 9.5,
+      "vo": {
+        "id": "Tahun 2023, seorang pengusaha ngebut 82 kilometer per jam di jalan yang batasnya 50."
+      },
+      "say": {
+        "id": "Tahun dua ribu dua puluh tiga, seorang pengusaha ngebut delapan puluh dua kilometer per jam di jalan yang batasnya lima puluh."
+      },
+      "text": {
+        "id": "82 di zona",
+        "emph_id": "50 KM/JAM",
+        "src_id": "Yle, 2023"
+      },
+      "klaim": [
+        1
+      ],
+      "visual": "FOTO ASLI jalan Åland + rambu 50 dilingkari."
+    },
+    {
+      "id": "s05",
+      "beat": "maka",
+      "dur": 6.0,
+      "vo": {
+        "id": "Dendanya 121 ribu euro. Sekitar dua koma empat miliar rupiah."
+      },
+      "say": {
+        "id": "Dendanya seratus dua puluh satu ribu euro. Sekitar dua koma empat miliar rupiah."
+      },
+      "text": {
+        "id": "€121.000",
+        "emph_id": "± Rp2,4 MILIAR",
+        "src_id": "Yle, 2023 · kurs ECB"
+      },
+      "klaim": [
+        1,
+        10
+      ],
+      "visual": "Penghitung angka melonjak; Om Apes kaget."
+    },
+    {
+      "id": "s05b",
+      "beat": "maka",
+      "dur": 4.0,
+      "vo": {
+        "id": "Komentarnya santai: semoga uangnya dipakai buat layanan kesehatan."
+      },
+      "text": {
+        "id": "“Semoga buat",
+        "emph_id": "LAYANAN KESEHATAN”",
+        "src_id": "Yle, 2023"
+      },
+      "klaim": [
+        1
+      ],
+      "visual": "Kartu kutipan + ikon rumah sakit; Om Apes memeluk dompetnya, mata tertutup ngeri."
+    },
+    {
+      "id": "s06",
+      "beat": "maka",
+      "dur": 6.5,
+      "vo": {
+        "id": "Aturannya simpel. Makin kaya, makin mahal. Makin ngebut, makin mahal. Batas atasnya? Nggak ada."
+      },
+      "text": {
+        "id": "Makin kaya =",
+        "emph_id": "MAKIN MAHAL",
+        "src_id": "Oikeus.fi · Statistics Finland"
+      },
+      "klaim": [
+        3,
+        4,
+        5
+      ],
+      "visual": "Dua baris ikon: kantong uang → mahal, mobil balap → mahal; stempel TANPA BATAS."
+    },
+    {
+      "id": "s08",
+      "beat": "maka",
+      "type": "timeline",
+      "p": {
+        "nodes": [
+          {
+            "label": "< 1921",
+            "note": {
+              "id": "denda tetap"
+            }
+          },
+          {
+            "label": "1921",
+            "note": {
+              "id": "ikut gaji"
+            },
+            "hi": true
+          }
+        ],
+        "v": 0
+      },
+      "dur": 8.0,
+      "vo": {
+        "id": "Kenapa begitu? Sejak 1921, denda yang sama dianggap terlalu ringan buat orang kaya."
+      },
+      "say": {
+        "id": "Kenapa begitu? Sejak tahun sembilan belas dua puluh satu, denda yang sama dianggap terlalu ringan buat orang kaya."
+      },
+      "text": {
+        "id": "Sejak 1921:",
+        "emph_id": "SAMA PERIHNYA",
+        "src_id": "Univ. Helsinki"
+      },
+      "klaim": [
+        6
+      ]
+    },
+    {
+      "id": "s09",
+      "beat": "maka",
+      "dur": 7.5,
+      "vo": {
+        "id": "Coba aturan ini berlaku di Indonesia. Besoknya, yang suka pamer mobil di Instagram mendadak ngaku pengangguran."
+      },
+      "text": {
+        "id": "Pamer mobil di IG?",
+        "emph_id": "NGAKU NGANGGUR"
+      },
+      "klaim": "transisi",
+      "visual": "LELUCON 2 (kebiasaan pamer): ponsel '#mobilbaru' dicoret, papan PENGANGGURAN naik; Om Apes ngakak."
+    },
+    {
+      "id": "s11",
+      "beat": "twist",
+      "dur": 3.5,
+      "vo": {
+        "id": "Gajinya kecil, jadi dendanya dihitung paling rendah."
+      },
+      "text": {
+        "id": "Gaji kecil =",
+        "emph_id": "DENDA MINIMUM",
+        "src_id": "Oikeus.fi"
+      },
+      "klaim": [
+        3,
+        11
+      ],
+      "visual": "Kertas tilang mungil + stempel MINIMUM; Om Apes melongo."
+    },
+    {
+      "id": "s12",
+      "beat": "twist",
+      "dur": 5.0,
+      "vo": {
+        "id": "Akhirnya ada juga negara yang bikin gaji UMR terasa kayak privilege."
+      },
+      "text": {
+        "id": "Gaji UMR =",
+        "emph_id": "PRIVILEGE?!"
+      },
+      "klaim": "transisi",
+      "visual": "Om Apes angkat tangan merayakan, barang jatuh, confetti."
+    },
+    {
+      "id": "s13",
+      "beat": "twist",
+      "dur": 5.5,
+      "vo": {
+        "id": "Om Apes senang banget. Sampai ingat, cicilan motornya di Indonesia belum lunas."
+      },
+      "text": {
+        "id": "Cicilan motor",
+        "emph_id": "BELUM LUNAS…"
+      },
+      "klaim": "transisi",
+      "visual": "LELUCON 3 (kondisi di Indonesia): senyum → ingat → nangis; kartu CICILAN 12/36 + ikon motor."
+    },
+    {
+      "id": "s14",
+      "beat": "jawaban",
+      "dur": 5.5,
+      "vo": {
+        "id": "Jadi di Finlandia, denda bukan harga. Kaya atau nggak, perihnya dibuat sama."
+      },
+      "text": {
+        "id": "Bukan harga.",
+        "emph_id": "SAMA PERIHNYA"
+      },
+      "klaim": [
+        3,
+        6
+      ],
+      "visual": "Timbangan: dompet tebal & tipis sama-sama 'aduh!'."
+    },
+    {
+      "id": "s15",
+      "beat": "bekal",
+      "dur": 5.0,
+      "vo": {
+        "id": "Ngebut di Finlandia bisa dua koma empat miliar. Kecuali gajimu UMR."
+      },
+      "text": {
+        "id": "Rp2,4 miliar…",
+        "emph_id": "KECUALI GAJI UMR"
+      },
+      "klaim": [
+        10,
+        11
+      ],
+      "visual": "Tilang panjang pengusaha vs tilang mungil Om Apes; Om Apes mengangkat bahu."
+    },
+    {
+      "id": "x01",
+      "type": "outro",
+      "beat": "cta",
+      "dur": 5,
+      "vo": {
+        "id": "Kalau berlaku di Indonesia, teman kamu siapa yang paling dulu bangkrut? Tag di komentar."
+      },
+      "text": {
+        "id": "Siapa paling bangkrut?"
+      },
+      "klaim": "cta"
+    }
+  ],
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "001"
+  },
+  "hook_bank": {
+    "id": "TA-4"
+  },
+  "brand": {
+    "id": {
+      "kicker": "📍 FINLANDIA"
+    }
+  }
+}

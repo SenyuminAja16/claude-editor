@@ -1,0 +1,51 @@
+=== 003-toba-samosir (preview, id)
+  tts id-pratama/h00 (elevenlabs)
+  tts id-pratama/h01 (elevenlabs)
+  tts id-pratama/g01 (elevenlabs)
+  tts id-pratama/s01 (elevenlabs)
+  tts id-pratama/s02 (elevenlabs)
+  tts id-pratama/s03 (elevenlabs)
+  note s03.mp3: say-text differs, caption tokens spread
+  tts id-pratama/s04 (elevenlabs)
+  tts id-pratama/s05 (elevenlabs)
+  tts id-pratama/s06 (elevenlabs)
+  tts id-pratama/s07 (elevenlabs)
+  note s07.mp3: say-text differs, caption tokens spread
+  tts id-pratama/s08 (elevenlabs)
+  note s08.mp3: say-text differs, caption tokens spread
+  tts id-pratama/s09 (elevenlabs)
+  note s09.mp3: say-text differs, caption tokens spread
+  tts id-pratama/s10 (elevenlabs)
+  tts id-pratama/s11 (elevenlabs)
+  tts id-pratama/s12 (elevenlabs)
+  tts id-pratama/x01 (elevenlabs)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 69.0s (baru 1259 karakter)
+  kuota ElevenLabs (creator): 11541/131000 karakter terpakai
+  check id: 1 error, 19 warning
+  !! GAGAL: 003-toba-samosir
+=== 003-toba-samosir (preview, id)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 69.0s (baru 0 karakter)
+  kuota ElevenLabs (creator): 12096/131000 karakter terpakai
+  check id: 0 error, 17 warning
+  sheet renders/003-id.sheet.jpg
+  variasi: - **PERINGATAN** hanya 3 ikon berbeda. Tambah ikon (cari: `python3 tools/hf/icons.py cari <kata>`).
+  variasi: - **PERINGATAN** tata letak sama dengan episode 002: counter#0, timeline#0, world#0. Paksa varian lain dengan `"v"` di `p`.
+=== 003-toba-samosir (preview, id)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 69.0s (baru 0 karakter)
+  kuota ElevenLabs (creator): 12096/131000 karakter terpakai
+  check id: 0 error, 18 warning
+  sheet renders/003-id.sheet.jpg
+  variasi: - **PERINGATAN** ikon sudah dipakai di episode terakhir: `fluent:trophy` (001). Ganti dengan ikon lain.
+  variasi: - **PERINGATAN** tata letak sama dengan episode 002: counter#0, world#0. Paksa varian lain dengan `"v"` di `p`.
+=== 003-toba-samosir (preview, id)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 69.0s (baru 0 karakter)
+  kuota ElevenLabs (creator): 12096/131000 karakter terpakai
+  check id: 0 error, 18 warning
+  sheet renders/003-id.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 002: counter#0, world#0. Paksa varian lain dengan `"v"` di `p`.
+=== 003-toba-samosir (preview, id)
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 69.0s (baru 0 karakter)
+  kuota ElevenLabs (creator): 12096/131000 karakter terpakai
+  check id: 0 error, 22 warning
+  sheet renders/003-id.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 002: counter#0, world#0. Paksa varian lain dengan `"v"` di `p`.

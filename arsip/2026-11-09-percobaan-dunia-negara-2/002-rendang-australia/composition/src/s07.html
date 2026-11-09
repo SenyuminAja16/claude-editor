@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920">
+    <div class="stage" id="s07-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g id="s07-mat"><rect x="160" y="900" width="760" height="260" rx="20" fill="#2A9D8F" stroke="#1D3557" stroke-width="7"/>
+    <line x1="200" y1="920" x2="200" y2="1140" stroke="#FFFFFF" stroke-width="6" opacity="0.4"/><line x1="260" y1="920" x2="260" y2="1140" stroke="#FFFFFF" stroke-width="6" opacity="0.4"/><line x1="320" y1="920" x2="320" y2="1140" stroke="#FFFFFF" stroke-width="6" opacity="0.4"/><line x1="380" y1="920" x2="380" y2="1140" stroke="#FFFFFF" stroke-width="6" opacity="0.4"/><line x1="440" y1="920" x2="440" y2="1140" stroke="#FFFFFF" stroke-width="6" opacity="0.4"/><line x1="500" y1="920" x2="500" y2="1140" stroke="#FFFFFF" stroke-width="6" opacity="0.4"/><line x1="560" y1="920" x2="560" y2="1140" stroke="#FFFFFF" stroke-width="6" opacity="0.4"/><line x1="620" y1="920" x2="620" y2="1140" stroke="#FFFFFF" stroke-width="6" opacity="0.4"/><line x1="680" y1="920" x2="680" y2="1140" stroke="#FFFFFF" stroke-width="6" opacity="0.4"/><line x1="740" y1="920" x2="740" y2="1140" stroke="#FFFFFF" stroke-width="6" opacity="0.4"/><line x1="800" y1="920" x2="800" y2="1140" stroke="#FFFFFF" stroke-width="6" opacity="0.4"/><line x1="860" y1="920" x2="860" y2="1140" stroke="#FFFFFF" stroke-width="6" opacity="0.4"/>
+    <text x="540" y="1230" text-anchor="middle" font-family="Mono" font-weight="700" font-size="40" fill="#1D3557">KESET SANITASI · 2022</text></g>
+  <g id="s07-f0" transform="translate(330 1060) rotate(80)"><ellipse rx="44" ry="24" fill="#1D3557" opacity="0.8"/></g><g id="s07-f1" transform="translate(470 990) rotate(80)"><ellipse rx="44" ry="24" fill="#1D3557" opacity="0.8"/></g><g id="s07-f2" transform="translate(610 1060) rotate(80)"><ellipse rx="44" ry="24" fill="#1D3557" opacity="0.8"/></g><g id="s07-f3" transform="translate(750 990) rotate(80)"><ellipse rx="44" ry="24" fill="#1D3557" opacity="0.8"/></g>
+  <g id="s07-pl">{{ICON "fluent:airplane-arrival", 300, 720, 170}}</g>
+  <g id="s07-fl">{{FLAG "id", 820, 720, 130}}</g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s07-t">{{T}} <span class="emph" id="s07-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s07-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s07-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s07-mat", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.6)" }, 0.0);
+      tl.fromTo("#s07-pl", { x: -200, y: 0, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.2);
+      tl.fromTo("#s07-fl", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.5);
+      tl.fromTo("#s07-f0", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.2, ease: "power2.out" }, 1.0);
+      tl.fromTo("#s07-f1", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.2, ease: "power2.out" }, 1.35);
+      tl.fromTo("#s07-f2", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.2, ease: "power2.out" }, 1.7);
+      tl.fromTo("#s07-f3", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.2, ease: "power2.out" }, 2.05);
+      tl.to("#s07-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>

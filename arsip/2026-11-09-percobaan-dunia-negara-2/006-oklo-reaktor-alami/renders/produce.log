@@ -1,0 +1,40 @@
+=== 006-oklo-reaktor-alami (preview, en)
+  tts en/h00 (elevenlabs)
+  note h00.mp3: say-text differs, caption tokens spread
+  tts en/h01 (elevenlabs)
+  tts en/g01 (elevenlabs)
+  tts en/s01 (elevenlabs)
+  tts en/s02 (elevenlabs)
+  note s02.mp3: say-text differs, caption tokens spread
+  tts en/s03 (elevenlabs)
+  note s03.mp3: say-text differs, caption tokens spread
+  tts en/s04 (elevenlabs)
+  tts en/s05 (elevenlabs)
+  tts en/s06 (elevenlabs)
+  tts en/s07 (elevenlabs)
+  tts en/s08 (elevenlabs)
+  tts en/s09 (elevenlabs)
+  tts en/s10 (elevenlabs)
+  tts en/s11 (elevenlabs)
+  tts en/x01 (elevenlabs)
+en q0IMILNRPxOgtBTS4taI speech 72.1s (baru 1190 karakter)
+  kuota ElevenLabs (creator): 13289/131000 karakter terpakai
+  check en: 0 error, 21 warning
+  sheet renders/006-en.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 005: world#0. Paksa varian lain dengan `"v"` di `p`.
+=== 006-oklo-reaktor-alami (preview, en)
+  naskah: - **PERINGATAN** EN: janji jawaban baru mulai dtk 9 (target ≤ 8).
+  naskah: - **PERINGATAN** EN: adegan > 8,5 dtk tanpa ganti visual: `s02` 10 dtk — pecah adegan, atau (adegan src) beri gerak kedua di tengah, mis. pop pada `D * 0.5`.
+en q0IMILNRPxOgtBTS4taI speech 72.1s (baru 0 karakter)
+  kuota ElevenLabs (creator): 13636/131000 karakter terpakai
+  check en: 0 error, 27 warning
+  sheet renders/006-en.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 005: world#0. Paksa varian lain dengan `"v"` di `p`.
+=== 006-oklo-reaktor-alami (preview, en)
+  naskah: - **PERINGATAN** EN: janji jawaban baru mulai dtk 9 (target ≤ 8).
+  naskah: - **PERINGATAN** EN: adegan > 8,5 dtk tanpa ganti visual: `s02` 10 dtk — pecah adegan, atau (adegan src) beri gerak kedua di tengah, mis. pop pada `D * 0.5`.
+en q0IMILNRPxOgtBTS4taI speech 72.1s (baru 0 karakter)
+  kuota ElevenLabs (creator): 13636/131000 karakter terpakai
+  check en: 0 error, 21 warning
+  sheet renders/006-en.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 005: world#0. Paksa varian lain dengan `"v"` di `p`.

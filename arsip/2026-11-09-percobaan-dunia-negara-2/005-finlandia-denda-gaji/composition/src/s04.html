@@ -1,0 +1,46 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920">
+    <div class="stage" id="s04-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g id="s04-card"><rect x="80" y="680" width="920" height="560" rx="22" fill="#FFFFFF" stroke="#1D3557" stroke-width="6"/></g>
+  <g font-family="Jakarta" font-weight="800" fill="#1D3557">
+    <text id="s04-a" x="140" y="800" font-size="56">take-home pay</text>
+    <text id="s04-b" x="140" y="900" font-size="56" fill="#D62828">− €255</text>
+    <text id="s04-c" x="140" y="1000" font-size="56" fill="#7B2CBF">÷ 60</text>
+    <line id="s04-l" x1="140" y1="1050" x2="940" y2="1050" stroke="#1D3557" stroke-width="6"/>
+    <text id="s04-d" x="140" y="1150" font-size="64" fill="#2A9D8F">= 1 day-fine</text></g>
+  <g id="s04-calc">{{ICON "tabler:calculator", 860, 870, 150}}</g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s04-t">{{T}} <span class="emph" id="s04-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s04-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s04-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s04-card", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(1.4)" }, 0.0);
+      tl.fromTo("#s04-a", { x: -60, y: 0, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 0.4);
+      tl.fromTo("#s04-b", { x: -60, y: 0, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 2.0);
+      tl.fromTo("#s04-c", { x: -60, y: 0, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 3.3);
+      tl.fromTo("#s04-l", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.2, ease: "power2.out" }, 4.2);
+      tl.fromTo("#s04-d", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 4.5);
+      tl.fromTo("#s04-calc", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.8);
+      tl.to("#s04-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s04"] = tl;
+    })();
+  </script>
+</template>

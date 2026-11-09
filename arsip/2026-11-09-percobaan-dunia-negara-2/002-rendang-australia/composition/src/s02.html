@@ -1,0 +1,51 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920">
+    <div class="stage" id="s02-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g transform="translate(540 980) scale(1.5)"><g id="s02-r"><path id="s02-r-st0" d="M-60 -60 q-18 -26 0 -52 q18 -26 0 -52" fill="none" stroke="#A7B0BC" stroke-width="7" stroke-linecap="round" opacity="0.8"/><path id="s02-r-st1" d="M0 -60 q-18 -26 0 -52 q18 -26 0 -52" fill="none" stroke="#A7B0BC" stroke-width="7" stroke-linecap="round" opacity="0.8"/><path id="s02-r-st2" d="M60 -60 q-18 -26 0 -52 q18 -26 0 -52" fill="none" stroke="#A7B0BC" stroke-width="7" stroke-linecap="round" opacity="0.8"/>
+  <rect x="-170" y="-50" width="340" height="140" rx="26" fill="#FFFFFF" stroke="#1D3557" stroke-width="6"/>
+  <rect x="-155" y="-40" width="310" height="96" rx="18" fill="#E9A23B" opacity="0.55"/>
+  <path d="M-118 -10 q10 -34 42 -30 q34 6 30 34 q-6 26 -40 22 q-30 -4 -32 -26z" fill="#A0522D" stroke="#1D3557" stroke-width="4"/><path d="M-28 -20 q10 -34 42 -30 q34 6 30 34 q-6 26 -40 22 q-30 -4 -32 -26z" fill="#7A3E1D" stroke="#1D3557" stroke-width="4"/><path d="M57 -8 q10 -34 42 -30 q34 6 30 34 q-6 26 -40 22 q-30 -4 -32 -26z" fill="#A0522D" stroke="#1D3557" stroke-width="4"/><path d="M-73 22 q10 -34 42 -30 q34 6 30 34 q-6 26 -40 22 q-30 -4 -32 -26z" fill="#7A3E1D" stroke="#1D3557" stroke-width="4"/><path d="M17 24 q10 -34 42 -30 q34 6 30 34 q-6 26 -40 22 q-30 -4 -32 -26z" fill="#A0522D" stroke="#1D3557" stroke-width="4"/>
+  <g fill="#D62828"><circle cx="-120" cy="30" r="6"/><circle cx="-10" cy="40" r="6"/><circle cx="120" cy="34" r="6"/></g>
+</g></g>
+  <circle id="s02-lens-bg" cx="540" cy="950" r="190" fill="#FFFFFF" opacity="0.92"/>
+  <g id="s02-v0">{{ICON "fluent:microbe", 470, 930, 120}}</g><g id="s02-v1">{{ICON "fluent:microbe", 600, 1010, 90}}</g><g id="s02-v2">{{ICON "fluent:microbe", 560, 860, 70}}</g>
+  <g id="s02-lens"><circle cx="540" cy="950" r="190" fill="none" stroke="#1D3557" stroke-width="16"/>
+    <rect x="660" y="1090" width="60" height="200" rx="20" transform="rotate(-40 690 1190)" fill="#7B2CBF" stroke="#1D3557" stroke-width="6"/></g>
+  <g transform="translate(830 720) rotate(6)"><g id="s02-tag"><rect x="-100.0" y="-40" width="200" height="80" rx="12" fill="#D62828" stroke="#1D3557" stroke-width="5"/><text y="15" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="56" fill="#FFFFFF">PMK</text></g></g>
+  <g id="s02-cow">{{ICON "fluent:cow", 220, 700, 170}}</g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s02-t">{{T}} <span class="emph" id="s02-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s02-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s02-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s02-lens-bg", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "power2.out" }, 0.4);
+      tl.fromTo("#s02-lens", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 0.4);
+      tl.fromTo("#s02-v0", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.9);
+      tl.fromTo("#s02-v1", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.1);
+      tl.fromTo("#s02-v2", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.3);
+      tl.fromTo("#s02-v0", { rotation: -10 }, { rotation: 10, duration: 0.3, yoyo: true, repeat: 6, transformOrigin: "50% 50%" }, 1.4);
+      tl.fromTo("#s02-tag", { scale: 2.3, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, 1.8);
+      tl.fromTo("#s02-cow", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 2.4);
+      tl.to("#s02-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

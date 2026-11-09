@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .ttl { position: absolute; left: 80px; right: 140px; top: 316px; font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+
+  </style>
+  <div id="root" data-composition-id="x01" data-width="1080" data-height="1920">
+    <div class="stage" id="x01-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+        <g id="x01-art"><rect x="90" y="600" width="900" height="600" rx="26" fill="#F6EFE3" stroke="#0B1D2E" stroke-width="7" opacity="0.95"/><path d="M190 1080 L350 840 L550 1010 L730 770 L900 990" fill="none" stroke="#8FB8C9" stroke-width="7" stroke-dasharray="4 18" stroke-linecap="round"/><g transform="translate(190 1080)"><g class="slot"><circle r="44" fill="#5EEAD4" stroke="#0B1D2E" stroke-width="5"/><path d="M-20 0 L-4 15 L22 -15" fill="none" stroke="#F6EFE3" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g></g><g transform="translate(350 840) rotate(0)"><g class="slot"><circle r="44" fill="none" stroke="#8FB8C9" stroke-width="5" stroke-dasharray="12 9"/><text y="16" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="44" fill="#8FB8C9">?</text></g></g><g transform="translate(550 1010) rotate(0)"><g class="slot"><circle r="44" fill="none" stroke="#8FB8C9" stroke-width="5" stroke-dasharray="12 9"/><text y="16" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="44" fill="#8FB8C9">?</text></g></g><g transform="translate(730 770) rotate(0)"><g class="slot"><circle r="44" fill="none" stroke="#8FB8C9" stroke-width="5" stroke-dasharray="12 9"/><text y="16" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="44" fill="#8FB8C9">?</text></g></g><g transform="translate(900 990) rotate(0)"><g class="slot"><circle r="44" fill="none" stroke="#8FB8C9" stroke-width="5" stroke-dasharray="12 9"/><text y="16" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="44" fill="#8FB8C9">?</text></g></g></g>
+        <g id="x01-st" transform="translate(300 690) rotate(-8)">
+  <polygon points="100.0,0.0 92.1,8.7 95.9,19.2 84.6,25.4 84.1,36.8 70.3,40.1 65.5,51.4 50.3,51.5 41.5,61.9 26.2,58.7 14.2,67.3 0.0,61.2 -14.2,67.3 -26.2,58.7 -41.5,61.9 -50.3,51.5 -65.5,51.4 -70.3,40.1 -84.1,36.8 -84.6,25.4 -95.9,19.2 -92.1,8.7 -100.0,0.0 -92.1,-8.7 -95.9,-19.2 -84.6,-25.4 -84.1,-36.8 -70.3,-40.1 -65.5,-51.4 -50.3,-51.5 -41.5,-61.9 -26.2,-58.7 -14.2,-67.3 -0.0,-61.2 14.2,-67.3 26.2,-58.7 41.5,-61.9 50.3,-51.5 65.5,-51.4 70.3,-40.1 84.1,-36.8 84.6,-25.4 95.9,-19.2 92.1,-8.7" fill="#F6EFE3" fill-opacity="0.9" stroke="#E4572E" stroke-width="4.0" stroke-linejoin="round"/>
+  <ellipse rx="78" ry="49" fill="none" stroke="#E4572E" stroke-width="2.4"/>
+  <text y="5" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="30" fill="#E4572E" letter-spacing="1">TOBA</text>
+  <text y="30" text-anchor="middle" font-family="Mono" font-weight="700" font-size="28" fill="#E4572E">No. 003</text>
+</g>
+      </svg>
+      
+      <div class="ttl" id="x01-t">Pernah ke Samosir?</div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = 4.99;
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#x01-stage", { scale: 0.92, opacity: 0, transformOrigin: "50% 45%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, 0);
+      tl.fromTo("#x01-art", { y: 50, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "back.out(1.6)" }, 0);
+      tl.fromTo("#x01-art .slot", { opacity: 0, scale: 0.6, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)", stagger: 0.07 }, 0.25);
+      tl.fromTo("#x01-st", { opacity: 0, scale: 2.4, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.22, ease: "power4.in" }, Math.min(1.4, D * 0.3));
+      tl.fromTo("#x01-art", { x: 0 }, { x: 6, duration: 0.05, yoyo: true, repeat: 3 }, Math.min(1.4, D * 0.3) + 0.22);
+      tl.to("#x01-art .slot text", { scale: 1.2, transformOrigin: "50% 50%", duration: 0.25, yoyo: true, repeat: 3, stagger: 0.1, ease: "sine.inOut" }, Math.min(2.2, D * 0.5));
+      tl.fromTo("#x01-t", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(2)" }, 0.05);
+      tl.to("#x01-stage", { opacity: 0, duration: 0.25, ease: "power2.in" }, D - 0.25);
+      window.__timelines["x01"] = tl;
+    })();
+  </script>
+</template>

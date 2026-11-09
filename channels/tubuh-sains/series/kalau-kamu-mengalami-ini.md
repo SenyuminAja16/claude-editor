@@ -9,6 +9,8 @@ Seri lifehack: tips selamat + trik sehari-hari dengan sains di baliknya. WAJIB m
 Terjebak di lift · Mobil tercebur sungai · HP kecebur air · Tersedak
 
 ## Gaya visual seri
+**Kulit render (2026-11-09, sementara):** Ngeh Sains memakai kulit **Night Scan** eks-Secretly Why untuk seri ini (`../assets/kalau-kamu-mengalami-ini/theme.py` → `"skin": "en"`). Deskripsi "EN" di bawah = kulit yang kini dipakai; teks tetap Bahasa Indonesia.
+
 DNA bersama: `../style-bible.md`. Tema: `../assets/kalau-kamu-mengalami-ini/theme.py`.
 - **Device: meter bahaya 3 tingkat** — termometer komik "Aman / Waspada / Bahaya" dengan maskot berkeringat (ID) / busur risk-gauge HUD amber #FFB020 → lime (EN); turun ke "aman" saat langkah selesai.
 - Langkah bernomor dari lembaga resmi sebagai kartu (ID) / panel HUD bernomor + timer (EN).
@@ -30,6 +32,7 @@ DNA bersama: `../style-bible.md`. Tema: `../assets/kalau-kamu-mengalami-ini/them
 |---|---|---|---|---|
 
 ## Riwayat perubahan
+- 2026-11-09 — seri ini memakai kulit Night Scan eks-Secretly Why (pemilik: "saya akan befokus kepada channel indonesia saja … style yang ada di channel inggris bisa di masukan semua ke channel indo"; per seri "sementara").
 - 2026-11-09 — penutup khas seri + aksen pembeda (pemilik: bedakan per seri).
 - 2026-11-09 — pemetaan tag `beat` (template 8 beat umum).
 - 2026-11-07 — diisi dari deep research (permintaan pemilik: "terapkan ke tema yang lain dengan karakteristik yang sama").

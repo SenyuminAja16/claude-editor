@@ -1,5 +1,8 @@
 # Seri: Aturan Teraneh di Dunia / World's Weirdest Laws
 
+> **NONAKTIF sejak 2026-11-09** — channel Dunia & Negara menjadi Turis Apes tanpa seri (format tunggal `fakta.md`, pemilik: "tidak perlu seri").
+> File & tema dibiarkan agar video lama (001–006, ditahan) tetap bisa di-build. Jangan dipakai untuk episode baru.
+
 Peran: **rotasi** (bergantian, lihat `../pilar.md`) · No. di rencana: #6
 
 ## Konsep
@@ -11,6 +14,8 @@ Larangan permen karet Singapura · Aturan nama bayi Islandia
 Kandidat bertingkat skor & antrean: `../bank-topik.md` (rubrik `guidelines/pemilihan-topik.md`).
 
 ## Gaya visual seri
+**Kulit render (2026-11-09, sementara):** Selayang Bumi memakai kulit **buku sketsa doodle** eks-Passport Doodle untuk seri ini (`../assets/aturan-teraneh/theme.py` → `"skin": "en"`). Deskripsi "EN" di bawah = kulit yang kini dipakai; teks tetap Bahasa Indonesia.
+
 Draf v1 (2026-11-07) dari `reports/Style bible dan hook Selayang Bumi.md`. DNA 1–8 (`../style-bible.md` §0) tampil di detik pertama; seri hanya mengganti latar, palet sekunder, bentuk stempel, font aksen, dan easing. Sonic logo: "thunk" yang sama + motif seri 0,5–0,8 dtk dari rekaman sendiri/CC0. Semua nilai [U].
 - **Gaya gambar & tekstur:** Berkas resmi/dokumen hukum: infografik flat di atas kertas dokumen, kartu "PASAL / ARTICLE", stabilo, coretan merah; tanpa grain berat.
 - **Palet seri:** kertas #FAF7F0 · map #1D3557 · ungu seri #7B2CBF · larangan #D62828 · stabilo #FFE066 · pill kicker #7B2CBF · pill sorot #FFC93C
@@ -34,6 +39,7 @@ Draf v1 (2026-11-07) dari `reports/Style bible dan hook Selayang Bumi.md`. DNA 1
 |---|---|---|---|---|
 
 ## Riwayat perubahan
+- 2026-11-09 — seri ini memakai kulit buku sketsa doodle eks-Passport Doodle (pemilik: "saya akan befokus kepada channel indonesia saja … style yang ada di channel inggris bisa di masukan semua ke channel indo"; per seri "sementara").
 - 2026-11-09 — penanda lokasi = peta dunia 2D gaya seri (pemilik: variasikan globe).
 - 2026-11-09 — penutup khas seri (pemilik: bedakan outro per seri).
 - 2026-11-09 — struktur beat = template 8 beat umum (riset struktur konten; pemilik "implementasikan").

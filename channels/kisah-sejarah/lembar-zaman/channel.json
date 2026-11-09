@@ -4,7 +4,7 @@
   "handle": "@lembarzaman",
   "language": "id",
   "pillar": "kisah-sejarah",
-  "sister_channel": "kronika-tales",
+  "sister_channel": null,
   "platforms": {
     "youtube": {
       "handle": "lembarzaman",
@@ -58,5 +58,6 @@
     "final": "suara sendiri / kloning (belum)",
     "wps": 2.26
   },
-  "created": "2026-11-07"
+  "created": "2026-11-07",
+  "sister_channel_archived": "Kronika Tales (arsip/2026-11-09-channel-en/)"
 }

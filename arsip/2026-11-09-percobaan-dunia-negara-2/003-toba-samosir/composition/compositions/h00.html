@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="h00" data-width="1080" data-height="1920">
+    <div class="stage" id="h00-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g transform="translate(540 930) scale(1.0) rotate(-35)"><g id="h00-l">
+    <ellipse rx="420" ry="190" fill="#2B3E56" stroke="#F6EFE3" stroke-width="5"/>
+    <ellipse rx="370" ry="150" fill="#1F6F95"/>
+    <g id="h00-l-sam"><path d="M-250 -10 Q-200 -95 -40 -90 Q150 -80 230 -30 Q260 30 150 70 Q0 105 -140 80 Q-260 55 -250 -10 Z" fill="#C9A66B" stroke="#F6EFE3" stroke-width="5"/>
+      <path d="M-120 0 Q-40 -40 60 -10 Q120 10 160 0" fill="none" stroke="#7a9a5a" stroke-width="10" opacity="0.7"/></g>
+  </g></g>
+  <g id="h00-c"><rect x="330.0" y="1148.0" width="420" height="84" rx="42.0" fill="#F6EFE3" stroke="#0B1D2E" stroke-width="5"/><text x="540" y="1204" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="40" fill="#0B1D2E">PULAU SAMOSIR</text></g>
+  <g font-family="Jakarta" font-weight="800" fill="#5EEAD4" stroke="#0B1D2E" stroke-width="6" paint-order="stroke">
+    <text id="h00-q1" x="180" y="760" font-size="120">?</text><text id="h00-q2" x="860" y="1120" font-size="100">?</text></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="h00-t">Samosir <span class="emph" id="h00-e">BUKAN pulau biasa</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = 3.38;
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#h00-e", { scale: 1.25, transformOrigin: "0% 60%" }, { scale: 1, duration: 0.35, ease: "back.out(3)" }, 0.05);
+      tl.fromTo("#h00-l", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, 0.0);
+      tl.fromTo("#h00-l-sam", { scale: 1, transformOrigin: "50% 50%" }, { scale: 1.12, duration: 0.25, yoyo: true, repeat: 3, ease: "sine.inOut" }, 0.6);
+      tl.fromTo("#h00-c", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.4);
+      tl.fromTo("#h00-q1", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.4);
+      tl.fromTo("#h00-q2", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.7);
+      tl.fromTo("#h00-l", { x: 0 }, { x: 6, duration: 0.05, yoyo: true, repeat: 3, ease: "sine.inOut" }, 2.4);
+      tl.to("#h00-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["h00"] = tl;
+    })();
+  </script>
+</template>

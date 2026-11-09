@@ -1,0 +1,53 @@
+=== 005-finlandia-denda-gaji (preview, en)
+  naskah: - **PERINGATAN** EN: 20 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+  tts en/h00 (elevenlabs)
+  note h00.mp3: say-text differs, caption tokens spread
+  tts en/h01 (elevenlabs)
+  tts en/g01 (elevenlabs)
+  note g01.mp3: say-text differs, caption tokens spread
+  tts en/s01 (elevenlabs)
+  tts en/s02 (elevenlabs)
+  tts en/s03 (elevenlabs)
+  note s03.mp3: say-text differs, caption tokens spread
+  tts en/s04 (elevenlabs)
+  note s04.mp3: say-text differs, caption tokens spread
+  tts en/s05 (elevenlabs)
+  tts en/s06 (elevenlabs)
+  tts en/s07 (elevenlabs)
+  note s07.mp3: say-text differs, caption tokens spread
+  tts en/s08 (elevenlabs)
+  note s08.mp3: say-text differs, caption tokens spread
+  tts en/s09 (elevenlabs)
+  note s09.mp3: say-text differs, caption tokens spread
+  tts en/s10 (elevenlabs)
+  tts en/s11 (elevenlabs)
+  tts en/x01 (elevenlabs)
+en q0IMILNRPxOgtBTS4taI speech 67.9s (baru 1159 karakter)
+  kuota ElevenLabs (creator): 12603/131000 karakter terpakai
+  check en: 0 error, 22 warning
+  sheet renders/005-en.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 004: timeline#1, world#0. Paksa varian lain dengan `"v"` di `p`.
+=== 005-finlandia-denda-gaji (preview, en)
+  naskah: - **PERINGATAN** EN: janji jawaban baru mulai dtk 10 (target ≤ 8).
+  naskah: - **PERINGATAN** EN: 21 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+en q0IMILNRPxOgtBTS4taI speech 67.9s (baru 0 karakter)
+  kuota ElevenLabs (creator): 13112/131000 karakter terpakai
+  check en: 0 error, 22 warning
+  sheet renders/005-en.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 004: world#0. Paksa varian lain dengan `"v"` di `p`.
+=== 005-finlandia-denda-gaji (preview, en)
+  naskah: - **PERINGATAN** EN: janji jawaban baru mulai dtk 10 (target ≤ 8).
+  naskah: - **PERINGATAN** EN: 21 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+en q0IMILNRPxOgtBTS4taI speech 67.9s (baru 0 karakter)
+  kuota ElevenLabs (creator): 13112/131000 karakter terpakai
+  check en: 0 error, 22 warning
+  sheet renders/005-en.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 004: world#0. Paksa varian lain dengan `"v"` di `p`.
+=== 005-finlandia-denda-gaji (preview, en)
+  naskah: - **PERINGATAN** EN: janji jawaban baru mulai dtk 10 (target ≤ 8).
+  naskah: - **PERINGATAN** EN: 21 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+en q0IMILNRPxOgtBTS4taI speech 67.9s (baru 0 karakter)
+  kuota ElevenLabs (creator): 13636/131000 karakter terpakai
+  check en: 0 error, 22 warning
+  sheet renders/005-en.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 004: world#0. Paksa varian lain dengan `"v"` di `p`.

@@ -1,0 +1,588 @@
+{
+ "lang": "id",
+ "voice": "id-pratama",
+ "total": 84.56,
+ "timing": [
+  {
+   "id": "h00",
+   "start": 0.0,
+   "dur": 5.38
+  },
+  {
+   "id": "h02",
+   "start": 5.38,
+   "dur": 3.15
+  },
+  {
+   "id": "g01",
+   "start": 8.53,
+   "dur": 6.77
+  },
+  {
+   "id": "s01",
+   "start": 15.3,
+   "dur": 3.05
+  },
+  {
+   "id": "s02",
+   "start": 18.35,
+   "dur": 6.21
+  },
+  {
+   "id": "s03",
+   "start": 24.56,
+   "dur": 5.89
+  },
+  {
+   "id": "s04",
+   "start": 30.45,
+   "dur": 5.19
+  },
+  {
+   "id": "s05",
+   "start": 35.64,
+   "dur": 5.98
+  },
+  {
+   "id": "s06",
+   "start": 41.62,
+   "dur": 7.09
+  },
+  {
+   "id": "s07",
+   "start": 48.71,
+   "dur": 6.58
+  },
+  {
+   "id": "s08",
+   "start": 55.29,
+   "dur": 3.98
+  },
+  {
+   "id": "s09",
+   "start": 59.27,
+   "dur": 4.82
+  },
+  {
+   "id": "s10",
+   "start": 64.09,
+   "dur": 4.35
+  },
+  {
+   "id": "s10b",
+   "start": 68.44,
+   "dur": 4.63
+  },
+  {
+   "id": "s11",
+   "start": 73.07,
+   "dur": 4.87
+  },
+  {
+   "id": "x01",
+   "start": 77.94,
+   "dur": 6.62
+  }
+ ],
+ "missing_vo": [],
+ "series": "cuma-di-negara-ini",
+ "music": "cn-happy-acoustic-guitar-fs713738.mp3",
+ "scenes": [
+  {
+   "id": "h00",
+   "type": "custom",
+   "dur": 5.38,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "h02",
+   "type": "custom",
+   "dur": 3.15,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "g01",
+   "type": "world",
+   "dur": 6.77,
+   "variant": 0,
+   "enter": 3,
+   "icons": []
+  },
+  {
+   "id": "s01",
+   "type": "custom",
+   "dur": 3.05,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s02",
+   "type": "doc",
+   "dur": 6.21,
+   "variant": 0,
+   "enter": 2,
+   "icons": []
+  },
+  {
+   "id": "s03",
+   "type": "timeline",
+   "dur": 5.89,
+   "variant": 1,
+   "enter": 1,
+   "icons": []
+  },
+  {
+   "id": "s04",
+   "type": "custom",
+   "dur": 5.19,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:worm"
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "list",
+   "dur": 5.98,
+   "variant": 0,
+   "enter": 2,
+   "icons": [
+    "fluent:bus",
+    "fluent:poultry-leg",
+    "fluent:wrapped-gift"
+   ]
+  },
+  {
+   "id": "s06",
+   "type": "map",
+   "dur": 7.09,
+   "variant": 0,
+   "enter": 1,
+   "icons": []
+  },
+  {
+   "id": "s07",
+   "type": "counter",
+   "dur": 6.58,
+   "variant": 0,
+   "enter": 0,
+   "icons": []
+  },
+  {
+   "id": "s08",
+   "type": "custom",
+   "dur": 3.98,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s09",
+   "type": "custom",
+   "dur": 4.82,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:trophy"
+   ]
+  },
+  {
+   "id": "s10",
+   "type": "custom",
+   "dur": 4.35,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:factory"
+   ]
+  },
+  {
+   "id": "s10b",
+   "type": "custom",
+   "dur": 4.63,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s11",
+   "type": "custom",
+   "dur": 4.87,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "x01",
+   "type": "outro",
+   "dur": 6.62,
+   "variant": "passport",
+   "enter": 0,
+   "icons": []
+  }
+ ],
+ "hook": "Kamu kira Indomie cuma punya kita? Di Nigeria, banyak yang yakin itu makanan mereka.",
+ "captions": [
+  {
+   "start": 0.15,
+   "end": 1.105,
+   "text": "Kamu kira Indomie cuma"
+  },
+  {
+   "start": 1.125,
+   "end": 2.127,
+   "text": "punya kita?"
+  },
+  {
+   "start": 2.147,
+   "end": 3.067,
+   "text": "Di Nigeria,"
+  },
+  {
+   "start": 3.087,
+   "end": 4.101,
+   "text": "banyak yang yakin itu"
+  },
+  {
+   "start": 4.121,
+   "end": 5.476,
+   "text": "makanan mereka."
+  },
+  {
+   "start": 5.53,
+   "end": 6.834,
+   "text": "Padahal Indomie dari Indonesia"
+  },
+  {
+   "start": 6.854,
+   "end": 8.627,
+   "text": "dilarang masuk ke sana."
+  },
+  {
+   "start": 8.68,
+   "end": 9.531,
+   "text": "Ini Nigeria,"
+  },
+  {
+   "start": 9.551,
+   "end": 10.68,
+   "text": "negara di Afrika Barat,"
+  },
+  {
+   "start": 10.7,
+   "end": 12.352,
+   "text": "jauh sekali dari sini."
+  },
+  {
+   "start": 12.372,
+   "end": 13.42,
+   "text": "Gimana mi dari dapur"
+  },
+  {
+   "start": 13.44,
+   "end": 15.399,
+   "text": "kita jadi makanan mereka?"
+  },
+  {
+   "start": 15.45,
+   "end": 16.487,
+   "text": "Wajar kalau kita kira"
+  },
+  {
+   "start": 16.507,
+   "end": 18.454,
+   "text": "Indomie dikirim dari sini."
+  },
+  {
+   "start": 18.5,
+   "end": 19.525,
+   "text": "Tapi di Nigeria,"
+  },
+  {
+   "start": 19.545,
+   "end": 20.512,
+   "text": "mi instan masuk daftar"
+  },
+  {
+   "start": 20.532,
+   "end": 21.568,
+   "text": "larangan impor."
+  },
+  {
+   "start": 21.588,
+   "end": 22.927,
+   "text": "Yang boleh dijual cuma"
+  },
+  {
+   "start": 22.947,
+   "end": 24.662,
+   "text": "buatan pabrik di sana."
+  },
+  {
+   "start": 24.71,
+   "end": 25.63,
+   "text": "Makanya kisahnya mulai"
+  },
+  {
+   "start": 25.65,
+   "end": 27.546,
+   "text": "akhir 1980-an."
+  },
+  {
+   "start": 27.566,
+   "end": 28.417,
+   "text": "Perusahaan Singapura"
+  },
+  {
+   "start": 28.437,
+   "end": 30.547,
+   "text": "membawa Indomie ke Nigeria."
+  },
+  {
+   "start": 30.6,
+   "end": 31.346,
+   "text": "Tapi orang di sana"
+  },
+  {
+   "start": 31.366,
+   "end": 32.194,
+   "text": "belum pernah lihat mi"
+  },
+  {
+   "start": 32.214,
+   "end": 32.937,
+   "text": "instan."
+  },
+  {
+   "start": 32.957,
+   "end": 33.773,
+   "text": "Ada yang kabur,"
+  },
+  {
+   "start": 33.793,
+   "end": 35.74,
+   "text": "mengira disuguhi cacing."
+  },
+  {
+   "start": 35.79,
+   "end": 36.327,
+   "text": "Terus,"
+  },
+  {
+   "start": 36.347,
+   "end": 37.152,
+   "text": "gimana biar orang mau"
+  },
+  {
+   "start": 37.172,
+   "end": 37.871,
+   "text": "coba?"
+  },
+  {
+   "start": 37.891,
+   "end": 38.789,
+   "text": "Mi dibagikan gratis"
+  },
+  {
+   "start": 38.809,
+   "end": 39.543,
+   "text": "di keramaian,"
+  },
+  {
+   "start": 39.563,
+   "end": 40.484,
+   "text": "dan rasa ayam jadi"
+  },
+  {
+   "start": 40.504,
+   "end": 41.72,
+   "text": "andalan."
+  },
+  {
+   "start": 41.77,
+   "end": 42.737,
+   "text": "Pabriknya di mana?"
+  },
+  {
+   "start": 42.757,
+   "end": 44.2,
+   "text": "Pertengahan 1990-an,"
+  },
+  {
+   "start": 44.22,
+   "end": 45.802,
+   "text": "berdiri di Nigeria sendiri,"
+  },
+  {
+   "start": 45.822,
+   "end": 46.905,
+   "text": "patungan dengan pemilik"
+  },
+  {
+   "start": 46.925,
+   "end": 48.814,
+   "text": "Indomie dari Indonesia."
+  },
+  {
+   "start": 48.86,
+   "end": 49.699,
+   "text": "Hasilnya?"
+  },
+  {
+   "start": 49.719,
+   "end": 50.698,
+   "text": "Sekarang Nigeria makan"
+  },
+  {
+   "start": 50.718,
+   "end": 51.986,
+   "text": "sekitar 3 miliar porsi"
+  },
+  {
+   "start": 52.006,
+   "end": 53.298,
+   "text": "mi instan setahun."
+  },
+  {
+   "start": 53.318,
+   "end": 54.308,
+   "text": "Masuk sepuluh besar"
+  },
+  {
+   "start": 54.328,
+   "end": 55.394,
+   "text": "dunia."
+  },
+  {
+   "start": 55.44,
+   "end": 56.384,
+   "text": "Saking melekatnya,"
+  },
+  {
+   "start": 56.404,
+   "end": 57.278,
+   "text": "mi merek apa pun"
+  },
+  {
+   "start": 57.298,
+   "end": 58.253,
+   "text": "di sana sering disebut"
+  },
+  {
+   "start": 58.273,
+   "end": 59.373,
+   "text": "Indomie."
+  },
+  {
+   "start": 59.42,
+   "end": 60.84,
+   "text": "Bahkan sejak 2008,"
+  },
+  {
+   "start": 60.86,
+   "end": 61.722,
+   "text": "ada penghargaan anak"
+  },
+  {
+   "start": 61.742,
+   "end": 63.046,
+   "text": "pemberani bernama Indomie"
+  },
+  {
+   "start": 63.066,
+   "end": 64.189,
+   "text": "di sana."
+  },
+  {
+   "start": 64.24,
+   "end": 65.311,
+   "text": "Jadi Indomie di Nigeria"
+  },
+  {
+   "start": 65.331,
+   "end": 66.368,
+   "text": "dibuat di Nigeria,"
+  },
+  {
+   "start": 66.388,
+   "end": 68.545,
+   "text": "dan dimasak ala Nigeria."
+  },
+  {
+   "start": 68.59,
+   "end": 69.534,
+   "text": "Pakai telur goreng,"
+  },
+  {
+   "start": 69.554,
+   "end": 70.497,
+   "text": "dijual di kios pinggir"
+  },
+  {
+   "start": 70.517,
+   "end": 71.055,
+   "text": "jalan."
+  },
+  {
+   "start": 71.075,
+   "end": 72.065,
+   "text": "Wajar dianggap milik"
+  },
+  {
+   "start": 72.085,
+   "end": 73.173,
+   "text": "sendiri."
+  },
+  {
+   "start": 73.22,
+   "end": 74.349,
+   "text": "Jadi kalau ada yang bilang"
+  },
+  {
+   "start": 74.369,
+   "end": 75.905,
+   "text": "Indomie diekspor ke Nigeria,"
+  },
+  {
+   "start": 75.925,
+   "end": 76.602,
+   "text": "jawab aja:"
+  },
+  {
+   "start": 76.622,
+   "end": 78.035,
+   "text": "justru dilarang."
+  },
+  {
+   "start": 78.09,
+   "end": 78.732,
+   "text": "Menurut kalian,"
+  },
+  {
+   "start": 78.752,
+   "end": 79.916,
+   "text": "Indomie di Nigeria rasanya"
+  },
+  {
+   "start": 79.936,
+   "end": 80.938,
+   "text": "sama nggak dengan punya"
+  },
+  {
+   "start": 80.958,
+   "end": 81.425,
+   "text": "kita?"
+  },
+  {
+   "start": 81.445,
+   "end": 82.859,
+   "text": "Tulis di komentar."
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E2443B; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+    .ttl { color: #FFFFFF; -webkit-text-stroke: 14px #1D3557; paint-order: stroke fill; font-weight: 700; }
+    .emph { color: #1D3557; -webkit-text-stroke: 0; padding: 0 14px; background: #FFE66D; border-radius: 6px 18px 8px 20px; }
+    .src { color: #1D3557; opacity: 0.8; font-family: var(--font); font-size: 30px; }
+
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920">
+    <div class="stage" id="s06-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g id="s06-a">{{ICON "fluent:money-bag", 200, 720, 190}}<g transform="translate(640 745) rotate(-2)"><text text-anchor="middle" font-family="Hand" font-weight="700" font-size="58" fill="#FFFFFF" stroke="#1D3557" stroke-width="9" paint-order="stroke fill" stroke-linejoin="round">makin kaya → MAHAL</text></g></g>
+  <g id="s06-b">{{ICON "fluent:racing-car", 200, 950, 200}}<g transform="translate(640 975) rotate(2)"><text text-anchor="middle" font-family="Hand" font-weight="700" font-size="58" fill="#FFFFFF" stroke="#1D3557" stroke-width="9" paint-order="stroke fill" stroke-linejoin="round">makin ngebut → MAHAL</text></g></g>
+  <g transform="translate(540 1170) rotate(-7)"><g id="s06-st"><rect x="-310.0" y="-65.0" width="620" height="130" rx="10" fill="#FFFDF5" stroke="#E2443B" stroke-width="10"/><rect x="-298.0" y="-53.0" width="596" height="106" rx="6" fill="none" stroke="#E2443B" stroke-width="3"/><text y="26" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="72" fill="#E2443B" letter-spacing="4">TANPA BATAS</text></g></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s06-t">{{T}} <span class="emph" id="s06-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s06-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s06-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s06-a", { x: -200, y: 0, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, D * 0.15);
+      tl.fromTo("#s06-b", { x: -200, y: 0, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, D * 0.4);
+      tl.fromTo("#s06-st", { scale: 2.3, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, D * 0.7);
+      tl.fromTo("#s06-st", { x: 0 }, { x: 6, duration: 0.05, yoyo: true, repeat: 4, ease: "sine.inOut" }, D * 0.7 + 0.22);
+      tl.to("#s06-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s06"] = tl;
+    })();
+  </script>
+</template>

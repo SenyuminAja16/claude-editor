@@ -1,9 +1,11 @@
 ---
 name: riset-topik
-description: Riset satu episode studio (pilih topik dari bank-topik → cek duplikat & permintaan → klaim bernomor bersumber → research.md → pilih hook ID/EN → status naskah). Pakai saat pemilik minta "riset", "riset episode", "riset topik <kode>", atau /riset-topik <pilar> <kode-topik|"topik bebas">.
+description: Riset satu episode studio (pilih topik dari bank-topik → cek duplikat & permintaan → klaim bernomor bersumber → research.md → pilih hook → status naskah). Pakai saat pemilik minta "riset", "riset episode", "riset topik <kode>", atau /riset-topik <pilar> <kode-topik|"topik bebas">.
 ---
 
 # Riset topik satu episode
+
+> **Fokus channel ID (2026-11-09):** channel EN diarsip (`arsip/2026-11-09-channel-en/`). Semua video `--bahasa id`; abaikan langkah/aturan EN di bawah kecuali channel EN dihidupkan lagi.
 
 Argumen: `<pilar> <kode-topik>` (mis. `tubuh-sains TT1`, `kisah-sejarah KN1`) atau `<pilar> "<topik bebas>"`.
 Tanpa argumen → ambil episode berikutnya di "Antrean" `channels/<pilar>/bank-topik.md` yang belum punya folder video
@@ -18,7 +20,7 @@ Pesan ke pemilik dalam Bahasa Indonesia.
 
 ## 1. Gerbang sebelum riset
 ```bash
-python3 tools/cek_duplikat.py --topik "<topik ID + EN>" [--negara iso2]
+python3 tools/cek_duplikat.py --topik "<topik>" [--negara iso2]
 python3 tools/cek_topik.py "<kueri EN>" "<kueri ID>" -n 15
 ```
 - "TOPIK SAMA?" → berhenti, laporkan; lanjut hanya sebagai topik ulang (`--ulang-dari`, `--sudut-baru`).
@@ -27,7 +29,7 @@ python3 tools/cek_topik.py "<kueri EN>" "<kueri ID>" -n 15
 
 ## 2. Buat folder video
 ```bash
-python3 tools/new_video.py <pilar> <seri> <slug> --bahasa id|en|id,en --title "<judul ID kerja>" --title-en "<judul EN kerja>" [--negara iso2]
+python3 tools/new_video.py <pilar> <seri> <slug> --title "<judul ID kerja>" [--negara iso2]   # --bahasa default id
 ```
 Seri: `ls channels/<pilar>/series/`. `--bahasa` = channel antrean asal topik (default satu channel; `id,en` hanya bila
 baris bank menandai topik untuk dua channel). Riset untuk EN boleh dari sumber berbahasa Inggris; untuk ID utamakan sumber Indonesia bila ada.
@@ -94,7 +96,16 @@ Cari khusus **"yang biasanya dikira orang"** (mitos, salah kaprah, dugaan wajar)
 - Aturan yang masih berjalan (005 Everest): cari **pembaruan musim terbaru** (2026: kantong pribadi ditolak, +2 kg) — sering jadi re-hook.
 - Klaim sains yang diumumkan di konferensi tanpa tinjauan sejawat (006 mikroba Naica) boleh dipakai dengan label "may be / not yet peer-reviewed", kekuatan sedang.
 
+## Kiat teknis (dari 001 Finlandia Turis Apes, denda Finlandia)
+- Kurs untuk konversi ke rupiah: `curl -sL https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml` (EUR→IDR resmi, bertanggal) → klaim tersendiri + "cek ulang sebelum render final"; bulatkan di naskah (miliar/juta).
+- Sudut Turis Apes: pembanding Indonesia boleh (denda UU LLAJ, harga, kebiasaan), tapi **jangan bangun twist dari rumus/hitungan** — pemilik (review 001 Finlandia):
+  "tidak perlu sampai rumus … orang juga pusing kalo harus mikir". Di "Bahan naskah" cukup 1–2 angka mencolok + mekanisme bahasa awam + bahan lelucon nasib Om Apes.
+- Teks UU Indonesia: Wikisource (teks lengkap, pakai `offset` WebFetch untuk pasal belakang) + peraturan.bpk.go.id (status berlaku). poliisi.fi memblokir bot (403).
+
 ## Riwayat perubahan
+- 2026-11-09 — Turis Apes: twist tidak dari rumus/hitungan (pemilik saat review 001 Finlandia).
+- 2026-11-09 — kiat kurs ECB, pengandaian angka Indonesia, sumber teks UU (temuan riset 001 Finlandia).
+- 2026-11-09 — fokus channel ID, EN diarsip (pemilik: "saya akan befokus kepada channel indonesia saja").
 - 2026-11-09 — Bahan naskah per beat + cari anggapan umum yang bisa dibantah (riset struktur konten).
 - 2026-11-09 — bagian wajib `## Bekal penonton` di research.md (pemilik: topik terasa random bagi awam Indonesia).
 - 2026-11-09 — kiat bank usang, pembaruan aturan, klaim konferensi (temuan agen 005–006).

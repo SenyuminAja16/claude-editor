@@ -1,7 +1,7 @@
 # Alur produksi satu video
 
-Satu video = satu topik untuk **satu channel** (default; topik ID dan EN berbeda) atau, bila topiknya kuat di dua pasar,
-untuk **kedua channel** (dua narasi, dua hasil final). Folder: `channels/<pilar>/videos/<NNN-slug>/` (nomor folder unik per
+Satu video = satu topik untuk **channel Indonesia** pilar itu (sejak 2026-11-09 channel EN diarsip di `arsip/2026-11-09-channel-en/`;
+mode dua bahasa di alat tetap ada bila EN dihidupkan lagi). Folder: `channels/<pilar>/videos/<NNN-slug>/` (nomor folder unik per
 pilar; nomor episode per channel di `meta.json`/`script.json` `"nomor"`). Buat dengan:
 
 ```bash
@@ -26,9 +26,12 @@ python3 tools/new_video.py <pilar> <seri> <slug> --bahasa id|en|id,en   # contoh
 Jangan melompati `review`: pemilik harus menyetujui sebelum video diunggah.
 
 ## Langkah
+**Istilah "kulit EN" (2026-11-09):** = kulit `"en"` di `assets/<seri>/theme.py` (doodle, Night Scan, Engraved). Kulit ini kini dipakai seri ID
+lewat `THEME["skin"]` / `script.json` `"skin"`; semua temuan teknis "kulit EN" di bawah tetap berlaku untuk seri itu.
+
 0. **Pilih topik** (`pemilihan-topik.md`): skor ≥ 18 di `bank-topik.md` pilar.
 1. **Riset** (`riset-fakta.md`; jalankan skill `/riset-topik <pilar> <kode>`). Setiap klaim punya sumber. Fakta yang meragukan dibuang.
-2. **Naskah** (`naskah-dan-hook.md` + `hooks.md` channel; skill `/naskah`). Tulis ID dan EN terpisah, bukan terjemahan kata per kata.
+2. **Naskah** (`naskah-dan-hook.md` + `hooks.md` channel; skill `/naskah`). Naskah Bahasa Indonesia saja.
    Tiap adegan merujuk nomor klaim (`"klaim": [n]`), `"hook_bank"` menunjuk baris bank hook.
 3. **Storyboard.** Satu storyboard untuk kedua bahasa. Durasi adegan mengikuti narasi yang lebih panjang.
 4. **Produksi.** Muat `/hyperframes`. Isi `composition/script.json` (**satu-satunya sumber naskah**; `script.<lang>.md`
@@ -64,6 +67,9 @@ Jangan melompati `review`: pemilik harus menyetujui sebelum video diunggah.
   `outro` = bentuk penutup **per seri** (`tools/hf/scenes.py` → `OUTRO_KINDS`): Dunia & Negara `passport` (CN) · `rulebook` (AT) · `trail` (TM);
   Tubuh & Sains `verdict` (MF) · `checklist` (KK) · `scan` (TT); Kisah & Sejarah `shelf` (AM) · `pages` (KI) · `calendar` (KN) · `casefile` (MS) · `timeline` (SJ).
   Bentuk baru: fungsi `_o_<nama>(c)` + daftar `OUTRO_ART`. Tubuh & Sains: aksen pembeda per seri lewat `accent`/`accent_en`/`tape` di `theme(...)` (`_kulit.py`); `music_pool` (kosong `[]` = tanpa musik, mis. Kisah Islami).
+- **Turis Apes (`tools/hf/turis.py`, 2026-11-09):** `Turis(comp_dir, look=kostum)` di atas `Kit`: `om()` Om Apes beranimasi (keadaan ekspresi per detik,
+  kedip, napas, lompat saat ganti), `foto()` polaroid foto berlisensi (`tools/foto_lisensi.py`) + label + kredit otomatis dari `assets/foto/foto.json`, `kb()` Ken Burns,
+  `ticket()`, `circle()`/`arrow()` + `draw()`, `note()` (Kalam putih ber-stroke navy), judul gaya channel. Contoh: `videos/001-finlandia-tilang-gaji/composition/src_gen.py`.
 - **Adegan unik (`src/`):** cek variasi mewajibkan ≥ 3 adegan unik dan ≤ 60% durasi dari pustaka. Cara cepat: satu skrip
   `composition/src_gen.py` per video yang memakai pustaka bersama **`tools/hf/srckit.py`** (`Kit`: kerangka adegan judul+sumber, hook frame 0,
   pop/slam/slide/shake, stempel persegi/oval, chip, ✓/✗). Contoh: `videos/002-lisensi-ikan-buntal` (tema terang), `videos/003-pulau-ular-brasil` (tema gelap).
@@ -71,6 +77,18 @@ Jangan melompati `review`: pemilik harus menyetujui sebelum video diunggah.
   Jangan animasikan x/y/rotation pada `<g>` yang punya atribut `transform` (005: sekop terlempar) — bungkus: grup luar transform, grup dalam id animasi.
   Zoom/pan bertahap (≥ 2 tween scale+x/y pada satu `<g>` SVG): GSAP `svgOrigin` meleset saat di-seek → tween objek biasa
   `{k,x,y}` dengan `fromTo` + `immediateRender: false` dan `onUpdate` yang menulis atribut `transform` (contoh `t_world` di `tools/hf/scenes.py`).
+  Temuan 001 Indomie (2026-11-09): narasi adegan `world` ≥ ±4 dtk (label jarak "± … km dari Jakarta" & stempel butuh waktu baca, kalau tidak `line_unread`);
+  `k.stamp(..., sub=...)` dengan `fs` ≥ 80 di `h` 150 → teks bertumpuk (`content_overlap` = GAGAL) — buang `sub` atau tinggikan `h`;
+  string `js` di src_gen yang **bukan** f-string memakai kurung kurawal tunggal `{ }` (ganda → "unexpanded" GAGAL); ikon `tabler:egg-fried` tampil seperti roda gigi → gambar sendiri.
+  Temuan 002 Rendang: stempel persegi (Aturan Teraneh) kini menumpuk baris dari ukuran font + `data-layout-allow-overlap` (teks miring = positif palsu `content_overlap`);
+  `counter` varian 1 = grid ikon orang — hanya untuk angka orang, bukan uang (paksa `"v": 0`); isi `src/` jangan melewati y 1265 (stempel di y 1230 menabrak caption).
+  **Caption & `say`** (pemilik 2026-11-09 "subtitle agak terlambat"): `tts.py` mencocokkan token caption dengan kata ucapan satu per satu; hanya token beda
+  (angka/singkatan dieja) mengambil rentang kata penggantinya. Waktu mentah TTS disimpan di `assets/vo/<set>/words_raw.json` sehingga pemetaan bisa
+  diperbaiki tanpa sintesis ulang. `contrast_aa_failure` pada label seri (`chrome.html`, pita kicker) bisa muncul sesekali = positif palsu → jalankan ulang cek.
+  Temuan 003 Toba: `stamp_<lang>` stempel oval (Tempat Misterius) cukup **1 kata** — "DANAU TOBA" mengecil < 28 px & bertumpuk di outro `trail` (GAGAL);
+  benda yang "naik dari bawah" di penampang: urutan gambar air → benda → tanah (tanah menutupi batang benda) + `clipPath` di y 1262.
+  Temuan 004 Belanda (EN): animasi `drawSVG` **tidak tampil di kulit doodle EN** (rough.js menggambar ulang path) → garis tetap tak terlihat; pakai opacity/scale.
+  Tipe pustaka `timeline` (dan `counter`) **tidak menampilkan `emph_<lang>`** → judul jadi terpotong ("The", "1995:"); tulis judul utuh di `<lang>` saja (temuan 004–005).
   Kulit EN memetakan warna seri otomatis (`theme.py` → `skins.en.pal`): tulis src_gen dengan hex seri, bukan hex Passport Doodle. Contoh EN: 004–006.
 - **Varian & ikon:** tipe `title` (3 varian), `compare`, `counter`, `list`, `timeline` (2 varian) + 4 gaya masuk dipilih
   otomatis per episode; parameter `"icon"` (atau `{{ICON "set:nama", x, y, ukuran}}` di `src/`). Cek: `python3 tools/hf/variasi.py <folder>`; duplikat topik/narasi/visual vs semua episode lama: `python3 tools/cek_duplikat.py <folder>`.
@@ -90,6 +108,16 @@ Jangan melompati `review`: pemilik harus menyetujui sebelum video diunggah.
 - Status di `meta.json` tetap per video; antrean di `channels/<pilar>/bank-topik.md`.
 
 ## Riwayat perubahan
+- 2026-11-09 — nomor episode dihitung per channel (bukan per bahasa); folder `NNN` tetap urut per pilar (pemilik: "kenapa 007 kan reset mulai 001").
+- 2026-11-09 — `upload_pack.py`: CTA outro otomatis di deskripsi/caption + komentar sematan; sumber hanya dari bagian Klaim, maks. 15 (temuan finalisasi 001 Finlandia).
+- 2026-11-09 — pustaka adegan Turis Apes `tools/hf/turis.py` (rombak langkah 3; pemilik: "oke coba buatkan").
+- 2026-11-09 — fokus channel ID; "kulit EN" di file ini = kulit `en` di `theme.py` yang kini dipakai seri ID (pemilik: "saya akan befokus kepada channel indonesia saja").
+- 2026-11-09 — timeline/counter mengabaikan emph (temuan 004–005).
+- 2026-11-09 — drawSVG tidak jalan di kulit doodle EN (temuan produksi 004 Belanda).
+- 2026-11-09 — temuan produksi 003 Toba (stempel oval 1 kata, pola penampang).
+- 2026-11-09 — caption mengikuti waktu kata ucapan saat ada `say` + `words_raw.json` (pemilik: "subtitle nya aga terlambat", review 002).
+- 2026-11-09 — stempel persegi nama negara panjang, counter varian orang, batas y caption (temuan produksi 002 Rendang).
+- 2026-11-09 — kiat world ≥ 4 dtk, stempel bertumpuk, kurawal js, ikon telur (temuan produksi 001 Indomie Nigeria).
 - 2026-11-09 — peta `world` dibuat lebih kontras (pemilik: "lebih di kontraskan lagi petanya").
 - 2026-11-09 — peta `world` wajib persegi penuh, bukan lonjong (pemilik: "harusnya peta yang benar benar kotak").
 - 2026-11-09 — tipe adegan `world` (peta dunia 2D persegi (Miller), 3 gaya per seri, rute Jakarta + jarak) (pemilik: "divariasikan lagi bagian globenya… peta 2 dimensi" → "gass").

@@ -1,0 +1,544 @@
+{
+ "lang": "id",
+ "voice": "id-pratama",
+ "total": 86.16,
+ "timing": [
+  {
+   "id": "h00",
+   "start": 0.0,
+   "dur": 7.23
+  },
+  {
+   "id": "h01",
+   "start": 7.23,
+   "dur": 3.33
+  },
+  {
+   "id": "g01",
+   "start": 10.56,
+   "dur": 5.33
+  },
+  {
+   "id": "s01",
+   "start": 15.89,
+   "dur": 4.31
+  },
+  {
+   "id": "s02",
+   "start": 20.2,
+   "dur": 5.68
+  },
+  {
+   "id": "s03",
+   "start": 25.88,
+   "dur": 4.87
+  },
+  {
+   "id": "s04",
+   "start": 30.75,
+   "dur": 7.33
+  },
+  {
+   "id": "s05",
+   "start": 38.08,
+   "dur": 4.87
+  },
+  {
+   "id": "s06",
+   "start": 42.95,
+   "dur": 8.55
+  },
+  {
+   "id": "s07",
+   "start": 51.5,
+   "dur": 5.52
+  },
+  {
+   "id": "s08",
+   "start": 57.02,
+   "dur": 7.0
+  },
+  {
+   "id": "s09",
+   "start": 64.02,
+   "dur": 5.61
+  },
+  {
+   "id": "s10",
+   "start": 69.63,
+   "dur": 5.14
+  },
+  {
+   "id": "s11",
+   "start": 74.77,
+   "dur": 5.05
+  },
+  {
+   "id": "x01",
+   "start": 79.82,
+   "dur": 6.34
+  }
+ ],
+ "missing_vo": [],
+ "series": "aturan-teraneh",
+ "music": "at-numskull-fs650939.mp3",
+ "scenes": [
+  {
+   "id": "h00",
+   "type": "custom",
+   "dur": 7.23,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "h01",
+   "type": "custom",
+   "dur": 3.33,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:airplane"
+   ]
+  },
+  {
+   "id": "g01",
+   "type": "world",
+   "dur": 5.33,
+   "variant": 0,
+   "enter": 3,
+   "icons": []
+  },
+  {
+   "id": "s01",
+   "type": "custom",
+   "dur": 4.31,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s02",
+   "type": "custom",
+   "dur": 5.68,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:cow",
+    "fluent:microbe"
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "doc",
+   "dur": 4.87,
+   "variant": 0,
+   "enter": 1,
+   "icons": []
+  },
+  {
+   "id": "s04",
+   "type": "timeline",
+   "dur": 7.33,
+   "variant": 0,
+   "enter": 2,
+   "icons": []
+  },
+  {
+   "id": "s05",
+   "type": "counter",
+   "dur": 4.87,
+   "variant": 0,
+   "enter": 1,
+   "icons": []
+  },
+  {
+   "id": "s06",
+   "type": "map",
+   "dur": 8.55,
+   "variant": 0,
+   "enter": 1,
+   "icons": []
+  },
+  {
+   "id": "s07",
+   "type": "custom",
+   "dur": 5.52,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:airplane-arrival"
+   ]
+  },
+  {
+   "id": "s08",
+   "type": "custom",
+   "dur": 7.0,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:service-dog"
+   ]
+  },
+  {
+   "id": "s09",
+   "type": "custom",
+   "dur": 5.61,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s10",
+   "type": "custom",
+   "dur": 5.14,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s11",
+   "type": "custom",
+   "dur": 5.05,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "x01",
+   "type": "outro",
+   "dur": 6.34,
+   "variant": "rulebook",
+   "enter": 2,
+   "icons": []
+  }
+ ],
+ "hook": "Bawa rendang ke Australia? Tahun 2022, satu orang didenda sekitar 26 juta rupiah.",
+ "captions": [
+  {
+   "start": 0.15,
+   "end": 1.57,
+   "text": "Bawa rendang ke Australia?"
+  },
+  {
+   "start": 1.59,
+   "end": 3.45,
+   "text": "Tahun 2022,"
+  },
+  {
+   "start": 3.47,
+   "end": 4.995,
+   "text": "satu orang didenda sekitar"
+  },
+  {
+   "start": 5.015,
+   "end": 7.334,
+   "text": "26 juta rupiah."
+  },
+  {
+   "start": 7.38,
+   "end": 8.463,
+   "text": "Visanya dibatalkan,"
+  },
+  {
+   "start": 8.483,
+   "end": 9.322,
+   "text": "dan dia dipulangkan"
+  },
+  {
+   "start": 9.342,
+   "end": 10.663,
+   "text": "ke Indonesia."
+  },
+  {
+   "start": 10.71,
+   "end": 11.758,
+   "text": "Ini Australia."
+  },
+  {
+   "start": 11.778,
+   "end": 12.745,
+   "text": "Kenapa sepotong rendang"
+  },
+  {
+   "start": 12.765,
+   "end": 13.871,
+   "text": "dihukum segitu?"
+  },
+  {
+   "start": 13.891,
+   "end": 14.997,
+   "text": "Dan gimana caranya kamu"
+  },
+  {
+   "start": 15.017,
+   "end": 15.99,
+   "text": "aman?"
+  },
+  {
+   "start": 16.04,
+   "end": 17.193,
+   "text": "Mungkin kamu mikir,"
+  },
+  {
+   "start": 17.213,
+   "end": 18.226,
+   "text": "rendang kan sudah dimasak"
+  },
+  {
+   "start": 18.246,
+   "end": 18.772,
+   "text": "lama."
+  },
+  {
+   "start": 18.792,
+   "end": 20.298,
+   "text": "Bahayanya di mana?"
+  },
+  {
+   "start": 20.35,
+   "end": 21.526,
+   "text": "Tapi yang ditakuti bukan"
+  },
+  {
+   "start": 21.546,
+   "end": 22.339,
+   "text": "rendangnya."
+  },
+  {
+   "start": 22.359,
+   "end": 23.244,
+   "text": "Yang ditakuti virus"
+  },
+  {
+   "start": 23.264,
+   "end": 24.393,
+   "text": "penyakit mulut dan kuku,"
+  },
+  {
+   "start": 24.413,
+   "end": 25.976,
+   "text": "atau PMK."
+  },
+  {
+   "start": 26.03,
+   "end": 26.974,
+   "text": "Makanya hampir semua"
+  },
+  {
+   "start": 26.994,
+   "end": 28.065,
+   "text": "daging dilarang masuk,"
+  },
+  {
+   "start": 28.085,
+   "end": 29.052,
+   "text": "termasuk yang dimasak"
+  },
+  {
+   "start": 29.072,
+   "end": 30.845,
+   "text": "atau dikalengkan."
+  },
+  {
+   "start": 30.9,
+   "end": 32.134,
+   "text": "Soalnya Australia bebas"
+  },
+  {
+   "start": 32.154,
+   "end": 35.524,
+   "text": "PMK sejak tahun 1872."
+  },
+  {
+   "start": 35.544,
+   "end": 37.149,
+   "text": "Sudah lebih dari 150"
+  },
+  {
+   "start": 37.169,
+   "end": 38.177,
+   "text": "tahun."
+  },
+  {
+   "start": 38.23,
+   "end": 39.301,
+   "text": "Kalau virus ini masuk,"
+  },
+  {
+   "start": 39.321,
+   "end": 40.358,
+   "text": "kerugiannya bisa sampai"
+  },
+  {
+   "start": 40.378,
+   "end": 43.045,
+   "text": "80 miliar dolar Australia."
+  },
+  {
+   "start": 43.1,
+   "end": 43.846,
+   "text": "Apa hubungannya sama"
+  },
+  {
+   "start": 43.866,
+   "end": 44.485,
+   "text": "kita?"
+  },
+  {
+   "start": 44.505,
+   "end": 46.02,
+   "text": "Tahun 2022,"
+  },
+  {
+   "start": 46.04,
+   "end": 48.037,
+   "text": "PMK masuk Indonesia,"
+  },
+  {
+   "start": 48.057,
+   "end": 49.233,
+   "text": "padahal kita bebas sejak"
+  },
+  {
+   "start": 49.253,
+   "end": 51.605,
+   "text": "1986."
+  },
+  {
+   "start": 51.65,
+   "end": 53.151,
+   "text": "Wabahnya sampai ke Bali."
+  },
+  {
+   "start": 53.171,
+   "end": 54.312,
+   "text": "Penumpang dari Indonesia"
+  },
+  {
+   "start": 54.332,
+   "end": 55.415,
+   "text": "pun disuruh jalan di atas"
+  },
+  {
+   "start": 55.435,
+   "end": 57.116,
+   "text": "keset sanitasi."
+  },
+  {
+   "start": 57.17,
+   "end": 58.265,
+   "text": "Seorang turis dari Bali"
+  },
+  {
+   "start": 58.285,
+   "end": 59.426,
+   "text": "bahkan didenda gara-gara"
+  },
+  {
+   "start": 59.446,
+   "end": 60.598,
+   "text": "dua roti sarapan berisi"
+  },
+  {
+   "start": 60.618,
+   "end": 61.179,
+   "text": "sosis."
+  },
+  {
+   "start": 61.199,
+   "end": 62.549,
+   "text": "Yang menemukan:"
+  },
+  {
+   "start": 62.569,
+   "end": 64.122,
+   "text": "anjing pelacak."
+  },
+  {
+   "start": 64.17,
+   "end": 65.276,
+   "text": "Tapi tunggu."
+  },
+  {
+   "start": 65.296,
+   "end": 66.031,
+   "text": "Pria di Perth itu"
+  },
+  {
+   "start": 66.051,
+   "end": 66.89,
+   "text": "didenda bukan karena"
+  },
+  {
+   "start": 66.91,
+   "end": 67.54,
+   "text": "bawa daging."
+  },
+  {
+   "start": 67.56,
+   "end": 68.666,
+   "text": "Tapi karena menjawab"
+  },
+  {
+   "start": 68.686,
+   "end": 69.728,
+   "text": "tidak."
+  },
+  {
+   "start": 69.78,
+   "end": 70.851,
+   "text": "Menurut aturannya,"
+  },
+  {
+   "start": 70.871,
+   "end": 71.978,
+   "text": "kalau kamu melapor,"
+  },
+  {
+   "start": 71.998,
+   "end": 72.964,
+   "text": "barangnya bisa disita,"
+  },
+  {
+   "start": 72.984,
+   "end": 74.874,
+   "text": "tapi kamu nggak didenda."
+  },
+  {
+   "start": 74.92,
+   "end": 76.107,
+   "text": "Jadi ke Australia:"
+  },
+  {
+   "start": 76.127,
+   "end": 77.837,
+   "text": "lapor nggak didenda."
+  },
+  {
+   "start": 77.857,
+   "end": 79.921,
+   "text": "Yang didenda itu yang bohong."
+  },
+  {
+   "start": 79.97,
+   "end": 80.925,
+   "text": "Kalian biasanya bawa"
+  },
+  {
+   "start": 80.945,
+   "end": 82.063,
+   "text": "oleh-oleh makanan apa"
+  },
+  {
+   "start": 82.083,
+   "end": 82.992,
+   "text": "ke luar negeri?"
+  },
+  {
+   "start": 83.012,
+   "end": 84.46,
+   "text": "Tulis di komentar."
+  }
+ ]
+}

@@ -26,7 +26,7 @@ EXTRA = {"kuis", "cta"}
 BUT = {"id": r"\b(tapi|tetapi|namun|padahal|makanya|jadi|karena itu|sehingga|akibatnya|ternyata)\b",
        "en": r"\b(but|yet|however|so|therefore|which means|that's why|turns out)\b"}
 AND = {"id": r"\b(lalu|terus|kemudian|selain itu|juga)\b", "en": r"\b(and then|then|also|plus|next)\b"}
-YOU_ID = r"\b(kamu|kalian|kita|anda|di sini|indonesia|orang kita)\b|\w+(mu|nya kita)\b"
+YOU_ID = r"\b(kamu|kalian|kita|anda|indonesia|orang kita)\b|\w+(mu|nya kita)\b"
 
 
 def nums(t):
@@ -76,6 +76,10 @@ def main(a):
             if miss and claims:
                 add("PERINGATAN", f"{H} `{s['id']}`: angka {sorted(miss)} tidak ditemukan di klaim {k}. Cek atau tambah rujukan.")
         # --- kalimat panjang (guidelines/naskah-dan-hook.md: hindari > 15 kata)
+        if lang == "id":   # guidelines/naskah-dan-hook.md: sebut "di Indonesia"/nama daerah, bukan "di sini" (pemilik 2026-11-09, 001 Finlandia)
+            sini = [s["id"] for s in sc if re.search(r"\b(di|ke|dari|orang) sini\b", L(s["vo"], lang), re.I)]
+            if sini:
+                add("PERINGATAN", f"{H}: \"di sini\" di {', '.join(f'`{i}`' for i in sini)} — sebut \"di Indonesia\" atau nama daerahnya.")
         longs = [(s["id"], len(words(x))) for s in sc for x in re.split(r"(?<=[.?!])\s+", L(s["vo"], lang)) if len(words(x)) > 15]
         if longs:
             add("PERINGATAN", f"{H}: {len(longs)} kalimat > 15 kata: " + ", ".join(f"`{i}` ({n})" for i, n in longs[:6]))
@@ -175,9 +179,10 @@ def struktur(scenes, lang, H, b, rate, add):
             add("PERINGATAN", f"{H}: janji jawaban baru mulai dtk {j[0]:.0f} (target ≤ 8).")
         jw = at("jawaban", last=True)
         if jw:
-            tail = total - (jw[0] + jw[1])
+            cta_t = sum(T[s["id"]][1] for s, bt in beats if bt == "cta")  # CTA bersuara wajib (2026-11-09) tidak dihitung
+            tail = total - (jw[0] + jw[1]) - cta_t
             if tail > 8:
-                add("PERINGATAN", f"{H}: {tail:.1f} dtk setelah jawaban (target ≤ 8: bekal lalu berhenti).")
+                add("PERINGATAN", f"{H}: {tail:.1f} dtk setelah jawaban di luar CTA (target ≤ 8: bekal lalu CTA singkat).")
         bk = [s for s, bt in beats if bt == "bekal"]
         if bk and len(re.split(r"(?<=[.?!])\s+", L(bk[0].get("vo", {}), lang).strip())) > 2:
             add("PERINGATAN", f"{H}: kalimat bekal `{bk[0]['id']}` lebih dari 2 kalimat (harus satu kalimat yang enak diulang).")
@@ -187,13 +192,13 @@ def struktur(scenes, lang, H, b, rate, add):
         if gaps and max(gaps) > 20:
             add("PERINGATAN", f"{H}: {max(gaps):.0f} dtk tanpa pertanyaan/re-hook (target ≤ 20).")
     cta = [s for s in sc if (s.get("klaim") == "cta" or s.get("beat") == "cta") and L(s.get("vo", {}), lang)]
-    if cta:
-        add("PERINGATAN", f"{H}: CTA bersuara `{cta[-1]['id']}` — uji 2026-11: CTA hanya teks layar ≤ 2 dtk + komentar sematan, atau lebur ke kalimat bekal.")
+    if not cta:  # pemilik 2026-11-09: CTA bersuara wajib
+        add("PERINGATAN", f"{H}: outro tanpa CTA bersuara — tambahkan satu kalimat ajakan komentar (`\"klaim\": \"cta\"`).")
     q = next((T[s["id"]][0] for s in sc if "?" in L(s.get("vo", {}), lang)), None)
     if lang == "id":
         opening = " ".join(L(s.get("vo", {}), lang) for s in sc if T[s["id"]][0] < 8).lower()
         if opening and not re.search(YOU_ID, opening):
-            add("PERINGATAN", f"{H}: 8 dtk pertama tidak menyapa penonton (kamu/kita/di sini/Indonesia…) — pintu masuk dari hidup penonton.")
+            add("PERINGATAN", f"{H}: 8 dtk pertama tidak menyapa penonton (kamu/kita/Indonesia…) — pintu masuk dari hidup penonton.")
     longs = [f"`{s['id']}` {T[s['id']][1]:.0f}" for s in sc if T[s["id"]][1] > 8.5]
     if longs:
         add("PERINGATAN", f"{H}: adegan > 8,5 dtk tanpa ganti visual: {', '.join(longs)} dtk — pecah adegan, atau (adegan src) beri gerak kedua di tengah, mis. pop pada `D * 0.5`.")

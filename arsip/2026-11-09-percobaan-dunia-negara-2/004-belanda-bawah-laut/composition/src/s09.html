@@ -1,0 +1,46 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s09" data-width="1080" data-height="1920">
+    <div class="stage" id="s09-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <rect x="60" y="840" width="330" height="360" fill="#5FA8D3" stroke="#14213D" stroke-width="6"/>
+  <rect x="60" y="1200" width="960" height="60" rx="10" fill="#D9CBB3" stroke="#14213D" stroke-width="6"/>
+  <rect x="390" y="1110" width="630" height="90" fill="#9CC17A" stroke="#14213D" stroke-width="6"/>
+  <g id="s09-fl"><path d="M400 1110 Q620 1080 1010 1120 L1010 1200 L400 1200 Z" fill="#5FA8D3" opacity="0.85"/></g>
+  <path d="M760 1110 Q850 1010 940 1110 Z" fill="#D9CBB3" stroke="#14213D" stroke-width="6"/>
+  <g id="s09-farm">{{ICON "fluent:house", 850, 1040, 110}}</g>
+  <g id="s09-tr">{{ICON "fluent:tractor", 560, 1060, 110}}</g>
+  <g id="s09-d"><g id="s09-dk"><path d="M325.0 1200 L375.0 840 L425.0 840 L475.0 1200 Z" fill="#9CC17A" stroke="#14213D" stroke-width="6" stroke-linejoin="round"/></g></g>
+  <g transform="translate(640 800) rotate(-6)"><g id="s09-tag"><rect x="-100.0" y="-40" width="200" height="80" rx="12" fill="#E4572E" stroke="#14213D" stroke-width="5"/><text y="15" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="52" fill="#FFFFFF">−3 m</text></g></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s09-t">{{T}} <span class="emph" id="s09-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s09-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s09-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s09-dk", { scaleY: 1, transformOrigin: "50% 100%" }, { scaleY: 0.72, duration: 0.8, ease: "power2.inOut" }, 0.4);
+      tl.fromTo("#s09-tag", { scale: 2.3, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, 0.9);
+      tl.fromTo("#s09-tr", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.2);
+      tl.fromTo("#s09-farm", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.3);
+      tl.fromTo("#s09-tr", { x: 0 }, { x: -60, duration: 0.6 }, 1.6);
+      tl.fromTo("#s09-fl", { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: 1.4, ease: "sine.out" }, 2.4);
+      tl.to("#s09-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s09"] = tl;
+    })();
+  </script>
+</template>

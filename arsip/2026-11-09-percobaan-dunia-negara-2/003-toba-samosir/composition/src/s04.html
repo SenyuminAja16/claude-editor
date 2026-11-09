@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s04" data-width="1080" data-height="1920">
+    <div class="stage" id="s04-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g id="s04-rain">{{ICON "fluent:cloud-with-rain", 820, 760, 150}}</g>
+  <g id="s04-cone"><path d="M140 1250 L470 820 L610 820 L940 1250 Z" fill="#3A506B" stroke="#F6EFE3" stroke-width="6" opacity="0.9"/></g>
+  <g id="s04-bowl"><path d="M100 900 L240 900 Q320 1230 540 1230 Q760 1230 840 900 L980 900 L980 1250 L100 1250 Z" fill="#3A506B" stroke="#F6EFE3" stroke-width="6"/></g>
+  <g id="s04-w"><path d="M262 990 L818 990 Q760 1212 540 1212 Q320 1212 262 990 Z" fill="#1F6F95"/></g>
+  <g transform="translate(540 820) rotate(-4)"><g id="s04-tag"><rect x="-160.0" y="-40" width="320" height="80" rx="12" fill="#E4572E" stroke="#0B1D2E" stroke-width="5"/><text y="15" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="52" fill="#FFFFFF">KALDERA</text></g></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s04-t">{{T}} <span class="emph" id="s04-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s04-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s04-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s04-cone", { y: 0, opacity: 1 }, { y: 120, opacity: 0, duration: 0.7, ease: "power2.in" }, 0.6);
+      tl.fromTo("#s04-bowl", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "power2.out" }, 1.1);
+      tl.fromTo("#s04-bowl", { x: 0 }, { x: 8, duration: 0.05, yoyo: true, repeat: 4, ease: "sine.inOut" }, 1.4);
+      tl.fromTo("#s04-w", { scaleY: 0, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 1.2, ease: "sine.out" }, 2.2);
+      tl.fromTo("#s04-tag", { scale: 2.3, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, 2.0);
+      tl.fromTo("#s04-rain", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 2.0);
+      tl.to("#s04-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s04"] = tl;
+    })();
+  </script>
+</template>

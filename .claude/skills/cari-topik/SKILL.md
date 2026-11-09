@@ -5,7 +5,9 @@ description: Isi dan rawat bank topik satu pilar — cari kandidat baru, cek dup
 
 # Cari topik → bank-topik.md
 
-Argumen: `<pilar> [channel id|en] [kode-seri] [jumlah, default 8]`. Antrean per channel; isi dulu slot "kandidat baru". Pesan ke pemilik dalam Bahasa Indonesia.
+> **Fokus channel ID (2026-11-09):** channel EN diarsip (`arsip/2026-11-09-channel-en/`). Semua video `--bahasa id`; abaikan langkah/aturan EN di bawah kecuali channel EN dihidupkan lagi.
+
+Argumen: `<pilar> [kode-seri] [jumlah, default 8]`. Satu antrean ID per pilar (EN diarsip 2026-11-09; topik eks-EN = bagian "Kandidat eks-antrean EN", skor ulang untuk ID sebelum masuk antrean); isi dulu slot "kandidat baru". Pesan ke pemilik dalam Bahasa Indonesia.
 
 ## 0. Baca
 `guidelines/pemilihan-topik.md` ("Kenapa saya harus tahu ini?", rubrik A–H, gerbang, topik ulang) → `guidelines/kepatuhan.md` → `channels/<pilar>/pilar.md`
@@ -50,12 +52,17 @@ Gerbang fakta: cari cepat 2 sumber kredibel untuk inti cerita (cukup tautan kand
   familiar, atau memikat dengan sendirinya walau asing (visual, taruhan, absurd, rekor) — `pemilihan-topik.md` → "Topik per channel"; kueri cek_topik dalam bahasa sasaran.
   Topik pemenang dari channel lain (`docs/evaluasi-<pilar>.md`) = kandidat prioritas dengan sudut baru.
 - Susun ulang antrean **channel itu** mengikuti rotasi seri **channel itu** (`channel.json` → `active_series`; seri bisa beda per channel, mis. Kronika Tales KN → MS → SJ); aturan jarak (negara/tema sama ≥ 3 episode; topik ulang ≥ 30).
+- **Turis Apes (dunia-negara) tanpa seri** sejak 2026-11-09: `active_series` = `["fakta"]`, antrean tidak dirotasi per seri; yang digilir jenis fakta (aturan / tempat / kebiasaan-benda / makanan / alam), benua, dan pola hook. Kandidat wajib punya **bahan lelucon** (apa yang dialami Om Apes + satu sambungan "kehidupan di Indo" yang aman, `channels/dunia-negara/turis-apes/profile.md`); topik tragedi berkorban jiwa ✗humor.
 - Baris Riwayat di bank-topik.md.
 
 ## 4. Lapor
 Tabel ringkas kandidat baru (kode, janji, skor, alasan), perubahan antrean, dan stok per seri setelahnya.
+Susun antrean supaya **No 001–003 tiap channel = rekomendasi putaran berikutnya** (skor tertinggi per seri; seri: yang lolos gerbang kepatuhan tanpa catatan, lalu negara berbeda dari channel saudara). Kalau pemilik bilang "pilihkan", langsung pakai 001–003, catat sebagai putaran di bank-topik, lalu tawarkan `/riset-topik` atau `/batch`.
 
 ## Riwayat perubahan
+- 2026-11-09 — Turis Apes tanpa seri (rombak pemilik: "tidak perlu seri pokoknya fakta saja").
+- 2026-11-09 — fokus channel ID, EN diarsip (pemilik: "saya akan befokus kepada channel indonesia saja").
+- 2026-11-09 — antrean 001–003 = rekomendasi putaran; "pilihkan" → langsung pakai (pemilik menyerahkan pilihan: "pilihkan 1 topik … sesuai rekomendasi anda").
 - 2026-11-09 — pertanyaan komentar sebagai sumber, uji judul "kita", D dipertajam (riset struktur konten).
 - 2026-11-09 — kriteria H "bekal cerita" + gerbang uji teman awam, brainstorm mulai dari penonton (pemilik: topik terlalu random bagi awam Indonesia, harus bikin orang ingin menceritakannya).
 - 2026-11-08 — antrean default 3 topik per seri per channel + baris Cadangan (pemilik: "masing-masing berikan 3 topik dari setiap series"); koreksi skor C dengan `--judul` (temuan agen: kueri ID memunculkan video tak relevan).

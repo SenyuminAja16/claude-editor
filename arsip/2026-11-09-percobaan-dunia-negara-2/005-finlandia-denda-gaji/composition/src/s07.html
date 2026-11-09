@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s07" data-width="1080" data-height="1920">
+    <div class="stage" id="s07-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g transform="translate(330 950) rotate(3)"><g id="s07-p">
+  <rect x="-200" y="-150" width="400" height="300" rx="14" fill="#FFFFFF" stroke="#1D3557" stroke-width="6"/>
+  <text x="-160" y="-90" font-family="Mono" font-weight="700" font-size="34" fill="#1D3557">PAYSLIP</text>
+  <g fill="#A7B0BC"><rect x="-160" y="-55" width="240" height="16" rx="8"/><rect x="-160" y="-22" width="180" height="16" rx="8"/></g>
+  <text x="0" y="90" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="64" fill="#2A9D8F">€2,000</text>
+  <text x="0" y="132" text-anchor="middle" font-family="Jakarta" font-weight="700" font-size="30" fill="#1D3557">a month</text></g></g>
+  <path id="s07-ar" d="M560 950 L680 950 M650 920 L680 950 L650 980" fill="none" stroke="#1D3557" stroke-width="10" stroke-linecap="round"/>
+  <g transform="translate(820 950)"><g id="s07-c"><circle r="110" fill="#FFE066" stroke="#1D3557" stroke-width="7"/>
+  <circle r="94" fill="none" stroke="#1D3557" stroke-width="3" opacity="0.5"/>
+  <text y="22" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="64" fill="#1D3557">€29</text></g></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s07-t">{{T}} <span class="emph" id="s07-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s07-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s07-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s07-p", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.8)" }, 0.0);
+      tl.fromTo("#s07-ar", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.4);
+      tl.fromTo("#s07-c", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(3)" }, 2.4);
+      tl.to("#s07-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s07"] = tl;
+    })();
+  </script>
+</template>

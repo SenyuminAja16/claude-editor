@@ -1,5 +1,8 @@
 # Seri: Cuma di Negara Ini / Only in This Country
 
+> **NONAKTIF sejak 2026-11-09** — channel Dunia & Negara menjadi Turis Apes tanpa seri (format tunggal `fakta.md`, pemilik: "tidak perlu seri").
+> File & tema dibiarkan agar video lama (001–006, ditahan) tetap bisa di-build. Jangan dipakai untuk episode baru.
+
 Peran: **rotasi ke-1 (pembuka)** · No. di rencana: #1
 
 ## Konsep

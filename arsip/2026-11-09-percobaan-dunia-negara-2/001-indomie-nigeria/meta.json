@@ -1,0 +1,67 @@
+{
+  "id": "001-indomie-nigeria",
+  "pillar": "dunia-negara",
+  "series": "cuma-di-negara-ini",
+  "status": "review",
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "001"
+  },
+  "title": {
+    "id": "Cuma di Nigeria: Indomie Dianggap Makanan Lokal"
+  },
+  "created": "2026-11-09",
+  "channels": {
+    "selayang-bumi": {
+      "language": "id",
+      "uploads": {
+        "youtube": {
+          "url": null,
+          "date": null
+        },
+        "tiktok": {
+          "url": null,
+          "date": null
+        },
+        "instagram": {
+          "url": null,
+          "date": null
+        },
+        "facebook": {
+          "url": null,
+          "date": null
+        }
+      },
+      "metrics": {
+        "48h": {},
+        "7d": {}
+      }
+    }
+  },
+  "history": [
+    {
+      "date": "2026-11-09",
+      "status": "riset",
+      "note": "dibuat"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "naskah",
+      "note": "riset selesai: 18 klaim"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "storyboard",
+      "note": "naskah lolos cek_naskah/kepatuhan/sumber (75 dtk perkiraan)"
+    },
+    {
+      "date": "2026-11-09",
+      "status": "review",
+      "note": "draft MP4 82 dtk untuk review pemilik"
+    }
+  ],
+  "topik": "Di Nigeria, Indomie dianggap makanan lokal — karena mi impor dilarang dan Indomie di sana dibuat di Nigeria.",
+  "kode_topik": "CN10"
+}

@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s12" data-width="1080" data-height="1920">
+    <div class="stage" id="s12-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g id="s12-g"><path d="M80 1000 Q300 930 540 950 Q800 930 1000 1000 L1000 1262 L80 1262 Z" fill="#C9A66B" stroke="#F6EFE3" stroke-width="6"/>
+    <path d="M100 1040 Q540 1000 980 1040" fill="none" stroke="#0B1D2E" stroke-width="5" opacity="0.35"/><path d="M100 1090 Q540 1050 980 1090" fill="none" stroke="#0B1D2E" stroke-width="5" opacity="0.35"/><path d="M100 1140 Q540 1100 980 1140" fill="none" stroke="#0B1D2E" stroke-width="5" opacity="0.35"/><path d="M100 1190 Q540 1150 980 1190" fill="none" stroke="#0B1D2E" stroke-width="5" opacity="0.35"/>
+    <circle cx="180" cy="1060" r="6" fill="#5EEAD4" opacity="0.7"/><circle cx="277" cy="1101" r="6" fill="#5EEAD4" opacity="0.7"/><circle cx="374" cy="1142" r="6" fill="#5EEAD4" opacity="0.7"/><circle cx="471" cy="1183" r="6" fill="#5EEAD4" opacity="0.7"/><circle cx="568" cy="1224" r="6" fill="#5EEAD4" opacity="0.7"/><circle cx="665" cy="1085" r="6" fill="#5EEAD4" opacity="0.7"/><circle cx="762" cy="1126" r="6" fill="#5EEAD4" opacity="0.7"/><circle cx="859" cy="1167" r="6" fill="#5EEAD4" opacity="0.7"/><circle cx="196" cy="1208" r="6" fill="#5EEAD4" opacity="0.7"/><circle cx="293" cy="1069" r="6" fill="#5EEAD4" opacity="0.7"/><circle cx="390" cy="1110" r="6" fill="#5EEAD4" opacity="0.7"/><circle cx="487" cy="1151" r="6" fill="#5EEAD4" opacity="0.7"/></g>
+  <g id="s12-p">{{PELANCONG "s12-pel", 540, 968, 400, False, "stand"}}</g>
+  <g transform="translate(820 1180) rotate(-3)"><g id="s12-tag"><rect x="-190.0" y="-40" width="380" height="80" rx="12" fill="#0B1D2E" stroke="#0B1D2E" stroke-width="5"/><text y="15" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="38" fill="#5EEAD4">dasar danau purba</text></g></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s12-t">{{T}} <span class="emph" id="s12-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s12-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s12-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s12-g", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "power2.out" }, 0.0);
+      tl.fromTo("#s12-p", { x: 0, y: -60, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.5, ease: "power3.out" }, 0.3);
+      tl.fromTo("#s12-tag", { scale: 2.3, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, 1.6);
+      tl.to("#s12-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s12"] = tl;
+    })();
+  </script>
+</template>

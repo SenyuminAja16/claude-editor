@@ -1,0 +1,42 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="h00" data-width="1080" data-height="1920">
+    <div class="stage" id="h00-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <rect x="60" y="760" width="430" height="500" fill="#9ED8E6" stroke="#14213D" stroke-width="6"/>
+  <rect x="60" y="1200" width="960" height="60" rx="10" fill="#D9CBB3" stroke="#14213D" stroke-width="6"/>
+  <path d="M490 980 L1020 980 L1020 1200 L490 1200 Z" fill="#9CC17A" opacity="0.55"/>
+  <g id="h00-house">{{ICON "fluent:house", 780, 1080, 150}}</g>
+  <path id="h00-sl" d="M60 820 L1020 820" stroke="#D62828" stroke-width="6" stroke-dasharray="22 14"/>
+  <text x="1000" y="800" text-anchor="end" font-family="Jakarta" font-weight="800" font-size="40" fill="#D62828">sea level</text>
+  <g id="h00-wall"><rect x="470" y="700" width="60" height="500" rx="6" fill="#9AA5B1" stroke="#14213D" stroke-width="6"/></g>
+  <g transform="translate(500 720)"><g id="h00-x"><path d="M-60 -60 L60 60 M60 -60 L-60 60" stroke="#E4572E" stroke-width="20" stroke-linecap="round"/></g></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="h00-t">{{T}} <span class="emph" id="h00-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#h00-e", { scale: 1.25, transformOrigin: "0% 60%" }, { scale: 1, duration: 0.35, ease: "back.out(3)" }, 0.05);
+      tl.fromTo("#h00-wall", { scaleY: 0.5, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 0.8, ease: "back.out(1.6)" }, 0.3);
+      tl.fromTo("#h00-house", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.2);
+      tl.fromTo("#h00-wall", { scaleY: 1, transformOrigin: "50% 100%" }, { scaleY: 1.12, duration: 0.3, yoyo: true, repeat: 1 }, 1.3);
+      tl.fromTo("#h00-x", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 2.4);
+      tl.to("#h00-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["h00"] = tl;
+    })();
+  </script>
+</template>

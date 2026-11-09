@@ -1,0 +1,47 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s09" data-width="1080" data-height="1920">
+    <div class="stage" id="s09-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g transform="translate(540 930) rotate(-3)"><g id="s09-c">
+  <rect x="-300" y="-190" width="600" height="380" rx="16" fill="#FFFFFF" stroke="#1D3557" stroke-width="6"/>
+  <rect x="-300" y="-190" width="600" height="74" rx="16" fill="#1D3557"/>
+  <text y="-140" text-anchor="middle" font-family="Mono" font-weight="700" font-size="34" fill="#FFFFFF" letter-spacing="3">KARTU KEDATANGAN</text>
+  <text x="-250" y="-40" font-family="Jakarta" font-weight="800" font-size="46" fill="#1D3557">Bawa makanan/daging?</text>
+  <rect x="-170" y="40" width="70" height="70" rx="8" fill="#FFFFFF" stroke="#1D3557" stroke-width="6"/>
+  <text x="-80" y="94" font-family="Jakarta" font-weight="800" font-size="50" fill="#1D3557">YA</text>
+  <rect x="70" y="40" width="70" height="70" rx="8" fill="#FFFFFF" stroke="#1D3557" stroke-width="6"/>
+  <text x="160" y="94" font-family="Jakarta" font-weight="800" font-size="50" fill="#1D3557">TIDAK</text>
+  <path id="s09-c-tick" d="M80 72 L100 98 L144 46" fill="none" stroke="#D62828" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" data-norough="1"/>
+</g></g>
+  <g transform="translate(640 1180) rotate(-10)"><g id="s09-st"><rect x="-210.0" y="-60.0" width="420" height="120" rx="10" fill="#FFFFFF" stroke="#D62828" stroke-width="10"/><rect x="-198.0" y="-48.0" width="396" height="96" rx="6" fill="none" stroke="#D62828" stroke-width="3"/><text y="26" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="72" fill="#D62828" letter-spacing="4">DIDENDA</text></g></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s09-t">{{T}} <span class="emph" id="s09-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s09-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s09-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s09-c", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.4, ease: "back.out(1.8)" }, 0.0);
+      tl.fromTo("#s09-c-tick", { drawSVG: "0% 0%" }, { drawSVG: "0% 100%", duration: 0.35 }, 1.2);
+      tl.fromTo("#s09-st", { scale: 2.3, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, D * 0.6);
+      tl.fromTo("#s09-c", { x: 0 }, { x: 6, duration: 0.05, yoyo: true, repeat: 3, ease: "sine.inOut" }, D * 0.6 + 0.22);
+      tl.to("#s09-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s09"] = tl;
+    })();
+  </script>
+</template>

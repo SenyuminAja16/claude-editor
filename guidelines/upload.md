@@ -5,7 +5,7 @@
 - Metadata disimpan di `final/<channel>/upload.md`:
   judul (YT ≤ 100 karakter, idealnya ≤ 60), deskripsi, 3–5 hashtag, caption TikTok/IG, cover/thumbnail, sumber fakta.
 - **YouTube:** centang "konten yang diubah/sintetis" hanya kalau memang relevan. Tambahkan sumber di deskripsi.
-- **Komentar sematan (uji tanpa CTA bersuara, mulai 2026-11):** ajakan komentar dari video (mis. pertanyaan bekal / "kamu tim mana?") ditaruh di caption postingan **dan** disematkan sebagai komentar pertama di semua platform.
+- **Komentar sematan:** ajakan komentar dari video (mis. pertanyaan bekal / "kamu tim mana?") ditaruh di caption postingan **dan** disematkan sebagai komentar pertama di semua platform.
 - **Label AI:** narasi TTS/kloning suara mengikuti aturan label tiap platform yang berlaku saat unggah.
 - Setelah tayang, isi URL dan metrik (48 jam, 7 hari) di `meta.json`.
 
@@ -18,6 +18,7 @@
 - Link baru dipasang setelah akun tujuannya benar-benar ada (jangan menautkan ke handle yang belum dibuat). Teks per channel: `channels/<pilar>/<channel>/brand/final/about.md`.
 
 ## Riwayat perubahan
+- 2026-11-09 — CTA bersuara kembali jadi default, uji tanpa CTA bersuara dihentikan (pemilik saat review 001 Indomie: "kok outro cta nya ngga ada?").
 - 2026-11-09 — komentar sematan untuk ajakan komentar (uji tanpa CTA bersuara; riset struktur konten).
 - 2026-11-08 — catatan penolakan nama saat membuat channel YouTube (kasus Lembar Zaman).
 - 2026-11-08 — catatan setelan Instagram lewat web (temuan saat menyetel 6 akun IG).

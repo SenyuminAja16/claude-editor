@@ -1,0 +1,536 @@
+{
+ "lang": "en",
+ "voice": "en",
+ "total": 77.17,
+ "timing": [
+  {
+   "id": "h00",
+   "start": 0.0,
+   "dur": 6.44
+  },
+  {
+   "id": "h01",
+   "start": 6.44,
+   "dur": 3.33
+  },
+  {
+   "id": "g01",
+   "start": 9.77,
+   "dur": 5.05
+  },
+  {
+   "id": "s01",
+   "start": 14.82,
+   "dur": 4.26
+  },
+  {
+   "id": "s02",
+   "start": 19.08,
+   "dur": 5.47
+  },
+  {
+   "id": "s03",
+   "start": 24.55,
+   "dur": 4.63
+  },
+  {
+   "id": "s04",
+   "start": 29.18,
+   "dur": 6.94
+  },
+  {
+   "id": "s05",
+   "start": 36.12,
+   "dur": 3.66
+  },
+  {
+   "id": "s06",
+   "start": 39.78,
+   "dur": 6.17
+  },
+  {
+   "id": "s07",
+   "start": 45.95,
+   "dur": 4.59
+  },
+  {
+   "id": "s08",
+   "start": 50.54,
+   "dur": 4.77
+  },
+  {
+   "id": "s09",
+   "start": 55.31,
+   "dur": 7.18
+  },
+  {
+   "id": "s10",
+   "start": 62.49,
+   "dur": 3.75
+  },
+  {
+   "id": "s11",
+   "start": 66.24,
+   "dur": 4.87
+  },
+  {
+   "id": "x01",
+   "start": 71.11,
+   "dur": 6.06
+  }
+ ],
+ "missing_vo": [],
+ "series": "aturan-teraneh",
+ "music": "at-country-bumpkin-fs532351.mp3",
+ "scenes": [
+  {
+   "id": "h00",
+   "type": "custom",
+   "dur": 6.44,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:police-car-light"
+   ]
+  },
+  {
+   "id": "h01",
+   "type": "custom",
+   "dur": 3.33,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "g01",
+   "type": "world",
+   "dur": 5.05,
+   "variant": 0,
+   "enter": 0,
+   "icons": []
+  },
+  {
+   "id": "s01",
+   "type": "custom",
+   "dur": 4.26,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s02",
+   "type": "custom",
+   "dur": 5.47,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:broom",
+    "fluent:money-bag"
+   ]
+  },
+  {
+   "id": "s03",
+   "type": "timeline",
+   "dur": 4.63,
+   "variant": 0,
+   "enter": 0,
+   "icons": []
+  },
+  {
+   "id": "s04",
+   "type": "custom",
+   "dur": 6.94,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "tabler:calculator"
+   ]
+  },
+  {
+   "id": "s05",
+   "type": "custom",
+   "dur": 3.66,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s06",
+   "type": "custom",
+   "dur": 6.17,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:racing-car"
+   ]
+  },
+  {
+   "id": "s07",
+   "type": "custom",
+   "dur": 4.59,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s08",
+   "type": "custom",
+   "dur": 4.77,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s09",
+   "type": "custom",
+   "dur": 7.18,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "s10",
+   "type": "custom",
+   "dur": 3.75,
+   "variant": null,
+   "enter": null,
+   "icons": [
+    "fluent:balance-scale"
+   ]
+  },
+  {
+   "id": "s11",
+   "type": "custom",
+   "dur": 4.87,
+   "variant": null,
+   "enter": null,
+   "icons": []
+  },
+  {
+   "id": "x01",
+   "type": "outro",
+   "dur": 6.06,
+   "variant": "rulebook",
+   "enter": 1,
+   "icons": []
+  }
+ ],
+ "hook": "In 2023, one speeding ticket in Finland cost 121,000 euros.",
+ "captions": [
+  {
+   "start": 0.15,
+   "end": 1.558,
+   "text": "In 2023,"
+  },
+  {
+   "start": 1.578,
+   "end": 2.673,
+   "text": "one speeding ticket"
+  },
+  {
+   "start": 2.693,
+   "end": 3.578,
+   "text": "in Finland cost"
+  },
+  {
+   "start": 3.598,
+   "end": 5.262,
+   "text": "121,000"
+  },
+  {
+   "start": 5.282,
+   "end": 6.544,
+   "text": "euros."
+  },
+  {
+   "start": 6.59,
+   "end": 7.325,
+   "text": "The driver was"
+  },
+  {
+   "start": 7.345,
+   "end": 8.753,
+   "text": "doing 82 in a 50"
+  },
+  {
+   "start": 8.773,
+   "end": 9.873,
+   "text": "zone."
+  },
+  {
+   "start": 9.92,
+   "end": 10.539,
+   "text": "In Finland,"
+  },
+  {
+   "start": 10.559,
+   "end": 11.235,
+   "text": "the same mistake"
+  },
+  {
+   "start": 11.255,
+   "end": 11.804,
+   "text": "can cost you"
+  },
+  {
+   "start": 11.824,
+   "end": 13.627,
+   "text": "30 euros or 3,000."
+  },
+  {
+   "start": 13.647,
+   "end": 14.921,
+   "text": "Here's why."
+  },
+  {
+   "start": 14.97,
+   "end": 15.856,
+   "text": "You'd think a fine"
+  },
+  {
+   "start": 15.876,
+   "end": 16.726,
+   "text": "is just a price."
+  },
+  {
+   "start": 16.746,
+   "end": 17.551,
+   "text": "Break the rule,"
+  },
+  {
+   "start": 17.571,
+   "end": 19.182,
+   "text": "pay the price."
+  },
+  {
+   "start": 19.23,
+   "end": 20.464,
+   "text": "But is that fair?"
+  },
+  {
+   "start": 20.484,
+   "end": 21.497,
+   "text": "A fixed price"
+  },
+  {
+   "start": 21.517,
+   "end": 22.507,
+   "text": "stings a cleaner"
+  },
+  {
+   "start": 22.527,
+   "end": 23.215,
+   "text": "far more than"
+  },
+  {
+   "start": 23.235,
+   "end": 24.649,
+   "text": "a millionaire."
+  },
+  {
+   "start": 24.7,
+   "end": 26.131,
+   "text": "So in 1921,"
+  },
+  {
+   "start": 26.151,
+   "end": 26.979,
+   "text": "Finland switched"
+  },
+  {
+   "start": 26.999,
+   "end": 27.791,
+   "text": "to something called"
+  },
+  {
+   "start": 27.811,
+   "end": 29.283,
+   "text": "day-fines."
+  },
+  {
+   "start": 29.33,
+   "end": 30.494,
+   "text": "Here's the math."
+  },
+  {
+   "start": 30.514,
+   "end": 31.69,
+   "text": "Your monthly take-home"
+  },
+  {
+   "start": 31.71,
+   "end": 32.34,
+   "text": "pay,"
+  },
+  {
+   "start": 32.36,
+   "end": 34.302,
+   "text": "minus 255 euros,"
+  },
+  {
+   "start": 34.322,
+   "end": 36.217,
+   "text": "divided by 60."
+  },
+  {
+   "start": 36.27,
+   "end": 37.388,
+   "text": "That's one day-fine."
+  },
+  {
+   "start": 37.408,
+   "end": 38.259,
+   "text": "Drive faster,"
+  },
+  {
+   "start": 38.279,
+   "end": 38.688,
+   "text": "and you get"
+  },
+  {
+   "start": 38.708,
+   "end": 39.878,
+   "text": "more of them."
+  },
+  {
+   "start": 39.93,
+   "end": 41.187,
+   "text": "Just a little over?"
+  },
+  {
+   "start": 41.207,
+   "end": 41.93,
+   "text": "Up to 20"
+  },
+  {
+   "start": 41.95,
+   "end": 42.696,
+   "text": "over is a fixed"
+  },
+  {
+   "start": 42.716,
+   "end": 43.892,
+   "text": "fine for everyone."
+  },
+  {
+   "start": 43.912,
+   "end": 44.566,
+   "text": "Above that,"
+  },
+  {
+   "start": 44.586,
+   "end": 46.046,
+   "text": "it scales."
+  },
+  {
+   "start": 46.1,
+   "end": 47.647,
+   "text": "Earn 2,000 a month?"
+  },
+  {
+   "start": 47.667,
+   "end": 48.472,
+   "text": "One day-fine is"
+  },
+  {
+   "start": 48.492,
+   "end": 50.637,
+   "text": "about 29 euros."
+  },
+  {
+   "start": 50.69,
+   "end": 52.365,
+   "text": "Earn 200,000 a month?"
+  },
+  {
+   "start": 52.385,
+   "end": 53.723,
+   "text": "It's over 3,000."
+  },
+  {
+   "start": 53.743,
+   "end": 55.412,
+   "text": "And there's no cap."
+  },
+  {
+   "start": 55.46,
+   "end": 56.299,
+   "text": "That's how one"
+  },
+  {
+   "start": 56.319,
+   "end": 58.122,
+   "text": "driver paid 95,000"
+  },
+  {
+   "start": 58.142,
+   "end": 59.295,
+   "text": "in 2013,"
+  },
+  {
+   "start": 59.315,
+   "end": 60.897,
+   "text": "and 121,000"
+  },
+  {
+   "start": 60.917,
+   "end": 62.59,
+   "text": "in 2023."
+  },
+  {
+   "start": 62.64,
+   "end": 63.526,
+   "text": "Same mistake,"
+  },
+  {
+   "start": 63.546,
+   "end": 64.35,
+   "text": "same sting."
+  },
+  {
+   "start": 64.37,
+   "end": 66.341,
+   "text": "That's the whole idea."
+  },
+  {
+   "start": 66.39,
+   "end": 67.101,
+   "text": "In Finland,"
+  },
+  {
+   "start": 67.121,
+   "end": 67.903,
+   "text": "a fine isn't"
+  },
+  {
+   "start": 67.923,
+   "end": 68.913,
+   "text": "a price tag."
+  },
+  {
+   "start": 68.933,
+   "end": 69.632,
+   "text": "It's a slice"
+  },
+  {
+   "start": 69.652,
+   "end": 71.205,
+   "text": "of your paycheck."
+  },
+  {
+   "start": 71.26,
+   "end": 72.703,
+   "text": "Should fines in your country"
+  },
+  {
+   "start": 72.723,
+   "end": 73.632,
+   "text": "work like this?"
+  },
+  {
+   "start": 73.652,
+   "end": 75.472,
+   "text": "Tell me in the comments."
+  }
+ ]
+}

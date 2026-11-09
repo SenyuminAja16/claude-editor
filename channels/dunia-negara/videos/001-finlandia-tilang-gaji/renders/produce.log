@@ -1,0 +1,132 @@
+=== 007-finlandia-tilang-gaji (animatic, id)
+  ! tanpa narasi (durasi dari 'dur'): h00, s01, s03, g01, s04, s05, s06, s07, s08, s09, s10, s11, s12, s13, s14, s15, x01
+  check id: 1 error, 28 warning
+  !! GAGAL: 007-finlandia-tilang-gaji
+=== 007-finlandia-tilang-gaji (preview, id)
+  naskah: - **PERINGATAN** ID: adegan > 8,5 dtk tanpa ganti visual: `s04` 10 dtk — pecah adegan, atau (adegan src) beri gerak kedua di tengah, mis. pop pada `D * 0.5`.
+  tts id-putra/h00 (elevenlabs)
+  note h00.mp3: say-text differs, caption tokens spread
+  tts id-putra/s01 (elevenlabs)
+  tts id-putra/s03 (elevenlabs)
+  note s03.mp3: say-text differs, caption tokens spread
+  tts id-putra/g01 (elevenlabs)
+  tts id-putra/s04 (elevenlabs)
+  note s04.mp3: say-text differs, caption tokens spread
+  tts id-putra/s05 (elevenlabs)
+  note s05.mp3: say-text differs, caption tokens spread
+  tts id-putra/s06 (elevenlabs)
+  note s06.mp3: say-text differs, caption tokens spread
+  tts id-putra/s07 (elevenlabs)
+  tts id-putra/s08 (elevenlabs)
+  note s08.mp3: say-text differs, caption tokens spread
+  tts id-putra/s09 (elevenlabs)
+  tts id-putra/s10 (elevenlabs)
+  tts id-putra/s11 (elevenlabs)
+  note s11.mp3: say-text differs, caption tokens spread
+  tts id-putra/s12 (elevenlabs)
+  note s12.mp3: say-text differs, caption tokens spread
+  tts id-putra/s13 (elevenlabs)
+  tts id-putra/s14 (elevenlabs)
+  tts id-putra/s15 (elevenlabs)
+  tts id-putra/x01 (elevenlabs)
+id-putra RWiGLY9uXI70QL540WNd speech 104.3s (baru 1442 karakter)
+  kuota ElevenLabs (creator): 13636/131000 karakter terpakai
+  check id: 2 error, 22 warning
+  !! GAGAL: 007-finlandia-tilang-gaji
+=== 007-finlandia-tilang-gaji (preview, id)
+  naskah: - **PERINGATAN** ID: adegan > 8,5 dtk tanpa ganti visual: `s06` 9, `x01` 9 dtk — pecah adegan, atau (adegan src) beri gerak kedua di tengah, mis. pop pada `D * 0.5`.
+id-putra RWiGLY9uXI70QL540WNd speech 104.3s (baru 0 karakter)
+  kuota ElevenLabs (creator): 14272/131000 karakter terpakai
+  check id: 1 error, 18 warning
+  !! GAGAL: 007-finlandia-tilang-gaji
+=== 007-finlandia-tilang-gaji (preview, id)
+  naskah: - **PERINGATAN** ID: adegan > 8,5 dtk tanpa ganti visual: `s06` 9, `x01` 9 dtk — pecah adegan, atau (adegan src) beri gerak kedua di tengah, mis. pop pada `D * 0.5`.
+id-putra RWiGLY9uXI70QL540WNd speech 104.3s (baru 0 karakter)
+  kuota ElevenLabs (creator): 14272/131000 karakter terpakai
+  check id: 0 error, 18 warning
+  sheet renders/007-id.sheet.jpg
+  variasi: - **PERINGATAN** hanya 0 ikon berbeda. Tambah ikon (cari: `python3 tools/hf/icons.py cari <kata>`).
+  variasi: - **PERINGATAN** tata letak sama dengan episode 003: outro#trail, world#0. Paksa varian lain dengan `"v"` di `p`.
+  duplikat: - **PERINGATAN** jarak hanya 2 episode dari `005-finlandia-denda-gaji` (disarankan ≥ 30).
+=== 007-finlandia-tilang-gaji (preview, id)
+  naskah: - **PERINGATAN** ID: adegan > 8,5 dtk tanpa ganti visual: `s06` 9, `x01` 9 dtk — pecah adegan, atau (adegan src) beri gerak kedua di tengah, mis. pop pada `D * 0.5`.
+  tts id-putra/s01 (elevenlabs)
+  tts id-putra/s02 (elevenlabs)
+  tts id-putra/s03 (elevenlabs)
+  note s03.mp3: say-text differs, caption tokens spread
+  tts id-putra/g01 (elevenlabs)
+  tts id-putra/s05 (elevenlabs)
+  note s05.mp3: say-text differs, caption tokens spread
+  tts id-putra/s05b (elevenlabs)
+  tts id-putra/s06 (elevenlabs)
+  tts id-putra/s08 (elevenlabs)
+  note s08.mp3: say-text differs, caption tokens spread
+  tts id-putra/s09 (elevenlabs)
+  tts id-putra/s10 (elevenlabs)
+  tts id-putra/s11 (elevenlabs)
+  tts id-putra/s12 (elevenlabs)
+  tts id-putra/s13 (elevenlabs)
+  tts id-putra/s14 (elevenlabs)
+  tts id-putra/s15 (elevenlabs)
+  tts id-putra/x01 (elevenlabs)
+id-putra RWiGLY9uXI70QL540WNd speech 96.7s (baru 1214 karakter)
+  kuota ElevenLabs (creator): 14272/131000 karakter terpakai
+  check id: 0 error, 20 warning
+  sheet renders/007-id.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 003: outro#trail, world#0. Paksa varian lain dengan `"v"` di `p`.
+  duplikat: - **PERINGATAN** jarak hanya 2 episode dari `005-finlandia-denda-gaji` (disarankan ≥ 30).
+=== 007-finlandia-tilang-gaji (preview, id)
+  naskah: - **PERINGATAN** ID: 26 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+id-putra RWiGLY9uXI70QL540WNd speech 96.7s (baru 0 karakter)
+  kuota ElevenLabs (creator): 14806/131000 karakter terpakai
+  check id: 0 error, 20 warning
+  sheet renders/007-id.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 003: outro#trail, world#0. Paksa varian lain dengan `"v"` di `p`.
+  duplikat: - **PERINGATAN** jarak hanya 2 episode dari `005-finlandia-denda-gaji` (disarankan ≥ 30).
+=== 007-finlandia-tilang-gaji (preview, id)
+  naskah: - **PERINGATAN** ID: 26 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+  tts id-putra/s01 (elevenlabs)
+  tts id-putra/s01b (elevenlabs)
+  tts id-putra/s09 (elevenlabs)
+  tts id-putra/s12 (elevenlabs)
+  tts id-putra/s13 (elevenlabs)
+  tts id-putra/s15 (elevenlabs)
+  tts id-putra/x01 (elevenlabs)
+id-putra RWiGLY9uXI70QL540WNd speech 102.0s (baru 566 karakter)
+  kuota ElevenLabs (creator): 14806/131000 karakter terpakai
+  check id: 0 error, 20 warning
+  sheet renders/007-id.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 003: outro#trail, world#0. Paksa varian lain dengan `"v"` di `p`.
+  duplikat: - **PERINGATAN** jarak hanya 2 episode dari `005-finlandia-denda-gaji` (disarankan ≥ 30).
+=== 007-finlandia-tilang-gaji (full, id)
+  naskah: - **PERINGATAN** ID: 26 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+id-putra RWiGLY9uXI70QL540WNd speech 102.0s (baru 0 karakter)
+  kuota ElevenLabs (creator): 15055/131000 karakter terpakai
+  check id: 0 error, 20 warning
+  sheet renders/007-id.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 003: outro#trail, world#0. Paksa varian lain dengan `"v"` di `p`.
+  duplikat: - **PERINGATAN** jarak hanya 2 episode dari `005-finlandia-denda-gaji` (disarankan ≥ 30).
+  Lint: 0 error(s), 2 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+  ⚠️  duration        112.90s (limit 3-120s; >90 s may not post as a Facebook Reel via API)
+  ✅ loudness        -14.4 LUFS (target -14)
+  ✅ true peak       -2.2 dBTP (max -1)
+  ✅ loudness range  3.7 LU
+  PASS: 0 fail, 2 warn  ·  safe-zone sheet: /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/007-finlandia-tilang-gaji/renders/007-id.qa.png
+  final/turis-apes: video.mp4 26.6 MB, 87 caption, thumbnail @ 5.4s
+=== 007-finlandia-tilang-gaji (full, id)
+  naskah: - **PERINGATAN** ID: 26 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+id-putra RWiGLY9uXI70QL540WNd speech 102.0s (baru 0 karakter)
+  kuota ElevenLabs (creator): 15055/131000 karakter terpakai
+  check id: 0 error, 20 warning
+  sheet renders/007-id.sheet.jpg
+  variasi: - **PERINGATAN** tata letak sama dengan episode 003: outro#trail, world#0. Paksa varian lain dengan `"v"` di `p`.
+  duplikat: - **PERINGATAN** jarak hanya 2 episode dari `005-finlandia-denda-gaji` (disarankan ≥ 30).
+  Lint: 0 error(s), 2 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+  ⚠️  duration        112.90s (limit 3-120s; >90 s may not post as a Facebook Reel via API)
+  ✅ loudness        -14.4 LUFS (target -14)
+  ✅ true peak       -2.2 dBTP (max -1)
+  ✅ loudness range  3.7 LU
+  PASS: 0 fail, 2 warn  ·  safe-zone sheet: /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/007-finlandia-tilang-gaji/renders/007-id.qa.png
+  final/turis-apes: video.mp4 26.7 MB, 87 caption, thumbnail @ 5.4s

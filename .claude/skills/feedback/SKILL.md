@@ -5,6 +5,8 @@ description: Catat permintaan revisi / temuan pemilik ke videos/<id>/feedback.md
 
 # Feedback → panduan
 
+> **Fokus channel ID (2026-11-09):** channel EN diarsip (`arsip/2026-11-09-channel-en/`). Semua video `--bahasa id`; abaikan langkah/aturan EN di bawah kecuali channel EN dihidupkan lagi.
+
 Wajib menurut `CLAUDE.md` → "Wajib memperbarui panduan". Pesan ke pemilik dalam Bahasa Indonesia.
 
 ## 1. Catat dulu (selalu)
@@ -16,7 +18,7 @@ satu baris di tabel yang sudah ada: `| YYYY-MM-DD | pemilik | <permintaan, kutip
 |---|---|
 | semua channel | `guidelines/<topik>.md` (visual, audio, naskah-dan-hook, produksi, upload, riset-fakta, pemilihan-topik) |
 | aturan kepatuhan | `guidelines/kepatuhan.md` (+ regex di `guidelines/kepatuhan-cek.json` bila bisa dicek otomatis) |
-| pasangan ID+EN satu pilar (semua seri) | `channels/<pilar>/pilar.md` / `style-bible.md` |
+| satu pilar (semua seri; dulu pasangan ID+EN) | `channels/<pilar>/pilar.md` / `style-bible.md` |
 | satu seri | `channels/<pilar>/series/<seri>.md` |
 | satu channel (kulit, brand, hook, nada) | `channels/<pilar>/<channel>/profile.md` / `hooks.md` |
 | mesin/tema | `tools/…`, `channels/<pilar>/assets/<seri>/theme.py` + dokumentasi di `guidelines/produksi.md` |
@@ -43,5 +45,6 @@ Permintaan pemilik 2026-11-07: setiap masukan & evaluasi selama produksi membuat
 Satu-dua kalimat: dicatat di mana, dinaikkan ke mana (panduan **dan** skill), dan apa yang berubah untuk video berikutnya.
 
 ## Riwayat perubahan
+- 2026-11-09 — fokus channel ID, EN diarsip (pemilik: "saya akan befokus kepada channel indonesia saja").
 - 2026-11-07 — langkah 3b "Perbarui skill" + lapisan cara kerja agen (pemilik: skill terkait terus di-update dari masukan/evaluasi).
 - 2026-11-07 — dibuat (permintaan pemilik: optimasi skill).

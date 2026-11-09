@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="id" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <script src="assets/vendor/DrawSVGPlugin.min.js"></script>
+    <script src="assets/vendor/MorphSVGPlugin.min.js"></script>
+    <style>
+      @font-face { font-family: "Jakarta"; font-weight: 700; src: url("assets/fonts/plus-jakarta-sans-latin-700-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Jakarta"; font-weight: 800; src: url("assets/fonts/plus-jakarta-sans-latin-800-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Jakarta"; font-weight: 800; src: url("assets/fonts/plus-jakarta-sans-latin-ext-800-normal.woff2") format("woff2"); unicode-range: U+0100-024F, U+1E00-1EFF, U+20A0-20CF; }
+      @font-face { font-family: "Hand"; font-weight: 400; src: url("assets/fonts/kalam-latin-400-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Hand"; font-weight: 700; src: url("assets/fonts/kalam-latin-700-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Hand"; font-weight: 800; src: url("assets/fonts/kalam-latin-700-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Caveat"; font-weight: 700; src: url("assets/fonts/caveat-latin-700-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Mono"; font-weight: 700; src: url("assets/fonts/space-mono-latin-700-normal.woff2") format("woff2"); }
+      @font-face { font-family: "Mono"; font-weight: 800; src: url("assets/fonts/space-mono-latin-700-normal.woff2") format("woff2"); }
+      :root { --font: "Jakarta", sans-serif; --hand: "Caveat", cursive; --mono: "Mono", monospace;
+        --cap-font: "Jakarta", sans-serif;
+        --title: #1D3557; --card-ink: #1D3557; --c-paper: #FAF7F0; --c-ink: #1D3557; --c-title: #1D3557; --c-card: #FFFFFF; --c-card-ink: #1D3557; --c-accent: #7B2CBF; --c-stamp: #D62828; --c-hi: #FFE066; --c-focus: #7B2CBF; --c-sea: #DCE6F2; --c-land: #E7E1D6; --c-muted: #A7B0BC; --c-muted-text: #6b7684; --c-good: #2A9D8F; --c-bad: #D62828; --c-washi: #C9B6E4;
+        --navy: #1D3557; --ink: #7B2CBF; --paper: #FAF7F0; --sea: #DCE6F2; --land: #E7E1D6; --teal: #7B2CBF; --hi: #FFE066; --grey: #A7B0BC; --washi: #C9B6E4; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: #FAF7F0; }
+      #root { position: relative; width: 1080px; height: 1920px; font-family: var(--font); overflow: hidden; }
+      #paper { position: absolute; inset: 0; }
+      #globe { position: absolute; inset: 0; }
+      #globe-canvas { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }
+      #g-title { position: absolute; left: 80px; right: 120px; top: 320px; font: 800 74px/1.06 var(--font); color: var(--title); letter-spacing: -0.02em;
+        -webkit-text-stroke: 14px #FAF7F0; paint-order: stroke fill; }  /* halo warna kertas: terbaca di atas daratan globe (tema gelap) */
+      #g-title .n { color: #7B2CBF; }
+      #g-src { position: absolute; left: 80px; right: 120px; top: 470px; font: 700 36px/1.2 var(--hand); color: var(--title); opacity: 0.8;
+        -webkit-text-stroke: 8px #FAF7F0; paint-order: stroke fill; }
+      #g-stamp { position: absolute; inset: 0; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="86.16" data-width="1080" data-height="1920">
+      <svg id="paper" viewBox="0 0 1080 1920" aria-hidden="true"><defs><pattern id="docg" width="54" height="54" patternUnits="userSpaceOnUse"><path d="M54 0 H0 V54" fill="none" stroke="#1D3557" stroke-width="1.5" opacity="0.06"/></pattern></defs><rect width="1080" height="1920" fill="#FAF7F0"/><rect width="1080" height="1920" fill="url(#docg)"/><rect x="0" y="0" width="22" height="1920" fill="#7B2CBF" opacity="0.85"/></svg>
+            <div id="h00" class="clip" data-composition-id="h00" data-composition-src="compositions/h00.html" data-start="0.0" data-duration="7.23" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="h01" class="clip" data-composition-id="h01" data-composition-src="compositions/h01.html" data-start="7.23" data-duration="3.33" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="g01" class="clip" data-composition-id="g01" data-composition-src="compositions/g01.html" data-start="10.56" data-duration="5.33" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s01" class="clip" data-composition-id="s01" data-composition-src="compositions/s01.html" data-start="15.89" data-duration="4.31" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s02" class="clip" data-composition-id="s02" data-composition-src="compositions/s02.html" data-start="20.2" data-duration="5.68" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s03" class="clip" data-composition-id="s03" data-composition-src="compositions/s03.html" data-start="25.88" data-duration="4.87" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s04" class="clip" data-composition-id="s04" data-composition-src="compositions/s04.html" data-start="30.75" data-duration="7.33" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s05" class="clip" data-composition-id="s05" data-composition-src="compositions/s05.html" data-start="38.08" data-duration="4.87" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s06" class="clip" data-composition-id="s06" data-composition-src="compositions/s06.html" data-start="42.95" data-duration="8.55" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s07" class="clip" data-composition-id="s07" data-composition-src="compositions/s07.html" data-start="51.5" data-duration="5.52" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s08" class="clip" data-composition-id="s08" data-composition-src="compositions/s08.html" data-start="57.02" data-duration="7.0" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s09" class="clip" data-composition-id="s09" data-composition-src="compositions/s09.html" data-start="64.02" data-duration="5.61" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s10" class="clip" data-composition-id="s10" data-composition-src="compositions/s10.html" data-start="69.63" data-duration="5.14" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="s11" class="clip" data-composition-id="s11" data-composition-src="compositions/s11.html" data-start="74.77" data-duration="5.05" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      <div id="x01" class="clip" data-composition-id="x01" data-composition-src="compositions/x01.html" data-start="79.82" data-duration="6.34" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:1"></div>
+      
+      <div id="chrome" class="clip" data-composition-id="chrome" data-composition-src="compositions/chrome.html" data-start="0" data-duration="86.16" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
+      <div id="captions" class="clip" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="86.16" data-track-index="3" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:6"></div>
+            <audio id="vo-h00" class="clip" src="assets/vo/id-pratama/h00.mp3" data-start="0.2" data-duration="7.03" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo-h01" class="clip" src="assets/vo/id-pratama/h01.mp3" data-start="7.43" data-duration="3.13" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo-g01" class="clip" src="assets/vo/id-pratama/g01.mp3" data-start="10.76" data-duration="5.13" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo-s01" class="clip" src="assets/vo/id-pratama/s01.mp3" data-start="16.09" data-duration="4.11" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo-s02" class="clip" src="assets/vo/id-pratama/s02.mp3" data-start="20.4" data-duration="5.48" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo-s03" class="clip" src="assets/vo/id-pratama/s03.mp3" data-start="26.08" data-duration="4.67" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo-s04" class="clip" src="assets/vo/id-pratama/s04.mp3" data-start="30.95" data-duration="7.13" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo-s05" class="clip" src="assets/vo/id-pratama/s05.mp3" data-start="38.28" data-duration="4.67" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo-s06" class="clip" src="assets/vo/id-pratama/s06.mp3" data-start="43.15" data-duration="8.36" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo-s07" class="clip" src="assets/vo/id-pratama/s07.mp3" data-start="51.7" data-duration="5.32" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo-s08" class="clip" src="assets/vo/id-pratama/s08.mp3" data-start="57.22" data-duration="6.8" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo-s09" class="clip" src="assets/vo/id-pratama/s09.mp3" data-start="64.22" data-duration="5.41" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo-s10" class="clip" src="assets/vo/id-pratama/s10.mp3" data-start="69.83" data-duration="4.94" data-track-index="10" data-volume="1"></audio>
+      <audio id="vo-s11" class="clip" src="assets/vo/id-pratama/s11.mp3" data-start="74.97" data-duration="4.85" data-track-index="11" data-volume="1"></audio>
+      <audio id="vo-x01" class="clip" src="assets/vo/id-pratama/x01.mp3" data-start="80.02" data-duration="4.34" data-track-index="10" data-volume="1"></audio>
+      <audio id="music" class="clip" src="assets/music/at-numskull-fs650939.mp3" data-start="0.0" data-duration="51.19" data-media-start="0" data-track-index="30" data-volume="0.16" data-fade-in="0.6" data-fade-out="2.0"></audio>
+      <audio id="music1" class="clip" src="assets/music/at-numskull-fs650939.mp3" data-start="49.19" data-duration="36.97" data-media-start="8.0" data-track-index="31" data-volume="0.16" data-fade-in="2.0" data-fade-out="1.6"></audio>
+    </div>
+    <script>
+      gsap.registerPlugin(DrawSVGPlugin, MorphSVGPlugin);
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

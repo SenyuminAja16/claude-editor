@@ -46,11 +46,20 @@ def stamp(cx_, sid, cx, cy, r, line1, line2, rot=-8, flag=None, kind=None):
     l1, l2 = html.escape(line1), html.escape(line2)
     if kind == "rect":
         w, h = r * 2.3, r * 1.15
-        return f'''<g id="{sid}" transform="translate({cx} {cy}) rotate({rot})">
+        # dua baris ditumpuk dari ukuran font (bukan posisi tetap) — nama negara panjang (AUSTRALIA, 002) dulu bertumpuk
+        fs2 = max(28, r * 0.2) if line2 else 0
+        fs1 = min(max(34, r * 0.42), w * 0.84 / (0.7 * max(1, len(line1))), (h * 0.78 - fs2 * 0.85 - 6) / 0.75)
+        tot = fs1 * 0.75 + (6 + fs2 * 0.85 if line2 else 0)
+        y1 = -tot / 2 + fs1 * 0.75
+        y2 = y1 + 6 + fs2 * 0.85
+        l2_svg = (f'<text y="{y2:.0f}" text-anchor="middle" font-family="Mono" font-weight="700" font-size="{fs2:.0f}" fill="{ink}">{l2}</text>'
+                  if line2 else "")
+        # data-layout-allow-overlap: kotak sumbu dua baris yang dimiringkan saling potong (positif palsu content_overlap)
+        return f'''<g id="{sid}" data-layout-allow-overlap transform="translate({cx} {cy}) rotate({rot})">
   <rect x="{-w / 2:.0f}" y="{-h / 2:.0f}" width="{w:.0f}" height="{h:.0f}" rx="10" fill="{c['card']}" fill-opacity="0.85" stroke="{ink}" stroke-width="{r * 0.07:.1f}"/>
   <rect x="{-w / 2 + r * 0.1:.0f}" y="{-h / 2 + r * 0.1:.0f}" width="{w - r * 0.2:.0f}" height="{h - r * 0.2:.0f}" rx="6" fill="none" stroke="{ink}" stroke-width="{r * 0.03:.1f}"/>
-  <text y="{r * 0.08:.0f}" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="{min(max(34, r * 0.42), w * 0.84 / (0.7 * max(1, len(line1)))):.0f}" fill="{ink}" letter-spacing="2">{l1}</text>
-  <text y="{r * 0.4:.0f}" text-anchor="middle" font-family="Mono" font-weight="700" font-size="{max(28, r * 0.2):.0f}" fill="{ink}">{l2}</text>
+  <text y="{y1:.0f}" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="{fs1:.0f}" fill="{ink}" letter-spacing="2">{l1}</text>
+  {l2_svg}
 </g>'''
     if kind == "oval":
         rx, ry, n = r * 1.25, r * 0.85, 44

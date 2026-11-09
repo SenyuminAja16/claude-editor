@@ -1,9 +1,11 @@
 ---
 name: naskah
-description: Tulis naskah satu episode (ID + EN) dari research.md ke composition/script.json — hook dari bank v2, tiap kalimat merujuk nomor klaim, nada per channel, durasi per format seri — lalu lolos tools/cek_naskah.py + cek_kepatuhan.py. Pakai saat pemilik minta "naskah", "tulis naskah", "/naskah <video>", atau video berstatus `naskah`.
+description: Tulis naskah satu episode (ID; EN diarsip sejak 2026-11-09) dari research.md ke composition/script.json — hook dari bank v2, tiap kalimat merujuk nomor klaim, nada per channel, durasi per format seri — lalu lolos tools/cek_naskah.py + cek_kepatuhan.py. Pakai saat pemilik minta "naskah", "tulis naskah", "/naskah <video>", atau video berstatus `naskah`.
 ---
 
 # Naskah satu episode
+
+> **Fokus channel ID (2026-11-09):** channel EN diarsip (`arsip/2026-11-09-channel-en/`). Semua video `--bahasa id`; abaikan langkah/aturan EN di bawah kecuali channel EN dihidupkan lagi.
 
 Argumen: folder video (`channels/<pilar>/videos/<NNN-slug>`) atau `<pilar> <NNN>`. Status video harus `naskah`
 (riset selesai lewat `/riset-topik`). Pesan ke pemilik dalam Bahasa Indonesia.
@@ -33,8 +35,8 @@ Contoh format: `channels/_template/contoh/script.json`.
   ulang bukan diterjemahkan; adegan lain boleh berbagi `vo.id` + `vo.en`; `"order"` per bahasa bila urutan beda.
 - **Struktur 8 beat** (`naskah-dan-hook.md` → Struktur dasar): tiap adegan diberi `"beat"`: `hook → janji → kira → tapi → maka → twist →
   jawaban → bekal` (+ `kuis`, `cta`). Sebelum menulis: tulis inti video dalam satu kalimat dan tandai beat mana yang dirancang untuk kagum.
-  Sambung adegan dengan "tapi/makanya", bukan "lalu". Akhiri ≤ 8 dtk setelah `jawaban`; **tanpa CTA bersuara** (uji mulai 2026-11):
-  adegan outro tanpa `vo` dengan `"dur": 2` dan teks ajakan komentar, atau CTA dilebur ke kalimat bekal. Ajakan komentar → `upload` (komentar sematan).
+  Sambung adegan dengan "tapi/makanya", bukan "lalu". Akhiri ≤ 8 dtk setelah `jawaban`; **outro wajib CTA bersuara**: satu kalimat
+  ajakan komentar terkait isi (±4–5 dtk, `"klaim": "cta"`), teks layar ≤ 6 kata; ajakan yang sama → `upload` (caption + komentar sematan).
 - Tiap adegan bernarasi: `"klaim": [n, …]` (nomor di research.md) atau `"klaim": "cta" | "transisi" | "pertanyaan"`.
   Angka di narasi harus ada di teks klaim yang dirujuk; angka yang dieja ("dua ribu") tetap dicek manual.
 - `"text"`: teks layar per bahasa, hook ≤ 6 kata. `"say"`: ejaan untuk TTS bila beda dari teks (mis. "Tokio").
@@ -52,18 +54,28 @@ Contoh format: `channels/_template/contoh/script.json`.
 python3 tools/cek_naskah.py <video> --strict
 python3 tools/cek_kepatuhan.py <video> --strict
 python3 tools/cek_sumber.py <video>          # tautan & klaim inti
-python3 tools/hf/script_md.py <video>         # script.id.md / script.en.md untuk dibaca pemilik
+python3 tools/hf/script_md.py <video>         # script.id.md untuk dibaca pemilik
 ```
 Perbaiki sampai tidak ada GAGAL. PERINGATAN boleh tersisa bila beralasan → tulis alasannya di `feedback.md`.
 `cek_naskah` juga memeriksa struktur beat (urutan, janji ≤ dtk 8, ekor ≤ 8 dtk setelah jawaban, pasangan kira→tapi, re-hook ≤ 20 dtk,
 sapaan penonton di 8 dtk pertama untuk ID, adegan > 8,5 dtk, CTA bersuara) — semua PERINGATAN; INFO rasio "tapi/makanya" vs "lalu".
 
 ## 4. Tutup
-- `meta.json`: `status` → `storyboard`, `title` final ID/EN (pola judul di hooks.md), riwayat.
+- `meta.json`: `status` → `storyboard`, `title` final ID (pola judul di hooks.md), riwayat.
 - `hooks.md`: tandai baris dipakai ("→ dipakai NNN"); kalau hook ditulis ulang karena fakta, catat versi barunya.
-- Laporan ke pemilik: hook ID & EN + teks layar, durasi perkiraan per bahasa, sisa PERINGATAN, tautan ke `script.id.md`/`script.en.md`.
+- Laporan ke pemilik: hook + teks layar, durasi perkiraan, kulit visual seri (`theme.py` → `skin`), sisa PERINGATAN, tautan ke `script.id.md`.
+
+**Turis Apes (dunia-negara):** baca `channels/dunia-negara/turis-apes/profile.md` → Aturan lelucon sebelum menulis: 2–3 lelucon (satu di 10 dtk pertama), fakta deadpan → jeda → lelucon, Om Apes tidak bicara (reaksi visual; tulis ekspresi/barang di `visual` adegan), lelucon tidak mengarang fakta.
+Hasil review 001 Finlandia: lelucon **setup → punchline** (aksi Om Apes dikenalkan dulu, tidak tiba-tiba), harus ngakak, **blak-blakan**, sasarannya **kebiasaan & kondisi sehari-hari di Indonesia** (Om Apes = wakil yang mengalaminya; premis dijabarkan dengan 2–3 contoh konkret);
+**tanpa rumus/hitungan** (maks. 1–2 angka dibulatkan, mekanisme dengan bahasa awam); sebut "di Indonesia"/nama daerah, **bukan "di sini"**.
+Sebelum gerbang: baca ulang tiap lelucon — kalau penonton harus menghitung atau bertanya "kenapa Om Apes tiba-tiba begitu?", tulis ulang.
 
 ## Riwayat perubahan
+- 2026-11-09 — Turis Apes: lelucon menyasar kebiasaan/kondisi di Indonesia, blak-blakan, premis konkret (pemilik saat review 001 Finlandia v2).
+- 2026-11-09 — Turis Apes: setup → punchline, agak dark, tanpa rumus/hitungan, "di Indonesia" bukan "di sini" (pemilik saat review 001 Finlandia: "konsep naskahnya aga aneh … tanpa konteks … jangan gunakan kata ganti disini … tidak perlu sampai rumus … joksnya dibikin ngakak … agak dark joksnya").
+- 2026-11-09 — Turis Apes: 2–3 lelucon per video (satu di 10 dtk pertama), fakta deadpan → jeda → lelucon; Om Apes tidak bicara; aturan lelucon di `turis-apes/profile.md` (rombak pemilik).
+- 2026-11-09 — fokus channel ID, EN diarsip (pemilik: "saya akan befokus kepada channel indonesia saja").
+- 2026-11-09 — CTA bersuara kembali jadi default, uji tanpa CTA bersuara dihentikan (pemilik saat review 001 Indomie: "kok outro cta nya ngga ada?").
 - 2026-11-09 — `say` hanya untuk ejaan, tanpa penekanan buatan (uji TTS A–E; pemilik memilih suara awal).
 - 2026-11-09 — penanda lokasi `world` menggantikan globe sebagai default Dunia & Negara (pemilik: "peta 2 dimensi").
 - 2026-11-09 — struktur 8 beat + field `beat`, tanpa CTA bersuara (uji), cek struktur di cek_naskah (pemilik: "implementasikan" hasil riset struktur konten).

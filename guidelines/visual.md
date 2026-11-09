@@ -1,7 +1,9 @@
 # Visual (umum)
 
 Lapisan visual: umum (file ini) → DNA pilar (`channels/<pilar>/style-bible.md`) → **gaya per seri**
-(`channels/<pilar>/series/<seri>.md`) → brand channel (`profile.md`). Setiap seri wajib punya gaya visual berbeda
+(`channels/<pilar>/series/<seri>.md`) → brand channel (`profile.md`).
+**Kulit render dipilih per seri** (2026-11-09): `assets/<seri>/theme.py` → `"skin": "id"|"en"`, bisa ditimpa per video lewat
+`script.json` `"skin"`. "Kulit EN" = kulit eks-channel Inggris (diarsip) yang kini dipakai seri ID; teks & suara tetap Bahasa Indonesia. Setiap seri wajib punya gaya visual berbeda
 yang tetap memakai DNA pilar (font, caption, logo, perangkat pengenal) supaya channel tetap dikenali.
 
 - **Format:** 1080×1920, 9:16, 30 fps.
@@ -9,6 +11,7 @@ yang tetap memakai DNA pilar (font, caption, logo, perangkat pengenal) supaya ch
   (globe, planet, organ sederhana). Tokoh tetap 2D. **Tidak memakai AI video generator.**
 - **Safe zone:** semua teks & wajah tokoh harus berada di dalam safe zone keempat platform.
   Cek dengan `library/vendor/safezone.js` (`?safezones`) dan lembar QA `*.qa.png`.
+- **Stabilo caption (kata aktif):** kotak sorot menutup **seluruh tinggi huruf** dan sedikit melebar ke samping (kulit doodle EN: `.cw b { inset: 0 -10px 0 }`). Kata aktif berwarna gelap; bagian yang tak tertutup menyatu dengan latar gelap (pemilik 2026-11-09).
 - **Zona vertikal (1080×1920):** isi adegan y 520–1265 · **caption y 1280–1440** (mesin, sejak 2026-11-08) · di bawah 1440 = tombol platform. Adegan buatan sendiri tidak boleh menaruh teks di bawah y 1265.
 - **Judul + sumber** di adegan `src/` ditumpuk dalam satu blok (judul bisa 2 baris); teks terkecil 28 px (batas baca ponsel).
 - **Adegan hook (frame 0):** judul & kata kunci sudah tampil di t = 0 — animasi hanya "punch" skala, jangan fade-in dari nol.
@@ -17,6 +20,11 @@ yang tetap memakai DNA pilar (font, caption, logo, perangkat pengenal) supaya ch
 - **Caption:** lebar maks. 770 px (x 150–920) agar tidak masuk zona tombol kanan. Karaoke dengan highlight kata. Gaya warna per channel. Maksimal 2 baris, ≤ 6 kata per baris.
 - **Aset:** cari di `library/` dulu (bendera, Humaaans, Open Peeps, Kenney). Semua aset baru wajib berlisensi
   komersial dan dicatat di `CREDITS.md` video.
+- **Foto/video asli** (latar Turis Apes, bukti di semua channel): hanya lewat `tools/foto_lisensi.py` (API Wikimedia Commons, Openverse,
+  Pexels, Pixabay). Lisensi otomatis disaring (CC0/PD/CC BY/CC BY-SA/Pexels/Pixabay; NC, ND, GFDL-saja ditolak) dan dicatat di
+  `composition/assets/foto/foto.json`; kredit masuk deskripsi lewat `upload_pack.py`, dan untuk CC BY/BY-SA juga kecil di layar.
+  Pilih CC0/PD/BY/Pexels/Pixabay sebelum BY-SA. Hindari orang yang bisa dikenali dan merek mencolok (peringatan "personality/trademark").
+  Tidak dari Google Images, Pinterest, IG, TikTok, atau video orang lain. Tidak memakai gambar AI untuk tempat nyata.
 - **Transisi:** halus dan konsisten. Jangan memakai lebih dari 2 jenis transisi dalam satu video.
 
 ## Variasi antar-episode (anti-template)
@@ -58,6 +66,9 @@ Penonton harus merasa tiap episode baru, bukan template yang diganti teksnya. Di
 - Alur: tulis `brand/artifacts/codex/prompt.md` (gaya & palet channel, "no text", pita tengah kosong) → `tools/codex_images.sh <dir>` (2 varian avatar + 2 banner) → `brand/artifacts/brand.html` + `tools/brand_compose.js` → `python3 tools/render_brand.py <channel-dir>`. Hasil di `brand/final/`.
 
 ## Riwayat perubahan
+- 2026-11-09 — aturan foto/video asli berlisensi via `tools/foto_lisensi.py` (rombak Turis Apes; pemilik: gambar "scraping" tapi "jangan bergantung ke codex").
+- 2026-11-09 — kulit render per seri, kulit EN dipakai seri ID (pemilik: "saya akan befokus kepada channel indonesia saja").
+- 2026-11-09 — stabilo caption menutup seluruh huruf (pemilik: "stabilo… kurang lebar atau agak terlalu ke bawah").
 - 2026-11-08 — batas teks dalam gambar, halo tema gelap (temuan agen di 003 Pulau Ular).
 - 2026-11-08 — zona vertikal (caption y 1280), judul+sumber bertumpuk, hook tampil di frame 0 (temuan agen di 001 kipas angin Korea).
 - 2026-11-08 — bagian "Brand channel": umum tanpa nama seri, ilustrasi boleh dari Codex (pemilik: "jangan terlalu dikunci … buat secara umum saja … codex anda bisa menyuruhnya membuatkan yang lebih bagus").

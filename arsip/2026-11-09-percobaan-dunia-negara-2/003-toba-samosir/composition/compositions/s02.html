@@ -1,0 +1,39 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920">
+    <div class="stage" id="s02-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g id="s02-l"><rect x="130" y="760" width="360" height="400" rx="22" fill="#F6EFE3" stroke="#0B1D2E" stroke-width="6"/><g><g transform="translate(310 900)"><g data-icon="fluent:books"><g transform="rotate(0) scale(5.3125) translate(-16.0 -16.0)"><g fill="none"><path fill="#00a6ed" d="M17.045 27.286H30V13a2 2 0 0 0-2-2H17.045z"/><path fill="#d3d3d3" d="M15.682 27.964H30v1.357H15.682z"/><path fill="#0074ba" d="M16.023 11A1.02 1.02 0 0 0 15 12.018v16.625h.682a.68.68 0 0 1 .682-.679h.681V11z"/><path fill="#0074ba" d="M16.023 27.286A1.02 1.02 0 0 0 15 28.304v.678A1.02 1.02 0 0 0 16.023 30h12.954c.446 0 .824-.283.965-.678H16.364a.68.68 0 0 1-.682-.68a.68.68 0 0 1 .682-.678H30v-.678z"/><path fill="#ca0b4a" d="M10.045 23.286H23V9a2 2 0 0 0-2-2H10.045z"/><path fill="#d3d3d3" d="M8.682 23.964H23v1.357H8.682z"/><path fill="#990838" d="M9.023 7A1.02 1.02 0 0 0 8 8.018v16.625h.682a.68.68 0 0 1 .682-.679h.681V7z"/><path fill="#990838" d="M9.023 23.286A1.02 1.02 0 0 0 8 24.304v.678A1.02 1.02 0 0 0 9.023 26h12.954c.446 0 .824-.283.965-.678H9.364a.68.68 0 0 1-.682-.68a.68.68 0 0 1 .682-.678H23v-.678z"/><path fill="#86d72f" d="M4.045 20.286H17V6a2 2 0 0 0-2-2H4.045z"/><path fill="#d3d3d3" d="M2.682 20.964H17v1.357H2.682z"/><path fill="#44911b" d="M3.023 4A1.02 1.02 0 0 0 2 5.018v16.625h.682a.68.68 0 0 1 .682-.679h.681V4z"/><path fill="#008463" d="M3.023 20.286A1.02 1.02 0 0 0 2 21.304v.678A1.02 1.02 0 0 0 3.023 23h12.954c.446 0 .824-.283.965-.678H3.364a.68.68 0 0 1-.682-.68a.68.68 0 0 1 .682-.678H17v-.678z"/></g></g></g></g></g>
+    <text x="310" y="1100" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="46" fill="#0B1D2E">LEGENDA</text></g>
+  <g id="s02-r"><rect x="580" y="760" width="370" height="400" rx="22" fill="#F6EFE3" stroke="#0B1D2E" stroke-width="6"/><rect x="600" y="820" width="330" height="70" fill="#C9A66B" stroke="#0B1D2E" stroke-width="4"/><rect x="600" y="890" width="330" height="70" fill="#A9855A" stroke="#0B1D2E" stroke-width="4"/><rect x="600" y="960" width="330" height="70" fill="#3A506B" stroke="#0B1D2E" stroke-width="4"/><rect x="600" y="1030" width="330" height="70" fill="#5d4b6b" stroke="#0B1D2E" stroke-width="4"/>
+    <text x="765" y="1120" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="46" fill="#0B1D2E">GEOLOGI</text></g>
+  <g id="s02-d"><g transform="translate(540 1230)"><g data-icon="fluent:droplet"><g transform="rotate(0) scale(2.8125) translate(-16.0 -16.0)"><path fill="#26c9fc" d="M18.27 3.388c-.991-1.85-3.663-1.85-4.643 0l-6.273 11.8c-3.842 6.58.95 14.81 8.614 14.81h.21c7.554 0 12.266-8.1 8.494-14.58z"/></g></g></g></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s02-t">Versi <span class="emph" id="s02-e">GEOLOGI</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = 3.7;
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s02-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s02-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s02-l", { x: -120, y: 0, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 0.0);
+      tl.fromTo("#s02-r", { x: 120, y: 0, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 0.7);
+      tl.fromTo("#s02-d", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(3)" }, 2.0);
+      tl.to("#s02-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

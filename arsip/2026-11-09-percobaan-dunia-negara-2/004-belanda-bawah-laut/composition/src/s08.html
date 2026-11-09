@@ -1,0 +1,46 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s08" data-width="1080" data-height="1920">
+    <div class="stage" id="s08-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g id="s08-map"><rect x="70" y="640" width="940" height="620" rx="22" fill="#fffaf1" stroke="#14213D" stroke-width="6"/>
+    <path d="M70 820 C380 760 520 1000 1010 900" fill="none" stroke="#5FA8D3" stroke-width="70" stroke-linecap="round"/>
+    <text x="150" y="760" font-family="Jakarta" font-weight="800" font-size="40" fill="#14213D">Waal</text>
+    <g id="s08-city">{{ICON "fluent:houses", 860, 740, 120}}</g></g>
+  <path id="s08-old" d="M120 900 C400 860 520 1080 1000 980" fill="none" stroke="#9AA5B1" stroke-width="10" stroke-dasharray="20 16"/>
+  <path id="s08-chan" d="M200 930 C420 960 560 1140 960 1060" fill="none" stroke="#5FA8D3" stroke-width="44" stroke-linecap="round"/>
+  <path id="s08-new" d="M120 1010 C400 1050 540 1230 1000 1140" fill="none" stroke="#9CC17A" stroke-width="18" stroke-linecap="round"/>
+  <g id="s08-arr"><path d="M700 1010 L700 1120" stroke="#E4572E" stroke-width="9" stroke-linecap="round"/><path d="M675 1095 L700 1125 L725 1095" fill="none" stroke="#E4572E" stroke-width="9" stroke-linecap="round"/></g>
+  <g transform="translate(820 1200) rotate(-4)"><g id="s08-tag"><rect x="-150.0" y="-40" width="300" height="80" rx="12" fill="#E4572E" stroke="#14213D" stroke-width="5"/><text y="15" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="44" fill="#FFFFFF">350 m back</text></g></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s08-t">{{T}} <span class="emph" id="s08-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s08-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s08-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s08-map", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.4)" }, 0.0);
+      tl.fromTo("#s08-old", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 0.6);
+      tl.fromTo("#s08-new", { opacity: 0, scale: 0.9, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.9 }, 1.2);
+      tl.fromTo("#s08-arr", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 1.6);
+      tl.fromTo("#s08-chan", { opacity: 0, scale: 0.9, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 1.0 }, 2.4);
+      tl.fromTo("#s08-tag", { scale: 2.3, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, 2.0);
+      tl.to("#s08-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s08"] = tl;
+    })();
+  </script>
+</template>

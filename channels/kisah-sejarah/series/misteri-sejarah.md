@@ -18,6 +18,8 @@ Insiden Celah Dyatlov 1959 · Mekanisme Antikythera · Lampu mercusuar Flannan I
 - **Kronika Tales (EN):** misteri dunia klasik; nada tenang-suspense, tanpa komedi.
 
 ## Gaya visual seri
+**Kulit render (2026-11-09, sementara):** Lembar Zaman memakai kulit **Engraved Storybook** eks-Kronika Tales untuk seri ini (`../assets/misteri-sejarah/theme.py` → `"skin": "en"`). Deskripsi "EN" di bawah = kulit yang kini dipakai; teks tetap Bahasa Indonesia.
+
 DNA bersama: `../style-bible.md`. Tema: `../assets/misteri-sejarah/theme.py`.
 - **ID (kulit sablon):** latar plum gelap #3B2A4A, aksen teal #2E7D7A + kunyit; lencana `lens` (kaca pembesar) "MISTERI"; kicker "MISTERI SEJARAH"; potongan kertas "PETUNJUK 1/2/3", stempel tanda tanya sablon.
 - **EN (Engraved Storybook):** lihat di bawah.
@@ -43,6 +45,7 @@ DNA bersama: `../style-bible.md`. Tema: `../assets/misteri-sejarah/theme.py`.
 |---|---|---|---|---|
 
 ## Riwayat perubahan
+- 2026-11-09 — seri ini memakai kulit Engraved Storybook eks-Kronika Tales (pemilik: "saya akan befokus kepada channel indonesia saja … style yang ada di channel inggris bisa di masukan semua ke channel indo"; per seri "sementara").
 - 2026-11-09 — penutup khas seri (pemilik: bedakan per seri).
 - 2026-11-07 — penyesuaian sisa setelah AM → MS (cek pemilik: "apakah sudah disesuaikan semuanya?").
 - 2026-11-07 — Lembar Zaman: Asal-Usul Merek juga diganti Misteri Sejarah (pemilik: "yang asal usul merek juga diganti saja deh yang indo" → pilih Misteri Sejarah).

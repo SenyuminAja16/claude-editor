@@ -68,7 +68,8 @@ Permintaan pemilik 2026-11-07: topik sebaiknya tidak sekadar trivia yang sudah b
 - Tidak ada skor wajib: kalau ragu, pilih yang lebih seru diceritakan.
 
 ## Topik per channel
-- **Default: topik ID ≠ EN** walau pilar & seri sama → dua kali peluang viral per hari.
+- **Sejak 2026-11-09 hanya channel ID aktif** (EN diarsip). Kriteria E (jembatan EN) & ambang EN tidak dipakai; topik eks-antrean EN di bank topik dinilai ulang untuk penonton ID.
+- (lama) Default: topik ID ≠ EN walau pilar & seri sama.
 - **Objeknya harus menarik bagi penonton channel itu** — tujuan akhirnya tetap memberi wawasan, jadi topik asing boleh.
   Objek bisa menarik karena salah satu dari ini:
   1. **familiar** (penonton sudah kenal tempat/benda/merek/tokoh/pengalamannya, lalu diberi sisi yang belum mereka tahu); atau
@@ -98,6 +99,7 @@ Topik yang sudah tayang **boleh dibuat lagi** (mis. karena performanya bagus), a
 5. Setelah tayang, bandingkan views & retensi dengan skor. Sesuaikan bobot rubrik tiap evaluasi 1–2 bulan.
 
 ## Riwayat perubahan
+- 2026-11-09 — fokus channel ID; kriteria EN tidak dipakai (pemilik: "saya akan befokus kepada channel indonesia saja").
 - 2026-11-09 — D dipertajam (keyakinan/kebiasaan yang bisa dibantah), uji judul "kita" (riset struktur konten; pemilik "implementasikan").
 - 2026-11-09 — "Kenapa saya harus tahu ini?": kriteria H bekal cerita (×2, maks. 29, ambang 23), gerbang uji teman awam untuk ID, pola topik untuk awam (pemilik: topik video percobaan "terlalu random" bagi awam Indonesia; ingin penonton merasa ilmunya bertambah dan menceritakannya ke orang lain).
 - 2026-11-08 — antrean 3 topik per seri per channel (pemilik).

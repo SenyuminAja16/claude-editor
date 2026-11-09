@@ -1,0 +1,313 @@
+{
+  "episode": "006",
+  "pillar": "dunia-negara",
+  "series": "tempat-misterius",
+  "country": {
+    "iso2": "ga",
+    "num": "266",
+    "lat": -1.4,
+    "lon": 13.15,
+    "name_id": "Gabon",
+    "name_en": "Gabon"
+  },
+  "default_voice": {
+    "en": "en"
+  },
+  "voices": {
+    "en": {
+      "engine": "elevenlabs",
+      "voice_id": "q0IMILNRPxOgtBTS4taI",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.0
+    },
+    "id-pratama": {
+      "engine": "elevenlabs",
+      "voice_id": "q8qwd1jY2jS3AWOBeq25",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.1
+    }
+  },
+  "order": {
+    "en": [
+      "h00",
+      "h01",
+      "g01",
+      "s01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s08",
+      "s09",
+      "s10",
+      "s11",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "lang": "en",
+      "beat": "hook",
+      "dur": 3.5,
+      "vo": {
+        "en": "In 1972, France found uranium that had already been used."
+      },
+      "say": {
+        "en": "In nineteen seventy-two, France found uranium that had already been used."
+      },
+      "text": {
+        "en": "Uranium:",
+        "emph_en": "ALREADY USED?",
+        "src_en": "Scientific American"
+      },
+      "klaim": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "h01",
+      "lang": "en",
+      "beat": "hook",
+      "dur": 3,
+      "vo": {
+        "en": "Not stolen. Used. About two billion years ago."
+      },
+      "text": {
+        "en": "Used",
+        "emph_en": "2 BILLION YEARS AGO"
+      },
+      "klaim": [
+        2
+      ]
+    },
+    {
+      "id": "g01",
+      "type": "world",
+      "beat": "janji",
+      "dur": 5,
+      "p": {
+        "v": 1
+      },
+      "vo": {
+        "en": "The ore came from Oklo, in Gabon. So how does a rock run a nuclear reactor?"
+      },
+      "text": {
+        "en": "Oklo, Gabon",
+        "src_en": "",
+        "stamp_en": "GABON"
+      },
+      "klaim": [
+        2
+      ]
+    },
+    {
+      "id": "s01",
+      "beat": "kira",
+      "dur": 4,
+      "vo": {
+        "en": "You'd think a reactor needs engineers, pumps and control rods. Right?"
+      },
+      "text": {
+        "en": "A reactor needs",
+        "emph_en": "ENGINEERS?"
+      },
+      "klaim": "transisi"
+    },
+    {
+      "id": "s02",
+      "beat": "tapi",
+      "dur": 6,
+      "vo": {
+        "en": "But look at the numbers. Uranium everywhere is 0.720 percent U-235. This ore had 0.717."
+      },
+      "say": {
+        "en": "But look at the numbers. Uranium everywhere is zero point seven two zero percent U two thirty-five. This ore had zero point seven one seven."
+      },
+      "text": {
+        "en": "0.720% →",
+        "emph_en": "0.717%",
+        "src_en": "Sci. American · IAEA"
+      },
+      "klaim": [
+        1
+      ]
+    },
+    {
+      "id": "s03",
+      "beat": "maka",
+      "dur": 5,
+      "vo": {
+        "en": "Back then, U-235 was about 3 percent of uranium. Close to modern reactor fuel."
+      },
+      "say": {
+        "en": "Back then, U two thirty-five was about three percent of uranium. Close to modern reactor fuel."
+      },
+      "text": {
+        "en": "Then:",
+        "emph_en": "~3% U-235",
+        "src_en": "Sci. American · New Atlas"
+      },
+      "klaim": [
+        3
+      ]
+    },
+    {
+      "id": "s04",
+      "beat": "maka",
+      "dur": 6,
+      "vo": {
+        "en": "Then groundwater seeped in. Why does that matter? Water slows neutrons, so a chain reaction started."
+      },
+      "text": {
+        "en": "Add",
+        "emph_en": "WATER",
+        "src_en": "Sci. American · Live Science"
+      },
+      "klaim": [
+        4
+      ]
+    },
+    {
+      "id": "s05",
+      "beat": "maka",
+      "dur": 5,
+      "vo": {
+        "en": "The heat boiled the water off, and the reaction stopped. Water returned, and it restarted."
+      },
+      "text": {
+        "en": "Boil → stop →",
+        "emph_en": "RESTART",
+        "src_en": "Live Science"
+      },
+      "klaim": [
+        4
+      ]
+    },
+    {
+      "id": "s06",
+      "beat": "maka",
+      "dur": 5,
+      "vo": {
+        "en": "Want to know the rhythm? About 30 minutes on, then two and a half hours off."
+      },
+      "say": {
+        "en": "Want to know the rhythm? About thirty minutes on, then two and a half hours off."
+      },
+      "text": {
+        "en": "30 min ON,",
+        "emph_en": "2.5 H OFF",
+        "src_en": "Meshik et al., PRL 2004"
+      },
+      "klaim": [
+        5
+      ]
+    },
+    {
+      "id": "s07",
+      "beat": "maka",
+      "dur": 5,
+      "vo": {
+        "en": "It ran like that for hundreds of thousands of years, in a dozen spots."
+      },
+      "text": {
+        "en": "More than",
+        "emph_en": "A DOZEN REACTORS",
+        "src_en": "Sci. American · New Atlas"
+      },
+      "klaim": [
+        6
+      ]
+    },
+    {
+      "id": "s08",
+      "beat": "twist",
+      "dur": 5,
+      "vo": {
+        "en": "And here's the strangest part. Some of the waste never left."
+      },
+      "text": {
+        "en": "The waste",
+        "emph_en": "NEVER LEFT",
+        "src_en": "Sci. American · PNAS 2018"
+      },
+      "klaim": [
+        7
+      ]
+    },
+    {
+      "id": "s09",
+      "beat": "twist",
+      "dur": 5,
+      "vo": {
+        "en": "Minerals trapped it right where it formed, for two billion years."
+      },
+      "text": {
+        "en": "Trapped for",
+        "emph_en": "2 BILLION YEARS",
+        "src_en": "Phys.org · PMC"
+      },
+      "klaim": [
+        2,
+        7
+      ]
+    },
+    {
+      "id": "s10",
+      "beat": "jawaban",
+      "dur": 5,
+      "vo": {
+        "en": "That's why scientists study Oklo to plan how we bury our own nuclear waste."
+      },
+      "text": {
+        "en": "A lesson for",
+        "emph_en": "OUR WASTE",
+        "src_en": "Sci. American · PMC"
+      },
+      "klaim": [
+        8
+      ]
+    },
+    {
+      "id": "s11",
+      "beat": "bekal",
+      "dur": 4.5,
+      "vo": {
+        "en": "The first nuclear reactor wasn't built by people. It was a rock and some water."
+      },
+      "text": {
+        "en": "The first reactor:",
+        "emph_en": "ROCK + WATER"
+      },
+      "klaim": [
+        2,
+        4
+      ]
+    },
+    {
+      "id": "x01",
+      "type": "outro",
+      "beat": "cta",
+      "dur": 4.5,
+      "vo": {
+        "en": "What's the strangest thing you've seen nature do? Tell me in the comments."
+      },
+      "text": {
+        "en": "Nature's weirdest trick?"
+      },
+      "klaim": "cta"
+    }
+  ],
+  "bahasa": [
+    "en"
+  ],
+  "nomor": {
+    "en": "003"
+  },
+  "hook_bank": {
+    "en": "2"
+  }
+}

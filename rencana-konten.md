@@ -2,7 +2,8 @@
 
 Format: faceless 2D animated storytelling (motion graphic), video vertikal 9:16, narasi + caption highlight,
 alur **hook → cerita → fakta/"kok bisa" → pelajaran/CTA**, berseri ("Part 1 / Part 2").
-Bahasa: akun **Indonesia** dan akun **Inggris** terpisah — DNA pilar sama, **topik default berbeda** (antrean per channel), kulit visual beda.
+Bahasa: **Indonesia saja** sejak 2026-11-09 (3 channel). Akun Inggris diarsip (`arsip/2026-11-09-channel-en/`); kulit visualnya dipakai seri ID (per seri, sementara).
+Bagian rencana yang menyebut EN di bawah = catatan lama.
 Platform: TikTok, YouTube (Shorts + long-form rakitan), Facebook Reels, Instagram Reels.
 
 Gaya visual (diputuskan): **2D flat sebagai gaya utama + momen 3D** (Three.js di HyperFrames) bila membantu —
@@ -67,7 +68,7 @@ Status: ⭐ = prioritas kuat · 🚀 = seri peluncuran (mulai duluan)
 ## Nama channel (diputuskan 2026-11-07)
 | Pilar | Akun ID | Akun EN |
 |---|---|---|
-| 🌍 Dunia & Negara | **Selayang Bumi** — `@selayangbumi` | **Passport Doodle** — `@passportdoodle` |
+| 🌍 Dunia & Negara | ~~Selayang Bumi~~ → **Turis Apes** — `@turisapes` (rombak 2026-11-09, YT + FB) | ~~Passport Doodle~~ (diarsip) |
 | 🧠 Tubuh & Sains | **Ngeh Sains** — `@ngehsains` | **Secretly Why** — `@secretlywhy` |
 | 📜 Kisah & Sejarah (+ Kisah Islami di ID) | **Lembar Zaman** — `@lembarzaman` | **Kronika Tales** — `@kronikatales` |
 
@@ -102,6 +103,7 @@ Dipindahkan ke `guidelines/kepatuhan.md` (berlaku untuk semua channel). Struktur
 - (tidak ada — lanjut produksi pilot)
 
 ## Riwayat perubahan
+- 2026-11-09 — fokus channel ID, EN diarsip (pemilik: "saya akan befokus kepada channel indonesia saja").
 - 2026-11-07 — penyesuaian sisa setelah AM → MS (cek pemilik: "apakah sudah disesuaikan semuanya?").
 - 2026-11-07 — Lembar Zaman: Asal-Usul Merek juga diganti Misteri Sejarah (pemilik: "yang asal usul merek juga diganti saja deh yang indo" → pilih Misteri Sejarah).
 - 2026-11-07 — Kronika Tales: Asal-Usul Merek diganti seri Misteri Sejarah (pemilik: "… bagus jika memang membahas misteri" → "gass b").

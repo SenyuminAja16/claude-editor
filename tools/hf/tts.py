@@ -15,20 +15,45 @@ EL_URL = "https://api.elevenlabs.io/v1"
 UA = "claude-editor-tts/1.0"
 
 
+def _nrm(t):
+    return re.sub(r"[^0-9a-zà-ÿ]", "", t.lower())
+
+
+def _spread(toks, ws):
+    """Bagi rentang waktu kata-kata ucapan `ws` ke token tampilan `toks` menurut panjang huruf."""
+    t0, t1 = ws[0]["start"], ws[-1]["end"]
+    wts = [len(t) + 2 for t in toks]; tot = sum(wts); acc = t0; out = []
+    for t, w in zip(toks, wts):
+        d = (t1 - t0) * w / tot
+        out.append({"text": t, "start": round(acc, 3), "end": round(acc + d * 0.92, 3)}); acc += d
+    return out
+
+
 def caption_words(text, words):
-    """Map engine word timings onto the caption tokens of `text` (the shown text)."""
+    """Map engine word timings onto the caption tokens of `text` (the shown text).
+    Teks ucapan beda (angka dieja, singkatan "pe em ka"): token yang sama dengan kata ucapan memakai waktunya sendiri;
+    hanya token yang beda (mis. "2022," ↔ "dua ribu dua puluh dua,") memakai rentang kata-kata ucapan penggantinya.
+    (Dulu seluruh kalimat dibagi rata per huruf → subtitle telat sebelum angka; pemilik 2026-11-09 "subtitle agak terlambat".)"""
     toks = re.findall(r"\S+", text)
     if len(toks) == len(words):
         for w, t in zip(words, toks): w["text"] = t
         return words, False
     if not words: return words, False
-    # spoken text differs from caption text (numbers spelled out): spread caption tokens
-    # over the spoken span by character weight, keeping pauses at sentence punctuation small.
-    t0, t1 = words[0]["start"], words[-1]["end"]
-    wts = [len(t) + 2 for t in toks]; tot = sum(wts); acc = t0; out = []
-    for t, w in zip(toks, wts):
-        d = (t1 - t0) * w / tot
-        out.append({"text": t, "start": round(acc, 3), "end": round(acc + d * 0.92, 3)}); acc += d
+    tn, wn = [_nrm(t) for t in toks], [_nrm(w["text"]) for w in words]
+    out, i, j = [], 0, 0
+    while i < len(toks):
+        if j < len(words) and tn[i] and tn[i] == wn[j]:
+            out.append({"text": toks[i], "start": words[j]["start"], "end": words[j]["end"]}); i += 1; j += 1; continue
+        # cari pasangan berikutnya (token i2 == kata j2) sebagai jangkar
+        anchor = next(((i2, j2) for i2 in range(i + 1, len(toks)) if tn[i2]
+                       for j2 in range(j + 1, len(words)) if wn[j2] == tn[i2]), None)
+        i2, j2 = anchor if anchor else (len(toks), len(words))
+        if j2 <= j:  # tak ada kata ucapan tersisa untuk token ini: tempel di ujung kata terakhir
+            last = out[-1]["end"] if out else words[0]["start"]
+            out += [{"text": t, "start": last, "end": last} for t in toks[i:i2]]
+        else:
+            out += _spread(toks[i:i2], words[j:j2])
+        i, j = i2, j2
     return out, True
 
 
@@ -148,6 +173,9 @@ async def main():
         d = ROOT / "assets" / "vo" / vs; d.mkdir(parents=True, exist_ok=True)
         res, cache_f = {}, d / "cache.json"
         old = json.loads((d / "words.json").read_text()) if (d / "words.json").exists() else {}
+        raw_f = d / "words_raw.json"
+        raws = json.loads(raw_f.read_text()) if raw_f.exists() else {}
+        new_raws = {}
         cache = json.loads(cache_f.read_text()) if cache_f.exists() else {}
         new_cache, chars = {}, 0
         by_id = {s["id"]: s for s in cfg["scenes"] if s.get("lang", lang) == lang and s.get("vo", {}).get(lang)}
@@ -159,17 +187,23 @@ async def main():
             key = json.dumps([text, say, *voice_key(v)] + (list(ctx) if uses_ctx(v) else []), ensure_ascii=False)   # tanpa konteks: kunci lama tetap
             mp3 = d / f"{s['id']}.mp3"
             if cache.get(s["id"]) == key and s["id"] in old and mp3.exists():
-                res[s["id"]] = old[s["id"]]
+                if s["id"] in raws:   # petakan ulang dari waktu mentah (algoritme caption bisa berubah)
+                    new_raws[s["id"]] = raws[s["id"]]
+                    res[s["id"]], _ = caption_words(text, json.loads(json.dumps(raws[s["id"]])))
+                else:
+                    res[s["id"]] = old[s["id"]]
             else:
                 print(f"  tts {vs}/{s['id']}" + (" (elevenlabs)" if el else ""))
                 raw = el_one(text, v, lang, mp3, say, ctx) if el else await edge_one(text, v, mp3, say)
                 normalize(mp3)
                 chars += len(say or text)
+                new_raws[s["id"]] = json.loads(json.dumps(raw))
                 res[s["id"]], spread = caption_words(text, raw)
                 if spread: print(f"  note {mp3.name}: say-text differs, caption tokens spread")
             new_cache[s["id"]] = key
         (d / "words.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
         cache_f.write_text(json.dumps(new_cache, ensure_ascii=False, indent=1))
+        raw_f.write_text(json.dumps(new_raws, ensure_ascii=False, indent=1))
         tot = sum(w[-1]["end"] for w in res.values() if w)
         print(vs, v.get("voice_id") if el else v["voice"], f"speech {tot:.1f}s", f"(baru {chars} karakter)" if el else "")
     if used_el: print(" ", el_quota())

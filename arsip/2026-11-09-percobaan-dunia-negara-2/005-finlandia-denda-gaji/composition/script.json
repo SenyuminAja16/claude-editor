@@ -1,0 +1,347 @@
+{
+  "episode": "005",
+  "pillar": "dunia-negara",
+  "series": "aturan-teraneh",
+  "country": {
+    "iso2": "fi",
+    "num": "246",
+    "lat": 60.17,
+    "lon": 24.94,
+    "name_id": "Finlandia",
+    "name_en": "Finland"
+  },
+  "default_voice": {
+    "en": "en"
+  },
+  "voices": {
+    "en": {
+      "engine": "elevenlabs",
+      "voice_id": "q0IMILNRPxOgtBTS4taI",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.0
+    },
+    "id-pratama": {
+      "engine": "elevenlabs",
+      "voice_id": "q8qwd1jY2jS3AWOBeq25",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.1
+    }
+  },
+  "order": {
+    "en": [
+      "h00",
+      "h01",
+      "g01",
+      "s01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s08",
+      "s09",
+      "s10",
+      "s11",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "lang": "en",
+      "beat": "hook",
+      "dur": 4,
+      "vo": {
+        "en": "In 2023, one speeding ticket in Finland cost 121,000 euros."
+      },
+      "say": {
+        "en": "In twenty twenty-three, one speeding ticket in Finland cost a hundred and twenty-one thousand euros."
+      },
+      "text": {
+        "en": "€121,000.",
+        "emph_en": "FOR THIS.",
+        "src_en": "Yle, 2023"
+      },
+      "klaim": [
+        1
+      ]
+    },
+    {
+      "id": "h01",
+      "lang": "en",
+      "beat": "hook",
+      "dur": 3,
+      "vo": {
+        "en": "The driver was doing 82 in a 50 zone."
+      },
+      "say": {
+        "en": "The driver was doing eighty-two in a fifty zone."
+      },
+      "text": {
+        "en": "82 in a",
+        "emph_en": "50 ZONE"
+      },
+      "klaim": [
+        1
+      ]
+    },
+    {
+      "id": "g01",
+      "type": "world",
+      "beat": "janji",
+      "dur": 5,
+      "p": {
+        "v": 1
+      },
+      "vo": {
+        "en": "In Finland, the same mistake can cost you 30 euros or 3,000. Here's why."
+      },
+      "say": {
+        "en": "In Finland, the same mistake can cost you thirty euros or three thousand. Here's why."
+      },
+      "text": {
+        "en": "Finland",
+        "src_en": "",
+        "stamp_en": "FINLAND"
+      },
+      "klaim": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "s01",
+      "beat": "kira",
+      "dur": 4,
+      "vo": {
+        "en": "You'd think a fine is just a price. Break the rule, pay the price."
+      },
+      "text": {
+        "en": "A fine =",
+        "emph_en": "A PRICE?"
+      },
+      "klaim": "transisi"
+    },
+    {
+      "id": "s02",
+      "beat": "tapi",
+      "dur": 5,
+      "vo": {
+        "en": "But is that fair? A fixed price stings a cleaner far more than a millionaire."
+      },
+      "text": {
+        "en": "Same price,",
+        "emph_en": "NOT SAME STING",
+        "src_en": "Univ. of Helsinki"
+      },
+      "klaim": [
+        6
+      ]
+    },
+    {
+      "id": "s03",
+      "beat": "maka",
+      "type": "timeline",
+      "dur": 4.5,
+      "p": {
+        "nodes": [
+          {
+            "label": "pre-1921",
+            "note": {
+              "en": "fixed fines"
+            }
+          },
+          {
+            "label": "1921",
+            "note": {
+              "en": "day-fines"
+            },
+            "hi": true
+          }
+        ],
+        "v": 0
+      },
+      "vo": {
+        "en": "So in 1921, Finland switched to something called day-fines."
+      },
+      "say": {
+        "en": "So in nineteen twenty-one, Finland switched to something called day-fines."
+      },
+      "text": {
+        "en": "1921: day-fines",
+        "src_en": "Univ. of Helsinki · Cambridge"
+      },
+      "klaim": [
+        6
+      ]
+    },
+    {
+      "id": "s04",
+      "beat": "maka",
+      "dur": 6,
+      "vo": {
+        "en": "Here's the math. Your monthly take-home pay, minus 255 euros, divided by 60."
+      },
+      "say": {
+        "en": "Here's the math. Your monthly take-home pay, minus two hundred fifty-five euros, divided by sixty."
+      },
+      "text": {
+        "en": "The",
+        "emph_en": "FORMULA",
+        "src_en": "Oikeus.fi"
+      },
+      "klaim": [
+        3
+      ]
+    },
+    {
+      "id": "s05",
+      "beat": "maka",
+      "dur": 4.5,
+      "vo": {
+        "en": "That's one day-fine. Drive faster, and you get more of them."
+      },
+      "text": {
+        "en": "Faster =",
+        "emph_en": "MORE DAY-FINES",
+        "src_en": "Euronews 2023"
+      },
+      "klaim": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "s06",
+      "beat": "maka",
+      "dur": 5,
+      "vo": {
+        "en": "Just a little over? Up to 20 over is a fixed fine for everyone. Above that, it scales."
+      },
+      "say": {
+        "en": "Just a little over? Up to twenty over is a fixed fine for everyone. Above that, it scales."
+      },
+      "text": {
+        "en": "Over 20 km/h:",
+        "emph_en": "IT SCALES",
+        "src_en": "Travel Information Europe"
+      },
+      "klaim": [
+        4
+      ]
+    },
+    {
+      "id": "s07",
+      "beat": "twist",
+      "dur": 5.5,
+      "vo": {
+        "en": "Earn 2,000 a month? One day-fine is about 29 euros."
+      },
+      "say": {
+        "en": "Earn two thousand a month? One day-fine is about twenty-nine euros."
+      },
+      "text": {
+        "en": "€2,000/month →",
+        "emph_en": "€29",
+        "src_en": "formula, Oikeus.fi"
+      },
+      "klaim": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "s08",
+      "beat": "twist",
+      "dur": 5.5,
+      "vo": {
+        "en": "Earn 200,000 a month? It's over 3,000. And there's no cap."
+      },
+      "say": {
+        "en": "Earn two hundred thousand a month? It's over three thousand. And there's no cap."
+      },
+      "text": {
+        "en": "€200,000/month →",
+        "emph_en": "€3,329",
+        "src_en": "Oikeus.fi · Statistics Finland"
+      },
+      "klaim": [
+        5,
+        7
+      ]
+    },
+    {
+      "id": "s09",
+      "beat": "twist",
+      "dur": 5,
+      "vo": {
+        "en": "That's how one driver paid 95,000 in 2013, and 121,000 in 2023."
+      },
+      "say": {
+        "en": "That's how one driver paid ninety-five thousand in twenty thirteen, and a hundred and twenty-one thousand in twenty twenty-three."
+      },
+      "text": {
+        "en": "Same driver,",
+        "emph_en": "€95K → €121K",
+        "src_en": "Yle, 2023"
+      },
+      "klaim": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "s10",
+      "beat": "jawaban",
+      "dur": 4,
+      "vo": {
+        "en": "Same mistake, same sting. That's the whole idea."
+      },
+      "text": {
+        "en": "Same mistake,",
+        "emph_en": "SAME STING"
+      },
+      "klaim": [
+        6
+      ]
+    },
+    {
+      "id": "s11",
+      "beat": "bekal",
+      "dur": 4,
+      "vo": {
+        "en": "In Finland, a fine isn't a price tag. It's a slice of your paycheck."
+      },
+      "text": {
+        "en": "Not a price tag.",
+        "emph_en": "A SLICE."
+      },
+      "klaim": [
+        3
+      ]
+    },
+    {
+      "id": "x01",
+      "type": "outro",
+      "beat": "cta",
+      "dur": 4.5,
+      "vo": {
+        "en": "Should fines in your country work like this? Tell me in the comments."
+      },
+      "text": {
+        "en": "Fair or not?"
+      },
+      "klaim": "cta"
+    }
+  ],
+  "bahasa": [
+    "en"
+  ],
+  "nomor": {
+    "en": "002"
+  },
+  "hook_bank": {
+    "en": "6"
+  }
+}

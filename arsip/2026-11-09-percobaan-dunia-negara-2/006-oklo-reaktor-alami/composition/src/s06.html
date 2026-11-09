@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s06" data-width="1080" data-height="1920">
+    <div class="stage" id="s06-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g transform="translate(540 980)"><g id="s06-clk"><circle r="260" fill="#F6EFE3" stroke="#0B1D2E" stroke-width="8"/>
+    <path d="M0 0 L0 -250 A250 250 0 0 1 216.5 -125 Z" fill="#FFD166" stroke="#0B1D2E" stroke-width="5"/>
+    <path d="M0 0 L216.5 -125 A250 250 0 1 1 0 -250 Z" fill="#3A506B" opacity="0.55"/>
+    <text x="80" y="-130" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="40" fill="#0B1D2E">30 min</text>
+    <text x="-60" y="110" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="52" fill="#0B1D2E">2.5 h off</text>
+    <circle r="16" fill="#0B1D2E"/></g></g>
+  <g transform="translate(540 980)"><g id="s06-hand"><line x1="0" y1="0" x2="0" y2="-210" stroke="#E4572E" stroke-width="12" stroke-linecap="round"/></g></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s06-t">{{T}} <span class="emph" id="s06-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s06-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s06-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s06-clk", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, 0.0);
+      tl.fromTo("#s06-hand", { rotation: 0, svgOrigin: "0 0" }, { rotation: 360, svgOrigin: "0 0", duration: 3.6, ease: "none" }, 0.6);
+      tl.to("#s06-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s06"] = tl;
+    })();
+  </script>
+</template>

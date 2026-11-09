@@ -1,0 +1,38 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="h01" data-width="1080" data-height="1920">
+    <div class="stage" id="h01-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g id="h01-hg">{{ICON "fluent:hourglass-not-done", 300, 960, 260}}</g>
+  <g id="h01-c"><rect x="470.0" y="852.0" width="460" height="96" rx="48.0" fill="#FFD166" stroke="#0B1D2E" stroke-width="5"/><text x="700" y="919" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="52" fill="#0B1D2E">2,000,000,000</text></g>
+  <text id="h01-h" x="700" y="1040" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="70" fill="#F6EFE3">years ago</text>
+
+      </svg>
+      <div class="head"><div class="ttl" id="h01-t">{{T}} <span class="emph" id="h01-e">{{EMPH}}</span></div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#h01-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#h01-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#h01-hg", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(2)" }, 0.0);
+      tl.fromTo("#h01-hg", { rotation: 0, transformOrigin: "50% 50%" }, { rotation: -360, duration: 1.2, ease: "power2.inOut" }, 0.4);
+      tl.fromTo("#h01-c", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 0.9);
+      tl.fromTo("#h01-h", { x: 0, y: 30, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.3, ease: "power3.out" }, 1.4);
+      tl.to("#h01-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["h01"] = tl;
+    })();
+  </script>
+</template>

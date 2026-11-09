@@ -1,0 +1,44 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #E4572E; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s03" data-width="1080" data-height="1920">
+    <div class="stage" id="s03-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g id="s03-m"><path d="M140 1250 L470 880 L610 880 L940 1250 Z" fill="#3A506B" stroke="#F6EFE3" stroke-width="6"/>
+    <path d="M470 880 L610 880 L580 940 L500 940 Z" fill="#E4572E"/></g>
+  <circle id="s03-a0" cx="540" cy="780" r="90" fill="#8FB8C9" stroke="#F6EFE3" stroke-width="4"/><circle id="s03-a1" cx="420" cy="750" r="70" fill="#8FB8C9" stroke="#F6EFE3" stroke-width="4"/><circle id="s03-a2" cx="660" cy="750" r="75" fill="#8FB8C9" stroke="#F6EFE3" stroke-width="4"/><circle id="s03-a3" cx="480" cy="670" r="80" fill="#8FB8C9" stroke="#F6EFE3" stroke-width="4"/><circle id="s03-a4" cx="610" cy="660" r="85" fill="#8FB8C9" stroke="#F6EFE3" stroke-width="4"/><circle id="s03-a5" cx="540" cy="590" r="70" fill="#8FB8C9" stroke="#F6EFE3" stroke-width="4"/>
+  <g transform="translate(540 1150) rotate(-8)"><g id="s03-st"><ellipse rx="210.0" ry="60.0" fill="#0B1D2E" stroke="#FFD166" stroke-width="10"/><ellipse rx="196.0" ry="46.0" fill="none" stroke="#FFD166" stroke-width="3" stroke-dasharray="10 7"/><text y="23" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="64" fill="#FFD166" letter-spacing="4">74.000 TH</text></g></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s03-t">{{T}} <span class="emph" id="s03-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s03-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s03-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s03-m", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.4)" }, 0.0);
+      tl.fromTo("#s03-a0", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 0.5);
+      tl.fromTo("#s03-a1", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 0.6799999999999999);
+      tl.fromTo("#s03-a2", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 0.86);
+      tl.fromTo("#s03-a3", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 1.04);
+      tl.fromTo("#s03-a4", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 1.22);
+      tl.fromTo("#s03-a5", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(2)" }, 1.4);
+      tl.fromTo("#s03-m", { x: 0 }, { x: 8, duration: 0.05, yoyo: true, repeat: 8, ease: "sine.inOut" }, 0.6);
+      tl.fromTo("#s03-st", { scale: 2.3, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.22, ease: "power4.in" }, 2.4);
+      tl.to("#s03-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s03"] = tl;
+    })();
+  </script>
+</template>

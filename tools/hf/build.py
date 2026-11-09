@@ -41,7 +41,13 @@ else:
 
 PILAR = REPO / "channels" / cfg["pillar"] if cfg.get("pillar") else ROOT.parents[2]
 THEME = runpy.run_path(str(PILAR / "assets" / cfg["series"] / "theme.py"))["THEME"]
-SKIN = THEME["skins"][LANG]
+# kulit visual lepas dari bahasa (keputusan 2026-11-09: fokus channel ID, kulit eks-EN dipakai seri ID):
+# script.json "skin" > tema seri "skin" (string, atau {"id": ...} per bahasa) > kunci bahasa. Kunci kulit = "id" | "en".
+_pick = lambda v: v.get(LANG) if isinstance(v, dict) else v
+SKIN_KEY = _pick(cfg.get("skin")) or _pick(THEME.get("skin")) or LANG
+if SKIN_KEY not in THEME["skins"]:
+    sys.exit(f"kulit '{SKIN_KEY}' tidak ada di tema {cfg['series']} (pilihan: {list(THEME['skins'])})")
+SKIN = THEME["skins"][SKIN_KEY]
 C = THEME["colors"]
 chan = next((json.loads(p.read_text()) for p in PILAR.glob("*/channel.json") if json.loads(p.read_text())["language"] == LANG), {})
 brand = {"kicker": SC.Ctx(LANG, C, "").L(THEME.get("kicker", "")), "handle": chan.get("handle", "")}
@@ -502,14 +508,14 @@ if PAL or SVG_FONT or EASE or SKIN.get("mono"):
 
 # ---------- build manifest (for SRT, upload pack, QA) ----------
 (ROOT / f"build-{LANG}.json").write_text(json.dumps({
-    "lang": LANG, "voice": VSET, "total": TOTAL, "timing": timing, "missing_vo": missing_vo,
+    "lang": LANG, "skin": SKIN_KEY, "voice": VSET, "total": TOTAL, "timing": timing, "missing_vo": missing_vo,
     "series": cfg["series"], "music": MFILE, "scenes": SCENE_INFO,
     "hook": (cfg["scenes"][0].get("vo", {}).get(LANG, "") if cfg["scenes"] else ""),
     "captions": [{"start": st, "end": en, "text": " ".join(abs_w[k]["text"] for k in g)} for g, st, en in cg],
 }, ensure_ascii=False, indent=1))
 
 if not a.quiet:
-    print(f"{LANG} ({VSET}, {cfg['series']}): total {TOTAL}s, {len(hosts)} scene hosts, {len(cg)} caption groups")
+    print(f"{LANG} ({VSET}, {cfg['series']}, kulit {SKIN_KEY}): total {TOTAL}s, {len(hosts)} scene hosts, {len(cg)} caption groups")
     for x in timing:
         print(f'  {x["id"]} {x["start"]:6.2f} +{x["dur"]}')
 if missing_vo:

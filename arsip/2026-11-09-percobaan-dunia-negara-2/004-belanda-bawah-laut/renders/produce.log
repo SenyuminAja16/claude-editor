@@ -1,0 +1,43 @@
+=== 004-belanda-bawah-laut (preview, en)
+  naskah: - **PERINGATAN** EN: janji jawaban baru mulai dtk 9 (target ≤ 8).
+  tts en/h00 (elevenlabs)
+  tts en/h01 (elevenlabs)
+  tts en/g01 (elevenlabs)
+  tts en/s01 (elevenlabs)
+  tts en/s02 (elevenlabs)
+  note s02.mp3: say-text differs, caption tokens spread
+  tts en/s03 (elevenlabs)
+  note s03.mp3: say-text differs, caption tokens spread
+  tts en/s04 (elevenlabs)
+  tts en/s05 (elevenlabs)
+  note s05.mp3: say-text differs, caption tokens spread
+  tts en/s06 (elevenlabs)
+  tts en/s07 (elevenlabs)
+  tts en/s08 (elevenlabs)
+  note s08.mp3: say-text differs, caption tokens spread
+  tts en/s09 (elevenlabs)
+  tts en/s10 (elevenlabs)
+  tts en/s11 (elevenlabs)
+  tts en/x01 (elevenlabs)
+en q0IMILNRPxOgtBTS4taI speech 67.7s (baru 1148 karakter)
+  kuota ElevenLabs (creator): 12096/131000 karakter terpakai
+  check en: 0 error, 22 warning
+  sheet renders/004-en.sheet.jpg
+=== 004-belanda-bawah-laut (preview, en)
+  naskah: - **PERINGATAN** EN: janji jawaban baru mulai dtk 9 (target ≤ 8).
+en q0IMILNRPxOgtBTS4taI speech 67.7s (baru 0 karakter)
+  kuota ElevenLabs (creator): 12603/131000 karakter terpakai
+  check en: 0 error, 24 warning
+  sheet renders/004-en.sheet.jpg
+=== 004-belanda-bawah-laut (preview, en)
+  naskah: - **PERINGATAN** EN: janji jawaban baru mulai dtk 9 (target ≤ 8).
+en q0IMILNRPxOgtBTS4taI speech 67.7s (baru 0 karakter)
+  kuota ElevenLabs (creator): 12603/131000 karakter terpakai
+  check en: 0 error, 22 warning
+  sheet renders/004-en.sheet.jpg
+=== 004-belanda-bawah-laut (preview, en)
+  naskah: - **PERINGATAN** EN: janji jawaban baru mulai dtk 9 (target ≤ 8).
+en q0IMILNRPxOgtBTS4taI speech 67.7s (baru 0 karakter)
+  kuota ElevenLabs (creator): 13636/131000 karakter terpakai
+  check en: 0 error, 23 warning
+  sheet renders/004-en.sheet.jpg

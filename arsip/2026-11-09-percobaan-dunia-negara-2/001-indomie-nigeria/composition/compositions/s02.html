@@ -1,0 +1,46 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .ttl { position: absolute; left: 80px; right: 140px; top: 316px; font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .head { position: absolute; left: 150px; top: 560px; font: 700 34px/1 var(--mono); color: var(--card-ink); letter-spacing: 0.08em; }
+    .ln { position: absolute; left: 165px; width: 740px; height: 70px; display: flex; align-items: center; font: 700 44px/1.1 var(--font); color: var(--card-ink); }
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920">
+    <div class="stage" id="s02-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+        <g id="s02-paper"><rect x="110" y="540" width="840" height="620" rx="12" fill="#fffaf1" stroke="#14213D" stroke-width="5" transform="rotate(-1.5 530 850)"/>
+        <rect x="140" y="600" width="780" height="8" fill="#14213D" opacity="0.8"/></g>
+        <rect id="s02-hl" x="150" y="690" width="760" height="70" rx="8" fill="#FFC93C" opacity="0.85"/>
+        <g id="s02-st" transform="translate(700 1070) rotate(-12)">
+  <defs><path id="s02-st-arc" data-norough d="M -93.60000000000001 0 A 93.60000000000001 93.60000000000001 0 1 1 93.60000000000001 0"/></defs>
+  <circle r="120" fill="#fffaf1" fill-opacity="0.9" stroke="#E4572E" stroke-width="8.4"/>
+  <circle r="76.8" fill="none" stroke="#E4572E" stroke-width="4.2"/>
+  <text font-family="Jakarta" font-weight="800" font-size="28" fill="#E4572E" letter-spacing="2">
+    <textPath href="#s02-st-arc" startOffset="50%" text-anchor="middle">DILARANG</textPath></text>
+  
+  <text y="43" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="28" fill="#E4572E">No. 001</text>
+</g>
+      </svg>
+      <div class="head" id="s02-h">DAFTAR LARANGAN IMPOR · NIGERIA</div><div class="ln" id="s02-ln0" style="top:692px">Mi &amp; spageti (HS 1902)</div><div class="ln" id="s02-ln1" style="top:784px">Hanya buatan lokal terdaftar</div><div class="ln" id="s02-ln2" style="top:876px">Impor: disita</div>
+      <div class="ttl" id="s02-t">Mi impor DILARANG</div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = 6.21;
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s02-stage", { scale: 0.92, opacity: 0, transformOrigin: "50% 45%" }, { scale: 1, opacity: 1, duration: 0.35, ease: "back.out(1.6)" }, 0);
+      tl.fromTo("#s02-paper", { y: 120, opacity: 0, rotation: 4, transformOrigin: "50% 50%" }, { y: 0, opacity: 1, rotation: 0, duration: 0.45, ease: "power4.out" }, 0.05);
+      tl.fromTo("#s02-h", { opacity: 0 }, { opacity: 1, duration: 0.25 }, 0.35);
+      tl.fromTo("[id^=s02-ln]", { opacity: 0, x: -20 }, { opacity: 1, x: 0, duration: 0.25, stagger: 0.15 }, 0.5);
+      tl.fromTo("#s02-hl", { scaleX: 0, transformOrigin: "0% 50%" }, { scaleX: 1, duration: 0.45, ease: "power2.inOut" }, 1.05);
+      tl.fromTo("#s02-st", { opacity: 0, scale: 2.4, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.22, ease: "power4.in" }, 3.73);
+      tl.fromTo("#s02-paper", { x: 0 }, { x: 6, duration: 0.05, yoyo: true, repeat: 3 }, 3.73 + 0.22);
+      tl.fromTo("#s02-t", { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.35, ease: "back.out(2)" }, 0.05);
+      tl.to("#s02-stage", { opacity: 0, duration: 0.25, ease: "power2.in" }, D - 0.25);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>

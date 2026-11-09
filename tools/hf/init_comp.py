@@ -41,6 +41,8 @@ def channel_voices(pillar):
         voices.pop("id-ardi" if key != "en" else "en", None)
         voices[key] = {k: v[k] for k in ("engine", "voice_id", "model", "speed") if k in v}
         if key != "en": default = key
+    if not any(json.loads(p.read_text())["language"] == "en" for p in (REPO / "channels" / pillar).glob("*/channel.json")):
+        voices.pop("en", None)   # channel EN diarsip (2026-11-09): tanpa set suara EN
     return {"default_voice": {"id": default}, "voices": voices}
 
 

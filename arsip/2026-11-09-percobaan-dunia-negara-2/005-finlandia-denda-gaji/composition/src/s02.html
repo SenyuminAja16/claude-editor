@@ -1,0 +1,45 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .stage { position: absolute; inset: 0; }
+    .art { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .head { position: absolute; left: 80px; right: 140px; top: 316px; }
+    .ttl { font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }
+    .emph { color: #D62828; display: inline-block; }
+    .src { margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }
+
+  </style>
+  <div id="root" data-composition-id="s02" data-width="1080" data-height="1920">
+    <div class="stage" id="s02-stage">
+      <svg class="art" viewBox="0 0 1080 1920">
+
+  <g id="s02-l"><rect x="90" y="700" width="420" height="530" rx="22" fill="#FFFFFF" stroke="#1D3557" stroke-width="6"/><g>{{ICON "fluent:broom", 300, 820, 150}}</g>
+    <rect x="180" y="960" width="240" height="40" rx="10" fill="#A7B0BC"/><rect id="s02-lb" x="180" y="960" width="240" height="40" rx="10" fill="#2A9D8F"/>
+    <text x="300" y="1100" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="56" fill="#D62828">OUCH</text></g>
+  <g id="s02-r"><rect x="570" y="700" width="420" height="530" rx="22" fill="#FFFFFF" stroke="#1D3557" stroke-width="6"/><g>{{ICON "fluent:money-bag", 780, 820, 150}}</g>
+    <rect x="660" y="960" width="240" height="40" rx="10" fill="#2A9D8F"/>
+    <text x="780" y="1100" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="56" fill="#1D3557">meh</text></g>
+  <g transform="translate(540 1180)"><g id="s02-c"><circle r="80" fill="#FFE066" stroke="#1D3557" stroke-width="7"/>
+  <circle r="64" fill="none" stroke="#1D3557" stroke-width="3" opacity="0.5"/>
+  <text y="14" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="40" fill="#1D3557">€200</text></g></g>
+
+      </svg>
+      <div class="head"><div class="ttl" id="s02-t">{{T}} <span class="emph" id="s02-e">{{EMPH}}</span></div><div class="src">{{SRC}}</div></div>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const D = {{D}};
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#s02-t", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }, 0);
+      tl.fromTo("#s02-e", { opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }, 0.45);
+      tl.fromTo("#s02-l", { x: -100, y: 0, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 0.0);
+      tl.fromTo("#s02-r", { x: 100, y: 0, opacity: 0 }, { x: 0, y: 0, opacity: 1, duration: 0.4, ease: "power3.out" }, 0.3);
+      tl.fromTo("#s02-c", { scale: 0, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.3, ease: "back.out(3)" }, 0.9);
+      tl.fromTo("#s02-lb", { scaleX: 1, transformOrigin: "0% 50%" }, { scaleX: 0.25, duration: 0.6, ease: "power2.inOut" }, 1.6);
+      tl.fromTo("#s02-l", { x: 0 }, { x: 6, duration: 0.05, yoyo: true, repeat: 3, ease: "sine.inOut" }, 2.3);
+      tl.to("#s02-stage", { opacity: 0, duration: 0.2, ease: "power2.in" }, D - 0.2);
+      window.__timelines["s02"] = tl;
+    })();
+  </script>
+</template>
