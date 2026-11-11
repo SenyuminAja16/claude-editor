@@ -1,0 +1,2087 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 1312 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/002-zimbabwe-uang-triliun/composition/compositions/captions.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split this sub-composition further into smaller .html files, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      }
+    ],
+    "filesScanned": 24
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 21,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-h00\" is 3.95s but its slot (data-duration) is 4.25s — the slot is shortened to the media length when rendered. Set data-duration to ~3.95s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-h01\" is 2.93s but its slot (data-duration) is 3.23s — the slot is shortened to the media length when rendered. Set data-duration to ~2.93s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s01\" is 3.20s but its slot (data-duration) is 3.50s — the slot is shortened to the media length when rendered. Set data-duration to ~3.20s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-g01\" is 5.43s but its slot (data-duration) is 5.73s — the slot is shortened to the media length when rendered. Set data-duration to ~5.43s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s02\" is 3.76s but its slot (data-duration) is 4.06s — the slot is shortened to the media length when rendered. Set data-duration to ~3.76s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s03\" is 4.18s but its slot (data-duration) is 4.48s — the slot is shortened to the media length when rendered. Set data-duration to ~4.18s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s04\" is 4.37s but its slot (data-duration) is 4.67s — the slot is shortened to the media length when rendered. Set data-duration to ~4.37s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s05\" is 3.16s but its slot (data-duration) is 3.46s — the slot is shortened to the media length when rendered. Set data-duration to ~3.16s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s06\" is 3.48s but its slot (data-duration) is 3.78s — the slot is shortened to the media length when rendered. Set data-duration to ~3.48s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s06b\" is 5.29s but its slot (data-duration) is 5.59s — the slot is shortened to the media length when rendered. Set data-duration to ~5.29s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s06c\" is 3.07s but its slot (data-duration) is 3.36s — the slot is shortened to the media length when rendered. Set data-duration to ~3.07s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s07\" is 5.71s but its slot (data-duration) is 6.01s — the slot is shortened to the media length when rendered. Set data-duration to ~5.71s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s08\" is 3.20s but its slot (data-duration) is 3.50s — the slot is shortened to the media length when rendered. Set data-duration to ~3.20s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s08b\" is 3.30s but its slot (data-duration) is 3.60s — the slot is shortened to the media length when rendered. Set data-duration to ~3.30s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s09\" is 4.04s but its slot (data-duration) is 4.34s — the slot is shortened to the media length when rendered. Set data-duration to ~4.04s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s09b\" is 2.79s but its slot (data-duration) is 3.09s — the slot is shortened to the media length when rendered. Set data-duration to ~2.79s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s11\" is 4.97s but its slot (data-duration) is 5.27s — the slot is shortened to the media length when rendered. Set data-duration to ~4.97s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s12\" is 2.65s but its slot (data-duration) is 2.95s — the slot is shortened to the media length when rendered. Set data-duration to ~2.65s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s12b\" is 4.13s but its slot (data-duration) is 4.43s — the slot is shortened to the media length when rendered. Set data-duration to ~4.13s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-s13\" is 3.34s but its slot (data-duration) is 3.64s — the slot is shortened to the media length when rendered. Set data-duration to ~3.34s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      },
+      {
+        "code": "clip_media_fit",
+        "severity": "warning",
+        "message": "Audio \"vo-x01\" is 3.48s but its slot (data-duration) is 3.78s — the slot is shortened to the media length when rendered. Set data-duration to ~3.48s if that isn't intended.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "92.72",
+          "data-width": "1080",
+          "data-height": "1920"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 12,
+    "findings": [
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 5.151,
+        "selector": "#h01-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -62.05,
+          "top": -65.81,
+          "right": 1144.79,
+          "bottom": 1985.81,
+          "width": 1206.84,
+          "height": 2051.63
+        },
+        "containerSelector": "#h01-stage > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 62.05,
+          "right": 64.79,
+          "top": 65.81,
+          "bottom": 65.81
+        },
+        "dataAttributes": {
+          "data-svg-origin": "300 960"
+        },
+        "sourceFile": "compositions/h01.html",
+        "bbox": {
+          "x": -62.05,
+          "y": -65.81,
+          "width": 1206.84,
+          "height": 2051.63
+        },
+        "firstSeen": 5.151,
+        "lastSeen": 5.151,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.151
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 15.453,
+        "selector": "#g01-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -74.61,
+          "top": -39.13,
+          "right": 1277.76,
+          "bottom": 1992.02,
+          "width": 1352.37,
+          "height": 2031.15
+        },
+        "containerSelector": "#g01-stage > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 74.61,
+          "right": 197.76,
+          "top": 39.13,
+          "bottom": 72.02
+        },
+        "dataAttributes": {
+          "data-svg-origin": "342.5 1078"
+        },
+        "sourceFile": "compositions/g01.html",
+        "bbox": {
+          "x": -74.61,
+          "y": -39.13,
+          "width": 1352.37,
+          "height": 2031.15
+        },
+        "firstSeen": 15.453,
+        "lastSeen": 15.453,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.453
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 25.756,
+        "selector": "#s03-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -76.99,
+          "top": -98.52,
+          "right": 1179.65,
+          "bottom": 2037.77,
+          "width": 1256.64,
+          "height": 2136.29
+        },
+        "containerSelector": "#s03-stage > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 76.99,
+          "right": 99.65,
+          "top": 98.52,
+          "bottom": 117.77
+        },
+        "dataAttributes": {
+          "data-svg-origin": "300 756"
+        },
+        "sourceFile": "compositions/s03.html",
+        "bbox": {
+          "x": -76.99,
+          "y": -98.52,
+          "width": 1256.64,
+          "height": 2136.29
+        },
+        "firstSeen": 25.756,
+        "lastSeen": 25.756,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.756
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 36.058,
+        "selector": "#s06-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -64.92,
+          "top": -65.85,
+          "right": 1144.92,
+          "bottom": 1990.87,
+          "width": 1209.84,
+          "height": 2056.73
+        },
+        "containerSelector": "#s06-stage > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 64.92,
+          "right": 64.92,
+          "top": 65.85,
+          "bottom": 70.87
+        },
+        "dataAttributes": {
+          "data-svg-origin": "540 654"
+        },
+        "sourceFile": "compositions/s06.html",
+        "bbox": {
+          "x": -64.92,
+          "y": -65.85,
+          "width": 1209.84,
+          "height": 2056.73
+        },
+        "firstSeen": 36.058,
+        "lastSeen": 36.058,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          36.058
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 46.36,
+        "selector": "#s06c-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -77.58,
+          "top": -77.93,
+          "right": 1157.58,
+          "bottom": 2021.84,
+          "width": 1235.16,
+          "height": 2099.77
+        },
+        "containerSelector": "#s06c-stage > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 77.58,
+          "right": 77.58,
+          "top": 77.93,
+          "bottom": 101.84
+        },
+        "dataAttributes": {
+          "data-svg-origin": "540 552"
+        },
+        "sourceFile": "compositions/s06c.html",
+        "bbox": {
+          "x": -77.58,
+          "y": -77.93,
+          "width": 1235.16,
+          "height": 2099.77
+        },
+        "firstSeen": 46.36,
+        "lastSeen": 46.36,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          46.36
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 56.662,
+        "selector": "#s08-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -75.41,
+          "top": -93.69,
+          "right": 1168.63,
+          "bottom": 2021.18,
+          "width": 1244.04,
+          "height": 2114.87
+        },
+        "containerSelector": "#s08-stage > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 75.41,
+          "right": 88.63,
+          "top": 93.69,
+          "bottom": 101.18
+        },
+        "dataAttributes": {
+          "data-svg-origin": "360 858"
+        },
+        "sourceFile": "compositions/s08.html",
+        "bbox": {
+          "x": -75.41,
+          "y": -93.69,
+          "width": 1244.04,
+          "height": 2114.87
+        },
+        "firstSeen": 56.662,
+        "lastSeen": 56.662,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          56.662
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 57.497,
+        "selector": "#s08-z1 > text:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 466.43,
+          "top": 1039.57,
+          "right": 585.42,
+          "bottom": 1233.26,
+          "width": 118.99,
+          "height": 193.69
+        },
+        "containerSelector": "#s08-z2 > text:nth-of-type(1)",
+        "text": "0",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s08.html",
+        "bbox": {
+          "x": 466.43,
+          "y": 1039.57,
+          "width": 118.99,
+          "height": 193.69
+        },
+        "firstSeen": 57.497,
+        "lastSeen": 57.497,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          57.497
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 57.497,
+        "selector": "#s08-z3 > text:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 593.44,
+          "top": 843.07,
+          "right": 780.34,
+          "bottom": 993.94,
+          "width": 186.9,
+          "height": 150.87
+        },
+        "containerSelector": "#s08-z4 > text:nth-of-type(1)",
+        "text": "0",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s08.html",
+        "bbox": {
+          "x": 593.44,
+          "y": 843.07,
+          "width": 186.9,
+          "height": 150.87
+        },
+        "firstSeen": 57.497,
+        "lastSeen": 57.497,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          57.497
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 57.497,
+        "selector": "#s08-z7 > text:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 745.82,
+          "top": 664.17,
+          "right": 924.82,
+          "bottom": 829.08,
+          "width": 179,
+          "height": 164.91
+        },
+        "containerSelector": "#s08-z8 > text:nth-of-type(1)",
+        "text": "0",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s08.html",
+        "bbox": {
+          "x": 745.82,
+          "y": 664.17,
+          "width": 179,
+          "height": 164.91
+        },
+        "firstSeen": 57.497,
+        "lastSeen": 57.497,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          57.497
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 66.964,
+        "selector": "#s09b-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -61.14,
+          "top": -62.13,
+          "right": 1141.14,
+          "bottom": 1981.74,
+          "width": 1202.28,
+          "height": 2043.88
+        },
+        "containerSelector": "#s09b-stage > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 61.14,
+          "right": 61.14,
+          "top": 62.13,
+          "bottom": 61.74
+        },
+        "dataAttributes": {
+          "data-svg-origin": "540 1062"
+        },
+        "sourceFile": "compositions/s09b.html",
+        "bbox": {
+          "x": -61.14,
+          "y": -62.13,
+          "width": 1202.28,
+          "height": 2043.88
+        },
+        "firstSeen": 66.964,
+        "lastSeen": 66.964,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          66.964
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 77.267,
+        "selector": "#s12-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -270.81,
+          "top": -108.39,
+          "right": 1476.81,
+          "bottom": 2559.59,
+          "width": 1747.63,
+          "height": 2667.98
+        },
+        "containerSelector": "#s12-stage > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 270.81,
+          "right": 396.81,
+          "top": 108.39,
+          "bottom": 639.59
+        },
+        "dataAttributes": {
+          "data-svg-origin": "603 1359.0000000000002"
+        },
+        "sourceFile": "compositions/s12.html",
+        "bbox": {
+          "x": -270.81,
+          "y": -108.39,
+          "width": 1747.63,
+          "height": 2667.98
+        },
+        "firstSeen": 77.267,
+        "lastSeen": 77.267,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          77.267
+        ]
+      },
+      {
+        "code": "container_overflow",
+        "severity": "info",
+        "time": 87.569,
+        "selector": "#x01-cam",
+        "message": "Element extends outside a clipping layout container.",
+        "rect": {
+          "left": -60.84,
+          "top": -1.52,
+          "right": 1140.84,
+          "bottom": 1971.24,
+          "width": 1201.68,
+          "height": 1972.76
+        },
+        "containerSelector": "#x01-stage > svg:nth-of-type(1)",
+        "fixHint": "Resize/reposition the child or container, or mark intentional overflow with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "overflow": {
+          "left": 60.84,
+          "right": 60.84,
+          "bottom": 51.24
+        },
+        "dataAttributes": {
+          "data-svg-origin": "540 1083.5"
+        },
+        "sourceFile": "compositions/x01.html",
+        "bbox": {
+          "x": -60.84,
+          "y": -1.52,
+          "width": 1201.68,
+          "height": 1972.76
+        },
+        "firstSeen": 87.569,
+        "lastSeen": 87.569,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          87.569
+        ]
+      }
+    ],
+    "duration": 92.72,
+    "samples": [
+      5.151,
+      15.453,
+      25.756,
+      36.058,
+      46.36,
+      56.662,
+      66.964,
+      77.267,
+      87.569
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 12,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 5,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.79:1; WCAG AA requires 3:1.",
+        "text": "♥",
+        "fg": "rgb(226,68,59)",
+        "bg": "rgb(120,187,122)",
+        "ratio": 1.79,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(164,49,43)",
+        "large": true,
+        "selector": "div > div:nth-of-type(2) > div > div > svg > g > g:nth-of-type(4) > g > g > g > g > g:nth-of-type(1) > svg > g:nth-of-type(1) > g:nth-of-type(3) > text > tspan",
+        "dataAttributes": {},
+        "sourceFile": "compositions/h01.html",
+        "bbox": {
+          "x": 838.4175415039062,
+          "y": 1171.990478515625,
+          "width": 11.427734375,
+          "height": 30.2447509765625
+        },
+        "time": 5.151,
+        "times": [
+          5.151
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.8:1; WCAG AA requires 3:1.",
+        "text": "♥",
+        "fg": "rgb(226,68,59)",
+        "bg": "rgb(120,187,124)",
+        "ratio": 1.8,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(164,49,43)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div > svg > g > g:nth-of-type(12) > g > g > g > g > g:nth-of-type(1) > svg > g:nth-of-type(1) > g:nth-of-type(3) > text > tspan",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s03.html",
+        "bbox": {
+          "x": 751.6134033203125,
+          "y": 862.1531982421875,
+          "width": 11.0479736328125,
+          "height": 29.23968505859375
+        },
+        "time": 25.756,
+        "times": [
+          25.756
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.81:1; WCAG AA requires 3:1.",
+        "text": "♥",
+        "fg": "rgb(226,68,59)",
+        "bg": "rgb(120,188,122)",
+        "ratio": 1.81,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(164,49,43)",
+        "large": true,
+        "selector": "div > div:nth-of-type(11) > div > div > svg > g > g:nth-of-type(3) > g > g > g > g > g:nth-of-type(1) > svg > g:nth-of-type(1) > g:nth-of-type(3) > text > tspan",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s06c.html",
+        "bbox": {
+          "x": 867.0725708007812,
+          "y": 1171.5489501953125,
+          "width": 8.44683837890625,
+          "height": 22.3980712890625
+        },
+        "time": 46.36,
+        "times": [
+          46.36
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.83:1; WCAG AA requires 3:1.",
+        "text": "BERAS",
+        "fg": "rgb(138,109,59)",
+        "bg": "rgb(93,177,98)",
+        "ratio": 1.83,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(98,78,42)",
+        "large": true,
+        "selector": "div > div:nth-of-type(21) > div > div > svg > g > g:nth-of-type(1) > text",
+        "dataAttributes": {},
+        "sourceFile": "compositions/x01.html",
+        "bbox": {
+          "x": 555.625,
+          "y": 888,
+          "width": 89.179931640625,
+          "height": 48
+        },
+        "time": 87.569,
+        "times": [
+          87.569
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.81:1; WCAG AA requires 3:1.",
+        "text": "♥",
+        "fg": "rgb(226,68,59)",
+        "bg": "rgb(119,188,122)",
+        "ratio": 1.81,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(164,49,43)",
+        "large": true,
+        "selector": "div > div:nth-of-type(21) > div > div > svg > g > g:nth-of-type(6) > g > g > g > g > g:nth-of-type(1) > svg > g:nth-of-type(1) > g:nth-of-type(3) > text > tspan",
+        "dataAttributes": {},
+        "sourceFile": "compositions/x01.html",
+        "bbox": {
+          "x": 484.11175537109375,
+          "y": 884.8861083984375,
+          "width": 10.41693115234375,
+          "height": 27.569580078125
+        },
+        "time": 87.569,
+        "times": [
+          87.569
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      5.151,
+      25.756,
+      46.36,
+      66.964,
+      87.569
+    ],
+    "checked": 29,
+    "passed": 24
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 21,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"I HARARE\" at 21 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "I HARARE",
+        "selector": "#h00-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/h00.html",
+        "bbox": {
+          "x": 603.68,
+          "y": 769.46,
+          "width": 114.86,
+          "height": 33.82
+        },
+        "time": 2.322,
+        "times": [
+          0,
+          2.322
+        ],
+        "fontPx": 20.74,
+        "floorPx": 28,
+        "seconds": 2.167,
+        "elements": [
+          {
+            "selector": "#h00-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 20.74,
+            "time": 2.322,
+            "seconds": 2.167
+          },
+          {
+            "selector": "#h00-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 21.6,
+            "time": 0,
+            "seconds": 2.322
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"I HARARE\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "I HARARE",
+        "selector": "#h01-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/h01.html",
+        "bbox": {
+          "x": 822.08,
+          "y": 1170.79,
+          "width": 102.14,
+          "height": 30.07
+        },
+        "time": 4.489,
+        "times": [
+          4.489,
+          6.501
+        ],
+        "fontPx": 19.14,
+        "floorPx": 28,
+        "seconds": 2.012,
+        "elements": [
+          {
+            "selector": "#h01-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 19.14,
+            "time": 4.489,
+            "seconds": 2.012
+          },
+          {
+            "selector": "#h01-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 19.89,
+            "time": 6.501,
+            "seconds": 1.394
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"I HARARE\" at 17 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "I HARARE",
+        "selector": "#s01-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s01.html",
+        "bbox": {
+          "x": 438.51,
+          "y": 915.91,
+          "width": 90.78,
+          "height": 26.75
+        },
+        "time": 8.049,
+        "times": [
+          8.049,
+          10.526
+        ],
+        "fontPx": 17.01,
+        "floorPx": 28,
+        "seconds": 2.477,
+        "elements": [
+          {
+            "selector": "#s01-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 17.01,
+            "time": 8.049,
+            "seconds": 2.477
+          },
+          {
+            "selector": "#s01-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 17.01,
+            "time": 10.526,
+            "seconds": 1.084
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements stay under it for 0.5 s or more, the smallest \"I HARARE\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "I HARARE",
+        "selector": "#s02-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s02.html",
+        "bbox": {
+          "x": 188.67,
+          "y": 862.12,
+          "width": 99.32,
+          "height": 29.25
+        },
+        "time": 17.646,
+        "times": [
+          17.646,
+          19.039,
+          20.278
+        ],
+        "fontPx": 18.61,
+        "floorPx": 28,
+        "seconds": 1.394,
+        "elements": [
+          {
+            "selector": "#s02-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 18.61,
+            "time": 17.646,
+            "seconds": 1.394
+          },
+          {
+            "selector": "#s02-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 18.92,
+            "time": 19.039,
+            "seconds": 1.239
+          },
+          {
+            "selector": "#s02-om-s2 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 19.41,
+            "time": 20.278,
+            "seconds": 1.548
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements stay under it for 0.5 s or more, the smallest \"I HARARE\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "I HARARE",
+        "selector": "#s03-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s03.html",
+        "bbox": {
+          "x": 738.7,
+          "y": 862.15,
+          "width": 99.3,
+          "height": 29.24
+        },
+        "time": 21.826,
+        "times": [
+          21.826,
+          23.219,
+          24.767
+        ],
+        "fontPx": 18.61,
+        "floorPx": 28,
+        "seconds": 1.393,
+        "elements": [
+          {
+            "selector": "#s03-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 18.61,
+            "time": 21.826,
+            "seconds": 1.393
+          },
+          {
+            "selector": "#s03-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 18.81,
+            "time": 23.219,
+            "seconds": 1.548
+          },
+          {
+            "selector": "#s03-om-s2 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 19.27,
+            "time": 24.767,
+            "seconds": 1.703
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"I HARARE\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "I HARARE",
+        "selector": "#s04-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s04.html",
+        "bbox": {
+          "x": 448.7,
+          "y": 862.15,
+          "width": 99.3,
+          "height": 29.24
+        },
+        "time": 26.469,
+        "times": [
+          26.469,
+          28.791
+        ],
+        "fontPx": 18.61,
+        "floorPx": 28,
+        "seconds": 2.322,
+        "elements": [
+          {
+            "selector": "#s04-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 18.61,
+            "time": 26.469,
+            "seconds": 2.322
+          },
+          {
+            "selector": "#s04-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 19.38,
+            "time": 28.791,
+            "seconds": 2.632
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"I ♥ HARARE\" (2 words) is on screen 0.34 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (1.10 s here) before it leaves or changes; see references/motion.md.",
+        "text": "I ♥ HARARE",
+        "selector": "#s04-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s04.html",
+        "bbox": {
+          "x": 446.02,
+          "y": 852.55,
+          "width": 102.22000000000003,
+          "height": 30.159999999999968
+        },
+        "time": 28.337,
+        "words": 2,
+        "seconds": 0.338,
+        "floorSeconds": 0.4
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements stay under it for 0.5 s or more, the smallest \"I HARARE\" at 15 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "I HARARE",
+        "selector": "#s06-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s06.html",
+        "bbox": {
+          "x": 795.03,
+          "y": 1141.51,
+          "width": 79.46,
+          "height": 23.42
+        },
+        "time": 35.138,
+        "times": [
+          35.138,
+          35.447,
+          37.459
+        ],
+        "fontPx": 14.9,
+        "floorPx": 28,
+        "seconds": 2.322,
+        "elements": [
+          {
+            "selector": "#s06-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 14.9,
+            "time": 35.138,
+            "seconds": 2.322
+          },
+          {
+            "selector": "#s06-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 15.48,
+            "time": 37.459,
+            "seconds": 1.549
+          },
+          {
+            "selector": "#s06-n > text:nth-of-type(2)",
+            "text": "UANG",
+            "fontPx": 17.05,
+            "time": 35.447,
+            "seconds": 3.561
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"I HARARE\" at 14 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "I HARARE",
+        "selector": "#s06c-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s06c.html",
+        "bbox": {
+          "x": 855.63,
+          "y": 1151.33,
+          "width": 75.55,
+          "height": 22.24
+        },
+        "time": 46.592,
+        "times": [
+          44.889,
+          46.592
+        ],
+        "fontPx": 13.92,
+        "floorPx": 28,
+        "seconds": 1.703,
+        "elements": [
+          {
+            "selector": "#s06c-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 13.92,
+            "time": 46.592,
+            "seconds": 1.703
+          },
+          {
+            "selector": "#s06c-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 14.2,
+            "time": 44.889,
+            "seconds": 1.703
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"I HARARE\" at 20 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "I HARARE",
+        "selector": "#s07-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s07.html",
+        "bbox": {
+          "x": 788.93,
+          "y": 848.02,
+          "width": 107.83,
+          "height": 31.75
+        },
+        "time": 48.45,
+        "times": [
+          48.45,
+          51.855
+        ],
+        "fontPx": 20.2,
+        "floorPx": 28,
+        "seconds": 3.405,
+        "elements": [
+          {
+            "selector": "#s07-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 20.2,
+            "time": 48.45,
+            "seconds": 3.405
+          },
+          {
+            "selector": "#s07-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 21.06,
+            "time": 51.855,
+            "seconds": 2.787
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"0\" (1 word) is on screen 0.30 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "0",
+        "selector": "#s08-d0",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s08.html",
+        "bbox": {
+          "x": 520.77,
+          "y": 577.97,
+          "width": 49.25,
+          "height": 153.01999999999998
+        },
+        "time": 54.535,
+        "words": 1,
+        "seconds": 0.3,
+        "floorSeconds": 0.4
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"I HARARE\" at 16 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "I HARARE",
+        "selector": "#s08-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s08.html",
+        "bbox": {
+          "x": 755.16,
+          "y": 907.63,
+          "width": 87.96,
+          "height": 25.9
+        },
+        "time": 54.641,
+        "times": [
+          54.641,
+          56.499
+        ],
+        "fontPx": 16.48,
+        "floorPx": 28,
+        "seconds": 1.858,
+        "elements": [
+          {
+            "selector": "#s08-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 16.48,
+            "time": 54.641,
+            "seconds": 1.858
+          },
+          {
+            "selector": "#s08-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 17.02,
+            "time": 56.499,
+            "seconds": 1.703
+          }
+        ]
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"0\" (1 word) is on screen 0.20 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "0",
+        "selector": "#s08-z8 > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s08.html",
+        "bbox": {
+          "x": 846.96,
+          "y": 970.88,
+          "width": 194.26999999999998,
+          "height": 120.12
+        },
+        "time": 57.669,
+        "words": 1,
+        "seconds": 0.203,
+        "floorSeconds": 0.4
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"0\" (1 word) is on screen 0.04 s (±0.01 s), under its 0.40 s floor: hold it about 0.5 s + 0.3 s a word (0.80 s here) before it leaves or changes; see references/motion.md.",
+        "text": "0",
+        "selector": "#s08-z9 > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s08.html",
+        "bbox": {
+          "x": 1051.74,
+          "y": 791.13,
+          "width": 28.25999999999999,
+          "height": 61.93999999999994
+        },
+        "time": 57.737,
+        "words": 1,
+        "seconds": 0.039,
+        "floorSeconds": 0.4
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and \"UANG BARU\" renders at 19 px for 1.39 s: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "UANG BARU",
+        "selector": "#s08b-nn > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s08b.html",
+        "bbox": {
+          "x": 525.44,
+          "y": 1050.41,
+          "width": 123.71,
+          "height": 31.08
+        },
+        "time": 60.678,
+        "times": [
+          60.678
+        ],
+        "fontPx": 19.43,
+        "floorPx": 28,
+        "seconds": 1.394,
+        "elements": [
+          {
+            "selector": "#s08b-nn > text:nth-of-type(2)",
+            "text": "UANG BARU",
+            "fontPx": 19.43,
+            "time": 60.678,
+            "seconds": 1.394
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 13 text elements stay under it for 0.5 s or more, the smallest \"I HARARE\" at 11 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "I HARARE",
+        "selector": "#s09b-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s09b.html",
+        "bbox": {
+          "x": 831.3,
+          "y": 1041.1,
+          "width": 59.59,
+          "height": 17.56
+        },
+        "time": 66.715,
+        "times": [
+          66.715,
+          67.489,
+          67.644,
+          67.799,
+          67.953,
+          67.953,
+          68.108,
+          68.263,
+          68.418,
+          68.573,
+          68.727,
+          68.882,
+          68.882
+        ],
+        "fontPx": 11.17,
+        "floorPx": 28,
+        "seconds": 3.251,
+        "elements": [
+          {
+            "selector": "#s09b-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 11.17,
+            "time": 66.715,
+            "seconds": 3.251
+          },
+          {
+            "selector": "#s09b-c5 > text:nth-of-type(1)",
+            "text": "6",
+            "fontPx": 15.52,
+            "time": 67.953,
+            "seconds": 1.549
+          },
+          {
+            "selector": "#s09b-c12 > text:nth-of-type(1)",
+            "text": "13",
+            "fontPx": 26.17,
+            "time": 68.882,
+            "seconds": 0.62
+          },
+          {
+            "selector": "#s09b-c0 > text:nth-of-type(1)",
+            "text": "1",
+            "fontPx": 26.28,
+            "time": 67.489,
+            "seconds": 2.013
+          },
+          {
+            "selector": "#s09b-c1 > text:nth-of-type(1)",
+            "text": "2",
+            "fontPx": 26.37,
+            "time": 67.644,
+            "seconds": 1.858
+          },
+          {
+            "selector": "#s09b-c2 > text:nth-of-type(1)",
+            "text": "3",
+            "fontPx": 26.46,
+            "time": 67.799,
+            "seconds": 1.703
+          },
+          {
+            "selector": "#s09b-c3 > text:nth-of-type(1)",
+            "text": "4",
+            "fontPx": 26.58,
+            "time": 67.953,
+            "seconds": 1.549
+          },
+          {
+            "selector": "#s09b-c4 > text:nth-of-type(1)",
+            "text": "5",
+            "fontPx": 26.7,
+            "time": 68.108,
+            "seconds": 1.394
+          },
+          {
+            "selector": "#s09b-c6 > text:nth-of-type(1)",
+            "text": "7",
+            "fontPx": 26.89,
+            "time": 68.263,
+            "seconds": 1.239
+          },
+          {
+            "selector": "#s09b-c7 > text:nth-of-type(1)",
+            "text": "8",
+            "fontPx": 26.93,
+            "time": 68.418,
+            "seconds": 1.084
+          },
+          {
+            "selector": "#s09b-c8 > text:nth-of-type(1)",
+            "text": "9",
+            "fontPx": 27.05,
+            "time": 68.573,
+            "seconds": 0.929
+          },
+          {
+            "selector": "#s09b-c9 > text:nth-of-type(1)",
+            "text": "10",
+            "fontPx": 27.14,
+            "time": 68.727,
+            "seconds": 0.775
+          },
+          {
+            "selector": "#s09b-c10 > text:nth-of-type(1)",
+            "text": "11",
+            "fontPx": 27.24,
+            "time": 68.882,
+            "seconds": 0.62
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"1\" at 24 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "1",
+        "selector": "#s11-u > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s11.html",
+        "bbox": {
+          "x": 372.67,
+          "y": 831.44,
+          "width": 11,
+          "height": 37.61
+        },
+        "time": 72.907,
+        "times": [
+          72.907,
+          72.907
+        ],
+        "fontPx": 23.68,
+        "floorPx": 28,
+        "seconds": 2.477,
+        "elements": [
+          {
+            "selector": "#s11-u > text:nth-of-type(2)",
+            "text": "1",
+            "fontPx": 23.68,
+            "time": 72.907,
+            "seconds": 2.477
+          },
+          {
+            "selector": "#s11-u > text:nth-of-type(3)",
+            "text": "1",
+            "fontPx": 23.68,
+            "time": 72.907,
+            "seconds": 2.477
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements stay under it for 0.5 s or more, the smallest \"DOLAR ZIMBABWE\" at 11 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "DOLAR ZIMBABWE",
+        "selector": "#s12-nn > text:nth-of-type(2)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s12.html",
+        "bbox": {
+          "x": 597.3,
+          "y": 510.67,
+          "width": 126.4,
+          "height": 35.03
+        },
+        "time": 76.467,
+        "times": [
+          75.383,
+          76.467,
+          76.467
+        ],
+        "fontPx": 11.38,
+        "floorPx": 28,
+        "seconds": 2.012,
+        "elements": [
+          {
+            "selector": "#s12-nn > text:nth-of-type(2)",
+            "text": "DOLAR ZIMBABWE",
+            "fontPx": 11.38,
+            "time": 76.467,
+            "seconds": 2.012
+          },
+          {
+            "selector": "#s12-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 19.67,
+            "time": 75.383,
+            "seconds": 1.084
+          },
+          {
+            "selector": "#s12-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 19.96,
+            "time": 76.467,
+            "seconds": 2.012
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 3 text elements stay under it for 0.5 s or more, the smallest \"I HARARE\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "I HARARE",
+        "selector": "#s12b-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s12b.html",
+        "bbox": {
+          "x": 691.23,
+          "y": 844.61,
+          "width": 102.6,
+          "height": 30.35
+        },
+        "time": 80.646,
+        "times": [
+          78.634,
+          80.646,
+          81.42
+        ],
+        "fontPx": 18.71,
+        "floorPx": 28,
+        "seconds": 2.477,
+        "elements": [
+          {
+            "selector": "#s12b-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 18.71,
+            "time": 80.646,
+            "seconds": 2.477
+          },
+          {
+            "selector": "#s12b-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 19.3,
+            "time": 78.634,
+            "seconds": 2.012
+          },
+          {
+            "selector": "#s12b-nn > text:nth-of-type(2)",
+            "text": "DOLAR ZIMBABWE",
+            "fontPx": 27,
+            "time": 81.42,
+            "seconds": 1.703
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"I HARARE\" at 19 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "I HARARE",
+        "selector": "#s13-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/s13.html",
+        "bbox": {
+          "x": 718.7,
+          "y": 862.15,
+          "width": 99.3,
+          "height": 29.24
+        },
+        "time": 83.123,
+        "times": [
+          83.123,
+          85.135
+        ],
+        "fontPx": 18.61,
+        "floorPx": 28,
+        "seconds": 2.012,
+        "elements": [
+          {
+            "selector": "#s13-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 18.61,
+            "time": 83.123,
+            "seconds": 2.012
+          },
+          {
+            "selector": "#s13-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 19.14,
+            "time": 85.135,
+            "seconds": 1.858
+          }
+        ]
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 2 text elements stay under it for 0.5 s or more, the smallest \"I HARARE\" at 18 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "I HARARE",
+        "selector": "#x01-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/x01.html",
+        "bbox": {
+          "x": 471.93,
+          "y": 884.89,
+          "width": 93.64,
+          "height": 27.57
+        },
+        "time": 86.993,
+        "times": [
+          86.993,
+          89.934
+        ],
+        "fontPx": 17.54,
+        "floorPx": 28,
+        "seconds": 2.941,
+        "elements": [
+          {
+            "selector": "#x01-om-s0 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 17.54,
+            "time": 86.993,
+            "seconds": 2.941
+          },
+          {
+            "selector": "#x01-om-s1 > svg:nth-of-type(1) > g:nth-of-type(1) > g:nth-of-type(3) > text:nth-of-type(1)",
+            "text": "I HARARE",
+            "fontPx": 18.1,
+            "time": 89.934,
+            "seconds": 2.786
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.15500000000000114,
+    "samples": 599
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  },
+  "saved": {
+    "id": "47fe1c69-4779-496f-8d2b-acce3ed2f09c",
+    "revision": "4f093652-f903-4673-be5f-ba5638d16400",
+    "report": "/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/002-zimbabwe-uang-triliun/composition/.hyperframes/artifacts/checks/47fe1c69-4779-496f-8d2b-acce3ed2f09c.json",
+    "attribution": "recorded-revision"
+  },
+  "_meta": {
+    "version": "0.9.19",
+    "latestVersion": "0.9.31",
+    "updateAvailable": true,
+    "checkedAt": "2026-11-11T01:47:59.260Z",
+    "skillsOutdated": 0,
+    "skillsMissing": 0
+  }
+}

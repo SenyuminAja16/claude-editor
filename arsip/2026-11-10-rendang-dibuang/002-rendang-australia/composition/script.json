@@ -1,0 +1,79 @@
+{
+  "episode": "002",
+  "pillar": "dunia-negara",
+  "series": "fakta",
+  "country": {
+    "iso2": "",
+    "num": "",
+    "lat": 0,
+    "lon": 0,
+    "name_id": "",
+    "name_en": ""
+  },
+  "default_voice": {
+    "id": "id-putra"
+  },
+  "voices": {
+    "id-putra": {
+      "engine": "elevenlabs",
+      "voice_id": "RWiGLY9uXI70QL540WNd",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.05
+    }
+  },
+  "order": {
+    "id": [
+      "h00",
+      "g01",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "lang": "id",
+      "type": "title",
+      "p": {
+        "sub": "..."
+      },
+      "vo": {
+        "id": "Hook ID (beda pola dengan EN)."
+      },
+      "text": {
+        "id": "Hook ID"
+      }
+    },
+    {
+      "id": "g01",
+      "type": "globe",
+      "vo": {
+        "id": "...",
+        "en": "..."
+      },
+      "text": {
+        "id": "Judul globe",
+        "en": "Globe title",
+        "src_id": "Sumber",
+        "src_en": "Source"
+      }
+    },
+    {
+      "id": "x01",
+      "type": "outro",
+      "vo": {
+        "id": "CTA ID.",
+        "en": "EN CTA."
+      },
+      "text": {
+        "id": "Negara mana berikutnya?",
+        "en": "Which country next?"
+      }
+    }
+  ],
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "002"
+  }
+}

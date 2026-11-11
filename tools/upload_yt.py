@@ -34,7 +34,8 @@ ROOT = Path(__file__).resolve().parent.parent
 CONF = Path.home() / ".config" / "stok"
 CLIENT = CONF / "youtube-client.json"
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
-          "https://www.googleapis.com/auth/youtube.force-ssl"]   # force-ssl: unggah subtitle + baca channel
+          "https://www.googleapis.com/auth/youtube.force-ssl",   # force-ssl: unggah subtitle + baca channel
+          "https://www.googleapis.com/auth/yt-analytics.readonly"]   # metrik & retensi (tools/ambil_metrik.py), 2026-11-11
 WIB = ZoneInfo("Asia/Jakarta")
 CATEGORY_EDUCATION = "27"   # brand/final/about.md: kategori Pendidikan
 
@@ -149,7 +150,8 @@ def cmd_upload(a):
           "· uploadStatus:", got.get("uploadStatus"))
     notes = []
     try:
-        yt.thumbnails().set(videoId=vid_id, media_body=MediaFileUpload(str(fin / "thumbnail.jpg"))).execute()
+        th = fin / "thumbnail-1280.jpg" if (fin / "thumbnail-1280.jpg").exists() else fin / "thumbnail.jpg"   # video panjang: tools/hf/thumb.py
+        yt.thumbnails().set(videoId=vid_id, media_body=MediaFileUpload(str(th))).execute()
     except HttpError as e:
         notes.append(f"thumbnail gagal ({e.status_code}): perlu verifikasi nomor HP channel? Pasang manual di Studio.")
     try:
@@ -158,7 +160,9 @@ def cmd_upload(a):
                              media_body=MediaFileUpload(str(fin / "captions.srt"))).execute()
     except HttpError as e:
         notes.append(f"subtitle gagal ({e.status_code}): unggah captions.srt manual di Studio.")
-    url = f"https://youtube.com/shorts/{vid_id}"
+    sj = vid / "composition" / "script.json"   # video panjang 16:9 (2026-11-11) → tautan watch, bukan /shorts/
+    wide = sj.exists() and json.loads(sj.read_text()).get("format") == "16:9"
+    url = f"https://youtu.be/{vid_id}" if wide else f"https://youtube.com/shorts/{vid_id}"
     up.update({"id": vid_id, "url": url, "uploaded": datetime.now(WIB).strftime("%Y-%m-%d %H:%M WIB"),
                "date": a.jadwal[:10] if a.jadwal else None, "scheduled_wib": a.jadwal,
                "privacy": got.get("privacyStatus")})

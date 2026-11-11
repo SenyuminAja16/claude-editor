@@ -18,6 +18,14 @@ Contoh format: `channels/_template/contoh/script.json`.
 
 ## 1. Kerangka
 - Beat mengikuti `series/<seri>.md` (mis. Mitos atau Fakta: mitos → jeda "menurutmu?" → bukti → **vonis ≤ dtk 5** → alasan → kartu sumber).
+- **Turis Apes format v2 (sejak 003):** 45–60 dtk, ≤ 130 kata (GAGAL > 62 dtk / > 130 kata), urutan `hook → janji → kira → tapi → jawaban → maka → twist → bekal` dengan jawaban inti ≤ 40% durasi, kejutan kedua di `twist`, `bekal` = punchline lalu berhenti, **tanpa CTA bersuara** (ajakan → caption + komentar sematan). Nasib Om Apes beda dari 2 episode terakhir (YPP). Aturan di `series/fakta.md` mengalahkan baris umum di bawah.
+- **Turis Apes video panjang (`series/panjang.md`, 16:9):** 600–840 dtk, ±1.400–1.600 kata (maks. 2.100), suara Pratama (`voice_long`).
+  Tiap adegan diberi `"babak"` (0 pembuka … 4 klimaks) dan bila perlu `"beat"`; loop terbuka ditulis `"loop": {"buka": "L1"}` lalu `{"tutup": "L1"}`.
+  Pertanyaan inti selesai < dtk 30; jawaban/penutupan loop di ±25/50/75%; 4–6 cerita mini (setup → twist); `"misi": {"isi": …, "akhir": …}` dengan akhir beda dari video panjang sebelumnya.
+  Adegan ≤ 12 dtk (2–3 kalimat). Penutup ±30 dtk setelah jawaban terakhir, satu kalimat bekal, tanpa ceramah/CTA panjang. Aturan 90 dtk Reels di bawah **tidak berlaku**.
+- **Turis Apes, semua format:** top-level `"nasib": "<sial|untung|orang lain kena|…> — <ringkas>"` (Shorts) atau `"misi": {"isi", "akhir"}` (panjang) — `variasi.py` GAGAL bila 5 Short terakhir berakhir sama / akhir panjang sama dengan sebelumnya.
+  Motif bunyi Om Apes (`library/sfx/om-apes-sial.mp3` / `om-apes-untung.mp3`, sesuai nasib) di `sfx.json`: sekali di dtk 0–3 dan sekali di punchline/nasib akhir (`turis-apes/profile.md` → Motif bunyi).
+  `meta.json` → `"lengan"` A/B/C (bank-topik). Judul: Shorts = pernyataan + angka (bukan "Kenapa…?"); video panjang = angka/benda akrab dari klaim kuat + pertanyaan, nama tempat di 40 karakter pertama.
 - Target durasi = format seri (kata ÷ 2,37 ID / 2,91 EN ≈ detik). Kejelasan > singkat, maks. 120 dtk.
 - **Batas praktis ≤ 90 dtk video** (Reels Facebook via API menolak > 90 dtk). Video jadi ±8–9 dtk lebih panjang dari perkiraan
   `cek_naskah` (jeda adegan + outro), jadi targetkan **perkiraan ≤ 78 dtk** (±190 kata ID). Contoh: 001 perkiraan 86 → video 94,5; 002 perkiraan 77 → 85,8.
@@ -35,7 +43,7 @@ Contoh format: `channels/_template/contoh/script.json`.
   ulang bukan diterjemahkan; adegan lain boleh berbagi `vo.id` + `vo.en`; `"order"` per bahasa bila urutan beda.
 - **Struktur 8 beat** (`naskah-dan-hook.md` → Struktur dasar): tiap adegan diberi `"beat"`: `hook → janji → kira → tapi → maka → twist →
   jawaban → bekal` (+ `kuis`, `cta`). Sebelum menulis: tulis inti video dalam satu kalimat dan tandai beat mana yang dirancang untuk kagum.
-  Sambung adegan dengan "tapi/makanya", bukan "lalu". Akhiri ≤ 8 dtk setelah `jawaban`; **outro wajib CTA bersuara**: satu kalimat
+  Sambung adegan dengan "tapi/makanya", bukan "lalu". Akhiri ≤ 8 dtk setelah `jawaban`; **outro wajib CTA bersuara (kecuali seri yang melarangnya — Turis Apes v2: tanpa CTA bersuara)**: satu kalimat
   ajakan komentar terkait isi (±4–5 dtk, `"klaim": "cta"`), teks layar ≤ 6 kata; ajakan yang sama → `upload` (caption + komentar sematan).
 - Tiap adegan bernarasi: `"klaim": [n, …]` (nomor di research.md) atau `"klaim": "cta" | "transisi" | "pertanyaan"`.
   Angka di narasi harus ada di teks klaim yang dirujuk; angka yang dieja ("dua ribu") tetap dicek manual.
@@ -65,12 +73,23 @@ sapaan penonton di 8 dtk pertama untuk ID, adegan > 8,5 dtk, CTA bersuara) — s
 - `hooks.md`: tandai baris dipakai ("→ dipakai NNN"); kalau hook ditulis ulang karena fakta, catat versi barunya.
 - Laporan ke pemilik: hook + teks layar, durasi perkiraan, kulit visual seri (`theme.py` → `skin`), sisa PERINGATAN, tautan ke `script.id.md`.
 
-**Turis Apes (dunia-negara):** baca `channels/dunia-negara/turis-apes/profile.md` → Aturan lelucon sebelum menulis: 2–3 lelucon (satu di 10 dtk pertama), fakta deadpan → jeda → lelucon, Om Apes tidak bicara (reaksi visual; tulis ekspresi/barang di `visual` adegan), lelucon tidak mengarang fakta.
+**Turis Apes (dunia-negara):** baca `channels/dunia-negara/turis-apes/profile.md` → Aturan lelucon dan `research.md` → `## Bahan lelucon` (titik awal lelucon; kalau bagian ini tidak ada, lengkapi dulu di riset) sebelum menulis: 2–3 lelucon (satu di 10 dtk pertama), fakta deadpan → jeda → lelucon, Om Apes tidak bicara (reaksi visual; tulis ekspresi/barang di `visual` adegan), lelucon tidak mengarang fakta.
 Hasil review 001 Finlandia: lelucon **setup → punchline** (aksi Om Apes dikenalkan dulu, tidak tiba-tiba), harus ngakak, **blak-blakan**, sasarannya **kebiasaan & kondisi sehari-hari di Indonesia** (Om Apes = wakil yang mengalaminya; premis dijabarkan dengan 2–3 contoh konkret);
 **tanpa rumus/hitungan** (maks. 1–2 angka dibulatkan, mekanisme dengan bahasa awam); sebut "di Indonesia"/nama daerah, **bukan "di sini"**.
+Review 002 Zimbabwe: tiap analogi/mekanisme dibangun langkah demi langkah (tanpa "kenapa tiba-tiba …?"), tempat disebut jelas (kota + "ibu kota …"), lelucon perbandingan datar diganti yang kena dompet/nasib (gaji UMR, pinjol).
+**Cara bercerita** (`naskah-dan-hook.md` → satu rantai sebab-akibat, referensi KeepoToon): tulis dulu rantainya (soalnya → padahal → tapi → ternyata) tanpa lelucon, potong fakta yang keluar rantai, baru sisipkan lelucon sebagai akibat di dalam cerita.
+Istilah inti (inflasi, dsb.) disebut lalu dijelaskan **seperti ke anak SD** (2–3 kalimat, tanpa angka) sebelum memakai perumpamaan (pemilik 2026-11-11).
 Sebelum gerbang: baca ulang tiap lelucon — kalau penonton harus menghitung atau bertanya "kenapa Om Apes tiba-tiba begitu?", tulis ulang.
 
 ## Riwayat perubahan
+- 2026-11-11 — Short trailer dihapus; corong = Related Video dari Short biasa yang setopik (pemilik 2026-11-11: "short trailer tidak perlu").
+- 2026-11-11 — `nasib`/`misi`, motif bunyi, lengan, rumus judul per format, Short trailer (narasi baru, penunjuk 5 dtk hanya uji) (pemilik: "sesuaikan semua fungsi channel ini sesuai dengan hasil riset tadi").
+- 2026-11-11 — kerangka video panjang 16:9 (babak, loop, misi; pemilik: "oke siapkan mesin dulu").
+- 2026-11-11 — Turis Apes format v2: 45–60 dtk, jawaban di depan, tanpa CTA bersuara, nasib Om bervariasi (pemilik 2026-11-11: "untuk perombakan terkait short kerjakan saja asal berdasarkan data"; `reports/Monetisasi YouTube Facebook Turis Apes.md`).
+- 2026-11-11 — istilah inti dijelaskan seperti ke anak SD (pemilik: "penjelasan inflasi … seperti ke anak sd").
+- 2026-11-11 — tulis rantai sebab-akibat dulu, lelucon menyusul (pemilik: "masih kurang suka cara penjelasannya, coba anda lihat video ini").
+- 2026-11-11 — Turis Apes: analogi tanpa lompatan, tempat jelas, lelucon kena dompet (pemilik saat review naskah 002 v2: "kenapa tiba tiba baso tetap 100 mangkok", "kurang dark dan kurang blak blakan").
+- 2026-11-10 — Turis Apes: lelucon berangkat dari `## Bahan lelucon` di research.md (pemilik: "riset topiknya pasti berbeda sekarang").
 - 2026-11-09 — Turis Apes: lelucon menyasar kebiasaan/kondisi di Indonesia, blak-blakan, premis konkret (pemilik saat review 001 Finlandia v2).
 - 2026-11-09 — Turis Apes: setup → punchline, agak dark, tanpa rumus/hitungan, "di Indonesia" bukan "di sini" (pemilik saat review 001 Finlandia: "konsep naskahnya aga aneh … tanpa konteks … jangan gunakan kata ganti disini … tidak perlu sampai rumus … joksnya dibikin ngakak … agak dark joksnya").
 - 2026-11-09 — Turis Apes: 2–3 lelucon per video (satu di 10 dtk pertama), fakta deadpan → jeda → lelucon; Om Apes tidak bicara; aturan lelucon di `turis-apes/profile.md` (rombak pemilik).

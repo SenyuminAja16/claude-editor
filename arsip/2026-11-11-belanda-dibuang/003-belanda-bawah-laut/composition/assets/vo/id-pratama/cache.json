@@ -1,0 +1,21 @@
+{
+ "h00": "[\"Kalau kamu terbang ke Belanda, pesawatmu ternyata mendarat di bekas dasar danau. Sekitar empat meter di bawah laut.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "h01": "[\"Laut di sebelahnya lebih tinggi, tapi landasannya tetap kering. Kok bisa?\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "s01": "[\"Kenapa air lautnya nggak masuk ke bandara?\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "g01": "[\"Om Apes juga bingung. Begitu mendarat di Amsterdam, dia langsung cari pelampung.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "s02": "[\"Ternyata, danau itu sengaja dikeringkan.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "s03": "[\"Tahun 1849, orang Belanda menyedot airnya sampai habis, pakai tiga mesin pompa uap raksasa.\", \"Tahun seribu delapan ratus empat puluh sembilan, orang Belanda menyedot airnya sampai habis, pakai tiga mesin pompa uap raksasa.\", \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "s04": "[\"Dan bukan cuma bandara. Seperempat negara Belanda ada di bawah permukaan laut.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "s05": "[\"Gampangnya begini. Tanahnya dikelilingi tanggul, kayak dinding tinggi yang menahan laut.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "s06": "[\"Air hujan dan rembesan yang masuk, terus dipompa keluar, siang dan malam.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "s07": "[\"Dulu pompanya kincir angin. Sekarang mesin listrik.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "s08": "[\"Terus, siapa yang bayar? Warganya sendiri, lewat pajak khusus buat menjaga tanggul dan pompa.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "s09": "[\"Tapi tanggul juga bisa kalah. Tahun 1953, badai besar datang bersama air pasang.\", \"Tapi tanggul juga bisa kalah. Tahun seribu sembilan ratus lima puluh tiga, badai besar datang bersama air pasang.\", \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "s10": "[\"Tanggul jebol, dan seribu delapan ratus tiga puluh enam orang meninggal.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "s11": "[\"Sejak itu, Belanda membangun pintu laut raksasa. Tiap gerbangnya sepanjang dua lapangan bola, dan menutup sendiri saat air laut naik.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "s12": "[\"Tapi ada masalah lain. Tanah yang airnya disedot terus, malah makin turun.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "s13": "[\"Makin turun, makin harus dipompa.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "s14": "[\"Jadi Belanda kering bukan karena tanahnya tinggi. Tapi karena airnya dipompa terus, dan dijaga bareng-bareng.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "s15": "[\"Dan ini dekat dengan kita. Jakarta Utara juga turun, sekitar sebelas senti per tahun, karena air tanahnya disedot.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]",
+ "x01": "[\"Daerah kamu sering banjir atau rob? Tulis di komentar.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_multilingual_v2\", 1.05, 0.5, 0.75, 0.0, \"norm-17\"]"
+}

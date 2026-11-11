@@ -1,0 +1,20 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    .cg { position: absolute; left: 360px; width: 1200px; top: 930px; display: flex; justify-content: center;
+      opacity: 0; visibility: hidden; overflow: visible; }
+    .cline { max-width: 1200px; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 6px; }
+    .cw { position: relative; display: inline-block; padding: 0 12px 6px; font: 700 72px/1.1 var(--font); }
+    .cw b { position: absolute; inset: 2px -8px 0; background: #FFE66D; border-radius: 4px 14px 6px 16px; opacity: 0; }
+    .cw span { position: relative; color: #FFFFFF; -webkit-text-stroke: 9px #1D3557; paint-order: stroke fill; }
+    .cw { font-size: 54px !important; }
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1920" data-height="1080">
+    
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

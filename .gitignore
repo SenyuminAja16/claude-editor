@@ -23,3 +23,10 @@ library/hf-base/assets/music/*.mp3
 channels/*/videos/*/composition/assets/music/*.mp3
 # salinan PDF sumber riset (hak cipta pihak lain)
 channels/*/videos/*/sumber/
+# arsip & lab: aturan yang sama (sumber berhak cipta, musik, hasil build)
+**/sumber/
+arsip/**/composition/assets/music/*.mp3
+projects/**/composition/assets/music/*.mp3
+arsip/**/composition/index.html
+arsip/**/composition/compositions/
+arsip/**/composition/build-*.json

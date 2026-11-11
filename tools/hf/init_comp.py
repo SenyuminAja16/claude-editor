@@ -7,7 +7,7 @@ Usage: python3 tools/hf/init_comp.py <composition-dir> --pillar P --series S --e
 - Menulis hyperframes.json, package.json, sfx.json, dan script.json kerangka (tidak menimpa yang sudah ada).
 --refresh-assets: salin ulang aset dasar (mis. setelah library diperbarui) tanpa menyentuh vo/ dan script.
 """
-import argparse, json, pathlib, shutil
+import argparse, json, pathlib, shutil, sys
 
 REPO = pathlib.Path(__file__).resolve().parents[2]
 BASE = REPO / "library/hf-base/assets"
@@ -29,17 +29,17 @@ def mid_scene(pillar):
             "text": {"id": "Judul adegan", "en": "Scene title", "src_id": "Sumber", "src_en": "Source"}}
 
 
-def channel_voices(pillar):
+def channel_voices(pillar, long=False):
     """Suara brand tiap channel dari channels/<pilar>/<channel>/channel.json → "voice" (ElevenLabs).
     ID → set "id-<nama>", EN → set "en". Tanpa channel.json bersuara → Edge (Ardi/Andrew) seperti dulu."""
     voices = {"id-ardi": {"voice": "id-ID-ArdiNeural", "rate": "+18%"}, "en": {"voice": "en-US-AndrewNeural", "rate": "+8%"}}
     default = "id-ardi"
     for p in sorted((REPO / "channels" / pillar).glob("*/channel.json")):
-        c = json.loads(p.read_text()); v = c.get("voice") or {}
+        c = json.loads(p.read_text()); v = (c.get("voice_long") if long else None) or c.get("voice") or {}
         if v.get("engine") != "elevenlabs": continue
         key = "en" if c["language"] == "en" else f"id-{v['name'].lower()}"
         voices.pop("id-ardi" if key != "en" else "en", None)
-        voices[key] = {k: v[k] for k in ("engine", "voice_id", "model", "speed") if k in v}
+        voices[key] = {k: v[k] for k in ("engine", "voice_id", "model", "speed", "stability", "language_code", "context", "ucapan") if k in v}
         if key != "en": default = key
     if not any(json.loads(p.read_text())["language"] == "en" for p in (REPO / "channels" / pillar).glob("*/channel.json")):
         voices.pop("en", None)   # channel EN diarsip (2026-11-09): tanpa set suara EN
@@ -66,6 +66,23 @@ def main():
     w("package.json", {"name": comp.parent.name, "private": True, "type": "module",
                        "scripts": {"dev": f"npx --yes hyperframes@{HFV} preview", "check": f"npx --yes hyperframes@{HFV} check"}})
     w("sfx.json", [])
+    sys.path.insert(0, str(REPO / "tools"))
+    from studio import series_rules
+    LONG = series_rules(a.pillar, a.series).get("format") == "16:9"
+    if LONG:   # video panjang 16:9 (2026-11-11): suara voice_long, tanpa caption karaoke, adegan digambar sendiri (tanpa type)
+        w("script.json", {
+            "episode": a.episode, "pillar": a.pillar, "series": a.series, "format": "16:9", "captions": False,
+            **({"country": {"iso2": "", "num": "", "lat": 0, "lon": 0, "name_id": "", "name_en": ""}} if a.pillar == "dunia-negara" else {}),
+            **channel_voices(a.pillar, long=True),
+            "chrome": {"kicker": False},
+            "order": {"id": ["h00", "h01", "x01"]},
+            "scenes": [
+                {"id": "h00", "babak": 0, "beat": "hook", "vo": {"id": "Hal paling aneh, langsung ditunjukkan."}, "text": {"id": ""}},
+                {"id": "h01", "babak": 0, "beat": "janji", "loop": {"buka": "L1"}, "vo": {"id": "Pertanyaan inti + misi Om Apes?"}, "text": {"id": ""}},
+                {"id": "x01", "babak": 4, "beat": "bekal", "loop": {"tutup": "L1"}, "vo": {"id": "Satu kalimat bekal."}, "text": {"id": ""}},
+            ],
+        })
+        return
     w("script.json", {
         "episode": a.episode, "pillar": a.pillar, "series": a.series,
         **({"country": {"iso2": "", "num": "", "lat": 0, "lon": 0, "name_id": "", "name_en": ""}} if a.pillar == "dunia-negara" else {}),

@@ -1,0 +1,1129 @@
+{
+ "h00": [
+  {
+   "text": "Tahukah",
+   "start": 0.0,
+   "end": 0.499
+  },
+  {
+   "text": "kamu,",
+   "start": 0.557,
+   "end": 1.068
+  },
+  {
+   "text": "di",
+   "start": 1.207,
+   "end": 1.324
+  },
+  {
+   "text": "Zimbabwe",
+   "start": 1.37,
+   "end": 1.916
+  },
+  {
+   "text": "pernah",
+   "start": 1.974,
+   "end": 2.322
+  },
+  {
+   "text": "ada",
+   "start": 2.368,
+   "end": 2.577
+  },
+  {
+   "text": "uang",
+   "start": 2.635,
+   "end": 2.879
+  },
+  {
+   "text": "kertas",
+   "start": 2.926,
+   "end": 3.228
+  },
+  {
+   "text": "seratus",
+   "start": 3.251,
+   "end": 3.622
+  },
+  {
+   "text": "triliun",
+   "start": 3.669,
+   "end": 4.075
+  },
+  {
+   "text": "dolar?",
+   "start": 4.11,
+   "end": 4.783
+  }
+ ],
+ "h01": [
+  {
+   "text": "Harga",
+   "start": 0.0,
+   "end": 0.441
+  },
+  {
+   "text": "barangnya",
+   "start": 0.499,
+   "end": 0.929
+  },
+  {
+   "text": "naik",
+   "start": 1.01,
+   "end": 1.219
+  },
+  {
+   "text": "dua",
+   "start": 1.3,
+   "end": 1.451
+  },
+  {
+   "text": "kali",
+   "start": 1.509,
+   "end": 1.718
+  },
+  {
+   "text": "lipat,",
+   "start": 1.765,
+   "end": 2.171
+  },
+  {
+   "text": "hampir",
+   "start": 2.287,
+   "end": 2.659
+  },
+  {
+   "text": "tiap",
+   "start": 2.74,
+   "end": 2.937
+  },
+  {
+   "text": "hari.",
+   "start": 3.03,
+   "end": 3.762
+  }
+ ],
+ "s01": [
+  {
+   "text": "Kok",
+   "start": 0.0,
+   "end": 0.232
+  },
+  {
+   "text": "bisa?",
+   "start": 0.29,
+   "end": 0.766
+  },
+  {
+   "text": "Bukannya",
+   "start": 0.801,
+   "end": 1.173
+  },
+  {
+   "text": "kalau",
+   "start": 1.219,
+   "end": 1.44
+  },
+  {
+   "text": "uangnya",
+   "start": 1.498,
+   "end": 1.8
+  },
+  {
+   "text": "banyak,",
+   "start": 1.869,
+   "end": 2.252
+  },
+  {
+   "text": "semua",
+   "start": 2.276,
+   "end": 2.508
+  },
+  {
+   "text": "jadi",
+   "start": 2.554,
+   "end": 2.717
+  },
+  {
+   "text": "kaya?",
+   "start": 2.752,
+   "end": 3.437
+  }
+ ],
+ "g01": [
+  {
+   "text": "Om",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "text": "Apes",
+   "start": 0.29,
+   "end": 0.557
+  },
+  {
+   "text": "juga",
+   "start": 0.673,
+   "end": 0.894
+  },
+  {
+   "text": "mikir",
+   "start": 0.952,
+   "end": 1.196
+  },
+  {
+   "text": "begitu.",
+   "start": 1.265,
+   "end": 1.858
+  },
+  {
+   "text": "Tahun",
+   "start": 2.02,
+   "end": 2.322
+  },
+  {
+   "text": "2008,",
+   "start": 2.357,
+   "end": 3.254
+  },
+  {
+   "text": "dia",
+   "start": 3.367,
+   "end": 3.506
+  },
+  {
+   "text": "terbang",
+   "start": 3.564,
+   "end": 3.924
+  },
+  {
+   "text": "ke",
+   "start": 3.959,
+   "end": 4.017
+  },
+  {
+   "text": "Harare,",
+   "start": 4.063,
+   "end": 4.609
+  },
+  {
+   "text": "ibu",
+   "start": 4.667,
+   "end": 4.911
+  },
+  {
+   "text": "kota",
+   "start": 4.957,
+   "end": 5.213
+  },
+  {
+   "text": "Zimbabwe.",
+   "start": 5.271,
+   "end": 6.269
+  }
+ ],
+ "s02": [
+  {
+   "text": "Tabungannya",
+   "start": 0.0,
+   "end": 0.65
+  },
+  {
+   "text": "ditukar",
+   "start": 0.697,
+   "end": 1.138
+  },
+  {
+   "text": "ke",
+   "start": 1.254,
+   "end": 1.37
+  },
+  {
+   "text": "dolar",
+   "start": 1.428,
+   "end": 1.718
+  },
+  {
+   "text": "Zimbabwe.",
+   "start": 1.788,
+   "end": 2.589
+  },
+  {
+   "text": "Jumlahnya",
+   "start": 2.728,
+   "end": 3.251
+  },
+  {
+   "text": "langsung",
+   "start": 3.297,
+   "end": 3.622
+  },
+  {
+   "text": "jadi",
+   "start": 3.669,
+   "end": 3.878
+  },
+  {
+   "text": "miliaran.",
+   "start": 3.947,
+   "end": 4.923
+  }
+ ],
+ "s03": [
+  {
+   "text": "Besoknya,",
+   "start": 0.0,
+   "end": 0.743
+  },
+  {
+   "text": "harga",
+   "start": 0.94,
+   "end": 1.242
+  },
+  {
+   "text": "roti",
+   "start": 1.289,
+   "end": 1.521
+  },
+  {
+   "text": "sudah",
+   "start": 1.567,
+   "end": 1.823
+  },
+  {
+   "text": "dua",
+   "start": 1.846,
+   "end": 2.009
+  },
+  {
+   "text": "kali",
+   "start": 2.043,
+   "end": 2.241
+  },
+  {
+   "text": "lipat.",
+   "start": 2.287,
+   "end": 2.635
+  },
+  {
+   "text": "Lusa,",
+   "start": 2.67,
+   "end": 3.111
+  },
+  {
+   "text": "dua",
+   "start": 3.146,
+   "end": 3.309
+  },
+  {
+   "text": "kali",
+   "start": 3.344,
+   "end": 3.529
+  },
+  {
+   "text": "lipat",
+   "start": 3.576,
+   "end": 3.831
+  },
+  {
+   "text": "lagi.",
+   "start": 3.889,
+   "end": 4.737
+  }
+ ],
+ "s04": [
+  {
+   "text": "Seminggu",
+   "start": 0.0,
+   "end": 0.488
+  },
+  {
+   "text": "kemudian,",
+   "start": 0.534,
+   "end": 1.265
+  },
+  {
+   "text": "tabungan",
+   "start": 1.463,
+   "end": 1.985
+  },
+  {
+   "text": "miliaran",
+   "start": 2.055,
+   "end": 2.566
+  },
+  {
+   "text": "itu",
+   "start": 2.647,
+   "end": 2.984
+  },
+  {
+   "text": "tinggal",
+   "start": 3.146,
+   "end": 3.483
+  },
+  {
+   "text": "cukup",
+   "start": 3.553,
+   "end": 3.866
+  },
+  {
+   "text": "buat",
+   "start": 3.913,
+   "end": 4.052
+  },
+  {
+   "text": "beberapa",
+   "start": 4.11,
+   "end": 4.516
+  },
+  {
+   "text": "kali",
+   "start": 4.551,
+   "end": 4.737
+  },
+  {
+   "text": "belanja.",
+   "start": 4.783,
+   "end": 5.666
+  }
+ ],
+ "s05": [
+  {
+   "text": "Soalnya,",
+   "start": 0.0,
+   "end": 0.685
+  },
+  {
+   "text": "bank",
+   "start": 0.882,
+   "end": 1.149
+  },
+  {
+   "text": "sentral",
+   "start": 1.184,
+   "end": 1.567
+  },
+  {
+   "text": "Zimbabwe",
+   "start": 1.625,
+   "end": 2.067
+  },
+  {
+   "text": "mencetak",
+   "start": 2.113,
+   "end": 2.519
+  },
+  {
+   "text": "uang",
+   "start": 2.589,
+   "end": 2.775
+  },
+  {
+   "text": "terus.",
+   "start": 2.844,
+   "end": 3.622
+  }
+ ],
+ "s06": [
+  {
+   "text": "Gampangnya",
+   "start": 0.0,
+   "end": 0.65
+  },
+  {
+   "text": "begini.",
+   "start": 0.697,
+   "end": 1.196
+  },
+  {
+   "text": "Uang",
+   "start": 1.358,
+   "end": 1.602
+  },
+  {
+   "text": "itu",
+   "start": 1.683,
+   "end": 1.858
+  },
+  {
+   "text": "cuma",
+   "start": 1.904,
+   "end": 2.136
+  },
+  {
+   "text": "kertas",
+   "start": 2.206,
+   "end": 2.531
+  },
+  {
+   "text": "buat",
+   "start": 2.647,
+   "end": 2.833
+  },
+  {
+   "text": "ditukar",
+   "start": 2.879,
+   "end": 3.228
+  },
+  {
+   "text": "dengan",
+   "start": 3.286,
+   "end": 3.483
+  },
+  {
+   "text": "barang.",
+   "start": 3.541,
+   "end": 4.272
+  }
+ ],
+ "s06b": [
+  {
+   "text": "Kalau",
+   "start": 0.0,
+   "end": 0.325
+  },
+  {
+   "text": "kertasnya",
+   "start": 0.372,
+   "end": 0.929
+  },
+  {
+   "text": "makin",
+   "start": 0.987,
+   "end": 1.289
+  },
+  {
+   "text": "banyak,",
+   "start": 1.358,
+   "end": 1.846
+  },
+  {
+   "text": "tapi",
+   "start": 1.881,
+   "end": 2.183
+  },
+  {
+   "text": "barangnya",
+   "start": 2.276,
+   "end": 2.728
+  },
+  {
+   "text": "segitu-gitu",
+   "start": 2.775,
+   "end": 3.413
+  },
+  {
+   "text": "aja,",
+   "start": 3.483,
+   "end": 3.994
+  },
+  {
+   "text": "satu",
+   "start": 4.156,
+   "end": 4.481
+  },
+  {
+   "text": "barang",
+   "start": 4.551,
+   "end": 4.865
+  },
+  {
+   "text": "butuh",
+   "start": 4.899,
+   "end": 5.178
+  },
+  {
+   "text": "kertas",
+   "start": 5.213,
+   "end": 5.526
+  },
+  {
+   "text": "makin",
+   "start": 5.608,
+   "end": 5.886
+  },
+  {
+   "text": "banyak.",
+   "start": 5.944,
+   "end": 6.827
+  }
+ ],
+ "s06c": [
+  {
+   "text": "Itu",
+   "start": 0.0,
+   "end": 0.325
+  },
+  {
+   "text": "namanya",
+   "start": 0.406,
+   "end": 0.778
+  },
+  {
+   "text": "inflasi.",
+   "start": 0.824,
+   "end": 1.463
+  },
+  {
+   "text": "Harga",
+   "start": 1.533,
+   "end": 1.927
+  },
+  {
+   "text": "naik,",
+   "start": 2.009,
+   "end": 2.357
+  },
+  {
+   "text": "nilai",
+   "start": 2.403,
+   "end": 2.705
+  },
+  {
+   "text": "uang",
+   "start": 2.763,
+   "end": 2.949
+  },
+  {
+   "text": "turun.",
+   "start": 3.019,
+   "end": 3.901
+  }
+ ],
+ "s07": [
+  {
+   "text": "Di",
+   "start": 0.0,
+   "end": 0.186
+  },
+  {
+   "text": "Zimbabwe,",
+   "start": 0.232,
+   "end": 0.952
+  },
+  {
+   "text": "uangnya",
+   "start": 1.184,
+   "end": 1.544
+  },
+  {
+   "text": "dicetak",
+   "start": 1.591,
+   "end": 1.974
+  },
+  {
+   "text": "tiap",
+   "start": 2.009,
+   "end": 2.206
+  },
+  {
+   "text": "hari.",
+   "start": 2.287,
+   "end": 2.705
+  },
+  {
+   "text": "Separah",
+   "start": 2.821,
+   "end": 3.262
+  },
+  {
+   "text": "apa?",
+   "start": 3.32,
+   "end": 3.657
+  },
+  {
+   "text": "Sepotong",
+   "start": 3.75,
+   "end": 4.272
+  },
+  {
+   "text": "roti",
+   "start": 4.342,
+   "end": 4.609
+  },
+  {
+   "text": "tiga",
+   "start": 4.667,
+   "end": 4.911
+  },
+  {
+   "text": "ratus",
+   "start": 4.946,
+   "end": 5.236
+  },
+  {
+   "text": "miliar",
+   "start": 5.329,
+   "end": 5.654
+  },
+  {
+   "text": "dolar.",
+   "start": 5.747,
+   "end": 6.548
+  }
+ ],
+ "s08": [
+  {
+   "text": "Angkanya",
+   "start": 0.0,
+   "end": 0.522
+  },
+  {
+   "text": "sampai",
+   "start": 0.58,
+   "end": 0.94
+  },
+  {
+   "text": "kepanjangan,",
+   "start": 0.975,
+   "end": 1.765
+  },
+  {
+   "text": "kalkulator",
+   "start": 1.997,
+   "end": 2.624
+  },
+  {
+   "text": "pun",
+   "start": 2.682,
+   "end": 2.833
+  },
+  {
+   "text": "nggak",
+   "start": 2.856,
+   "end": 3.019
+  },
+  {
+   "text": "muat.",
+   "start": 3.065,
+   "end": 3.715
+  }
+ ],
+ "s08b": [
+  {
+   "text": "Jadi",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "text": "pemerintah",
+   "start": 0.337,
+   "end": 0.824
+  },
+  {
+   "text": "bikin",
+   "start": 0.859,
+   "end": 1.115
+  },
+  {
+   "text": "uang",
+   "start": 1.173,
+   "end": 1.347
+  },
+  {
+   "text": "baru,",
+   "start": 1.393,
+   "end": 1.823
+  },
+  {
+   "text": "nolnya",
+   "start": 1.985,
+   "end": 2.334
+  },
+  {
+   "text": "dibuang",
+   "start": 2.368,
+   "end": 2.728
+  },
+  {
+   "text": "biar",
+   "start": 2.775,
+   "end": 2.902
+  },
+  {
+   "text": "pendek",
+   "start": 2.961,
+   "end": 3.251
+  },
+  {
+   "text": "lagi.",
+   "start": 3.309,
+   "end": 4.087
+  }
+ ],
+ "s09": [
+  {
+   "text": "Tapi",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "text": "uangnya",
+   "start": 0.43,
+   "end": 0.766
+  },
+  {
+   "text": "masih",
+   "start": 0.813,
+   "end": 1.068
+  },
+  {
+   "text": "dicetak",
+   "start": 1.091,
+   "end": 1.498
+  },
+  {
+   "text": "terus.",
+   "start": 1.544,
+   "end": 2.02
+  },
+  {
+   "text": "Harga",
+   "start": 2.136,
+   "end": 2.461
+  },
+  {
+   "text": "naik",
+   "start": 2.508,
+   "end": 2.67
+  },
+  {
+   "text": "lagi,",
+   "start": 2.74,
+   "end": 3.193
+  },
+  {
+   "text": "nolnya",
+   "start": 3.355,
+   "end": 3.715
+  },
+  {
+   "text": "nambah",
+   "start": 3.762,
+   "end": 4.052
+  },
+  {
+   "text": "lagi.",
+   "start": 4.11,
+   "end": 4.876
+  }
+ ],
+ "s09b": [
+  {
+   "text": "Sampai",
+   "start": 0.0,
+   "end": 0.488
+  },
+  {
+   "text": "akhirnya,",
+   "start": 0.546,
+   "end": 1.103
+  },
+  {
+   "text": "keluar",
+   "start": 1.265,
+   "end": 1.614
+  },
+  {
+   "text": "uang",
+   "start": 1.707,
+   "end": 1.95
+  },
+  {
+   "text": "seratus",
+   "start": 2.009,
+   "end": 2.368
+  },
+  {
+   "text": "triliun",
+   "start": 2.426,
+   "end": 2.856
+  },
+  {
+   "text": "dolar.",
+   "start": 2.914,
+   "end": 3.669
+  }
+ ],
+ "s11": [
+  {
+   "text": "Uangnya",
+   "start": 0.0,
+   "end": 0.383
+  },
+  {
+   "text": "sudah",
+   "start": 0.418,
+   "end": 0.685
+  },
+  {
+   "text": "nggak",
+   "start": 0.72,
+   "end": 0.906
+  },
+  {
+   "text": "ada",
+   "start": 0.929,
+   "end": 1.115
+  },
+  {
+   "text": "harganya.",
+   "start": 1.161,
+   "end": 1.846
+  },
+  {
+   "text": "Warga",
+   "start": 2.009,
+   "end": 2.403
+  },
+  {
+   "text": "berhenti",
+   "start": 2.461,
+   "end": 2.856
+  },
+  {
+   "text": "memakainya,",
+   "start": 2.914,
+   "end": 3.587
+  },
+  {
+   "text": "dan",
+   "start": 3.704,
+   "end": 3.889
+  },
+  {
+   "text": "belanja",
+   "start": 3.959,
+   "end": 4.296
+  },
+  {
+   "text": "pakai",
+   "start": 4.342,
+   "end": 4.586
+  },
+  {
+   "text": "dolar",
+   "start": 4.632,
+   "end": 4.911
+  },
+  {
+   "text": "Amerika.",
+   "start": 4.992,
+   "end": 5.944
+  }
+ ],
+ "s12": [
+  {
+   "text": "Om",
+   "start": 0.0,
+   "end": 0.197
+  },
+  {
+   "text": "Apes",
+   "start": 0.279,
+   "end": 0.488
+  },
+  {
+   "text": "pulang",
+   "start": 0.557,
+   "end": 0.813
+  },
+  {
+   "text": "bawa",
+   "start": 0.848,
+   "end": 1.045
+  },
+  {
+   "text": "selembar",
+   "start": 1.091,
+   "end": 1.428
+  },
+  {
+   "text": "uang",
+   "start": 1.521,
+   "end": 1.73
+  },
+  {
+   "text": "seratus",
+   "start": 1.776,
+   "end": 2.136
+  },
+  {
+   "text": "triliun.",
+   "start": 2.183,
+   "end": 3.065
+  }
+ ],
+ "s12b": [
+  {
+   "text": "Sekarang,",
+   "start": 0.0,
+   "end": 0.662
+  },
+  {
+   "text": "uang",
+   "start": 0.824,
+   "end": 1.068
+  },
+  {
+   "text": "itu",
+   "start": 1.149,
+   "end": 1.37
+  },
+  {
+   "text": "cuma",
+   "start": 1.44,
+   "end": 1.683
+  },
+  {
+   "text": "dicari",
+   "start": 1.73,
+   "end": 2.055
+  },
+  {
+   "text": "kolektor",
+   "start": 2.101,
+   "end": 2.577
+  },
+  {
+   "text": "buat",
+   "start": 2.659,
+   "end": 2.833
+  },
+  {
+   "text": "dipajang,",
+   "start": 2.879,
+   "end": 3.576
+  },
+  {
+   "text": "bukan",
+   "start": 3.738,
+   "end": 4.11
+  },
+  {
+   "text": "buat",
+   "start": 4.168,
+   "end": 4.331
+  },
+  {
+   "text": "belanja.",
+   "start": 4.389,
+   "end": 5.201
+  }
+ ],
+ "s13": [
+  {
+   "text": "Jadi,",
+   "start": 0.0,
+   "end": 0.36
+  },
+  {
+   "text": "cetak",
+   "start": 0.383,
+   "end": 0.72
+  },
+  {
+   "text": "uang",
+   "start": 0.836,
+   "end": 1.033
+  },
+  {
+   "text": "terus",
+   "start": 1.08,
+   "end": 1.254
+  },
+  {
+   "text": "nggak",
+   "start": 1.312,
+   "end": 1.451
+  },
+  {
+   "text": "bikin",
+   "start": 1.498,
+   "end": 1.741
+  },
+  {
+   "text": "kaya.",
+   "start": 1.811,
+   "end": 2.183
+  },
+  {
+   "text": "Yang",
+   "start": 2.229,
+   "end": 2.426
+  },
+  {
+   "text": "naik",
+   "start": 2.473,
+   "end": 2.659
+  },
+  {
+   "text": "cuma",
+   "start": 2.717,
+   "end": 2.937
+  },
+  {
+   "text": "harga.",
+   "start": 2.995,
+   "end": 3.808
+  }
+ ],
+ "x01": [
+  {
+   "text": "Harga",
+   "start": 0.0,
+   "end": 0.418
+  },
+  {
+   "text": "apa",
+   "start": 0.453,
+   "end": 0.685
+  },
+  {
+   "text": "yang",
+   "start": 0.72,
+   "end": 0.848
+  },
+  {
+   "text": "paling",
+   "start": 0.906,
+   "end": 1.173
+  },
+  {
+   "text": "cepat",
+   "start": 1.219,
+   "end": 1.474
+  },
+  {
+   "text": "naik",
+   "start": 1.533,
+   "end": 1.683
+  },
+  {
+   "text": "di",
+   "start": 1.753,
+   "end": 1.811
+  },
+  {
+   "text": "Indonesia?",
+   "start": 1.846,
+   "end": 2.577
+  },
+  {
+   "text": "Tulis",
+   "start": 2.995,
+   "end": 3.518
+  },
+  {
+   "text": "di",
+   "start": 3.68,
+   "end": 3.773
+  },
+  {
+   "text": "komentar.",
+   "start": 3.82,
+   "end": 4.83
+  }
+ ]
+}

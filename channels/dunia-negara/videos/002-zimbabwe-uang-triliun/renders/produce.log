@@ -1,0 +1,76 @@
+=== 002-zimbabwe-uang-triliun (preview, id)
+  naskah: - **PERINGATAN** ID: janji jawaban baru mulai dtk 9 (target ≤ 8).
+  naskah: - **PERINGATAN** ID: 23 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+Traceback (most recent call last):
+  File "/home/ahmad-mafaza-afnani/Documents/claude-editor/tools/hf/tts.py", line 211, in <module>
+    asyncio.run(main())
+    ~~~~~~~~~~~^^^^^^^^
+  File "/usr/lib/python3.14/asyncio/runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/asyncio/runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/usr/lib/python3.14/asyncio/base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "/home/ahmad-mafaza-afnani/Documents/claude-editor/tools/hf/tts.py", line 171, in main
+    v = cfg["voices"][vs]; lang = "id" if vs.startswith("id") else "en"
+        ~~~~~~~~~~~~~^^^^
+KeyError: 'id-putra'
+  !! GAGAL: 002-zimbabwe-uang-triliun
+=== 002-zimbabwe-uang-triliun (preview, id)
+  naskah: - **PERINGATAN** ID: janji jawaban baru mulai dtk 9 (target ≤ 8).
+  naskah: - **PERINGATAN** ID: 23 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 80.4s (baru 0 karakter)
+  kuota ElevenLabs (creator): 20119/131000 karakter terpakai
+  check id: 33 error, 55 warning
+  !! GAGAL: 002-zimbabwe-uang-triliun
+=== 002-zimbabwe-uang-triliun (preview, id)
+  naskah: - **PERINGATAN** ID: 22 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 80.4s (baru 0 karakter)
+  kuota ElevenLabs (creator): 20119/131000 karakter terpakai
+  check id: 0 error, 45 warning
+  sheet renders/002-id.sheet.jpg
+  variasi: - **PERINGATAN** hanya 0 ikon berbeda. Tambah ikon (cari: `python3 tools/hf/icons.py cari <kata>`).
+  variasi: - **PERINGATAN** musik `at-numskull-fs650939.mp3` sama dengan 1 episode terakhir. Ganti trek (`"music"` di script.json).
+=== 002-zimbabwe-uang-triliun (preview, id)
+  naskah: - **PERINGATAN** ID: 22 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 80.4s (baru 0 karakter)
+  kuota ElevenLabs (creator): 20119/131000 karakter terpakai
+  check id: 0 error, 47 warning
+  sheet renders/002-id.sheet.jpg
+  variasi: - **PERINGATAN** hanya 0 ikon berbeda. Tambah ikon (cari: `python3 tools/hf/icons.py cari <kata>`).
+  variasi: - **PERINGATAN** musik `at-numskull-fs650939.mp3` sama dengan 1 episode terakhir. Ganti trek (`"music"` di script.json).
+=== 002-zimbabwe-uang-triliun (preview, id)
+  naskah: - **PERINGATAN** ID: 22 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 80.4s (baru 0 karakter)
+  kuota ElevenLabs (creator): 20119/131000 karakter terpakai
+  check id: 0 error, 46 warning
+  sheet renders/002-id.sheet.jpg
+  variasi: - **PERINGATAN** hanya 0 ikon berbeda. Tambah ikon (cari: `python3 tools/hf/icons.py cari <kata>`).
+  variasi: - **PERINGATAN** musik `at-numskull-fs650939.mp3` sama dengan 1 episode terakhir. Ganti trek (`"music"` di script.json).
+=== 002-zimbabwe-uang-triliun (preview, id)
+  naskah: - **PERINGATAN** ID: 22 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 80.4s (baru 0 karakter)
+  kuota ElevenLabs (creator): 20119/131000 karakter terpakai
+  check id: 0 error, 48 warning
+  sheet renders/002-id.sheet.jpg
+  variasi: - **PERINGATAN** hanya 0 ikon berbeda. Tambah ikon (cari: `python3 tools/hf/icons.py cari <kata>`).
+  variasi: - **PERINGATAN** musik `at-numskull-fs650939.mp3` sama dengan 1 episode terakhir. Ganti trek (`"music"` di script.json).
+=== 002-zimbabwe-uang-triliun (full, id)
+  naskah: - **PERINGATAN** ID: 22 dtk tanpa pertanyaan/re-hook (target ≤ 20).
+id-pratama q8qwd1jY2jS3AWOBeq25 speech 80.4s (baru 0 karakter)
+  kuota ElevenLabs (creator): 20119/131000 karakter terpakai
+  check id: 0 error, 48 warning
+  sheet renders/002-id.sheet.jpg
+  variasi: - **PERINGATAN** hanya 0 ikon berbeda. Tambah ikon (cari: `python3 tools/hf/icons.py cari <kata>`).
+  variasi: - **PERINGATAN** musik `at-numskull-fs650939.mp3` sama dengan 1 episode terakhir. Ganti trek (`"music"` di script.json).
+  Lint: 0 error(s), 1 warning(s) — run `hyperframes lint` for full output.
+  Continuing render despite lint issues. Use --strict to block errors.
+  ⚠️  duration        92.80s (limit 3-120s; >90 s may not post as a Facebook Reel via API)
+  ✅ loudness        -14.8 LUFS (target -14)
+  ✅ true peak       -2.1 dBTP (max -1)
+  ✅ loudness range  2.5 LU
+  PASS: 0 fail, 2 warn  ·  safe-zone sheet: /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/dunia-negara/videos/002-zimbabwe-uang-triliun/renders/002-id.qa.png
+  final/turis-apes: video.mp4 19.9 MB, 87 caption, thumbnail @ 3.78s

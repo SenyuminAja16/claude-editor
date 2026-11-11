@@ -1,0 +1,97 @@
+{
+ "video": "projects/uji-p1-pembuka/uji-p1-pembuka.mp4",
+ "result": "PASS",
+ "checks": [
+  {
+   "status": "OK",
+   "check": "resolution",
+   "detail": "1920x1080"
+  },
+  {
+   "status": "OK",
+   "check": "video codec",
+   "detail": "h264"
+  },
+  {
+   "status": "OK",
+   "check": "pixel format",
+   "detail": "yuv420p"
+  },
+  {
+   "status": "OK",
+   "check": "fps",
+   "detail": "30"
+  },
+  {
+   "status": "OK",
+   "check": "constant fps",
+   "detail": "r=30 avg=30.000"
+  },
+  {
+   "status": "WARN",
+   "check": "keyframe gap",
+   "detail": "max 6.20s (7 keyframes)"
+  },
+  {
+   "status": "OK",
+   "check": "audio codec",
+   "detail": "aac"
+  },
+  {
+   "status": "OK",
+   "check": "sample rate",
+   "detail": "48000"
+  },
+  {
+   "status": "OK",
+   "check": "channels",
+   "detail": "2"
+  },
+  {
+   "status": "WARN",
+   "check": "duration",
+   "detail": "30.40s (target 600-840 s, limit 900 s)"
+  },
+  {
+   "status": "OK",
+   "check": "visual tempo",
+   "detail": "11.8 changes/min (target 8-14; ffmpeg scene>0.15 at 144p, Kok Bisa? 6.7-10.7)"
+  },
+  {
+   "status": "OK",
+   "check": "longest still",
+   "detail": "6.3s from 24.1s (max 8 s)"
+  },
+  {
+   "status": "OK",
+   "check": "faststart",
+   "detail": "moov before mdat"
+  },
+  {
+   "status": "OK",
+   "check": "loudness",
+   "detail": "-14.6 LUFS (target -14)"
+  },
+  {
+   "status": "OK",
+   "check": "true peak",
+   "detail": "-1.3 dBTP (max -1)"
+  },
+  {
+   "status": "OK",
+   "check": "loudness range",
+   "detail": "7.3 LU"
+  },
+  {
+   "status": "OK",
+   "check": "silence",
+   "detail": "none"
+  },
+  {
+   "status": "OK",
+   "check": "black frames",
+   "detail": "none"
+  }
+ ],
+ "sheet": "projects/uji-p1-pembuka/uji-p1-pembuka.qa.png"
+}

@@ -1,0 +1,50 @@
+{
+  "id": "003-australia-hewan-celaka",
+  "pillar": "dunia-negara",
+  "series": "panjang",
+  "status": "naskah",
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "003"
+  },
+  "title": {
+    "id": "Di Australia, Ular Bukan Hewan Paling Berbahaya. Lalu Apa?"
+  },
+  "created": "2026-11-11",
+  "channels": {
+    "turis-apes": {
+      "language": "id",
+      "uploads": {
+        "youtube": {
+          "url": null,
+          "date": null
+        },
+        "facebook": {
+          "url": null,
+          "date": null
+        }
+      },
+      "metrics": {
+        "48h": {},
+        "7d": {}
+      }
+    }
+  },
+  "lengan": "C",
+  "history": [
+    {
+      "date": "2026-11-11",
+      "status": "riset",
+      "note": "dibuat"
+    },
+    {
+      "date": "2026-11-11",
+      "status": "naskah",
+      "note": "riset ✓ 30 klaim (pilot P1, ganti Zimbabwe atas permintaan pemilik)"
+    }
+  ],
+  "kode_topik": "TA62",
+  "topik": "Di Australia yang paling sering bikin orang celaka bukan ular atau laba-laba, tapi kuda — dan soal buaya, Indonesia juara dunia."
+}

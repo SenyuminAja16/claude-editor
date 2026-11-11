@@ -17,10 +17,11 @@ Dipakai di composition/src_gen.py episode Turis Apes:
 - foto(): bingkai polaroid miring + <image> slice + label (mis. "FOTO ASLI") + kredit kecil dari assets/foto/foto.json
   (CC BY/BY-SA wajib kredit di layar, guidelines/visual.md). kb() = Ken Burns pelan sepanjang adegan.
 - Semua isi ≤ y 1265 (caption mulai 1280): tanggung jawab penulis adegan; om(...).bottom memberi y kaki.
+- Format ikut script.json "format" ("9:16" default, "16:9" video panjang: kanvas 1920×1080, isi ≤ y 900, caption y 930–1030); k.W / k.H.
 """
 import html, json, pathlib, re
 
-from srckit import Kit
+from srckit import Kit, comp_format
 from om_apes import om_apes
 
 NAVY, YEL, RED, BLUE, PAPER = "#1D3557", "#FFE66D", "#E2443B", "#3E6FB8", "#FFFFFF"
@@ -38,8 +39,9 @@ class Om:
 
 
 class Turis(Kit):
-    def __init__(self, comp_dir, look=None, colors=None):
-        super().__init__({"ink": NAVY, "accent": RED, "hi": YEL, "card": PAPER, "good": "#2A9D8F", "muted": "#A7B0BC", **(colors or {})})
+    def __init__(self, comp_dir, look=None, colors=None, fmt=None):
+        super().__init__({"ink": NAVY, "accent": RED, "hi": YEL, "card": PAPER, "good": "#2A9D8F", "muted": "#A7B0BC", **(colors or {})},
+                         fmt=fmt or comp_format(comp_dir))
         self.look = look or {}
         self.comp = pathlib.Path(comp_dir)
         fj = self.comp / "assets/foto/foto.json"
@@ -165,5 +167,87 @@ class Turis(Kit):
     def swipe(sel, at, d=0.35):
         return f'tl.fromTo("{sel}", {{ scaleX: 0, transformOrigin: "0% 50%" }}, {{ scaleX: 1, duration: {d}, ease: "power2.out" }}, {at});'
 
-    def scene(self, sid, svg, divs="", js="", css="", hook=False, src=None):
-        return super().scene(sid, svg, divs=divs, js=js, css=TITLE_CSS + "\n" + css, hook=hook, src=src)
+    # ---------- video panjang 16:9: peta & papan ikon (spesifikasi v1, reports/Video panjang Turis Apes.md) ----------
+    def peta(self, g, iso, x, y, w, h, pins=(), sea="#BFE3F2", land="#E8E2D0", focus="#F2A65A", pad=0.35):
+        """Peta datar negara iso (alpha-2/3) di kotak (x, y, w, h), negara tetangga pucat. pins = [(lon, lat, label), ...].
+        Anak animasi: {g}-focus (negara), {g}-pin{i} (pin + label). js: self.peta_in(g, n_pins)."""
+        import math
+        import scenes as SC
+        arcs, geoms = SC._topo()
+        fid = SC.iso_numeric(iso)
+        tgt = [gm for gm in geoms if str(gm.get("id")).zfill(3) == fid]
+        if not tgt:
+            raise SystemExit(f"peta: {iso} tidak ada di countries-50m")
+        rings = SC._rings(tgt[0], arcs)
+        big = sorted(rings, key=len, reverse=True)[:3]
+        lo0 = min(a for r in big for a, _ in r); lo1 = max(a for r in big for a, _ in r)
+        la0 = min(b for r in big for _, b in r); la1 = max(b for r in big for _, b in r)
+        px, py = (lo1 - lo0) * pad + 1, (la1 - la0) * pad + 1
+        lo0, lo1, la0, la1 = lo0 - px, lo1 + px, la0 - py, la1 + py
+        k = math.cos(math.radians((la0 + la1) / 2))
+        s = min(w / ((lo1 - lo0) * k), h / (la1 - la0))
+        ox, oy = x + (w - (lo1 - lo0) * k * s) / 2, y + (h - (la1 - la0) * s) / 2
+        P = lambda lon, lat: (ox + (lon - lo0) * k * s, oy + (la1 - lat) * s)
+
+        def d_of(rs):
+            out = []
+            for r in rs:
+                if not any(lo0 - 15 < a < lo1 + 15 and la0 - 15 < b < la1 + 15 for a, b in r):
+                    continue
+                pts, last = [], None
+                for a, b in r:
+                    q = P(a, b); q = (round(q[0]), round(q[1]))
+                    if q != last:
+                        pts.append(q); last = q
+                if len(pts) > 2:
+                    out.append("M" + " L".join(f"{a} {b}" for a, b in pts) + " Z")
+            return "".join(out)
+        others = "".join(d_of(SC._rings(gm, arcs)) for gm in geoms if str(gm.get("id")).zfill(3) != fid)
+        pin_svg = []
+        for i, (lon, lat, lab) in enumerate(pins):
+            qx, qy = P(lon, lat)
+            pin_svg.append(f'<g transform="translate({qx:.0f} {qy:.0f})"><g id="{g}-pin{i}"><path d="M0 0 C-22 -30 -26 -44 -26 -56 A26 26 0 0 1 26 -56 C26 -44 22 -30 0 0 Z" '
+                           f'fill="{RED}" stroke="{NAVY}" stroke-width="5"/><circle cy="-56" r="9" fill="#FFFFFF"/>'
+                           f'<text x="36" y="-46" font-family="Hand" font-weight="700" font-size="46" fill="#FFFFFF" stroke="{NAVY}" stroke-width="8" '
+                           f'paint-order="stroke fill">{html.escape(lab)}</text></g></g>')
+        return (f'<defs><clipPath id="{g}-clip"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="28"/></clipPath></defs>'
+                f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="28" fill="{sea}" stroke="{NAVY}" stroke-width="6"/>'
+                f'<g clip-path="url(#{g}-clip)"><path data-norough="1" d="{others}" fill="{land}" stroke="{sea}" stroke-width="2"/>'
+                f'<path id="{g}-focus" data-norough="1" d="{d_of(rings)}" fill="{focus}" stroke="{NAVY}" stroke-width="4" stroke-linejoin="round"/></g>'
+                + "".join(pin_svg))
+
+    @staticmethod
+    def peta_in(g, n_pins=0, at=0.2, gap=0.35):
+        js = [f'tl.fromTo("#{g}-focus", {{ opacity: 0 }}, {{ opacity: 1, duration: 0.45, ease: "power2.out" }}, {at});']
+        js += [f'tl.fromTo("#{g}-pin{i}", {{ y: -60, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.35, ease: "bounce.out" }}, {at + 0.5 + i * gap:.2f});'
+               for i in range(n_pins)]
+        return "\n      ".join(js)
+
+    def papan(self, g, items, x, y, w, h, cols=None, size=150, fs=44, card="#FFFFFF"):
+        """Papan ikon (gaya Singkat Cerita): items = [(ikon "set:nama", label, angka/""), ...] disusun kisi di kotak (x, y, w, h).
+        Ikon dari pustaka ±12.500 ikon (`tools/hf/icons.py cari <kata>`; default set fluent). Anak animasi: {g}-{i}. js: self.papan_in(g, len(items), at, gap) atau atur sendiri per kalimat."""
+        import icons as IC
+        n = len(items)
+        cols = cols or min(n, 4)
+        rows = -(-n // cols)
+        cw, ch = w / cols, h / rows
+        out = []
+        for i, (ic, lab, val) in enumerate(items):
+            cx_, cy_ = x + cw * (i % cols) + cw / 2, y + ch * (i // cols) + ch / 2
+            v = (f'<text x="0" y="{size * 0.5 + fs + 52:.0f}" text-anchor="middle" font-family="Jakarta" font-weight="800" font-size="{fs + 6}" fill="{RED}">{html.escape(str(val))}</text>'
+                 if val != "" else "")
+            out.append(f'<g transform="translate({cx_:.0f} {cy_ - fs * 0.6:.0f})"><g id="{g}-{i}">'
+                       f'<rect x="{-cw / 2 + 18:.0f}" y="{-size * 0.5 - 30:.0f}" width="{cw - 36:.0f}" height="{size + fs + (fs + 70 if val != "" else 60):.0f}" rx="26" '
+                       f'fill="{card}" stroke="{NAVY}" stroke-width="5"/>'
+                       + IC.svg(ic, 0, 0, size, NAVY) +
+                       f'<text x="0" y="{size * 0.5 + fs + 4:.0f}" text-anchor="middle" font-family="Hand" font-weight="700" font-size="{fs}" fill="{NAVY}">{html.escape(lab)}</text>'
+                       f'{v}</g></g>')
+        return "".join(out)
+
+    @staticmethod
+    def papan_in(g, n, at=0.3, gap=0.4):
+        return "\n      ".join(f'tl.fromTo("#{g}-{i}", {{ scale: 0, opacity: 0, transformOrigin: "50% 50%" }}, {{ scale: 1, opacity: 1, duration: 0.32, ease: "back.out(2.2)" }}, {at + i * gap:.2f});'
+                               for i in range(n))
+
+    def scene(self, sid, svg, divs="", js="", css="", hook=False, src=None, head=True):
+        return super().scene(sid, svg, divs=divs, js=js, css=TITLE_CSS + "\n" + css, hook=hook, src=src, head=head)

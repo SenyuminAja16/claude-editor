@@ -8,24 +8,27 @@ Pakai:
       Hasil batch: tabel ringkas + skor C rubrik (guidelines/pemilihan-topik.md) per topik.
       --judul 3 → tampilkan 3 judul teratas per kueri; skor C otomatis bisa tertipu hasil tak relevan.
   --segar   abaikan cache (default: hasil disimpan 14 hari di tools/.cache/cek_topik/)
+  --pendek  juga cari dengan filter YouTube "di bawah 4 menit" (permintaan di Shorts). Riset 2026-11-11: permintaan umum ≠ permintaan Shorts
+            (misteri: median umum ratusan ribu, filter pendek "misteri area 51" median 31 views). Batch: kolom Cs = skor C dari hasil pendek.
 
 Untuk tiap kueri: daftar hasil teratas (views, channel, judul) + ringkasan median & jumlah video ≥ 1 jt.
 Cara baca (lihat guidelines/pemilihan-topik.md):
   - banyak video ≥ 1 jt  → permintaan terbukti; cari sudut yang belum dipakai
   - semua < 50 rb        → permintaan belum terbukti (atau kata kunci salah); hati-hati
 """
-import argparse, hashlib, json, pathlib, statistics, subprocess, sys, time
+import argparse, hashlib, json, pathlib, statistics, subprocess, sys, time, urllib.parse
 
 CACHE = pathlib.Path(__file__).resolve().parent / ".cache" / "cek_topik"
 TTL = 14 * 86400
 
 
-def search(q, n, fresh=False):
+def search(q, n, fresh=False, pendek=False):
     CACHE.mkdir(parents=True, exist_ok=True)
-    f = CACHE / (hashlib.md5(f"{q}|{n}".encode()).hexdigest() + ".json")
+    f = CACHE / (hashlib.md5(f"{q}|{n}{'|pendek' if pendek else ''}".encode()).hexdigest() + ".json")
     if not fresh and f.exists() and time.time() - f.stat().st_mtime < TTL:
         return json.loads(f.read_text())
-    cmd = ["yt-dlp", "--flat-playlist", "-J", "--no-warnings", f"ytsearch{n}:{q}"]
+    src = (f"https://www.youtube.com/results?search_query={urllib.parse.quote_plus(q)}&sp=EgIYAQ%253D%253D" if pendek else f"ytsearch{n}:{q}")
+    cmd = ["yt-dlp", "--flat-playlist", "-J", "--no-warnings"] + (["--playlist-end", str(n)] if pendek else []) + [src]
     out = subprocess.run(cmd, capture_output=True, text=True, timeout=180)
     if out.returncode:
         sys.exit(f"yt-dlp gagal untuk {q!r}: {out.stderr.strip()[:300]}")
@@ -63,12 +66,15 @@ def main():
     ap.add_argument("queries", nargs="*")
     ap.add_argument("-n", type=int, default=15)
     ap.add_argument("--batch"); ap.add_argument("--json"); ap.add_argument("--segar", action="store_true")
+    ap.add_argument("--pendek", action="store_true", help="tambah pencarian filter < 4 menit (permintaan Shorts)")
     ap.add_argument("--judul", type=int, default=0, metavar="K",
                     help="batch: cetak K judul teratas per kueri (cek relevansi sebelum memakai skor C)")
     a = ap.parse_args()
     if not a.batch:
         for q in a.queries:
             show(q, search(q, a.n, a.segar))
+            if a.pendek:
+                show(q + "  [< 4 menit]", search(q, a.n, a.segar, True))
         return
     res = []
     for line in pathlib.Path(a.batch).read_text().splitlines():
@@ -79,11 +85,16 @@ def main():
         sums = {}
         for q in [q for q in qs if q]:
             sums[q] = summary(search(q, a.n, a.segar))
-        res.append({"kode": code, "kueri": sums, "C": score_c(list(sums.values()))})
-        print(f"{code:10} C={res[-1]['C']}  " + "  ·  ".join(
+        pend = {q: summary(search(q, a.n, a.segar, True)) for q in qs if q} if a.pendek else {}
+        res.append({"kode": code, "kueri": sums, "C": score_c(list(sums.values())),
+                    **({"pendek": pend, "Cs": score_c(list(pend.values()))} if pend else {})})
+        cs = f" Cs={res[-1]['Cs']}" if pend else ""
+        print(f"{code:10} C={res[-1]['C']}{cs}  " + "  ·  ".join(
             f"{q[:30]!r}: med {s['median']:,}, ≥1jt {s['n1m']}, top {s['top'][0]['views'] if s['top'] else 0:,}"
             for q, s in sums.items()), flush=True)
-        for q, s in sums.items() if a.judul else []:
+        for q, s in pend.items():
+            print(f"{'':10}   pendek {q[:28]!r}: med {s['median']:,}, ≥100rb {s['n100k']}, ≥1jt {s['n1m']}")
+        for q, s in [*sums.items(), *[(q + " [pendek]", x) for q, x in pend.items()]] if a.judul else []:
             for t in [t for t in (s["top"] or []) if t][:a.judul]:
                 print(f"{'':10}   {t.get('views') or 0:>11,}  {str(t.get('title') or '')[:64]} | {str(t.get('channel') or '')[:18]}")
     if a.json:

@@ -1,0 +1,56 @@
+{
+  "id": "002-rendang-australia",
+  "pillar": "dunia-negara",
+  "series": "fakta",
+  "status": "naskah",
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "002"
+  },
+  "title": {
+    "id": "Bawa Rendang ke Australia, Om Apes Didenda Puluhan Juta"
+  },
+  "created": "2026-11-10",
+  "channels": {
+    "turis-apes": {
+      "language": "id",
+      "uploads": {
+        "youtube": {
+          "url": null,
+          "date": null
+        },
+        "facebook": {
+          "url": null,
+          "date": null
+        }
+      },
+      "metrics": {
+        "48h": {},
+        "7d": {}
+      }
+    }
+  },
+  "ulang_dari": "arsip/2026-11-09-percobaan-dunia-negara-2/002-rendang-australia",
+  "sudut_baru": "v2 \"Australia trauma\": kelinci 1859, kodok tebu 1935, PMK & keong mas di Indonesia; Om Apes + koper emak",
+  "history": [
+    {
+      "date": "2026-11-10",
+      "status": "riset",
+      "note": "dibuat"
+    },
+    {
+      "date": "2026-11-10",
+      "status": "naskah",
+      "note": "riset selesai: 15 klaim (12 kuat, 3 sedang); tarif denda 1 Jul 2026"
+    },
+    {
+      "date": "2026-11-10",
+      "status": "naskah",
+      "note": "riset v2 (bobot): 17 klaim kuat, sudut Australia trauma"
+    }
+  ],
+  "kode_topik": "AT-rendang",
+  "topik": "Di Australia sebungkus rendang bisa didenda sekitar Rp54 juta — karena benua itu pernah \"dijajah\" kelinci & kodok bawaan, dan Indonesia juga pernah kena (PMK 2022, keong mas); yang didenda adalah yang tidak melapor."
+}

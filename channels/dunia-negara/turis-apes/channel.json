@@ -46,7 +46,8 @@
         "sampul fbcover.png (teks di atas, bebas dari foto profil)",
         "situs web = YouTube @TurisApes",
         "WhatsApp & undang teman dilewati; email marketing Meta mati",
-        "username turisapes"
+        "username turisapes",
+        "tombol aksi \"Tonton sekarang\" → YouTube @TurisApes"
       ],
       "configured": "2026-11-09",
       "graph_page_id": "1366386199899706"
@@ -57,19 +58,38 @@
     "instagram": "tidak dipakai (pemilik 2026-11-09)"
   },
   "active_series": [
-    "fakta"
+    "fakta",
+    "panjang"
   ],
   "voice": {
     "engine": "elevenlabs",
     "name": "Putra",
     "voice_id": "RWiGLY9uXI70QL540WNd",
-    "model": "eleven_multilingual_v2",
+    "model": "eleven_turbo_v2_5",
     "speed": 1.05,
-    "chosen": "2026-11-09",
+    "format": "shorts",
+    "chosen": "2026-11-11 pemilik: Shorts = Putra, video panjang = Pratama",
     "fallback_edge": "id-ID-ArdiNeural",
     "final": "suara sendiri / kloning (belum)",
-    "wps": 2.26,
-    "note": "juga suara Lembar Zaman — putuskan saat rombak pilar 3"
+    "wps": 2.37,
+    "ucapan": {},
+    "previous": "Brian (nPczCjzI2devNBz1zQrb) 003 dibuang — logat Inggris, 'Apes' terbaca Inggris; Pratama (q8qwd1jY2jS3AWOBeq25) 2026-11-11 (002); Putra (RWiGLY9uXI70QL540WNd) 2026-11-09–11",
+    "language_code": "id",
+    "context": true,
+    "model_note": "2026-11-11 uji ronde 2: multilingual_v2 membaca 'Apes' ala Inggris; turbo/flash 2.5 & v3 + language_code id benar semua (pemilik: \"model selain v2 cocok semua\"). Dipilih turbo 2.5: dukung previous/next_text (intonasi menyambung) + timestamp, kualitas di atas flash, lebih stabil dari v3. v3 = kandidat uji untuk video panjang."
   },
-  "created": "2026-11-09"
+  "created": "2026-11-09",
+  "voice_long": {
+    "engine": "elevenlabs",
+    "name": "Pratama",
+    "voice_id": "q8qwd1jY2jS3AWOBeq25",
+    "model": "eleven_turbo_v2_5",
+    "speed": 1.0,
+    "stability": 0.58,
+    "context": true,
+    "format": "video panjang 16:9",
+    "chosen": "2026-11-11 pemilik: \"untuk long bagus pratama\"",
+    "note": "per babak (beberapa kalimat), jeda ±0,7 dtk antar-babak; Lembar Zaman perlu suara lain saat dirombak",
+    "language_code": "id"
+  }
 }

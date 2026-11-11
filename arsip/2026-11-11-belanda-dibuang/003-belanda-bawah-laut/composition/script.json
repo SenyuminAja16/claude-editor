@@ -1,0 +1,357 @@
+{
+  "episode": "003",
+  "pillar": "dunia-negara",
+  "series": "fakta",
+  "country": {
+    "iso2": "nl",
+    "num": "528",
+    "lat": 52.31,
+    "lon": 4.76,
+    "name_id": "Belanda",
+    "name_en": "Netherlands"
+  },
+  "default_voice": {
+    "id": "id-brian"
+  },
+  "voices": {
+    "id-brian": {
+      "engine": "elevenlabs",
+      "voice_id": "nPczCjzI2devNBz1zQrb",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.05
+    }
+  },
+  "order": {
+    "id": [
+      "h00",
+      "h01",
+      "s01",
+      "g01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s07",
+      "s08",
+      "s09",
+      "s10",
+      "s11",
+      "s12",
+      "s13",
+      "s14",
+      "s15",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "beat": "hook",
+      "vo": {
+        "id": "Tahukah kamu, di Belanda ada bandara yang letaknya lebih rendah dari laut?"
+      },
+      "text": {
+        "id": "Bandara",
+        "emph_id": "LEBIH RENDAH DARI LAUT"
+      },
+      "klaim": [
+        2
+      ],
+      "visual": "Pesawat mendarat; garis permukaan laut digambar di atas landasan; Om Apes menempel di jendela pesawat.",
+      "lang": "id"
+    },
+    {
+      "id": "h01",
+      "beat": "janji",
+      "vo": {
+        "id": "Lautnya empat meter lebih tinggi dari landasan. Tapi bandaranya nggak pernah kebanjiran."
+      },
+      "text": {
+        "id": "Laut 4 meter lebih tinggi,",
+        "emph_id": "TETAP KERING"
+      },
+      "klaim": [
+        2
+      ],
+      "visual": "Penampang: laut di kiri lebih tinggi dari landasan, tanggul di tengah; penggaris −4 m."
+    },
+    {
+      "id": "s01",
+      "beat": "janji",
+      "vo": {
+        "id": "Kok bisa? Kenapa air lautnya nggak masuk?"
+      },
+      "text": {
+        "id": "Kok",
+        "emph_id": "NGGAK BANJIR?"
+      },
+      "klaim": "pertanyaan",
+      "visual": "Om Apes melihat ke atas tanggul, air laut di baliknya."
+    },
+    {
+      "id": "g01",
+      "beat": "kira",
+      "vo": {
+        "id": "Om Apes juga bingung. Begitu mendarat di Amsterdam, dia langsung cari pelampung."
+      },
+      "text": {
+        "id": "Amsterdam,",
+        "emph_id": "BELANDA"
+      },
+      "klaim": "transisi",
+      "visual": "Kabin pesawat/terminal: Om Apes memakai pelampung kuning, orang lain santai (lelucon visual)."
+    },
+    {
+      "id": "s02",
+      "beat": "tapi",
+      "vo": {
+        "id": "Ternyata, dulu tempat bandara ini adalah danau."
+      },
+      "text": {
+        "id": "Dulu",
+        "emph_id": "DANAU"
+      },
+      "klaim": [
+        2,
+        3
+      ],
+      "visual": "Kilas balik sepia: danau luas dengan perahu layar, siluet bandara samar."
+    },
+    {
+      "id": "s03",
+      "beat": "tapi",
+      "vo": {
+        "id": "Tahun 1849, orang Belanda menyedot air danaunya sampai habis, pakai tiga mesin pompa uap raksasa."
+      },
+      "text": {
+        "id": "Danau disedot",
+        "emph_id": "SAMPAI KERING"
+      },
+      "klaim": [
+        3
+      ],
+      "visual": "Gedung pompa uap bata dengan cerobong; air danau turun; uap mengepul.",
+      "say": {
+        "id": "Tahun seribu delapan ratus empat puluh sembilan, orang Belanda menyedot air danaunya sampai habis, pakai tiga mesin pompa uap raksasa."
+      }
+    },
+    {
+      "id": "s04",
+      "beat": "tapi",
+      "vo": {
+        "id": "Dan bukan cuma bandara. Seperempat negara Belanda ada di bawah permukaan laut."
+      },
+      "text": {
+        "id": "Seperempat negara",
+        "emph_id": "DI BAWAH LAUT"
+      },
+      "klaim": [
+        1
+      ],
+      "visual": "Peta Belanda; bagian barat diwarnai biru tua (di bawah laut) mengisi seperempat."
+    },
+    {
+      "id": "s05",
+      "beat": "maka",
+      "vo": {
+        "id": "Gampangnya begini. Tanahnya dikelilingi tanggul, kayak dinding tinggi yang menahan laut."
+      },
+      "text": {
+        "id": "Tanggul =",
+        "emph_id": "DINDING PENAHAN LAUT"
+      },
+      "klaim": [
+        5
+      ],
+      "visual": "Diagram biru: tanah rendah, tanggul tinggi, laut lebih tinggi di luar."
+    },
+    {
+      "id": "s06",
+      "beat": "maka",
+      "vo": {
+        "id": "Air hujan dan rembesan yang masuk, terus dipompa keluar, siang dan malam."
+      },
+      "text": {
+        "id": "Air masuk →",
+        "emph_id": "DIPOMPA KELUAR"
+      },
+      "klaim": [
+        5
+      ],
+      "visual": "Diagram: tetes hujan & rembesan masuk, pompa melempar air keluar melewati tanggul; ikon matahari/bulan bergantian."
+    },
+    {
+      "id": "s07",
+      "beat": "maka",
+      "vo": {
+        "id": "Dulu pompanya kincir angin. Sekarang mesin listrik."
+      },
+      "text": {
+        "id": "Kincir angin →",
+        "emph_id": "POMPA LISTRIK"
+      },
+      "klaim": [
+        5
+      ],
+      "visual": "Kincir angin berputar di tepi kanal, berganti stasiun pompa modern."
+    },
+    {
+      "id": "s08",
+      "beat": "maka",
+      "vo": {
+        "id": "Terus, siapa yang bayar? Warganya sendiri, lewat pajak khusus buat menjaga tanggul dan pompa."
+      },
+      "text": {
+        "id": "Yang bayar:",
+        "emph_id": "WARGANYA"
+      },
+      "klaim": [
+        6
+      ],
+      "visual": "Om Apes melihat warga memasukkan koin ke kotak 'dewan air' di depan tanggul."
+    },
+    {
+      "id": "s09",
+      "beat": "twist",
+      "vo": {
+        "id": "Tapi tanggul juga bisa kalah. Tahun 1953, badai besar datang bersama air pasang."
+      },
+      "text": {
+        "id": "1953:",
+        "emph_id": "BADAI + PASANG"
+      },
+      "klaim": [
+        7
+      ],
+      "visual": "Langit gelap, ombak tinggi menghantam tanggul (tanpa korban).",
+      "say": {
+        "id": "Tapi tanggul juga bisa kalah. Tahun seribu sembilan ratus lima puluh tiga, badai besar datang bersama air pasang."
+      }
+    },
+    {
+      "id": "s10",
+      "beat": "twist",
+      "vo": {
+        "id": "Tanggul jebol, dan seribu delapan ratus tiga puluh enam orang meninggal."
+      },
+      "text": {
+        "id": "1.836",
+        "emph_id": "ORANG MENINGGAL"
+      },
+      "klaim": [
+        7
+      ],
+      "visual": "Tanggul retak dan jebol, air masuk ke desa gelap; angka 1.836 dengan hormat; Om Apes menunduk."
+    },
+    {
+      "id": "s11",
+      "beat": "twist",
+      "vo": {
+        "id": "Sejak itu, Belanda membangun pintu laut raksasa. Tiap gerbangnya sepanjang dua lapangan bola, dan menutup sendiri saat air laut naik."
+      },
+      "text": {
+        "id": "Pintu laut",
+        "emph_id": "MENUTUP SENDIRI"
+      },
+      "klaim": [
+        8
+      ],
+      "visual": "Dua gerbang lengkung raksasa berayun menutup sungai; dua lapangan bola sebagai pembanding."
+    },
+    {
+      "id": "s12",
+      "beat": "twist",
+      "vo": {
+        "id": "Tapi ada masalah lain. Tanah yang airnya disedot terus, malah makin turun."
+      },
+      "text": {
+        "id": "Disedot terus →",
+        "emph_id": "TANAH TURUN"
+      },
+      "klaim": [
+        9
+      ],
+      "visual": "Penampang tanah gambut menyusut; rumah ikut turun; penggaris."
+    },
+    {
+      "id": "s13",
+      "beat": "twist",
+      "vo": {
+        "id": "Makin turun, makin harus dipompa."
+      },
+      "text": {
+        "id": "Makin turun,",
+        "emph_id": "MAKIN DIPOMPA"
+      },
+      "klaim": [
+        9
+      ],
+      "visual": "Lingkaran: pompa → tanah turun → pompa lebih kuat."
+    },
+    {
+      "id": "s14",
+      "beat": "jawaban",
+      "vo": {
+        "id": "Jadi Belanda kering bukan karena tanahnya tinggi. Tapi karena airnya dipompa terus, dan dijaga bareng-bareng."
+      },
+      "text": {
+        "id": "Kering karena",
+        "emph_id": "DIJAGA"
+      },
+      "klaim": [
+        5,
+        6
+      ],
+      "visual": "Om Apes melepas pelampung, berdiri di tanggul bersama warga; kincir di belakang, senja."
+    },
+    {
+      "id": "s15",
+      "beat": "bekal",
+      "vo": {
+        "id": "Dan ini dekat dengan kita. Jakarta Utara juga turun, sekitar sebelas senti per tahun, karena air tanahnya disedot."
+      },
+      "text": {
+        "id": "Jakarta Utara:",
+        "emph_id": "±11 CM/TAHUN"
+      },
+      "klaim": [
+        10
+      ],
+      "visual": "Pesisir Jakarta Utara: rumah dengan pagar setengah tenggelam, sumur bor, garis rob; penggaris −11 cm."
+    },
+    {
+      "id": "x01",
+      "beat": "cta",
+      "vo": {
+        "id": "Daerah kamu sering banjir atau rob? Tulis di komentar."
+      },
+      "text": {
+        "id": "Sering banjir atau rob?",
+        "emph_id": ""
+      },
+      "klaim": "cta",
+      "visual": "Om Apes di tepi tanggul/kampung, menunjuk ke penonton; teks 'Tulis di komentar'."
+    }
+  ],
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "003"
+  },
+  "hook_bank": {
+    "id": "TA-11"
+  },
+  "chrome": {
+    "kicker": false
+  },
+  "gaya": "bebas",
+  "music": "am-lofi-piano-loop-80-bpm-2-fs629174.mp3",
+  "brand": {
+    "id": {
+      "kicker": "📍 BELANDA"
+    }
+  },
+  "hook_ulang": "pemilik 2026-11-11: \"pembukaannya pakai tahukah kamu lagi gapapa\""
+}

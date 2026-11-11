@@ -1,0 +1,52 @@
+{
+  "id": "003-belanda-bawah-laut",
+  "pillar": "dunia-negara",
+  "series": "fakta",
+  "status": "dibuang",
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "003"
+  },
+  "title": {
+    "id": "Belanda: Bandaranya di Bawah Laut, Kok Nggak Tenggelam? 😳"
+  },
+  "created": "2026-11-11",
+  "channels": {
+    "turis-apes": {
+      "language": "id",
+      "uploads": {
+        "youtube": {
+          "url": null,
+          "date": null
+        },
+        "facebook": {
+          "url": null,
+          "date": null
+        }
+      },
+      "metrics": {
+        "48h": {},
+        "7d": {}
+      }
+    }
+  },
+  "history": [
+    {
+      "date": "2026-11-11",
+      "status": "riset",
+      "note": "dibuat"
+    },
+    {
+      "date": "2026-11-11",
+      "status": "review",
+      "note": "riset+naskah (TA-9, Pratama) + visual gaya bebas dengan 4 perbaikan; draf renders/003-id-preview-draft.mp4 99,9 dtk"
+    },
+    {
+      "date": "2026-11-11",
+      "status": "dibuang",
+      "note": "pemilik: topik kurang menarik & tidak familiar bagi orang Indonesia → \"003 buang saja\""
+    }
+  ]
+}

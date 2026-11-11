@@ -18,6 +18,9 @@ Status: ⭐ = prioritas kuat · 🚀 = seri peluncuran (mulai duluan)
 
 ## 🌍 Pilar 1 — Dunia & Negara  (ID + EN)
 
+> **Sejak 2026-11-09: channel Turis Apes, tanpa seri — format tunggal `fakta`** (`channels/dunia-negara/series/fakta.md`).
+> Tabel seri di bawah dan baris Dunia & Negara di bagian "Seri aktif" / "Ritme" = catatan lama (seri diarsip).
+
 | # | Seri (ID / EN) | Isi | Contoh episode |
 |---|---|---|---|
 | 1 | 🚀 **Cuma di Negara Ini** / *Only in This Country* | Keunikan sebuah negara diceritakan lewat tokoh. Elemen visual: cap paspor ("Selayang Jepang" / "Passport Stamp: Japan") muncul saat globe zoom ke negara | Jepang tanpa tempat sampah · Kosta Rika tanpa tentara · Kenapa orang Belanda tinggi |
@@ -82,7 +85,7 @@ Maks. 3 seri aktif per channel: 1 **utama** (±50–60% unggahan) + 2 **pendampi
 
 | Channel (ID / EN) | Utama | Pendamping | Cadangan |
 |---|---|---|---|
-| Selayang Bumi / Passport Doodle | #1 Cuma di Negara Ini | #6 Aturan Teraneh · #3 Tempat Paling Misterius | #2, #4, #5, #7, #8 |
+| ~~Selayang Bumi / Passport Doodle~~ → **Turis Apes** | **fakta** (satu format, tanpa seri; 2026-11-09) | — | — |
 | Ngeh Sains / Secretly Why | #9 Tubuhmu Ternyata | #12 Kalau Kamu Mengalami Ini · #13 Mitos atau Fakta | #10, #11, #14, #15, #16 |
 | Lembar Zaman / Kronika Tales | #18 Kisah Nyata Luar Biasa | #22 Misteri Sejarah · #17 Sejarah yang Jarang Diceritakan | #19, #20 (nonaktif), #21, #23 |
 
@@ -92,7 +95,7 @@ Kisah Islami (#24–27) hanya di Lembar Zaman, sebagai sisipan musiman (tidak me
 1. **Tahap 1 — Selayang Bumi / Passport Doodle:** mulai dari pilot *Cuma di Jepang: Jalanan Bersih Tanpa Tempat Sampah*.
 2. **Tahap 2 (+2–3 minggu) — Ngeh Sains / Secretly Why.**
 3. **Tahap 3 — Lembar Zaman / Kronika Tales**, siap sebelum **Isra Mi'raj Sel 5 Jan 2027** (SKB 3 Menteri; reviu ustaz selesai ±pertengahan Des 2026); Kisah Sahabat saat Ramadan (±8 Feb 2027). Style bible, tema, musik & bank topik tahap 2–3 sudah siap (2026-11-07).
-4. **Ritme:** Dunia & Negara **1 video per hari**, seri bergantian per hari (hari 1 Cuma di Negara Ini → hari 2 Aturan Teraneh → hari 3 Tempat Misterius → hari 4 ulang; pemilik 2026-11-07). **Tubuh & Sains dan Kisah & Sejarah memakai pola yang sama** sejak tahapnya dimulai: 1 video/hari, 3 seri bergantian (pemilik 2026-11-07). 1 master = video ID + EN, diunggah native ke 4 platform. Setelah semua tahap jalan: 3 master/hari (21/minggu) — butuh stok batch ≥ 6–9 per pilar (`guidelines/produksi.md`).
+4. **Ritme (diperbarui 2026-11-11, riset monetisasi):** Turis Apes **Shorts setiap hari + 1 video panjang/minggu, 18:00 WIB**; video panjang naik ke **3×/minggu setelah stabil** (Keputusan B lolos + stok ≥ 1 minggu terjaga 2 minggu berturut-turut) (tanpa Short trailer; pemilik 2026-11-11: "short setiap hari dan long seminggu 1x jika sudah stabil maka 3x seminggu") (pemilik 2026-11-11; pilot P1 Zimbabwe → P2 Australia → P3 Korea → P4 Jakarta). Catatan lama: Dunia & Negara **1 video per hari**, seri bergantian per hari (hari 1 Cuma di Negara Ini → hari 2 Aturan Teraneh → hari 3 Tempat Misterius → hari 4 ulang; pemilik 2026-11-07). **Tubuh & Sains dan Kisah & Sejarah memakai pola yang sama** sejak tahapnya dimulai: 1 video/hari, 3 seri bergantian (pemilik 2026-11-07). 1 master = video ID + EN, diunggah native ke 4 platform. Setelah semua tahap jalan: 3 master/hari (21/minggu) — butuh stok batch ≥ 6–9 per pilar (`guidelines/produksi.md`).
 5. **Evaluasi tiap 1–2 bulan:** seri dengan views & follow per 1.000 views terbaik dilanjutkan; pendamping terlemah diganti dari cadangan.
 6. **Seri yang laku** → 5–8 episode dirakit jadi video long-form 8–15 menit (kejar jam tonton YPP; aturan YPP baru berlaku 1 Feb 2027).
 
@@ -103,6 +106,10 @@ Dipindahkan ke `guidelines/kepatuhan.md` (berlaku untuk semua channel). Struktur
 - (tidak ada — lanjut produksi pilot)
 
 ## Riwayat perubahan
+- 2026-11-11 — ritme: Shorts setiap hari, panjang 1×/minggu → 3×/minggu setelah stabil (pemilik 2026-11-11: "short setiap hari dan long seminggu 1x jika sudah stabil maka 3x seminggu").
+- 2026-11-11 — Short trailer dihapus; corong = Related Video dari Short biasa yang setopik (pemilik 2026-11-11: "short trailer tidak perlu").
+- 2026-11-11 — ritme 1 video panjang + 3 Shorts per minggu (pemilik 2026-11-11: "oke kalau begitu 1 minggu sekali saja").
+- 2026-11-11 — ritme Turis Apes 4–5 Shorts/minggu 18:00 WIB + video panjang menyusul (pemilik: perombakan short berdasarkan data; `reports/Monetisasi YouTube Facebook Turis Apes.md`).
 - 2026-11-09 — fokus channel ID, EN diarsip (pemilik: "saya akan befokus kepada channel indonesia saja").
 - 2026-11-07 — penyesuaian sisa setelah AM → MS (cek pemilik: "apakah sudah disesuaikan semuanya?").
 - 2026-11-07 — Lembar Zaman: Asal-Usul Merek juga diganti Misteri Sejarah (pemilik: "yang asal usul merek juga diganti saja deh yang indo" → pilih Misteri Sejarah).

@@ -46,6 +46,10 @@ Setelah render HyperFrames, normalkan ke −14 LUFS: `ffmpeg -i in.mp4 -c:v copy
 - Bila kena klaim Content ID atas trek CC0: ajukan sengketa dengan tautan halaman Freesound + lisensi CC0.
 
 ## Riwayat perubahan
+- 2026-11-11 — nama tokoh/istilah yang terbaca bahasa lain: coba model 2.5 (turbo/flash) atau v3 dengan `language_code` sebelum mengakali ejaan — ejaan (Apěs, Apəs, Appes…) gagal semua, Turbo 2.5 + id benar; `init_comp.py` kini menyalin `stability`/`language_code`/`context`/`ucapan` dari channel.json (uji suara Turis Apes).
+- 2026-11-11 — contoh suara untuk dipilih pemilik **wajib disamakan volumenya** (loudnorm −17 LUFS) sebelum didengar: Pratama mentah −32 LUFS vs Putra −16 → dinilai "pelan sekali" padahal di produksi dinormalkan (temuan saat uji suara Turis Apes).
+- 2026-11-11 — kamus pengucapan TTS (`voice.ucapan` di channel.json / script.json, caption tetap teks asli) + suara boleh beda per format (Turis Apes: Shorts Putra, panjang Pratama) (pemilik: "Om Apes" kadang terbaca Inggris).
+- 2026-11-11 — suara Turis Apes diganti Putra → Pratama setelah uji 8 suara di naskah 002 (pemilik: "cba pakai pratama").
 - 2026-11-09 — hasil uji A–E: setelan TTS sekarang (A) yang dipakai (pemilik: "sudah bagus yang awal ternyata").
 - 2026-11-09 — uji intonasi A–E dijalankan; opsi `context` di `tts.py` (pemilik: "oke langsung uji coba ini").
 - 2026-11-09 — masalah terbuka intonasi TTS + rencana uji (pemilik: "beberapa bagian agak kaku… intonasinya kurang pas atau kurang penekanan").
@@ -56,3 +60,4 @@ Setelah render HyperFrames, normalkan ke −14 LUFS: `ffmpeg -i in.mp4 -c:v copy
 - 2026-11-07 — pustaka musik CC0 + rotasi per seri (permintaan pemilik "musik didapat darimana" → "gasss").
 - 2026-11-07 — mesin TTS ElevenLabs di `tts.py` + batasan paket free (permintaan pemilik "coba ElevenLabs API").
 - 2026-11-07 — suara brand ElevenLabs per channel di `channel.json` (pemilik memilih Pratama/Bian/Putra/Drew/Max/Ian).
+- 2026-11-11 — Turis Apes: narator Brian (ElevenLabs premade `nPczCjzI2devNBz1zQrb`, eleven_multilingual_v2, speed 1.05), menggantikan Pratama mulai 003 (pemilik).

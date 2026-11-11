@@ -1,18 +1,14 @@
-# Status studio — 2026-11-09
+# Status studio — 2026-11-10
 
 ## dunia-negara
-Stok siap-upload: **0** 🔴 (target 6–9) · review 6
+Stok siap-upload: **1** 🔴 (target 6–9) · naskah 1 · siap-upload 1
 
 | Video | Channel (no.) | Seri | Status | Judul | Cek GAGAL |
 |---|---|---|---|---|---|
-| 001-indomie-nigeria | ID 001 | cuma-di-negara-ini | review | Cuma di Nigeria: Indomie Dianggap Makanan Lok | — |
-| 002-rendang-australia | ID 002 | aturan-teraneh | review | Bawa Rendang ke Australia Bisa Didenda Jutaan | — |
-| 003-toba-samosir | ID 003 | tempat-misterius | review | Pulau Samosir Dulu Ada di Dasar Danau Toba | — |
-| 004-belanda-bawah-laut | EN 001 | cuma-di-negara-ini | review | The Netherlands Is Giving Land Back to the Wa | — |
-| 005-finlandia-denda-gaji | EN 002 | aturan-teraneh | review | In Finland, Your Speeding Fine Depends on You | — |
-| 006-oklo-reaktor-alami | EN 003 | tempat-misterius | review | Nature Built a Nuclear Reactor in Gabon | — |
+| 001-finlandia-tilang-gaji | ID 001 | fakta | siap-upload | Ngebut di Finlandia, Dendanya Bisa Rp2,4 Mili | — |
+| 002-zimbabwe-uang-triliun | ID 002 | fakta | naskah | Uang 100 Triliun di Zimbabwe, Nggak Cukup Bua | — |
 
-Berikutnya — Turis Apes (ID): 004 CN Dubai bikin hujan sendiri (AE) · 005 AT Korea: BTS pun wajib militer ±18 bulan ( · 006 TM Danau Nyos: danau yang membunuh dalam se
+Berikutnya — antrean: 003 tempat Belanda: seperempat negaranya di bawah l · 004 rumah Jepang: 9 juta rumah kosong, ada yang "d · 005 air Cape Town hampir jadi kota besar pertama
 
 ## kisah-sejarah
 Stok siap-upload: **0** 🔴 (target 6–9) · 
@@ -30,5 +26,5 @@ Berikutnya — Ngeh Sains (ID): 002 KK Mobil masuk air: ±60 dtk, pintu bukan ja
 
 ## Tenggat
 
-- 2026-12-15 (36 hari lagi) 🟡 Isra Mi'raj: riset + naskah + reviu ustaz (naskah & visual) selesai
-- 2027-01-05 (57 hari lagi)  Isra Mi'raj tayang (Lembar Zaman)
+- 2026-12-15 (35 hari lagi) 🟡 Isra Mi'raj: riset + naskah + reviu ustaz (naskah & visual) selesai
+- 2027-01-05 (56 hari lagi)  Isra Mi'raj tayang (Lembar Zaman)

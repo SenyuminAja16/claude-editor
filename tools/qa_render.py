@@ -1,9 +1,11 @@
-"""Post-render QA gate for 9:16 shorts (TikTok, YouTube Shorts, FB/IG Reels).
+"""Post-render QA gate for 9:16 shorts (TikTok, YouTube Shorts, FB/IG Reels) and 16:9 long videos (auto-detected).
 
   python3 tools/qa_render.py renders/video.mp4 [--at 1.5,7,12] [--frames 6] [--max-dur 90]
 
 Checks (FAIL = must fix, WARN = look at it):
-  spec      1080x1920, H.264 yuv420p, constant 24-60 fps, AAC stereo 48 kHz, 3-120 s (warn >90 s: FB Reels API), keyframe gap <= 5 s, faststart
+  16:9      1920x1080, 3-900 s (long-form v1: 600-840 s), + visual tempo: changes/min (ffmpeg scene>0.15) and longest still (target 4-8 s)
+  spec      1080x1920, H.264 yuv420p, constant 24-60 fps, AAC stereo 48 kHz, 3-120 s (warn >90 s: FB Reels API; v2 target 45-60 s), keyframe gap <= 5 s, faststart,
+            + visual tempo: changes per 10 s >= 2 and longest still <= 5 s (Shorts v2)
   loudness  integrated -14 LUFS (+-1 ok, +-2 warn), true peak <= -1 dBTP
   black     black stretches >= 0.3 s (a black first frame also makes a bad thumbnail)
   silence   silent stretches >= 1.0 s below -45 dB (dead air)
@@ -17,6 +19,21 @@ W, H = 1080, 1920
 # Conservative union of TikTok / Reels / Shorts overlays (no platform publishes one for organic posts):
 # top bar, bottom caption + username + music strip, right action-button rail (lower half only), thin left margin.
 SAFE = dict(top=130, bottom=480, right=150, right_from=700, left=40)
+# 16:9 (YouTube watch page): bottom progress bar/controls + end-screen-free margins; set by use_landscape()
+SAFE_WIDE = dict(top=60, bottom=150, right=60, right_from=60, left=60)
+
+
+def use_landscape():
+    global W, H, SAFE
+    W, H, SAFE = 1920, 1080, SAFE_WIDE
+
+
+def tempo(path, thr=0.15):
+    """Visual changes = same method as research (reports/Video panjang Turis Apes.md): 144p, select='gt(scene,0.15)'
+    (Kok Bisa? 6.7-10.7/min on this pass). Returns change timestamps."""
+    err = run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-an", "-vf",
+               f"scale=-2:144,select='gt(scene,{thr})',showinfo", "-f", "null", "-"]).stderr
+    return [float(x) for x in re.findall(r"pts_time:([\d.]+)", err)]
 
 
 def run(cmd):
@@ -86,12 +103,14 @@ def sheet(path, times, out):
         im = Image.alpha_composite(im, ov)
         ImageDraw.Draw(im).text((24, H - 70), f"t={t:.2f}s", fill=(255, 255, 255, 255),
                                 font=ImageFont.load_default(size=48))
-        tiles.append(im.resize((360, 640)).convert("RGB"))
+        tw, th = (640, 360) if W > H else (360, 640)
+        tiles.append(im.resize((tw, th)).convert("RGB"))
+    tw, th = (640, 360) if W > H else (360, 640)
     cols = min(len(tiles), 4) or 1
     rows = (len(tiles) + cols - 1) // cols
-    canvas = Image.new("RGB", (cols * 360 + (cols + 1) * 12, rows * 640 + (rows + 1) * 12), (24, 24, 28))
+    canvas = Image.new("RGB", (cols * tw + (cols + 1) * 12, rows * th + (rows + 1) * 12), (24, 24, 28))
     for i, im in enumerate(tiles):
-        canvas.paste(im, (12 + (i % cols) * 372, 12 + (i // cols) * 652))
+        canvas.paste(im, (12 + (i % cols) * (tw + 12), 12 + (i // cols) * (th + 12)))
     canvas.save(out)
 
 
@@ -100,7 +119,7 @@ def main():
     ap.add_argument("video")
     ap.add_argument("--at", help="comma-separated seconds for the safe-zone sheet (default: evenly spaced)")
     ap.add_argument("--frames", type=int, default=8)
-    ap.add_argument("--max-dur", type=float, default=120.0, help="owner max 120 s (2026-11-07); FB Reels API limit is 90 s (warn)")
+    ap.add_argument("--max-dur", type=float, default=None, help="9:16: owner max 120 s (2026-11-07; FB Reels API 90 s = warn) · 16:9: 900 s")
     a = ap.parse_args()
     path = pathlib.Path(a.video)
     res = []  # (status, check, detail)
@@ -110,6 +129,10 @@ def main():
     v = next((s for s in p["streams"] if s["codec_type"] == "video"), None)
     au = next((s for s in p["streams"] if s["codec_type"] == "audio"), None)
     dur = float(p["format"]["duration"])
+    wide = bool(v) and v["width"] > v["height"]
+    if wide:
+        use_landscape()
+    a.max_dur = a.max_dur or (900.0 if wide else 120.0)
     if not v:
         add("FAIL", "video", "no video stream")
     else:
@@ -127,8 +150,26 @@ def main():
         add("OK" if au["codec_name"] == "aac" else "FAIL", "audio codec", au["codec_name"])
         add("OK" if au["sample_rate"] == "48000" else "WARN", "sample rate", au["sample_rate"])
         add("OK" if au.get("channels") == 2 else "WARN", "channels", au.get("channels"))
-    add("OK" if 3 <= dur <= 90 else ("WARN" if dur <= a.max_dur else "FAIL"), "duration",
-        f"{dur:.2f}s (limit 3-{a.max_dur:g}s; >90 s may not post as a Facebook Reel via API)")
+    if wide:   # video panjang v1 (series/panjang.md): 600-840 s, batas keras 900 s
+        add("OK" if 600 <= dur <= 840 else ("WARN" if 3 <= dur <= a.max_dur else "FAIL"), "duration",
+            f"{dur:.2f}s (target 600-840 s, limit {a.max_dur:g} s)")
+        ts = tempo(path)
+        gaps = [(b - a_, a_) for a_, b in zip([0.0] + ts, ts + [dur])]
+        g, at = max(gaps, default=(dur, 0.0))
+        per_min = len(ts) / (dur / 60) if dur else 0
+        add("OK" if per_min >= 8 else "WARN", "visual tempo", f"{per_min:.1f} changes/min (target 8-14; ffmpeg scene>0.15 at 144p, Kok Bisa? 6.7-10.7)")
+        add("OK" if g <= 8 else "WARN", "longest still", f"{g:.1f}s from {at:.1f}s (max 8 s)")
+    else:
+        add("OK" if 3 <= dur <= 90 else ("WARN" if dur <= a.max_dur else "FAIL"), "duration",
+            f"{dur:.2f}s (limit 3-{a.max_dur:g}s; >90 s may not post as a Facebook Reel via API)")
+        # Shorts v2 (reports/Monetisasi YouTube Facebook Turis Apes.md): 0/10 high performer > 62 s; ganti komposisi tiap <= 5 s (2.0-3.2 per 10 s)
+        add("OK" if dur <= 62 else "WARN", "shorts v2 length", f"{dur:.1f}s (target 45-60 s, hard 62 s; series rules may differ)")
+        ts = tempo(path)
+        gaps = [(b - a_, a_) for a_, b in zip([0.0] + ts, ts + [dur])]
+        g, at = max(gaps, default=(dur, 0.0))
+        per10 = len(ts) / (dur / 10) if dur else 0
+        add("OK" if per10 >= 2 else "WARN", "visual tempo", f"{per10:.1f} changes/10 s (target >= 2; high performers 2.0-3.2, 001 Finlandia 0.1)")
+        add("OK" if g <= 5 else "WARN", "longest still", f"{g:.1f}s from {at:.1f}s (max 5 s)")
     add("OK" if faststart(path) else "WARN", "faststart", "moov before mdat" if faststart(path) else "moov at end")
 
     if au:

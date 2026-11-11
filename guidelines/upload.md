@@ -7,6 +7,11 @@
 - **YouTube:** centang "konten yang diubah/sintetis" hanya kalau memang relevan. Tambahkan sumber di deskripsi.
 - **Komentar sematan:** ajakan komentar dari video (mis. pertanyaan bekal / "kamu tim mana?") ditaruh di caption postingan **dan** disematkan sebagai komentar pertama di semua platform.
 - **Label AI:** narasi TTS/kloning suara mengikuti aturan label tiap platform yang berlaku saat unggah.
+- **YouTube + Facebook saja** (pemilik 2026-11-11; TikTok/IG tidak dipakai saat ini). Data riset 2026-11-11:
+  - **Facebook diunggah bersamaan dengan atau lebih dulu dari YouTube** (Content Protection Meta mencocokkan salinan lintas platform), file bersih tanpa elemen YouTube.
+  - Caption FB khusus: ≤ 5 tagar, tanpa link; isi formulir minat monetisasi Facebook (Content Monetization = undangan).
+  - YouTube Shorts: pasang **Related Video** ke video panjang yang relevan bila ada (jembatan Shorts → panjang, blog resmi YouTube 2026).
+  - Jadwal Turis Apes: **Shorts setiap hari + 1 video panjang/minggu, 18:00 WIB**; video panjang naik ke **3×/minggu setelah stabil** (Keputusan B lolos + stok ≥ 1 minggu terjaga 2 minggu berturut-turut) (Shorts dari antrean, tanpa trailer; hari tayang video panjang = hari yang sama juga memuat Short), slot tetap 18:00 WIB; format dinilai per 20–30 Shorts, bukan per minggu. Jangan hapus-unggah ulang video yang sepi (bisa dianggap spam).
 - Setelah tayang, isi URL dan metrik (48 jam, 7 hari) di `meta.json`.
 
 ## Upload otomatis & jadwal
@@ -36,12 +41,19 @@
 ## Profil akun (deskripsi, bio, link)
 - **Setiap channel berdiri sendiri.** Deskripsi dan bio tidak menyebut channel pasangan bahasanya ("channel saudara", "EN: @…"), walau temanya sama. Pasangan ID+EN hanya urusan internal (DNA pilar).
 - **Link antar-platform = sosmed channel itu sendiri.** YouTube menautkan ke Facebook, TikTok, dan Instagram channel yang sama; begitu juga sebaliknya. Jangan menautkan ke channel pasangan.
-- **Facebook:** semua Page dibuat dari satu profil pribadi asli pemilik (jangan profil bernama channel, bisa ditangguhkan). Kategori: Kreator digital + Situs web pendidikan, jenis Halaman: Kreator. Setelah beberapa Page, klik otomatis pada "Buat Halaman" bisa diabaikan Facebook tanpa pesan: agen mengisi form, **pemilik yang mengklik "Buat Halaman" sekali**, lalu agen melanjutkan foto & sampul. Jangan klik berulang (risiko Page dobel).
+- **Facebook:** semua Page dibuat dari satu profil pribadi asli pemilik (jangan profil bernama channel, bisa ditangguhkan). Kategori: Kreator digital + Situs web pendidikan, jenis Halaman: Kreator. Setelah beberapa Page, klik otomatis pada "Buat Halaman" bisa diabaikan Facebook tanpa pesan: agen mengisi form, **pemilik yang mengklik "Buat Halaman" sekali**, lalu agen melanjutkan foto & sampul. Jangan klik berulang (risiko Page dobel). Sama untuk **Tombol Tindakan** (⋯ → Tombol Tindakan → "Tonton sekarang" + link YouTube channel): agen memilih & mengisi, **pemilik klik Simpan**. Admin tidak melihat tombol aksi di Page sendiri → cek dari mode pengunjung/HP.
 - **YouTube — membuat channel:** kalau nama ditolak ("This name can't be used"), jangan dicoba berulang. Setelah beberapa kali ditolak YouTube mengunci pembuatan channel di akun itu 24 jam ("too many names that can't be used"). Coba sekali dengan nama sementara, lalu ganti nama lewat Studio → Kustomisasi.
 - **Instagram (web):** tiap akun = Akun Meta terpisah (email sendiri), jadi pindah akun selalu minta kata sandi → pemilik login, agen menyetel. Dari web bisa: foto, bio, akun Kreator (kategori Education, tampilkan), Hidden Words, dan nama tampilan lewat accountscenter.instagram.com → Profil → Nama. **Bio berisi emoji gagal tersimpan di web** ("There was a problem saving") → simpan tanpa emoji, tambahkan emoji dari aplikasi. Link bio, Remix/unduh Reels, dan auto-share ke FB **hanya dari aplikasi**. Tawaran "Connect to Facebook" saat beralih ke Kreator = izin akses akun FB → tanya pemilik dulu.
 - Link baru dipasang setelah akun tujuannya benar-benar ada (jangan menautkan ke handle yang belum dibuat). Teks per channel: `channels/<pilar>/<channel>/brand/final/about.md`.
 
 ## Riwayat perubahan
+- 2026-11-11 — ritme: Shorts setiap hari, panjang 1×/minggu → 3×/minggu setelah stabil (pemilik 2026-11-11: "short setiap hari dan long seminggu 1x jika sudah stabil maka 3x seminggu").
+- 2026-11-11 — Short trailer dihapus; corong = Related Video dari Short biasa yang setopik (pemilik 2026-11-11: "short trailer tidak perlu").
+- 2026-11-11 — `upload_fb.py` memangkas link & tagar > 5 otomatis; `upload_yt.py` memakai `thumbnail-1280.jpg` bila ada (pemilik: "sesuaikan semua fungsi channel ini sesuai dengan hasil riset tadi").
+- 2026-11-11 — ritme jadi 1 video panjang + 3 Shorts per minggu (pemilik 2026-11-11: "oke kalau begitu 1 minggu sekali saja").
+- 2026-11-11 — YT + FB saja, FB bersamaan/lebih dulu, caption FB, Related Video, 4–5 Shorts/minggu 18:00 WIB (kemudian diganti 1 panjang + 3 Shorts/minggu, baris jadwal di atas) (pemilik 2026-11-11: "untuk perombakan terkait short kerjakan saja asal berdasarkan data"; `reports/Monetisasi YouTube Facebook Turis Apes.md`).
+- 2026-11-11 — izin baca metrik ditambahkan: YouTube `yt-analytics.readonly`, Facebook `read_insights` (login ulang sekali); `tools/ambil_metrik.py` (pemilik: "gass saya izinkan").
+- 2026-11-09 — tombol aksi Page Facebook: klik Simpan oleh pemilik (temuan saat memasang tombol Turis Apes).
 - 2026-11-09 — upload otomatis Facebook `tools/upload_fb.py` + persiapan Meta app (lanjutan permintaan upload otomatis).
 - 2026-11-09 — upload otomatis YouTube `tools/upload_yt.py` + catatan batas API (pemilik: "apakah anda bisa otomatis upload dan penjadwalan").
 - 2026-11-09 — CTA bersuara kembali jadi default, uji tanpa CTA bersuara dihentikan (pemilik saat review 001 Indomie: "kok outro cta nya ngga ada?").

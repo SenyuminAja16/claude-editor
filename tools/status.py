@@ -61,13 +61,14 @@ def main(a):
                 bh = v["meta"].get("bahasa", ["id", "en"]); no = v["meta"].get("nomor", {})
                 ttl = next((L(v["meta"].get("title", {}), l) for l in bh if L(v["meta"].get("title", {}), l)), "")
                 chs = " + ".join(f"{l.upper()} {no.get(l, str(v['num']).zfill(3))}" for l in bh)
-                out.append(f"| {v['name']} | {chs} | {v['series']} | {v['meta'].get('status', '?')} | {ttl[:45]} | {checks(v['dir']) or '—'} |")
+                m = v["meta"]; ser = v["series"] + (f" · {m['lengan']}" if m.get("lengan") else "")
+                out.append(f"| {v['name']} | {chs} | {ser} | {m.get('status', '?')} | {ttl[:45]} | {checks(v['dir']) or '—'} |")
             out.append("")
         for sec, rows in queue(pil).items():
             nxt = rows[:3]
             if nxt:
                 out.append(f"Berikutnya — {sec}: " + " · ".join(
-                    f"{n} {c[0]} {(c[2] if len(c) > 5 else c[1])[:40]}" for n, c in nxt))
+                    f"{n} {c[0]} {next((x for x in c[1:3] if len(x) > 8), c[1])[:40]}" for n, c in nxt))  # kolom topik = sel panjang pertama
         out.append("")
     td = [t for t in T.get("tenggat", []) if not only or t.get("pilar") == only]
     if td:

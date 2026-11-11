@@ -61,6 +61,10 @@ cx.world = THEME.get("world")  # gaya peta dunia 2D per seri: atlas | dossier | 
 wfile = ROOT / "assets/vo" / VSET / "words.json"
 words = json.loads(wfile.read_text()) if wfile.exists() else {}
 LEAD, TAIL, END_HOLD = 0.2, 0.3, 1.8
+# format kanvas: script.json "format" = "9:16" (Shorts, default) | "16:9" (video panjang, 2026-11-11)
+FMT = cfg.get("format", "9:16")
+W, H = {"9:16": (1080, 1920), "16:9": (1920, 1080)}.get(FMT, (1080, 1920))
+WIDE = W > H
 
 # ---------- scenes for this language (own order, own timing) ----------
 SCN = {x["id"]: x for x in cfg["scenes"] if x.get("lang", LANG) == LANG}
@@ -173,6 +177,8 @@ for s in cfg["scenes"]:
         continue
     SC.LAST.clear()
     if typ:
+        if WIDE:   # pustaka adegan bertipe (scenes.py) masih dirancang 9:16
+            raise SystemExit(f"{s['id']}: adegan bertipe '{typ}' belum mendukung 16:9 — gambar sendiri di src/ (Turis/Kit fmt 16:9)")
         if typ not in SC.TYPES:
             raise SystemExit(f"{s['id']}: unknown scene type {typ!r} (choices: {', '.join(SC.TYPES)})")
         kw = {}
@@ -229,8 +235,13 @@ for gi, g in enumerate(groups):
     cg.append((g, round(st, 3), round(en, 3)))
 
 ON, OFF = json.dumps(SKIN["cap_on"]), json.dumps(SKIN["cap_off"])
+# 9:16: caption y 1280 (isi adegan ≤ 1265) · 16:9: caption y 930, satu baris lebar, huruf lebih kecil (isi adegan ≤ 900)
+CAP_X, CAP_W, CAP_Y = (360, 1200, 930) if WIDE else (150, 770, 1280)
+CAP_WIDE_CSS = "\n    .cw { font-size: 54px !important; }" if WIDE else ""
 cap_html, cap_js = [], []
-for gi, (g, st, en) in enumerate(cg):
+# video panjang (16:9): default tanpa caption karaoke di layar (spesifikasi v1: label kata kunci + SRT sebagai CC); "captions": true untuk memaksa
+SHOW_CAPS = cfg.get("captions", not WIDE)
+for gi, (g, st, en) in enumerate(cg if SHOW_CAPS else []):
     spans = " ".join(f'<span class="cw" id="cw{k}"><b id="cwb{k}"></b><span id="cwt{k}">{html.escape(abs_w[k]["text"])}</span></span>' for k in g)
     cap_html.append(f'<div class="cg" id="cg{gi}"><div class="cline">{spans}</div></div>')
     cap_js.append(f'tl.set("#cg{gi}", {{ visibility: "visible" }}, {st});')
@@ -247,12 +258,12 @@ for gi, (g, st, en) in enumerate(cg):
 (ROOT / "compositions/captions.html").write_text(f'''<template>
   <style>
     #root {{ position: absolute; inset: 0; pointer-events: none; }}
-    .cg {{ position: absolute; left: 150px; width: 770px; top: 1280px; display: flex; justify-content: center;
+    .cg {{ position: absolute; left: {CAP_X}px; width: {CAP_W}px; top: {CAP_Y}px; display: flex; justify-content: center;
       opacity: 0; visibility: hidden; overflow: visible; }}
-    .cline {{ max-width: 770px; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 6px; }}
-{SKIN["cap_css"]}
+    .cline {{ max-width: {CAP_W}px; display: flex; flex-wrap: wrap; justify-content: center; gap: 0 6px; }}
+{SKIN["cap_css"]}{CAP_WIDE_CSS}
   </style>
-  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="captions" data-width="{W}" data-height="{H}">
     {chr(10).join(cap_html)}
   </div>
   <script>
@@ -264,19 +275,23 @@ for gi, (g, st, en) in enumerate(cg):
 ''')
 
 # ---------- chrome: kicker + handle ----------
+CHROME_WIDE_CSS = "\n    #kick { left: 70px !important; top: 56px !important; }\n    #handle { right: 70px !important; top: 64px !important; }" if WIDE else ""
 flag_img = f'<img src="assets/flags/{ISO2}.svg" alt="" />' if ISO2 else ""
+# script.json "chrome": {"kicker": false} → tanpa selotip kicker (adegan layar penuh gaya bebas; label tempat digambar per adegan)
+KICK = (f'<div id="kick"><div class="tape">{flag_img}<span>{html.escape(brand["kicker"])}</span></div></div>'
+        if cfg.get("chrome", {}).get("kicker", True) else "")
 (ROOT / "compositions/chrome.html").write_text(f'''<template>
   <style>
     #root {{ position: absolute; inset: 0; pointer-events: none; }}
-{SKIN["chrome_css"]}
+{SKIN["chrome_css"]}{CHROME_WIDE_CSS}
   </style>
-  <div id="root" data-composition-id="chrome" data-width="1080" data-height="1920">
-    <div id="kick"><div class="tape">{flag_img}<span>{html.escape(brand["kicker"])}</span></div></div>
+  <div id="root" data-composition-id="chrome" data-width="{W}" data-height="{H}">
+    {KICK}
     <div id="handle">{html.escape(brand["handle"])}</div>
   </div>
   <script>
     const tl = gsap.timeline({{ paused: true }});
-    tl.fromTo("#kick", {{ opacity: 0, x: -40 }}, {{ opacity: 1, x: 0, duration: 0.35, ease: "back.out(2)" }}, 0.05);
+    {'tl.fromTo("#kick", { opacity: 0, x: -40 }, { opacity: 1, x: 0, duration: 0.35, ease: "back.out(2)" }, 0.05);' if KICK else ""}
     tl.fromTo("#handle", {{ opacity: 0 }}, {{ opacity: 0.55, duration: 0.4 }}, 0.3);
     window.__timelines["chrome"] = tl;
   </script>
@@ -291,7 +306,7 @@ for s in cfg["scenes"]:
         continue
     hosts.append(f'<div id="{s["id"]}" class="clip" data-composition-id="{s["id"]}" data-composition-src="compositions/{s["id"]}.html" '
                  f'data-start="{tm["start"]}" data-duration="{tm["dur"]}" data-track-index="1" data-track-kind="graphics" '
-                 f'data-width="1080" data-height="1920" style="z-index:1"></div>')
+                 f'data-width="{W}" data-height="{H}" style="z-index:1"></div>')
 for k, s in enumerate(cfg["scenes"]):
     if s["id"] not in words:
         continue
@@ -351,11 +366,11 @@ if G:
     flat, flon = cfg.get("globe_from", [10, 60])
     gtitle = html.escape(G["text"][LANG]).replace("#1", '<span class="n">#1</span>')
     GLOBE_HTML = f'''<div id="globe" class="clip" data-start="{g["start"]}" data-duration="{g["dur"]}" data-track-index="1" style="z-index:1">
-        <canvas id="globe-canvas" width="1080" height="1920"></canvas>
+        <canvas id="globe-canvas" width="{W}" height="{H}"></canvas>
         <img id="globe-tex" src="assets/globe-texture.png" alt="" style="display:none" />
         <div id="g-title">{gtitle}</div>
         <div id="g-src">{html.escape(G["text"].get("src_" + LANG, ""))}</div>
-        <svg id="g-stamp" viewBox="0 0 1080 1920">{stamp("gst", 780, 930, 150, STAMP_TXT[0], STAMP_TXT[1], -10)}</svg>
+        <svg id="g-stamp" viewBox="0 0 {W} {H}">{stamp("gst", W - 300, H * 0.48, 150, STAMP_TXT[0], STAMP_TXT[1], -10)}</svg>
       </div>'''
     GLOBE_JS = f'''
       window.__globeState = {{ lat: {flat}, lon: {flon}, z: 6.2 }};
@@ -368,7 +383,7 @@ if G:
       tl.to(G, {{ z: 2.6, duration: 1.4, ease: "power3.inOut", onUpdate: draw }}, g0 + 1.2);
       tl.fromTo("#g-title", {{ opacity: 0, y: 24 }}, {{ opacity: 1, y: 0, duration: 0.4, ease: "back.out(2)" }}, g0 + 0.15);
       tl.fromTo("#g-src", {{ opacity: 0 }}, {{ opacity: 0.8, duration: 0.4 }}, g0 + 0.5);
-      tl.fromTo("#gst", {{ opacity: 0, scale: 2.2, svgOrigin: "780 930" }}, {{ opacity: 1, scale: 1, duration: 0.22, ease: "power4.in" }}, g0 + 2.55);
+      tl.fromTo("#gst", {{ opacity: 0, scale: 2.2, svgOrigin: "{W - 300} {H * 0.48:.0f}" }}, {{ opacity: 1, scale: 1, duration: 0.22, ease: "power4.in" }}, g0 + 2.55);
       tl.fromTo("#globe-canvas", {{ x: 0, y: 0 }}, {{ x: 6, y: -5, duration: 0.05, yoyo: true, repeat: 3 }}, g0 + 2.77);
       tl.to("#globe", {{ opacity: 0, duration: 0.3, ease: "power2.in" }}, g0 + gd - 0.3);'''
     GLOBE_MOD = f'''
@@ -376,10 +391,10 @@ if G:
       import * as THREE from "./assets/vendor/three.module.min.js";
       const canvas = document.getElementById("globe-canvas");
       const renderer = new THREE.WebGLRenderer({{ canvas, antialias: true, alpha: true, preserveDrawingBuffer: true }});
-      renderer.setPixelRatio(1); renderer.setSize(1080, 1920, false);
+      renderer.setPixelRatio(1); renderer.setSize({W}, {H}, false);
       const scene = new THREE.Scene();
-      const camera = new THREE.PerspectiveCamera(30, 1080 / 1920, 0.1, 100);
-      camera.setViewOffset(1080, 1920, 0, -150, 1080, 1920);
+      const camera = new THREE.PerspectiveCamera(30, {W} / {H}, 0.1, 100);
+      camera.setViewOffset({W}, {H}, 0, {0 if WIDE else -150}, {W}, {H});
       const img = document.getElementById("globe-tex");
       const tex = new THREE.Texture(img); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 8;
       const tilt = new THREE.Group(), spin = new THREE.Group(); tilt.add(spin); scene.add(tilt);
@@ -401,6 +416,7 @@ if G:
       render();
     </script>'''
 
+PAPER_SVG = f'<rect width="{W}" height="{H}" fill="{C["paper"]}"/>' if WIDE else SKIN["paper_svg"]   # kertas bergaris kulit = 9:16
 cvars = " ".join(f"--c-{k.replace('_', '-')}: {v};" for k, v in C.items())
 LEGACY = f"--navy: {C['ink']}; --ink: {C['accent']}; --paper: {C['paper']}; --sea: {C['sea']}; --land: {C['land']}; " \
          f"--teal: {C['focus']}; --hi: {C['hi']}; --grey: {C['muted']}; --washi: {C.get('washi', C['hi'])};"
@@ -430,10 +446,10 @@ for _fn in _need:
         shutil.copy(_src, _dst)
 
 (ROOT / "index.html").write_text(f'''<!doctype html>
-<html lang="{LANG}" data-resolution="portrait">
+<html lang="{LANG}" data-resolution="{"landscape" if WIDE else "portrait"}">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=1080, height=1920" />
+    <meta name="viewport" content="width={W}, height={H}" />
     <script src="assets/vendor/gsap.min.js"></script>
     <script src="assets/vendor/DrawSVGPlugin.min.js"></script>
     <script src="assets/vendor/MorphSVGPlugin.min.js"></script>
@@ -444,11 +460,11 @@ for _fn in _need:
         --title: {C["title"]}; --card-ink: {C["card_ink"]}; {cvars}
         {LEGACY} }}
       * {{ margin: 0; padding: 0; box-sizing: border-box; }}
-      html, body {{ width: 1080px; height: 1920px; overflow: hidden; background: {C["paper"]}; }}
-      #root {{ position: relative; width: 1080px; height: 1920px; font-family: var(--font); overflow: hidden; }}
+      html, body {{ width: {W}px; height: {H}px; overflow: hidden; background: {C["paper"]}; }}
+      #root {{ position: relative; width: {W}px; height: {H}px; font-family: var(--font); overflow: hidden; }}
       #paper {{ position: absolute; inset: 0; }}
       #globe {{ position: absolute; inset: 0; }}
-      #globe-canvas {{ position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; }}
+      #globe-canvas {{ position: absolute; left: 0; top: 0; width: {W}px; height: {H}px; }}
       #g-title {{ position: absolute; left: 80px; right: 120px; top: 320px; font: 800 74px/1.06 var(--font); color: var(--title); letter-spacing: -0.02em;
         -webkit-text-stroke: 14px {C["paper"]}; paint-order: stroke fill; }}  /* halo warna kertas: terbaca di atas daratan globe (tema gelap) */
       #g-title .n {{ color: {C["accent"]}; }}
@@ -458,12 +474,12 @@ for _fn in _need:
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL}" data-width="1080" data-height="1920">
-      <svg id="paper" viewBox="0 0 1080 1920" aria-hidden="true">{SKIN["paper_svg"]}</svg>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="{TOTAL}" data-width="{W}" data-height="{H}">
+      <svg id="paper" viewBox="0 0 {W} {H}" aria-hidden="true">{PAPER_SVG}</svg>
       {chr(10).join("      " + h for h in hosts)}
       {GLOBE_HTML}
-      <div id="chrome" class="clip" data-composition-id="chrome" data-composition-src="compositions/chrome.html" data-start="0" data-duration="{TOTAL}" data-track-index="2" data-track-kind="graphics" data-width="1080" data-height="1920" style="z-index:5"></div>
-      <div id="captions" class="clip" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="{TOTAL}" data-track-index="3" data-track-kind="captions" data-width="1080" data-height="1920" style="z-index:6"></div>
+      <div id="chrome" class="clip" data-composition-id="chrome" data-composition-src="compositions/chrome.html" data-start="0" data-duration="{TOTAL}" data-track-index="2" data-track-kind="graphics" data-width="{W}" data-height="{H}" style="z-index:5"></div>
+      <div id="captions" class="clip" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="{TOTAL}" data-track-index="3" data-track-kind="captions" data-width="{W}" data-height="{H}" style="z-index:6"></div>
       {chr(10).join("      " + x for x in audio)}
       {MUSIC}
     </div>
@@ -508,7 +524,7 @@ if PAL or SVG_FONT or EASE or SKIN.get("mono"):
 
 # ---------- build manifest (for SRT, upload pack, QA) ----------
 (ROOT / f"build-{LANG}.json").write_text(json.dumps({
-    "lang": LANG, "skin": SKIN_KEY, "voice": VSET, "total": TOTAL, "timing": timing, "missing_vo": missing_vo,
+    "lang": LANG, "format": FMT, "width": W, "height": H, "skin": SKIN_KEY, "voice": VSET, "total": TOTAL, "timing": timing, "missing_vo": missing_vo,
     "series": cfg["series"], "music": MFILE, "scenes": SCENE_INFO,
     "hook": (cfg["scenes"][0].get("vo", {}).get(LANG, "") if cfg["scenes"] else ""),
     "captions": [{"start": st, "end": en, "text": " ".join(abs_w[k]["text"] for k in g)} for g, st, en in cg],

@@ -1,0 +1,90 @@
+{
+  "episode": "003",
+  "pillar": "dunia-negara",
+  "series": "panjang",
+  "format": "16:9",
+  "captions": false,
+  "country": {
+    "iso2": "",
+    "num": "",
+    "lat": 0,
+    "lon": 0,
+    "name_id": "",
+    "name_en": ""
+  },
+  "default_voice": {
+    "id": "id-pratama"
+  },
+  "voices": {
+    "id-pratama": {
+      "engine": "elevenlabs",
+      "voice_id": "q8qwd1jY2jS3AWOBeq25",
+      "model": "eleven_turbo_v2_5",
+      "speed": 1.0,
+      "stability": 0.58,
+      "language_code": "id",
+      "context": true
+    }
+  },
+  "chrome": {
+    "kicker": false
+  },
+  "order": {
+    "id": [
+      "h00",
+      "h01",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "babak": 0,
+      "beat": "hook",
+      "vo": {
+        "id": "Hal paling aneh, langsung ditunjukkan."
+      },
+      "text": {
+        "id": ""
+      }
+    },
+    {
+      "id": "h01",
+      "babak": 0,
+      "beat": "janji",
+      "loop": {
+        "buka": "L1"
+      },
+      "vo": {
+        "id": "Pertanyaan inti + misi Om Apes?"
+      },
+      "text": {
+        "id": ""
+      }
+    },
+    {
+      "id": "x01",
+      "babak": 4,
+      "beat": "bekal",
+      "loop": {
+        "tutup": "L1"
+      },
+      "vo": {
+        "id": "Satu kalimat bekal."
+      },
+      "text": {
+        "id": ""
+      }
+    }
+  ],
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "003"
+  },
+  "misi": {
+    "isi": "bertahan seminggu di Australia tanpa celaka",
+    "akhir": "sial — lolos dari semua hewan berbisa, jatuh dari kuda di hari terakhir"
+  }
+}

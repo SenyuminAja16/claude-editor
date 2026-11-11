@@ -35,3 +35,7 @@ Catat setiap permintaan revisi/temuan. Kolom "Dinaikkan ke" diisi bila aturan be
 
 ## 2026-11-09 — upload YouTube
 - `tools/upload_yt.py`: uDRRBEvPT74 dijadwalkan publik 10 Nov 2026 18:00 WIB (pemilik pilih jam). Studio: "Scheduled", tidak terkunci private walau project API belum diaudit. Subtitle masuk. Thumbnail ditolak 403 (nomor HP channel belum diverifikasi) → pasang manual setelah verifikasi. Komentar sematan manual setelah tayang.
+
+## 2026-11-09 — upload Facebook
+- `tools/upload_fb.py` (jalur video Page, 112,9 dtk): id 1119264037617499, terjadwal 10 Nov 18:00 WIB, permalink `/reel/…` → tetap Reel. Catatan "> 90 dtk → unggah langsung" di atas tidak berlaku lagi (dikoreksi di `series/fakta.md` + `naskah-dan-hook.md`).
+- `page_id` di channel.json = ID profil Page, bukan ID Graph → skrip mencocokkan via username, `graph_page_id` dicatat.

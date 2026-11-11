@@ -1,0 +1,24 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; pointer-events: none; }
+    #kick { position: absolute; left: 90px; top: 206px; }
+    .tape { display: flex; align-items: center; gap: 14px; padding: 10px 26px 12px 18px; background: rgba(255,230,109,0.95);
+      font: 700 40px/1 var(--font); color: #1D3557; transform: rotate(-2deg); clip-path: polygon(0 3%, 100% 0, 99% 100%, 1% 96%);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.25); }
+    .tape img { width: 44px; height: 32px; border-radius: 3px; border: 3px solid #1D3557; display: block; }
+    #handle { position: absolute; right: 110px; top: 222px; font: 700 32px/1 var(--font); color: #FFFFFF;
+      -webkit-text-stroke: 6px #1D3557; paint-order: stroke fill; opacity: 0.85; }
+    #kick { left: 70px !important; top: 56px !important; }
+    #handle { right: 70px !important; top: 64px !important; }
+  </style>
+  <div id="root" data-composition-id="chrome" data-width="1920" data-height="1080">
+    
+    <div id="handle">@turisapes</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    
+    tl.fromTo("#handle", { opacity: 0 }, { opacity: 0.55, duration: 0.4 }, 0.3);
+    window.__timelines["chrome"] = tl;
+  </script>
+</template>

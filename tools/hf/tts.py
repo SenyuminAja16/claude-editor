@@ -8,11 +8,32 @@ Voice set in script.json → "voices":
                     "speed": 1.1, "stability": 0.5, "similarity": 0.75, "style": 0.0, "context": true}
   "context": true → kalimat adegan sebelum/sesudah dikirim sebagai previous_text/next_text agar intonasi menyambung
   (tidak dipakai untuk eleven_v3, yang tidak mendukungnya; di v3 penekanan lewat tanda baca di "say").
+  "ucapan": {"Om Apes": "Om A-pes"} → ejaan khusus TTS (juga dari channel.json → voice.ucapan); caption tetap teks asli.
   ElevenLabs key: env ELEVENLABS_API_KEY, else ~/.config/elevenlabs/env (line ELEVENLABS_API_KEY=...). Never in the repo."""
 import asyncio, base64, json, os, pathlib, re, sys, time, urllib.error, urllib.request
 ROOT = pathlib.Path(sys.argv[1]).resolve()
 EL_URL = "https://api.elevenlabs.io/v1"
 UA = "claude-editor-tts/1.0"
+
+
+def ucapan_map(v):
+    """Kamus pengucapan: channel.json → voice.ucapan (mis. {"Om Apes": "Om A-pes"}) + script.json voices.<set>.ucapan.
+    Dipakai hanya di teks yang dikirim ke TTS; caption tetap tulisan aslinya (2026-11-11: "Om Apes" terbaca Inggris)."""
+    m = {}
+    meta = ROOT.parent / "meta.json"
+    if meta.exists():
+        for slug in json.loads(meta.read_text()).get("channels", {}):
+            cj = ROOT.parents[2] / slug / "channel.json"
+            if cj.exists():
+                m.update(json.loads(cj.read_text()).get("voice", {}).get("ucapan", {}))
+    m.update(v.get("ucapan", {}))
+    return m
+
+
+def ucap(t, m):
+    for a, b in m.items():
+        t = re.sub(rf"(?<!\w){re.escape(a)}(?!\w)", b, t)
+    return t
 
 
 def _nrm(t):
@@ -154,7 +175,7 @@ def normalize(mp3):
 def voice_key(v):
     if v.get("engine") == "elevenlabs":
         return ["elevenlabs", v["voice_id"], v.get("model", "eleven_multilingual_v2"), v.get("speed", 1.0),
-                v.get("stability", 0.5), v.get("similarity", 0.75), v.get("style", 0.0), f"norm{VO_LUFS:g}"] + \
+                v.get("stability", 0.5), v.get("similarity", 0.75), v.get("style", 0.0), f"norm{VO_LUFS:g}"] + ([v["language_code"]] if v.get("language_code") else []) + \
                (["ctx"] if uses_ctx(v) else [])
     return [v["voice"], v.get("rate"), f"norm{VO_LUFS:g}"]
 
@@ -180,9 +201,12 @@ async def main():
         new_cache, chars = {}, 0
         by_id = {s["id"]: s for s in cfg["scenes"] if s.get("lang", lang) == lang and s.get("vo", {}).get(lang)}
         seq = [by_id[i] for i in cfg.get("order", {}).get(lang, list(by_id)) if i in by_id]   # urutan tayang (untuk konteks)
-        spoken = [s.get("say", {}).get(lang) or s["vo"][lang] for s in seq]
+        UM = ucapan_map(v)
+        spoken = [ucap(s.get("say", {}).get(lang) or s["vo"][lang], UM) for s in seq]
         for n, s in enumerate(seq):
             text, say = s["vo"][lang], s.get("say", {}).get(lang)
+            if UM and ucap(say or text, UM) != (say or text):
+                say = ucap(say or text, UM)
             ctx = (spoken[n - 1] if n else None, spoken[n + 1] if n + 1 < len(seq) else None) if uses_ctx(v) else (None, None)
             key = json.dumps([text, say, *voice_key(v)] + (list(ctx) if uses_ctx(v) else []), ensure_ascii=False)   # tanpa konteks: kunci lama tetap
             mp3 = d / f"{s['id']}.mp3"

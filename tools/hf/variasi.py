@@ -23,6 +23,7 @@ def man(v, lang):
 
 
 fails = []
+pillar_has_om = vid.parent.parent.name == "dunia-negara"   # tokoh Om Apes (Turis Apes)
 out = [f"# Cek variasi — {vid.name}", "", f"Dibanding {len(prev)} episode sebelumnya: "
        + (", ".join(p.name[:3] for p in prev) or "—"), ""]
 for lang in ("id", "en"):
@@ -31,6 +32,8 @@ for lang in ("id", "en"):
         out.append(f"## {lang.upper()}: belum ada build (jalankan tools/hf/build.py)"); continue
     ps = [(p.name[:3], man(p, lang)) for p in prev]
     ps = [(n, x) for n, x in ps if x and "scenes" in x]
+    fmt = m.get("format", "9:16")   # Shorts dibanding Shorts, video panjang dibanding video panjang (2026-11-11)
+    ps = [(n, x) for n, x in ps if x.get("format", "9:16") == fmt]
     res = []
 
     def add(level, msg):
@@ -78,8 +81,25 @@ for lang in ("id", "en"):
                 and sc[0]["type"] != "custom":
             add("PERINGATAN", f"pembuka sama dengan episode {last_n} ({sc[0]['type']}). Hook visual wajib beda.")
         w = lambda h: " ".join(re.findall(r"\w+", h.lower())[:3])
+        ulang = json.loads((vid / "composition/script.json").read_text()).get("hook_ulang")   # izin pemilik: pola hook boleh sama
         if m.get("hook") and w(m["hook"]) == w(last.get("hook", "")):
-            add("GAGAL", f"3 kata pertama hook sama dengan episode {last_n} (\"{w(m['hook'])}\").")
+            add("INFO" if ulang else "GAGAL", f"3 kata pertama hook sama dengan episode {last_n} (\"{w(m['hook'])}\").")
+        # nasib/akhir misi Om Apes wajib bervariasi (YPP inauthentic: "situasi sama, hasil sama"; riset monetisasi & video panjang 2026-11-11)
+        # script.json → "misi": {"isi": …, "akhir": …} (Shorts boleh "nasib": "…"). Panjang: beda dari episode panjang terakhir.
+        # Shorts: beda dari Short terakhir (PERINGATAN) dan dari 5 Short terakhir minimal 2 akhir berbeda (GAGAL).
+        sj = lambda v: json.loads((v / "composition/script.json").read_text()) if (v / "composition/script.json").exists() else {}
+        akhir_of = lambda d: (d.get("misi") or {}).get("akhir") or d.get("nasib")
+        akhir = akhir_of(sj(vid))
+        same_fmt = [q for q in prev if q.name[:3] in {n for n, _ in ps}]
+        hist = [akhir_of(sj(q)) for q in same_fmt]
+        if pillar_has_om and not akhir:
+            add("PERINGATAN", "script.json belum punya `\"misi\": {\"isi\": …, \"akhir\": …}` (atau `\"nasib\"` di Shorts) — akhir cerita Om Apes.")
+        elif akhir and hist and hist[-1] == akhir:
+            add("GAGAL" if fmt == "16:9" else "PERINGATAN", f"akhir `{akhir}` sama dengan episode {last_n}. Ganti nasib Om Apes.")
+        elif akhir and fmt != "16:9" and len(hist) >= 4 and len(set(hist[-4:] + [akhir])) < 2:
+            add("GAGAL", f"5 Short terakhir berakhir sama (`{akhir}`). Minimal 2 akhir berbeda per 5 episode (turis-apes/profile.md).")
+        elif akhir:
+            add("OK", f"akhir `{akhir}` beda dari episode {last_n} (`{hist[-1] if hist else '—'}`).")
         mus = [x.get("music") for _, x in ps[-2:]]
         if mus and all(mm == m.get("music") for mm in mus):
             add("PERINGATAN", f"musik `{m.get('music')}` sama dengan {len(mus)} episode terakhir. Ganti trek (`\"music\"` di script.json).")

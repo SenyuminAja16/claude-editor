@@ -4,7 +4,7 @@
 Pemakaian: python3 tools/new_video.py <pilar> <seri> <slug> [--title "Judul ID"]
   Sejak 2026-11-09 studio fokus channel Indonesia (channel EN diarsip di arsip/2026-11-09-channel-en/), jadi --bahasa default "id".
   --bahasa en / id,en hanya jalan bila channel EN pilar itu dihidupkan lagi (channel.json ada di channels/<pilar>/).
-Contoh:    python3 tools/new_video.py dunia-negara aturan-teraneh longyearbyen-dilarang-mati
+Contoh:    python3 tools/new_video.py dunia-negara fakta longyearbyen-dilarang-mati
 Nomor folder unik per pilar; nomor episode tampil (stempel "No. 004") dihitung per channel → script.json "nomor".
 Juga menyiapkan composition/ (aset dasar + script.json kerangka) lewat tools/hf/init_comp.py.
 Lalu: isi script.json → tools/produce.sh --animatic <folder> → --preview → tools/produce.sh <folder>.
@@ -23,6 +23,7 @@ def main():
     ap.add_argument("--negara", default="", help="kode iso2, untuk cek duplikat topik")
     ap.add_argument("--ulang-dari", default="", help="NNN-slug episode lama bila topik sengaja diulang")
     ap.add_argument("--sudut-baru", default="", help="apa yang beda dari episode lama")
+    ap.add_argument("--lengan", default="", choices=["", "A", "B", "C"], help="lengan uji topik (bank-topik.md): A uang · B misteri terpecahkan · C bahaya")
     ap.add_argument("--bahasa", default="id", choices=["id", "en", "id,en", "en,id"],
                     help="channel tujuan (default id; EN diarsip sejak 2026-11-09)")
     a = ap.parse_args()
@@ -31,6 +32,8 @@ def main():
         sys.exit(f"pilar tidak dikenal: {a.pilar} (pilihan: {[p.name for p in CH.iterdir() if (p/'pilar.md').exists()]})")
     if not (pil / "series" / f"{a.seri}.md").exists():
         sys.exit(f"seri tidak dikenal: {a.seri} (pilihan: {[p.stem for p in (pil/'series').glob('*.md')]})")
+    if re.match(r"\d{3}-", a.slug):  # nomor dipasang otomatis; "002-rendang" → "rendang" (temuan 2026-11-10)
+        a.slug = a.slug[4:]; print(f"catatan: nomor di slug dibuang, dipakai '{a.slug}'")
     if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", a.slug):
         sys.exit("slug harus huruf kecil/angka dengan tanda '-'")
     import subprocess
@@ -77,6 +80,7 @@ def main():
                                  "uploads": {p: {"url": None, "date": None} for p in c["platforms"]},
                                  "metrics": {"48h": {}, "7d": {}}} for c in chans},
         **({"ulang_dari": a.ulang_dari, "sudut_baru": a.sudut_baru} if a.ulang_dari else {}),
+        **({"lengan": a.lengan} if a.lengan else {}),
         "history": [{"date": date.today().isoformat(), "status": "riset", "note": "dibuat"}],
     }
     (dst / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n")

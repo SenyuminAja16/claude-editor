@@ -1,0 +1,96 @@
+{
+ "episode": "900",
+ "pillar": "dunia-negara",
+ "series": "panjang",
+ "format": "16:9",
+ "captions": false,
+ "country": {
+  "iso2": "zw",
+  "num": "716",
+  "lat": -19,
+  "lon": 29.8,
+  "name_id": "Zimbabwe",
+  "name_en": "Zimbabwe"
+ },
+ "default_voice": {
+  "id": "id-pratama"
+ },
+ "voices": {
+  "id-pratama": {
+   "engine": "elevenlabs",
+   "voice_id": "q8qwd1jY2jS3AWOBeq25",
+   "model": "eleven_turbo_v2_5",
+   "speed": 1.0,
+   "stability": 0.58,
+   "language_code": "id",
+   "context": true
+  }
+ },
+ "chrome": {
+  "kicker": false
+ },
+ "order": {
+  "id": [
+   "h00",
+   "s01",
+   "s02",
+   "x01"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "h00",
+   "babak": 0,
+   "beat": "hook",
+   "klaim": "transisi",
+   "vo": {
+    "id": "Om Apes datang ke Zimbabwe dengan satu misi sederhana: beli roti."
+   },
+   "text": {
+    "id": ""
+   }
+  },
+  {
+   "id": "s01",
+   "babak": 0,
+   "beat": "janji",
+   "loop": {
+    "buka": "L1"
+   },
+   "klaim": "pertanyaan",
+   "vo": {
+    "id": "Tapi kenapa sebuah negara bisa mencetak uang seratus triliun, dan tetap miskin?"
+   },
+   "text": {
+    "id": ""
+   }
+  },
+  {
+   "id": "s02",
+   "babak": 2,
+   "klaim": "transisi",
+   "vo": {
+    "id": "Ada tiga hal yang bikin harga roti naik dua kali lipat setiap hari."
+   },
+   "text": {
+    "id": ""
+   }
+  },
+  {
+   "id": "x01",
+   "babak": 4,
+   "beat": "bekal",
+   "loop": {
+    "tutup": "L1"
+   },
+   "klaim": "transisi",
+   "vo": {
+    "id": "Dan dompet Om Apes jadi saksi pertamanya."
+   },
+   "text": {
+    "id": ""
+   }
+  }
+ ],
+ "music": "none"
+}

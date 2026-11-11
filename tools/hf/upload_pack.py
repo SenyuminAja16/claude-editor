@@ -58,8 +58,16 @@ for lang in langs:
                     "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt", "yuv420p", "-profile:v", "high", "-r", "30",
                     "-c:a", "copy", "-movflags", "+faststart", str(out / "video.mp4")], check=True)
     b = json.loads((comp / f"build-{lang}.json").read_text())
+    caps = b["captions"]
+    if b.get("format") == "16:9":   # video panjang: CC per frasa (≤ 84 huruf, putus di jeda > 0,6 dtk/titik), bukan potongan karaoke 2–3 kata
+        caps, cur = [], None
+        for c in b["captions"]:
+            if cur and (len(cur["text"]) + len(c["text"]) < 84 and c["start"] - cur["end"] < 0.6 and not cur["text"].rstrip().endswith((".", "?", "!"))):
+                cur["text"] += " " + c["text"]; cur["end"] = c["end"]
+            else:
+                cur = dict(c); caps.append(cur)
     (out / "captions.srt").write_text("\n".join(f"{i}\n{ts(c['start'])} --> {ts(c['end'])}\n{c['text']}\n"
-                                                for i, c in enumerate(b["captions"], 1)))
+                                                for i, c in enumerate(caps, 1)))
     first = b["timing"][0]
     at = meta.get("thumb_at", {}).get(lang, round(first["start"] + first["dur"] * 0.85, 2))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(at), "-i", str(out / "video.mp4"), "-frames:v", "1", "-q:v", "2",
@@ -82,17 +90,23 @@ for lang in langs:
     # platform aktif dari channel.json → platforms (tanpa daftar = 4 platform); Turis Apes: YouTube + Facebook saja
     SOC = {"tiktok": "TikTok", "instagram": "Instagram Reels", "facebook": "Facebook Reels"}
     social = [k for k in SOC if k in (ch.get("platforms") or SOC)]
+    WIDE = b.get("format") == "16:9"
+    # caption Facebook: tanpa link, maks. 5 tagar (tips resmi Meta; reports/Monetisasi YouTube Facebook Turis Apes.md #14)
+    nolink = lambda t: re.sub(r"\s*https?://\S+", "", t).strip()
     md = [f"# Upload — {ch['name']} ({ch['handle']}) · {meta['id']}", "",
           "> Dibuat otomatis oleh `tools/hf/upload_pack.py`. **Cek dan sunting sebelum unggah.**", "",
           f"- File: `video.mp4` ({mb:.1f} MB, {b['total']:.1f} dtk) · `captions.srt` · `thumbnail.jpg` (frame {at} dtk)",
           f"- Judul (≤ 60 karakter ideal): **{title}** ({len(title)} karakter)", "",
-          "## YouTube Shorts", f"Judul: {title}", "", "Deskripsi:", "```", hook, *(["", cta] if cta else []), "", " ".join(tags), "",
+          "## YouTube" + (" (video panjang 16:9)" if WIDE else " Shorts"), f"Judul: {title}", "", "Deskripsi:", "```", hook, *(["", cta] if cta else []), "", " ".join(tags), "",
           f"{L['src']}:", *[f"- {u}" for u in srcs], *(["", "Foto/video:", *fotos] if fotos else []), "```", "",
-          *(["## " + " / ".join(SOC[k] for k in social), "Caption:", "```", hook, *([cta] if cta else []), " ".join(tags), "```",
+          *(["## " + " / ".join(SOC[k] for k in social), "Caption:", "```", nolink(hook), *([nolink(cta)] if cta else []), " ".join(tags[:5]), "```",
              "> Facebook: tambah 1–2 kalimat penjelasan fakta (penonton FB lebih tua, profile.md).", ""] if social else []),
           *(["## Komentar sematan", "```", cta, "```", ""] if cta else []),
           f"## {L['note']}",
           f"- {L['ai']}",
+          *(["- Video panjang: thumbnail.jpg di atas hanya frame cadangan. Buat 2–3 varian 1280×720: `python3 tools/hf/thumb.py <video> --teks \"≤3 KATA\" --objek … --varian a`, pilih satu → salin jadi `thumbnail-1280.jpg` (diunggah otomatis; uji A/B di Studio bila tersedia).",
+             "- Pengaturan: Bukan untuk anak · Pendidikan · tanpa bab manual (v1). Pasang Related Video dari Short setopik ke video ini (Studio → Shorts → Related video; tidak bisa lewat API)."] if WIDE else []),
+          *(["- Facebook diunggah **bersamaan atau lebih dulu** dari YouTube; caption FB tanpa link, ≤ 5 tagar (guidelines/upload.md)."] if social else []),
           "- Jadwal tidak bersamaan dengan channel saudara (lihat profile.md). Tanpa #fyp/#viral/#Shorts.",
           f"- Durasi {b['total']:.0f} dtk" + (" > 90 dtk: aman bila upload langsung di aplikasi/web Facebook; jangan pakai penjadwal pihak ketiga (API Reels FB maks. 90 dtk)." if b["total"] > 90 else "."),
           "- Setelah tayang: isi URL + tanggal di meta.json → channels." + ch["slug"] + ".uploads.", ""]

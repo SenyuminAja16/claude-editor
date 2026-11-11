@@ -5,7 +5,7 @@ mode dua bahasa di alat tetap ada bila EN dihidupkan lagi). Folder: `channels/<p
 pilar; nomor episode per channel di `meta.json`/`script.json` `"nomor"`). Buat dengan:
 
 ```bash
-python3 tools/new_video.py <pilar> <seri> <slug> --bahasa id|en|id,en   # contoh: dunia-negara aturan-teraneh longyearbyen --bahasa id
+python3 tools/new_video.py <pilar> <seri> <slug> --bahasa id|en|id,en   # contoh: dunia-negara fakta longyearbyen --bahasa id
 ```
 
 ## Isi folder video
@@ -101,13 +101,36 @@ lewat `THEME["skin"]` / `script.json` `"skin"`; semua temuan teknis "kulit EN" d
 - Aset dasar (font, GSAP lokal, SFX, musik, data peta) di `library/hf-base/assets/`;
   `tools/hf/init_comp.py <comp> ... --refresh-assets` menyalin ulang setelah library diperbarui.
 
-## Produksi per batch (ritme 1 video/hari)
-- Satu batch = 3 video per channel, satu per seri dalam urutan rotasi (CN → AT → TM); antrean per channel di `bank-topik.md`. Riset ketiganya sekaligus, lalu naskah,
-  lalu `tools/produce.sh --preview` ketiganya untuk review pemilik, lalu `tools/produce.sh v1 v2 v3` (render semalam).
-- Jaga **stok 6–9 video siap-upload** sebelum jadwal harian berjalan; stok < 3 = prioritaskan produksi di atas riset topik baru.
+## Video panjang 16:9 (`series/<format>.md` berisi baris `Format: 16:9`)
+
+Mesin yang sama dengan Shorts, ukuran kanvas mengikuti `script.json` → `"format": "16:9"` (1920×1080). Spesifikasi isi: `channels/dunia-negara/series/panjang.md`.
+
+- **Buat:** `python3 tools/new_video.py dunia-negara panjang <slug>` → kerangka `script.json` 16:9 dengan suara `voice_long` (Pratama), `"captions": false`, adegan berfield `babak` / `beat` / `loop`.
+- **Adegan:** semua digambar di `src_gen.py` (adegan bertipe `scenes.py` belum mendukung 16:9; build berhenti dengan pesan jelas).
+  `Turis(...)` dan `latar.L` otomatis memakai 1920×1080. Isi ≤ y 900. Mode: adegan Om Apes (Om di sepertiga kiri/kanan),
+  `k.peta(g, iso, x, y, w, h, pins)` + `k.peta_in`, `k.papan(g, items, x, y, w, h)` + `k.papan_in`, `k.foto(...)` (satu foto asli per babak).
+- **Caption:** tidak tampil di layar (label kata kunci saja); `upload_pack.py` menulis `captions.srt` per frasa untuk CC YouTube. `"captions": true` memaksa caption karaoke (54 px, y 930).
+- **Cek:** `cek_naskah.py` (loop buka/tutup, jawaban ±25/50/75%, pertanyaan < dtk 30, adegan > 12 dtk); `variasi.py` membandingkan hanya dengan video panjang sebelumnya dan mewajibkan `"misi": {"isi", "akhir"}` yang akhirnya berganti;
+  `qa_render.py` mengenali 1920×1080: durasi 600–840 dtk, **tempo visual** (perubahan/menit, metode riset ffmpeg scene > 0,15 di 144p, target ≥ 8) dan **diam terlama** (≤ 8 dtk).
+- **Tokoh (Turis Apes, gaya B):** `tools/om_flat.py` — `Aktor(u, OM, "berdiri", x, y, h)` lalu `.pose(t, {sendi: sudut})`, `.jalan(t0, dur, dx)`, `.wajah(t, eye=, mth=, brow=)`, `.kedip`, `.goyang`, `.lompat`, `.geser`; `.svg()` ke markup, `.js()` ke timeline. Barang di tangan lewat pose `bawa-l/-r`; tokoh pendukung = look lain (`KASIR`, `PEDAGANG`). Lembar karakter: `python3 tools/om_flat.py lembar out.png`.
+- **Uji mesin:** `projects/uji-16x9/` (lab 19 dtk, empat mode visual) — build, check, render, dan QA lolos 2026-11-11.
+- **Thumbnail:** `python3 tools/hf/thumb.py <video> --teks "≤3 KATA" --objek … --varian a` (rig gaya B, 1280×720) → pemilik memilih → `final/<channel>/thumbnail-1280.jpg`.
+- **Corong ke video panjang:** tanpa Short trailer khusus (pemilik 2026-11-11). Short biasa yang setopik dipasangi Related Video ke video panjangnya (manual di Studio). `status.py` menampilkan lengan uji topik.
+- **Metrik pilot:** `ambil_metrik.py --catat 48h|7d|28d` → `catat_metrik.py --ringkas` (tabel video panjang + aturan Keputusan B).
+- **Belum ada:** skema babak di `status.py`, adegan bertipe 16:9, uji suara Om Apes bersuara (jadwal hari 31–60, butuh suara pilihan pemilik).
+
+## Produksi per minggu (Turis Apes: 7 Shorts + 1 video panjang, sejak 2026-11-11)
+- Satu minggu = 7 Short dari antrean (lengan A → B → C bergilir) + 1 video panjang; video panjang 3×/minggu setelah stabil (Keputusan B lolos + stok ≥ 1 minggu terjaga 2 minggu). Satu video selesai → lapor → tunggu review pemilik → video berikutnya.
+- Jaga **stok 8–12 video siap-upload** (±1 minggu tayang: 7 Shorts + 1 panjang, `docs/tenggat.json` → `stok_target`); stok < 3 = prioritaskan produksi di atas riset topik baru.
+- Ritme lama "1 video/hari, batch 3 seri" (pilar lain sebelum rombak) tetap berlaku untuk pilar yang belum dirombak.
 - Status di `meta.json` tetap per video; antrean di `channels/<pilar>/bank-topik.md`.
 
 ## Riwayat perubahan
+- 2026-11-11 — ritme: Shorts setiap hari, panjang 1×/minggu → 3×/minggu setelah stabil (pemilik 2026-11-11: "short setiap hari dan long seminggu 1x jika sudah stabil maka 3x seminggu").
+- 2026-11-11 — Short trailer dihapus; corong = Related Video dari Short biasa yang setopik (pemilik 2026-11-11: "short trailer tidak perlu").
+- 2026-11-11 — thumbnail, trailer, metrik pilot, ritme mingguan + stok 4–6 (pemilik: "sesuaikan semua fungsi channel ini sesuai dengan hasil riset tadi").
+- 2026-11-11 — rig tokoh 2D flat `tools/om_flat.py` (pemilik memilih gaya B: "B saja").
+- 2026-11-11 — bagian "Video panjang 16:9": mesin build/latar/turis/QA/variasi/upload mendukung 1920×1080 (pemilik: "oke siapkan mesin dulu"; riset "Video panjang Turis Apes").
 - 2026-11-09 — nomor episode dihitung per channel (bukan per bahasa); folder `NNN` tetap urut per pilar (pemilik: "kenapa 007 kan reset mulai 001").
 - 2026-11-09 — `upload_pack.py`: CTA outro otomatis di deskripsi/caption + komentar sematan; sumber hanya dari bagian Klaim, maks. 15 (temuan finalisasi 001 Finlandia).
 - 2026-11-09 — pustaka adegan Turis Apes `tools/hf/turis.py` (rombak langkah 3; pemilik: "oke coba buatkan").

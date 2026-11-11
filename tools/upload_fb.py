@@ -39,7 +39,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONF = Path.home() / ".config" / "stok"
 VER = "v25.0"
 GRAPH = f"https://graph.facebook.com/{VER}"
-SCOPES = "pages_show_list,pages_read_engagement,pages_manage_posts"
+SCOPES = "pages_show_list,pages_read_engagement,pages_manage_posts,read_insights"   # read_insights: tools/ambil_metrik.py (2026-11-11)
 PORT = 8765
 REDIRECT = f"http://localhost:{PORT}/"
 WIB = ZoneInfo("Asia/Jakarta")
@@ -141,7 +141,17 @@ def page_token(slug: str) -> dict:
 def caption(fin: Path) -> str:
     t = (fin / "upload.md").read_text()
     sec = t.split("## Facebook", 1)[1].split("\n## ", 1)[0]
-    return re.search(r"```\n(.*?)```", sec, re.S).group(1).strip()
+    cap = re.search(r"```\n(.*?)```", sec, re.S).group(1).strip()
+    # tips resmi Meta (reports/Monetisasi YouTube Facebook Turis Apes.md #14): caption tanpa link, maks. 5 tagar
+    if re.search(r"https?://", cap):
+        print("⚠️  caption FB berisi link → dibuang otomatis.")
+        cap = re.sub(r"\s*https?://\S+", "", cap).strip()
+    tags = re.findall(r"(?<!\w)#\w+", cap)
+    if len(tags) > 5:
+        print(f"⚠️  {len(tags)} tagar → dipotong jadi 5.")
+        for t in tags[5:]:
+            cap = re.sub(r"\s*" + re.escape(t) + r"(?!\w)", "", cap, count=1)
+    return cap.strip()
 
 
 def duration(f: Path) -> float:

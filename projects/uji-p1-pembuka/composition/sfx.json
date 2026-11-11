@@ -1,0 +1,143 @@
+[
+ {
+  "scene": "s1",
+  "file": "steps_gravel02.mp3",
+  "at": 0.2,
+  "dur": 3.0,
+  "vol": 0.25,
+  "fade": 0.4
+ },
+ {
+  "scene": "s1",
+  "file": "pop_bubble.mp3",
+  "at": 0.3,
+  "dur": 0.5,
+  "vol": 0.5
+ },
+ {
+  "scene": "s2",
+  "file": "pop_mouth.mp3",
+  "at": 0.9,
+  "dur": 0.3,
+  "vol": 0.35
+ },
+ {
+  "scene": "s2",
+  "file": "pop_mouth.mp3",
+  "at": 1.03,
+  "dur": 0.3,
+  "vol": 0.35
+ },
+ {
+  "scene": "s2",
+  "file": "pop_mouth.mp3",
+  "at": 1.16,
+  "dur": 0.3,
+  "vol": 0.35
+ },
+ {
+  "scene": "s2",
+  "file": "pop_mouth.mp3",
+  "at": 1.29,
+  "dur": 0.3,
+  "vol": 0.35
+ },
+ {
+  "scene": "s2",
+  "file": "pop_mouth.mp3",
+  "at": 1.42,
+  "dur": 0.3,
+  "vol": 0.35
+ },
+ {
+  "scene": "s2",
+  "file": "pop_mouth.mp3",
+  "at": 1.55,
+  "dur": 0.3,
+  "vol": 0.35
+ },
+ {
+  "scene": "s2",
+  "file": "pop_mouth.mp3",
+  "at": 1.68,
+  "dur": 0.3,
+  "vol": 0.35
+ },
+ {
+  "scene": "s2",
+  "file": "pop_mouth.mp3",
+  "at": 1.81,
+  "dur": 0.3,
+  "vol": 0.35
+ },
+ {
+  "scene": "s2",
+  "file": "pop_mouth.mp3",
+  "at": 1.94,
+  "dur": 0.3,
+  "vol": 0.35
+ },
+ {
+  "scene": "s2",
+  "file": "pop_mouth.mp3",
+  "at": 2.07,
+  "dur": 0.3,
+  "vol": 0.35
+ },
+ {
+  "scene": "s2",
+  "file": "pop_mouth.mp3",
+  "at": 2.2,
+  "dur": 0.3,
+  "vol": 0.35
+ },
+ {
+  "scene": "s3a",
+  "file": "coin-drop-fs510732.mp3",
+  "at": 1.0,
+  "dur": 1.0,
+  "vol": 0.6
+ },
+ {
+  "scene": "s3b",
+  "file": "thunk.mp3",
+  "atD": 0.5,
+  "dur": 0.6,
+  "vol": 0.7
+ },
+ {
+  "scene": "s4",
+  "file": "revcym_short.mp3",
+  "at": 0,
+  "dur": 1.2,
+  "vol": 0.5
+ },
+ {
+  "scene": "s4",
+  "file": "pop_bubble.mp3",
+  "at": 0.15,
+  "dur": 0.5,
+  "vol": 0.6
+ },
+ {
+  "scene": "s5",
+  "file": "whoosh1.mp3",
+  "at": 0,
+  "dur": 0.6,
+  "vol": 0.5
+ },
+ {
+  "scene": "s6",
+  "file": "whoosh3.mp3",
+  "at": 0,
+  "dur": 0.6,
+  "vol": 0.45
+ },
+ {
+  "scene": "s6",
+  "file": "pop_bubble.mp3",
+  "atD": 0.45,
+  "dur": 0.5,
+  "vol": 0.5
+ }
+]

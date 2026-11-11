@@ -1,0 +1,130 @@
+{
+ "episode": "901",
+ "pillar": "dunia-negara",
+ "series": "panjang",
+ "format": "16:9",
+ "captions": false,
+ "country": {
+  "iso2": "zw",
+  "num": "716",
+  "lat": -17.83,
+  "lon": 31.05,
+  "name_id": "Zimbabwe",
+  "name_en": "Zimbabwe"
+ },
+ "default_voice": {
+  "id": "id-pratama"
+ },
+ "voices": {
+  "id-pratama": {
+   "engine": "elevenlabs",
+   "voice_id": "q8qwd1jY2jS3AWOBeq25",
+   "model": "eleven_turbo_v2_5",
+   "speed": 1.0,
+   "stability": 0.58,
+   "language_code": "id",
+   "context": true
+  }
+ },
+ "chrome": {
+  "kicker": false
+ },
+ "order": {
+  "id": [
+   "s1",
+   "s2",
+   "s3a",
+   "s3b",
+   "s4",
+   "s5",
+   "s6"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "s1",
+   "babak": 0,
+   "beat": "hook",
+   "klaim": [],
+   "vo": {
+    "id": "Om Apes datang ke Harare, Zimbabwe, bawa uang segerobak. Misinya cuma satu: beli roti."
+   },
+   "text": {
+    "id": ""
+   }
+  },
+  {
+   "id": "s2",
+   "babak": 0,
+   "klaim": [
+    2
+   ],
+   "vo": {
+    "id": "Harga sepotong roti? Tiga ratus miliar dolar Zimbabwe."
+   },
+   "text": {
+    "id": ""
+   }
+  },
+  {
+   "id": "s3a",
+   "babak": 0,
+   "klaim": [],
+   "vo": {
+    "id": "Om Apes masih sanggup bayar."
+   },
+   "text": {
+    "id": ""
+   }
+  },
+  {
+   "id": "s3b",
+   "babak": 0,
+   "klaim": [
+    3
+   ],
+   "vo": {
+    "id": "Masalahnya, waktu itu harga di Zimbabwe naik dua kali lipat, hampir setiap hari."
+   },
+   "text": {
+    "id": ""
+   }
+  },
+  {
+   "id": "s4",
+   "babak": 0,
+   "vo": {
+    "id": "Iya. Kurang."
+   },
+   "text": {
+    "id": ""
+   }
+  },
+  {
+   "id": "s5",
+   "babak": 0,
+   "vo": {
+    "id": "Di Indonesia, kertas sebanyak ini paling jadi bungkus gorengan."
+   },
+   "text": {
+    "id": ""
+   }
+  },
+  {
+   "id": "s6",
+   "babak": 0,
+   "beat": "janji",
+   "loop": {
+    "buka": "L1"
+   },
+   "vo": {
+    "id": "Pertanyaannya: kenapa sebuah negara bisa bikin uangnya sendiri nggak laku?"
+   },
+   "text": {
+    "id": ""
+   }
+  }
+ ],
+ "music": "at-spy-game-fs493909.mp3",
+ "gaya": "flat"
+}

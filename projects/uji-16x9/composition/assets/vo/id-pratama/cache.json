@@ -1,0 +1,6 @@
+{
+ "h00": "[\"Om Apes datang ke Zimbabwe dengan satu misi sederhana: beli roti.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_turbo_v2_5\", 1.0, 0.58, 0.75, 0.0, \"norm-17\", \"id\", \"ctx\", null, \"Tapi kenapa sebuah negara bisa mencetak uang seratus triliun, dan tetap miskin?\"]",
+ "s01": "[\"Tapi kenapa sebuah negara bisa mencetak uang seratus triliun, dan tetap miskin?\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_turbo_v2_5\", 1.0, 0.58, 0.75, 0.0, \"norm-17\", \"id\", \"ctx\", \"Om Apes datang ke Zimbabwe dengan satu misi sederhana: beli roti.\", \"Ada tiga hal yang bikin harga roti naik dua kali lipat setiap hari.\"]",
+ "s02": "[\"Ada tiga hal yang bikin harga roti naik dua kali lipat setiap hari.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_turbo_v2_5\", 1.0, 0.58, 0.75, 0.0, \"norm-17\", \"id\", \"ctx\", \"Tapi kenapa sebuah negara bisa mencetak uang seratus triliun, dan tetap miskin?\", \"Dan dompet Om Apes jadi saksi pertamanya.\"]",
+ "x01": "[\"Dan dompet Om Apes jadi saksi pertamanya.\", null, \"elevenlabs\", \"q8qwd1jY2jS3AWOBeq25\", \"eleven_turbo_v2_5\", 1.0, 0.58, 0.75, 0.0, \"norm-17\", \"id\", \"ctx\", \"Ada tiga hal yang bikin harga roti naik dua kali lipat setiap hari.\", null]"
+}

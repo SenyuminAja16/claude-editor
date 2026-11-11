@@ -2,7 +2,7 @@
   "id": "001-finlandia-tilang-gaji",
   "pillar": "dunia-negara",
   "series": "fakta",
-  "status": "siap-upload",
+  "status": "tayang",
   "bahasa": [
     "id"
   ],
@@ -87,8 +87,14 @@
       "date": "2026-11-09",
       "status": "siap-upload",
       "note": "Facebook API (video) 1119264037617499, jadwal 2026-11-10 18:00 WIB"
+    },
+    {
+      "date": "2026-11-11",
+      "status": "tayang",
+      "note": "terjadwal tayang 2026-11-10 (YouTube + Facebook)"
     }
   ],
   "kode_topik": "AT (eks-EN 002, topik ulang dari 005)",
-  "topik": "Di Finlandia denda ngebut dihitung dari gaji tanpa batas atas (Rp2,4 miliar untuk satu pengusaha), sementara gaji UMR justru kena minimum."
+  "topik": "Di Finlandia denda ngebut dihitung dari gaji tanpa batas atas (Rp2,4 miliar untuk satu pengusaha), sementara gaji UMR justru kena minimum.",
+  "lengan": "A"
 }

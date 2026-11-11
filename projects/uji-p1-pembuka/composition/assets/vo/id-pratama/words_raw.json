@@ -1,0 +1,321 @@
+{
+ "s1": [
+  {
+   "text": "Om",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "text": "Apes",
+   "start": 0.209,
+   "end": 0.395
+  },
+  {
+   "text": "datang",
+   "start": 0.453,
+   "end": 0.673
+  },
+  {
+   "text": "ke",
+   "start": 0.697,
+   "end": 0.743
+  },
+  {
+   "text": "Harare,",
+   "start": 0.801,
+   "end": 1.231
+  },
+  {
+   "text": "Zimbabwe,",
+   "start": 1.277,
+   "end": 1.927
+  },
+  {
+   "text": "bawa",
+   "start": 2.02,
+   "end": 2.276
+  },
+  {
+   "text": "uang",
+   "start": 2.357,
+   "end": 2.543
+  },
+  {
+   "text": "segerobak.",
+   "start": 2.589,
+   "end": 3.204
+  },
+  {
+   "text": "Misinya",
+   "start": 3.715,
+   "end": 4.029
+  },
+  {
+   "text": "cuma",
+   "start": 4.063,
+   "end": 4.226
+  },
+  {
+   "text": "satu:",
+   "start": 4.261,
+   "end": 4.772
+  },
+  {
+   "text": "beli",
+   "start": 4.888,
+   "end": 5.027
+  },
+  {
+   "text": "roti.",
+   "start": 5.074,
+   "end": 5.712
+  }
+ ],
+ "s2": [
+  {
+   "text": "Harga",
+   "start": 0.0,
+   "end": 0.302
+  },
+  {
+   "text": "sepotong",
+   "start": 0.337,
+   "end": 0.65
+  },
+  {
+   "text": "roti?",
+   "start": 0.673,
+   "end": 1.091
+  },
+  {
+   "text": "Tiga",
+   "start": 1.207,
+   "end": 1.498
+  },
+  {
+   "text": "ratus",
+   "start": 1.533,
+   "end": 1.776
+  },
+  {
+   "text": "miliar",
+   "start": 1.834,
+   "end": 2.055
+  },
+  {
+   "text": "dolar",
+   "start": 2.09,
+   "end": 2.322
+  },
+  {
+   "text": "Zimbabwe.",
+   "start": 2.357,
+   "end": 3.158
+  }
+ ],
+ "s3a": [
+  {
+   "text": "Om",
+   "start": 0.0,
+   "end": 0.174
+  },
+  {
+   "text": "Apes",
+   "start": 0.244,
+   "end": 0.441
+  },
+  {
+   "text": "masih",
+   "start": 0.499,
+   "end": 0.685
+  },
+  {
+   "text": "sanggup",
+   "start": 0.708,
+   "end": 0.975
+  },
+  {
+   "text": "bayar.",
+   "start": 1.022,
+   "end": 1.765
+  }
+ ],
+ "s3b": [
+  {
+   "text": "Masalahnya,",
+   "start": 0.0,
+   "end": 0.743
+  },
+  {
+   "text": "waktu",
+   "start": 1.068,
+   "end": 1.324
+  },
+  {
+   "text": "itu",
+   "start": 1.382,
+   "end": 1.556
+  },
+  {
+   "text": "harga",
+   "start": 1.625,
+   "end": 1.881
+  },
+  {
+   "text": "di",
+   "start": 1.927,
+   "end": 1.985
+  },
+  {
+   "text": "Zimbabwe",
+   "start": 2.032,
+   "end": 2.461
+  },
+  {
+   "text": "naik",
+   "start": 2.531,
+   "end": 2.74
+  },
+  {
+   "text": "dua",
+   "start": 2.81,
+   "end": 2.961
+  },
+  {
+   "text": "kali",
+   "start": 2.995,
+   "end": 3.146
+  },
+  {
+   "text": "lipat,",
+   "start": 3.193,
+   "end": 3.611
+  },
+  {
+   "text": "hampir",
+   "start": 3.727,
+   "end": 4.168
+  },
+  {
+   "text": "setiap",
+   "start": 4.226,
+   "end": 4.516
+  },
+  {
+   "text": "hari.",
+   "start": 4.574,
+   "end": 5.108
+  }
+ ],
+ "s4": [
+  {
+   "text": "Iya.",
+   "start": 0.0,
+   "end": 0.406
+  },
+  {
+   "text": "Kurang.",
+   "start": 0.615,
+   "end": 1.486
+  }
+ ],
+ "s5": [
+  {
+   "text": "Di",
+   "start": 0.0,
+   "end": 0.116
+  },
+  {
+   "text": "Indonesia,",
+   "start": 0.151,
+   "end": 0.72
+  },
+  {
+   "text": "kertas",
+   "start": 0.801,
+   "end": 1.115
+  },
+  {
+   "text": "sebanyak",
+   "start": 1.138,
+   "end": 1.474
+  },
+  {
+   "text": "ini",
+   "start": 1.533,
+   "end": 1.776
+  },
+  {
+   "text": "paling",
+   "start": 2.101,
+   "end": 2.392
+  },
+  {
+   "text": "jadi",
+   "start": 2.415,
+   "end": 2.577
+  },
+  {
+   "text": "bungkus",
+   "start": 2.624,
+   "end": 2.937
+  },
+  {
+   "text": "gorengan.",
+   "start": 2.995,
+   "end": 3.855
+  }
+ ],
+ "s6": [
+  {
+   "text": "Pertanyaannya:",
+   "start": 0.0,
+   "end": 0.813
+  },
+  {
+   "text": "kenapa",
+   "start": 1.138,
+   "end": 1.44
+  },
+  {
+   "text": "sebuah",
+   "start": 1.474,
+   "end": 1.683
+  },
+  {
+   "text": "negara",
+   "start": 1.707,
+   "end": 1.962
+  },
+  {
+   "text": "bisa",
+   "start": 2.009,
+   "end": 2.218
+  },
+  {
+   "text": "bikin",
+   "start": 2.264,
+   "end": 2.473
+  },
+  {
+   "text": "uangnya",
+   "start": 2.543,
+   "end": 2.752
+  },
+  {
+   "text": "sendiri",
+   "start": 2.786,
+   "end": 3.1
+  },
+  {
+   "text": "nggak",
+   "start": 3.123,
+   "end": 3.297
+  },
+  {
+   "text": "laku?",
+   "start": 3.32,
+   "end": 3.947
+  }
+ ]
+}

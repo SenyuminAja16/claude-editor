@@ -1,0 +1,400 @@
+{
+  "episode": "002",
+  "pillar": "dunia-negara",
+  "series": "fakta",
+  "country": {
+    "iso2": "zw",
+    "num": "716",
+    "lat": -17.83,
+    "lon": 31.05,
+    "name_id": "Zimbabwe",
+    "name_en": "Zimbabwe"
+  },
+  "default_voice": {
+    "id": "id-pratama"
+  },
+  "voices": {
+    "id-pratama": {
+      "engine": "elevenlabs",
+      "voice_id": "q8qwd1jY2jS3AWOBeq25",
+      "model": "eleven_multilingual_v2",
+      "speed": 1.05
+    }
+  },
+  "order": {
+    "id": [
+      "h00",
+      "h01",
+      "s01",
+      "g01",
+      "s02",
+      "s03",
+      "s04",
+      "s05",
+      "s06",
+      "s06b",
+      "s06c",
+      "s07",
+      "s08",
+      "s08b",
+      "s09",
+      "s09b",
+      "s11",
+      "s12",
+      "s12b",
+      "s13",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "beat": "hook",
+      "dur": 4.0,
+      "vo": {
+        "id": "Tahukah kamu, di Zimbabwe pernah ada uang kertas seratus triliun dolar?"
+      },
+      "text": {
+        "id": "100 TRILIUN DOLAR",
+        "emph_id": "BENERAN ADA",
+        "src_id": "Time, 2009"
+      },
+      "klaim": [
+        1
+      ],
+      "visual": "FOTO ASLI uang 100 triliun (berlisensi); Om Apes memegangnya, nol memanjang keluar layar, mata membesar.",
+      "lang": "id"
+    },
+    {
+      "id": "h01",
+      "beat": "hook",
+      "dur": 3.0,
+      "vo": {
+        "id": "Harga barangnya naik dua kali lipat, hampir tiap hari."
+      },
+      "text": {
+        "id": "Harga barang",
+        "emph_id": "2× SEHARI"
+      },
+      "klaim": [
+        3
+      ],
+      "visual": "Label harga di etalase berganti cepat; Om Apes melongo."
+    },
+    {
+      "id": "s01",
+      "beat": "janji",
+      "dur": 3.5,
+      "vo": {
+        "id": "Kok bisa? Bukannya kalau uangnya banyak, semua jadi kaya?"
+      },
+      "text": {
+        "id": "Uang banyak =",
+        "emph_id": "KAYA?"
+      },
+      "klaim": "pertanyaan",
+      "visual": "Om Apes membayangkan dirinya mandi uang; tanda tanya besar."
+    },
+    {
+      "id": "g01",
+      "beat": "kira",
+      "dur": 5.5,
+      "vo": {
+        "id": "Om Apes juga mikir begitu. Tahun 2008, dia terbang ke Harare, ibu kota Zimbabwe."
+      },
+      "text": {
+        "id": "Harare,",
+        "emph_id": "IBU KOTA ZIMBABWE"
+      },
+      "klaim": [
+        3
+      ],
+      "visual": "",
+      "say": {
+        "id": "Om Apes juga mikir begitu. Tahun dua ribu delapan, dia terbang ke Harare, ibu kota Zimbabwe."
+      }
+    },
+    {
+      "id": "s02",
+      "beat": "kira",
+      "dur": 4.0,
+      "vo": {
+        "id": "Tabungannya ditukar ke dolar Zimbabwe. Jumlahnya langsung jadi miliaran."
+      },
+      "text": {
+        "id": "Tabungan jadi",
+        "emph_id": "MILIARAN"
+      },
+      "klaim": "transisi",
+      "visual": "Om Apes menerima setumpuk uang di loket penukaran, mata berbinar."
+    },
+    {
+      "id": "s03",
+      "beat": "tapi",
+      "dur": 4.5,
+      "vo": {
+        "id": "Besoknya, harga roti sudah dua kali lipat. Lusa, dua kali lipat lagi."
+      },
+      "text": {
+        "id": "Roti:",
+        "emph_id": "2× LAGI"
+      },
+      "klaim": [
+        3
+      ],
+      "visual": "Om Apes di toko roti; label harga roti berganti dua kali, nolnya bertambah."
+    },
+    {
+      "id": "s04",
+      "beat": "tapi",
+      "dur": 4.5,
+      "vo": {
+        "id": "Seminggu kemudian, tabungan miliaran itu tinggal cukup buat beberapa kali belanja."
+      },
+      "text": {
+        "id": "Seminggu kemudian:",
+        "emph_id": "TINGGAL SECUIL"
+      },
+      "klaim": [
+        3
+      ],
+      "visual": "Tumpukan uang Om Apes sama tebalnya, tapi label harga di sekelilingnya membesar; wajah Om Apes pucat."
+    },
+    {
+      "id": "s05",
+      "beat": "maka",
+      "dur": 3.5,
+      "vo": {
+        "id": "Soalnya, bank sentral Zimbabwe mencetak uang terus."
+      },
+      "text": {
+        "id": "Uang",
+        "emph_id": "DICETAK TERUS"
+      },
+      "klaim": [
+        5
+      ],
+      "visual": "Mesin cetak memuntahkan uang; di sebelahnya rak barang tetap sama."
+    },
+    {
+      "id": "s06",
+      "beat": "maka",
+      "dur": 4.0,
+      "vo": {
+        "id": "Gampangnya begini. Uang itu cuma kertas buat ditukar dengan barang."
+      },
+      "text": {
+        "id": "Uang =",
+        "emph_id": "KERTAS PENUKAR"
+      },
+      "klaim": "transisi",
+      "visual": "Papan tulis gaya kelas SD: selembar uang ↔ satu roti, panah tukar. Om Apes duduk di bangku murid."
+    },
+    {
+      "id": "s06b",
+      "beat": "maka",
+      "dur": 5.5,
+      "vo": {
+        "id": "Kalau kertasnya makin banyak, tapi barangnya segitu-gitu aja, satu barang butuh kertas makin banyak."
+      },
+      "text": {
+        "id": "Kertas nambah, barang tetap →",
+        "emph_id": "BUTUH LEBIH BANYAK"
+      },
+      "klaim": [
+        5
+      ],
+      "visual": "Di papan tulis: satu roti tetap, tumpukan uang di sisi lain makin tinggi untuk menukarnya."
+    },
+    {
+      "id": "s06c",
+      "beat": "maka",
+      "dur": 3.5,
+      "vo": {
+        "id": "Itu namanya inflasi. Harga naik, nilai uang turun."
+      },
+      "text": {
+        "id": "INFLASI:",
+        "emph_id": "HARGA ↑ NILAI UANG ↓"
+      },
+      "klaim": [
+        5
+      ],
+      "visual": "Kata INFLASI ditulis kapur; panah harga naik, panah nilai uang turun. Om Apes mencatat."
+    },
+    {
+      "id": "s07",
+      "beat": "maka",
+      "dur": 5.0,
+      "vo": {
+        "id": "Di Zimbabwe, uangnya dicetak tiap hari. Separah apa? Sepotong roti tiga ratus miliar dolar."
+      },
+      "text": {
+        "id": "Sepotong roti:",
+        "emph_id": "300 MILIAR"
+      },
+      "klaim": [
+        2
+      ],
+      "visual": "Roti tawar dengan label 300.000.000.000; Om Apes mengunyah pelan, ngeri."
+    },
+    {
+      "id": "s08",
+      "beat": "maka",
+      "dur": 3.5,
+      "vo": {
+        "id": "Angkanya sampai kepanjangan, kalkulator pun nggak muat."
+      },
+      "text": {
+        "id": "Kalkulator",
+        "emph_id": "NGGAK MUAT"
+      },
+      "klaim": [
+        6
+      ],
+      "visual": "Kalkulator penuh angka nol, angkanya tumpah keluar layar; Om Apes garuk kepala."
+    },
+    {
+      "id": "s08b",
+      "beat": "maka",
+      "dur": 4.0,
+      "vo": {
+        "id": "Jadi pemerintah bikin uang baru, nolnya dibuang biar pendek lagi."
+      },
+      "text": {
+        "id": "Uang baru,",
+        "emph_id": "NOL DIBUANG"
+      },
+      "klaim": [
+        6
+      ],
+      "visual": "Uang lama berderet nol → uang baru dengan angka pendek; nol-nol jatuh ke tempat sampah."
+    },
+    {
+      "id": "s09",
+      "beat": "twist",
+      "dur": 4.5,
+      "vo": {
+        "id": "Tapi uangnya masih dicetak terus. Harga naik lagi, nolnya nambah lagi."
+      },
+      "text": {
+        "id": "Nolnya",
+        "emph_id": "NAMBAH LAGI"
+      },
+      "klaim": [
+        5,
+        6
+      ],
+      "visual": "Mesin cetak berputar lagi; nol bermunculan satu per satu di uang baru."
+    },
+    {
+      "id": "s09b",
+      "beat": "twist",
+      "dur": 3.5,
+      "vo": {
+        "id": "Sampai akhirnya, keluar uang seratus triliun dolar."
+      },
+      "text": {
+        "id": "Uang",
+        "emph_id": "100 TRILIUN"
+      },
+      "klaim": [
+        1
+      ],
+      "visual": "Foto/ilustrasi uang 100 triliun; nol dihitung satu-satu di layar."
+    },
+    {
+      "id": "s11",
+      "beat": "jawaban",
+      "dur": 5.0,
+      "vo": {
+        "id": "Uangnya sudah nggak ada harganya. Warga berhenti memakainya, dan belanja pakai dolar Amerika."
+      },
+      "text": {
+        "id": "Belanja pakai",
+        "emph_id": "DOLAR AS"
+      },
+      "klaim": [
+        4
+      ],
+      "visual": "Kasir menggeleng ke uang Zimbabwe; pembeli menyodorkan lembar dolar AS dan diterima."
+    },
+    {
+      "id": "s12",
+      "beat": "jawaban",
+      "dur": 3.0,
+      "vo": {
+        "id": "Om Apes pulang bawa selembar uang seratus triliun."
+      },
+      "text": {
+        "id": "Oleh-oleh:",
+        "emph_id": "100 TRILIUN"
+      },
+      "klaim": "transisi",
+      "visual": "Om Apes di bandara memegang selembar uang 100 triliun."
+    },
+    {
+      "id": "s12b",
+      "beat": "jawaban",
+      "dur": 4.0,
+      "vo": {
+        "id": "Sekarang, uang itu cuma dicari kolektor buat dipajang, bukan buat belanja."
+      },
+      "text": {
+        "id": "Buat dipajang,",
+        "emph_id": "BUKAN BELANJA"
+      },
+      "klaim": [
+        8
+      ],
+      "visual": "Uang 100 triliun di dalam bingkai di dinding rumah Om Apes; senyum getir."
+    },
+    {
+      "id": "s13",
+      "beat": "bekal",
+      "dur": 4.0,
+      "vo": {
+        "id": "Jadi, cetak uang terus nggak bikin kaya. Yang naik cuma harga."
+      },
+      "text": {
+        "id": "Cetak uang ≠",
+        "emph_id": "KAYA"
+      },
+      "klaim": [
+        5
+      ],
+      "visual": "Mesin cetak berhenti; panah harga naik; Om Apes mengangguk lesu."
+    },
+    {
+      "id": "x01",
+      "beat": "cta",
+      "dur": 5,
+      "vo": {
+        "id": "Harga apa yang paling cepat naik di Indonesia? Tulis di komentar."
+      },
+      "text": {
+        "id": "Harga apa paling cepat naik?"
+      },
+      "klaim": "cta"
+    }
+  ],
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "002"
+  },
+  "hook_bank": {
+    "id": "TA-11"
+  },
+  "brand": {
+    "id": {
+      "kicker": "📍 ZIMBABWE"
+    }
+  },
+  "chrome": {
+    "kicker": false
+  },
+  "gaya": "bebas",
+  "nasib": "sial — tabungan hangus"
+}

@@ -35,7 +35,7 @@ Konflik dengan lapisan lain → sesuaikan juga file yang bertentangan (jangan bi
 ## 3b. Perbarui skill (wajib bila menyentuh cara kerja)
 Permintaan pemilik 2026-11-07: setiap masukan & evaluasi selama produksi membuat skill terkait makin baik.
 - Petakan masukan ke skill tahapnya (topik → `/cari-topik`, sumber/fakta → `/riset-topik`, hook/nada/durasi → `/naskah`,
-  angka/pola menang → `/evaluasi`, reviu → `/reviu-ustaz`, ritme batch → `/batch`). Satu masukan bisa menyentuh panduan **dan** skill.
+  angka/pola menang → `/evaluasi`, reviu → `/reviu-ustaz`, ritme batch → `/batch`, upload/jadwal/platform → `/upload`). Satu masukan bisa menyentuh panduan **dan** skill.
 - Ubah langkahnya di tempat (bukan menumpuk catatan di bawah), jaga SKILL.md tetap ringkas; hapus langkah yang terbukti tak berguna.
 - Pelajaran yang ditemukan agen sendiri (kesalahan, langkah terlewat, kerja manual berulang) juga masuk, walau pemilik tidak memintanya.
 - Bila aturan bisa dicek mesin → tambahkan ke `cek_naskah.py` / `cek_kepatuhan.py` (+ `kepatuhan-cek.json`) / `cek_sumber.py`.
@@ -45,6 +45,7 @@ Permintaan pemilik 2026-11-07: setiap masukan & evaluasi selama produksi membuat
 Satu-dua kalimat: dicatat di mana, dinaikkan ke mana (panduan **dan** skill), dan apa yang berubah untuk video berikutnya.
 
 ## Riwayat perubahan
+- 2026-11-09 — peta skill ditambah `/upload` (pemilik: "feedbacknya juga sudah diterapkan ke skill yang bersangkutan?").
 - 2026-11-09 — fokus channel ID, EN diarsip (pemilik: "saya akan befokus kepada channel indonesia saja").
 - 2026-11-07 — langkah 3b "Perbarui skill" + lapisan cara kerja agen (pemilik: skill terkait terus di-update dari masukan/evaluasi).
 - 2026-11-07 — dibuat (permintaan pemilik: optimasi skill).

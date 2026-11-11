@@ -11,20 +11,39 @@ Pakai di src_gen.py:
 Aturan yang sudah ditanam (guidelines/visual.md):
 - judul + kata kunci + sumber satu blok `.head` (judul boleh 2 baris, sumber 28 px);
 - hook=True → teks sudah tampil di frame 0, hanya "punch" skala;
-- isi adegan berakhir ≤ y 1265 (caption mulai y 1280) — tanggung jawab penulis SVG;
+- isi adegan berakhir ≤ y 1265 (caption mulai y 1280) — tanggung jawab penulis SVG; 16:9 (`Kit(c, fmt="16:9")`, kanvas 1920×1080): isi ≤ y 900, caption y 930–1030;
 - semua animasi berhingga (repeat terbatas), fade-out 0,2 dtk di akhir;
 - JANGAN animasikan (x/y/rotation) elemen SVG yang punya atribut `transform` — GSAP menimpanya dan elemen
   terlempar (005 sekop). Pola aman: `<g transform="translate(..) rotate(..)"><g id="anim">…</g></g>` (semua helper Kit begini).
 Placeholder build: {{T}} {{EMPH}} {{SRC}} {{D}} {{PELANCONG ...}} {{FLAG ...}} {{ICON ...}}.
 """
-import pathlib
+import json, pathlib
+
+FORMATS = {"9:16": (1080, 1920), "16:9": (1920, 1080)}   # script.json "format" (default 9:16 = Shorts)
+
+
+def fmt_size(fmt):
+    return FORMATS.get(fmt or "9:16", FORMATS["9:16"])
+
+
+def comp_format(comp_dir):
+    """Baca "format" dari <comp>/script.json (ada di folder composition)."""
+    f = pathlib.Path(comp_dir) / "script.json"
+    return json.loads(f.read_text()).get("format", "9:16") if f.exists() else "9:16"
 
 
 class Kit:
-    def __init__(self, c):
+    def __init__(self, c, fmt=None):
         self.c = {"ink": "#14213D", "accent": "#D62828", "hi": "#FFC93C", "card": "#FFFFFF",
                   "good": "#2A9D8F", "muted": "#9AA5B1", **c}
         self.S = {}
+        self.fmt = fmt or "9:16"
+        self.W, self.H = fmt_size(self.fmt)
+        try:   # kotak cat latar ikut ukuran kanvas
+            from latar import L
+            L.size(self.W, self.H)
+        except ImportError:
+            pass
 
     # ---------- animasi ----------
     @staticmethod
@@ -111,8 +130,9 @@ class Kit:
         return f'tl.fromTo("#{g}-eye", {{ scaleY: 1, transformOrigin: "50% 50%" }}, {{ scaleY: 0.1, duration: 0.08, yoyo: true, repeat: 1 }}, {at});'
 
     # ---------- adegan ----------
-    def scene(self, sid, svg, divs="", js="", css="", hook=False, src=None):
-        """src=True → baris sumber {{SRC}} di bawah judul (default: otomatis bila teks punya src_id — tulis divs sendiri bila perlu)."""
+    def scene(self, sid, svg, divs="", js="", css="", hook=False, src=None, head=True):
+        """head=False → tanpa blok judul (adegan layar penuh gaya bebas, mis. Turis Apes sejak 002; label sendiri lewat divs).
+        src=True → baris sumber {{SRC}} di bawah judul (default: otomatis bila teks punya src_id — tulis divs sendiri bila perlu)."""
         c = self.c
         if src:
             divs = '<div class="src">{{SRC}}</div>' + divs
@@ -120,25 +140,29 @@ class Kit:
                     if hook else
                     f'tl.fromTo("#{sid}-t", {{ opacity: 0, y: 24 }}, {{ opacity: 1, y: 0, duration: 0.3, ease: "back.out(2)" }}, 0);\n      '
                     f'tl.fromTo("#{sid}-e", {{ opacity: 0, scale: 0.5, transformOrigin: "0% 60%" }}, {{ opacity: 1, scale: 1, duration: 0.3, ease: "back.out(3)" }}, 0.45);')
+        if not head:
+            title_in = ""
         if isinstance(js, (list, tuple)):
             js = "\n      ".join(js)
+        head_div = (f'<div class="head"><div class="ttl" id="{sid}-t">{{{{T}}}} <span class="emph" id="{sid}-e">{{{{EMPH}}}}</span></div>{divs}</div>'
+                    if head else divs)
         return f'''<template>
   <style>
     #root {{ position: absolute; inset: 0; overflow: hidden; }}
     .stage {{ position: absolute; inset: 0; }}
     .art {{ position: absolute; inset: 0; width: 100%; height: 100%; }}
-    .head {{ position: absolute; left: 80px; right: 140px; top: 316px; }}
+    .head {{ position: absolute; left: {80 if self.W < self.H else 140}px; right: {140 if self.W < self.H else 640}px; top: {316 if self.W < self.H else 110}px; }}
     .ttl {{ font: 800 78px/1.05 var(--font); color: var(--title); letter-spacing: -0.02em; }}
     .emph {{ color: {c["accent"]}; display: inline-block; }}
     .src {{ margin-top: 10px; font: 700 28px/1.2 var(--mono); color: var(--title); opacity: 0.75; }}
 {css}
   </style>
-  <div id="root" data-composition-id="{sid}" data-width="1080" data-height="1920">
+  <div id="root" data-composition-id="{sid}" data-width="{self.W}" data-height="{self.H}">
     <div class="stage" id="{sid}-stage">
-      <svg class="art" viewBox="0 0 1080 1920">
+      <svg class="art" viewBox="0 0 {self.W} {self.H}">
 {svg}
       </svg>
-      <div class="head"><div class="ttl" id="{sid}-t">{{{{T}}}} <span class="emph" id="{sid}-e">{{{{EMPH}}}}</span></div>{divs}</div>
+      {head_div}
     </div>
   </div>
   <script>

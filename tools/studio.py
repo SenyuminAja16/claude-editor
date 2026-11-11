@@ -70,6 +70,22 @@ def series_duration(pilar, seri):
     return DUR_DEFAULT
 
 
+def series_rules(pilar, seri):
+    """Aturan struktur per seri dari series/<seri>.md (opsional, 2026-11-11 format v2):
+    'Batas keras N dtk' · 'Maks N kata' · 'Jawaban maks N%' · 'Urutan beat: a → b → …' · 'CTA bersuara: tidak' · 'Format: 16:9' (baris sendiri)."""
+    f = CH / pilar / "series" / f"{seri}.md"
+    t = f.read_text() if f.exists() else ""
+    r = {}
+    if m := re.search(r"Batas keras\s*:?\s*(\d+)\s*dtk", t): r["max"] = int(m.group(1))
+    if m := re.search(r"Maks\.?\s*(\d+)\s*kata", t): r["kata"] = int(m.group(1))
+    if m := re.search(r"Jawaban maks\.?\s*(\d+)\s*%", t): r["jawaban"] = int(m.group(1)) / 100
+    if m := re.search(r"Urutan beat\s*:\s*([a-z →>-]+)", t):
+        r["urutan"] = [x for x in re.split(r"\s*(?:→|->)\s*", m.group(1).strip()) if x]
+    if re.search(r"CTA bersuara\s*:\s*tidak", t, re.I): r["cta"] = False
+    if m := re.search(r"^Format\s*:\s*(16:9|9:16)\s*$", t, re.M): r["format"] = m.group(1)
+    return r
+
+
 def vo_scenes(cfg, lang):
     return [s for s in cfg.get("scenes", []) if s.get("lang", lang) == lang and L(s.get("vo", {}), lang)]
 
