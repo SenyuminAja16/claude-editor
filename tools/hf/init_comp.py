@@ -36,7 +36,7 @@ def channel_voices(pillar, long=False):
     default = "id-ardi"
     for p in sorted((REPO / "channels" / pillar).glob("*/channel.json")):
         c = json.loads(p.read_text()); v = (c.get("voice_long") if long else None) or c.get("voice") or {}
-        if v.get("engine") != "elevenlabs": continue
+        if v.get("engine") != "elevenlabs" or not v.get("voice_id"): continue   # suara belum dipilih (channel baru) → Edge
         key = "en" if c["language"] == "en" else f"id-{v['name'].lower()}"
         voices.pop("id-ardi" if key != "en" else "en", None)
         voices[key] = {k: v[k] for k in ("engine", "voice_id", "model", "speed", "stability", "language_code", "context", "ucapan") if k in v}

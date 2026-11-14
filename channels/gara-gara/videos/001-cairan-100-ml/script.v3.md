@@ -1,0 +1,53 @@
+# Naskah ID — Gara-Gara (nama kerja) — 001 Kenapa cairan di kabin pesawat dibatasi 100 ml?
+
+Riset: `research.md` (nomor klaim di kolom terakhir). **Versi 3 (2026-11-12): tokoh berada di dalam kejadian penyebabnya** (pemilik: "maksudnya tokohnya ada di kejadian penyebabnya").
+Tokoh: **Rafi**, tokoh rekaan, petugas pemeriksaan keamanan (screener) di Heathrow sejak 2004; bom cair itu akan lewat di mesinnya. 2025: bertugas di Bandara Dublin, bandara pertama yang mencabut batas 100 ml dengan pemindai CT.
+Kejadian, tanggal, dan aturan nyata; yang dialami Rafi adalah dramatisasi dari fakta bersumber. Teks kecil di awal: "Rafi tokoh rekaan. Kejadian dan aturannya nyata."
+Versi lama: `script.v1.md` (uraian), `script.v2.md` (Rafi sebagai penumpang). Short dibuat terpisah dengan konsepnya sendiri.
+
+## A. Video panjang (16:9, target 8–10 menit)
+
+| # | Beat | Narasi | Visual / teks layar | Klaim |
+|---|---|---|---|---|
+| 1 | sekarang | Setiap botol yang kamu buang di pemeriksaan bandara pernah lewat di depan orang seperti Rafi. Dia yang duduk di belakang layar sinar-X. Dia yang memutuskan tasmu lolos atau tidak. | Pos pemeriksaan hari ini; Rafi (40-an) di belakang layar. Teks kecil: "Rafi tokoh rekaan. Kejadian dan aturannya nyata." | 1 |
+| 2 | sekarang | Dan di tahun 2006, Rafi adalah orang yang seharusnya menangkap bom itu. Masalahnya, dia tahu dia tidak akan bisa. | Rafi muda, layar sinar-X 2006; wajah tegang. | 9 |
+| 3 | kejadian | Heathrow, musim panas 2006. Rafi dua puluh enam tahun, dua tahun jadi petugas pemeriksaan. Tiap shift, ribuan tas lewat di layarnya. Pisau, gunting, korek: dia hafal bentuknya. Botol minuman? Dia tidak pernah melihatnya dua kali. | Layar sinar-X: tas demi tas; ikon pisau menyala, botol lewat tanpa tanda. | 9 |
+| 4 | kejadian | Di layar itu, sebotol soda cuma bayangan abu-abu. Sama seperti sebotol air. Sama seperti sebotol apa pun. | Bayangan abu-abu botol. | 9 |
+| 5 | kejadian | Yang Rafi tidak tahu: beberapa kilometer dari bandaranya, di sebuah flat di London, sekelompok orang sedang menyiapkan botol soda yang isinya bukan soda. | Flat gelap; botol soda oranye di meja; tanpa wajah, tanpa resep. | 4, 6 |
+| 6 | kejadian | Cairan peledak, diwarnai bubuk minuman supaya mirip aslinya. Rencananya dibawa lewat pemeriksaan seperti botol biasa, dirakit di toilet pesawat, diledakkan di udara. | Botol oranye; siluet toilet pesawat. | 4, 6 |
+| 7 | kejadian | Sasarannya: tujuh pesawat. Ke New York, Washington, Chicago, San Francisco, Toronto, Montreal. Lepas landas dalam rentang dua setengah jam. Semuanya dari Heathrow. Semuanya lewat pos pemeriksaan seperti pos Rafi. | Peta Atlantik, tujuh garis dari Heathrow; sorot pos pemeriksaan. | 4 |
+| 8 | kejadian | Kalau berhasil, perkiraannya sekitar dua ribu orang. Dan botol-botol itu akan lewat di layar Rafi sebagai bayangan abu-abu, dan Rafi akan melambaikan tangan: silakan. | Bayangan abu-abu lewat; tangan melambai "lolos". Angka ±2.000 pudar. | 5, 9 |
+| 9 | kejadian | Dini hari, 9 Agustus 2006. Polisi bergerak serentak di London, Birmingham, dan High Wycombe. Dua puluh empat orang ditangkap. Polisi bergerak lebih cepat dari rencana: mereka khawatir kelompok itu tinggal beberapa hari dari beraksi. | Peta Inggris, tiga titik; angka 24; kalender hari-hari dicoret. | 3, 20 |
+| 10 | kejadian | Pukul empat pagi, 10 Agustus. Rafi masuk shift. Supervisornya sudah menunggu di ruang briefing, dengan wajah orang yang belum tidur. "Mulai hari ini, tidak ada tas kabin. Tidak ada cairan. Tidak ada apa pun." | Ruang briefing; supervisor lelah; teks "NO HAND LUGGAGE". | 12 |
+| 11 | kejadian | Rafi bertanya hal yang akan ditanyakan jutaan orang setelahnya: "Kenapa semua cairan? Kenapa bukan cuma yang mencurigakan?" | Rafi mengangkat tangan. | 9 |
+| 12 | salah | Supervisornya tidak menjawab. Dia mengambil dua botol dari meja: air mineral, dan satu botol lagi. Dia meletakkannya di ban berjalan. Rafi duduk di layar. Dua bayangan abu-abu. Sama persis. | Dua botol di ban berjalan; layar: dua bayangan identik. | 9 |
+| 13 | salah | "Mesin ini cuma melihat seberapa padat sesuatu," kata supervisornya. "Air dan bahan peledak cair, bagi mesin ini, sama." Rafi memperbesar gambarnya. Tetap sama. Dia memperbesar lagi. Tetap sama. | Rafi memperbesar gambar berkali-kali. | 9 |
+| 14 | salah | Dua tahun dia duduk di depan layar itu. Dua tahun dia melambaikan tangan untuk setiap botol. Baru pagi itu dia tahu: mesinnya buta. Bukan dia yang kurang teliti. Mesinnya memang tidak bisa melihat. | Close-up Rafi; refleksi layar di matanya. | 9 |
+| 15 | salah | "Jadi kalau kita tidak bisa melihat bedanya," kata supervisornya, "kita tidak bisa memilih mana yang boleh. Semua keluar." Itulah detik aturan ini lahir. Bukan dari bomnya. Dari mesin yang buta terhadap cairan. | Teks: "bukan bomnya — mesinnya". | 9, 12 |
+| 16 | aturan | Pukul enam pagi, pintu terminal dibuka. Rafi belum pernah melihat Heathrow seperti itu. Antrean sampai ke luar gedung. Papan jadwal merah. Orang berteriak padanya, bukan pada mesinnya. | Terminal kacau; antrean; papan merah. | 12, 23 |
+| 17 | aturan | Satu per satu dia meminta hal yang sama. Laptop: bagasi. Buku: bagasi. Tas: bagasi. Yang boleh dibawa cuma kantong plastik bening: paspor, dompet, obat. Botol minum: tong sampah. Tong sampah di sebelah Rafi penuh dalam sepuluh menit. | Rafi menunjuk tong; tong penuh botol. | 12 |
+| 18 | aturan | Seorang ibu berdebat soal susu bayinya. Susu bayi boleh, kata Rafi, tapi harus dicicipi di depannya. Ibu itu meneguk susu bayinya sendiri sambil menatap Rafi. Rafi menunduk. Hari itu dia dibenci ratusan orang karena hal yang bukan salahnya. | Ibu mencicipi susu bayi (⚠️ "dicicipi" belum bersumber → verifikasi atau ganti "diperiksa"). | 11, 13 ⚠️ |
+| 19 | aturan | Di hari yang sama, Amerika melarang semua cairan di kabin. Pasta gigi, parfum, air minum. Semua. Petugas seperti Rafi di seluruh dunia menunjuk tong sampah yang sama. | Kartu "AS: semua cairan dilarang"; deretan tong sampah di berbagai bandara. | 13 |
+| 20 | aturan | Larangan total itu bertahan beberapa minggu. Bagasi menumpuk, antrean tak habis, dan tong sampah Rafi tetap penuh. Dunia butuh angka. Cukup kecil supaya jumlah sebanyak itu tak cukup berbahaya, cukup besar supaya orang masih bisa bawa pasta gigi. | Bagasi menumpuk; timbangan "cukup kecil / cukup besar". | 13, 23, 10 |
+| 21 | aturan | Akhir September 2006, Amerika menetapkannya: seratus mililiter per wadah. Satu kantong satu liter. Satu kantong per orang. November, Inggris ikut. Di pos Rafi, tong sampah mulai berisi botol yang sedikit lebih besar dari 100 ml saja. | Kartu "100 ml · 1 liter · 1 kantong"; tong berisi botol besar, botol kecil lolos. | 13, 10, 12 |
+| 22 | aturan | Desember 2006, badan penerbangan PBB, ICAO, mengirim angka itu ke semua negara. Batas waktu: 1 Maret 2007. | Surat ICAO ke peta dunia; kartu "1 Maret 2007". | 11 |
+| 23 | aturan | Maret 2007, ibunya menelepon dari Jakarta. "Sekarang di Cengkareng juga begini. Sampo harus botol kecil, masuk kantong plastik." Indonesia ikut, tepat di batas waktu. Aturan yang lahir di meja briefing Rafi sekarang ada di tas ibunya. | Telepon; ibu Rafi di Jakarta dengan kantong 30×40; kartu "SKEP/43/III/2007". | 2, 15 |
+| 24 | jejak | Hampir dua puluh tahun Rafi menunjuk tong sampah. Jutaan botol. Sampo hotel, pasta gigi mini, parfum sampel: industri kecil yang lahir dari angka 100 ml. Dan tiap kali ada yang bertanya kenapa, jawabannya tetap: "Mesinnya tidak bisa melihat." | Montase tahun; rak botol travel 100 ml. | 16 |
+| 25 | jejak | Sampai mesinnya diganti. | Layar hitam sejenak. | 18 |
+| 26 | jejak | September 2025. Rafi sudah empat puluhan, bertugas di Bandara Dublin. Di belakangnya, mesin baru: bukan satu bayangan datar, tapi gambar tiga dimensi, lapis demi lapis, seperti CT scan rumah sakit. Untuk pertama kali, Rafi bisa melihat isi botol. | Dublin 2025; layar 3D berputar; Rafi menatap. | 18 |
+| 27 | jejak | Seorang penumpang, refleks, hendak membuang botolnya. Rafi menggeleng. "Bawa saja." Dua liter boleh. Laptop tidak perlu dikeluarkan. Kantong plastik tidak perlu. Dua puluh tahun setelah pagi itu, Rafi akhirnya melambaikan tangan untuk sebuah botol, dan kali ini dia tahu apa isinya. | Rafi melambai "lolos"; kartu "2 L ✓ · laptop ✓ · kantong ✗". | 18, 9 |
+| 28 | jejak | Tapi dia tetap menambahkan satu kalimat, karena mesin itu belum ada di mana-mana: "Untuk pulang, cek bandara asal Anda. Mungkin masih 100 ml." Eropa sempat mencabut aturannya, lalu memasangnya lagi karena mesinnya belum lulus uji. Sekarang dicabut bandara per bandara. | Kartu "dicabut → dipasang lagi → bandara per bandara". | 17 |
+| 29 | jejak | Dan di Jakarta, ibunya masih menuang sampo ke botol kecil setiap mau ke Singapura. Tapi tidak kalau ke Surabaya. Aturan Indonesia 2007 itu judulnya "penerbangan internasional"; untuk domestik, Rafi tak pernah menemukannya tertulis. | Ibu Rafi dua rute: Singapura (botol kecil), Surabaya (botol 600 ml). | 19 |
+| 30 | bekal | Jadi 100 ml bukan angka aman. Itu angka "mesinnya belum bisa melihat". Begitu mesin bisa melihat, angkanya mulai hilang. Satu bandara demi satu bandara. | Teks bekal. | 9, 18 |
+| 31 | bekal | Lain kali kamu membuang botol di bandara, lihat orang di belakang layar. Mungkin dia juga tahu: yang buta bukan dia. Mesinnya. | Rafi di belakang layar; layar akhir 20 dtk. | 9 |
+
+## B. Short (9:16, 45–60 dtk, ≤ 150 kata) — konsep sendiri: dari balik layar sinar-X
+
+| # | Beat | Narasi | Visual / teks layar | Klaim |
+|---|---|---|---|---|
+| 1 | gara-gara | Botol 100 ml di tasmu itu gara-gara mesin yang buta. | Layar sinar-X; bayangan botol abu-abu. | 9 |
+| 2 | kejadian | 2006. Rafi petugas pemeriksaan di Heathrow. Tiap hari ribuan botol lewat di layarnya, dan dia tak pernah melihatnya dua kali. | Rafi muda di belakang layar; botol lewat. | 9 |
+| 3 | kejadian | Agustus 2006, polisi menangkap 24 orang. Rencananya: tujuh pesawat dari Heathrow diledakkan di udara pakai cairan peledak yang disamarkan jadi soda. Lewat mesin seperti mesin Rafi. | Angka 24; tujuh garis di peta; botol oranye. | 3, 4 |
+| 4 | salah | Pagi itu supervisornya memasukkan dua botol ke mesin: air, dan bahan peledak. Di layar Rafi: sama persis. Mesinnya tidak bisa membedakan cairan. | Dua botol → dua bayangan identik. | 9 |
+| 5 | aturan | Jadi dunia tidak melarang jenisnya. Dunia membatasi jumlahnya: 100 ml. Maret 2007, aturan itu sampai di Soekarno-Hatta. | Kartu "100 ml"; stempel "Indonesia 2007". | 11, 2 |
+| 6 | bekal | 2025, Rafi dapat mesin baru, CT scan. Botol dua liter: "bawa saja". 100 ml bukan angka aman. Itu angka "mesinnya belum bisa melihat". | Layar 3D; Rafi melambai "lolos". | 18, 9 |

@@ -1,0 +1,727 @@
+{
+  "suara": "Finn",
+  "model": "eleven_v4",
+  "jeda_dtk": {
+    "paragraf": 0.3,
+    "adegan": 0.4,
+    "bagian": 0.4
+  },
+  "durasi": 53.62,
+  "adegan": [
+    {
+      "bagian": "1",
+      "adegan": 1,
+      "visual": "Botol air ditahan tangan petugas. Teks: **CUMA AIR?**",
+      "teks": "Kenapa air minum kamu disita di bandara, padahal cuma air?",
+      "mulai": 0.08,
+      "selesai": 3.64,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 2,
+      "visual": "Stempel **LONDON 2006**",
+      "teks": "Gara-gara satu rencana bom di London.",
+      "mulai": 3.92,
+      "selesai": 6.24,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 3,
+      "visual": "Tujuh siluet pesawat; botol soda oranye. Teks: **7 PESAWAT**",
+      "teks": "Agustus 2006, polisi Inggris menggagalkan rencana meledakkan tujuh pesawat di udara. Bahannya cairan peledak, yang disamarkan jadi minuman soda.",
+      "mulai": 6.56,
+      "selesai": 15.6,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 4,
+      "visual": "Dua botol masuk mesin → dua bayangan identik. Teks: **TIDAK BISA DIBEDAKAN**",
+      "teks": "Masalahnya, mesin sinar-X di bandara tidak bisa membedakan isi botol. Di layarnya, sebotol air dan sebotol cairan peledak… kelihatan hampir sama.",
+      "mulai": 15.68,
+      "selesai": 24.54,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 5,
+      "visual": "Botol besar menyusut jadi botol kecil 100 ml masuk kantong. Kartu **100 ml**; stempel **INDONESIA 2007**",
+      "teks": "Karena isinya tidak bisa dicek, yang dibatasi jumlahnya. Seratus mililiter per botol. Kalaupun ada yang lolos, jumlahnya terlalu sedikit untuk membahayakan pesawat. Maret 2007, aturan ini sampai ke Indonesia.",
+      "mulai": 24.61,
+      "selesai": 36.757,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 6,
+      "visual": "Tangan menuang sampo ke botol mini.",
+      "teks": "Makanya, setiap kali kamu menuang sampo ke botol kecil sebelum terbang… itu gara-gara London.",
+      "mulai": 36.883,
+      "selesai": 42.217,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 7,
+      "visual": "Layar pemindai 3D memperlihatkan isi botol dengan jelas; botol besar lolos. Teks terakhir: **BUKAN AIRNYA. MESINNYA.**",
+      "teks": "Buktinya, Bandara Dublin yang sudah memakai pemindai 3D, mirip CT scan di rumah sakit, kini menghapus aturan ini. Jadi airmu tidak pernah berbahaya. Mesinnya saja yang tidak bisa membedakan.",
+      "mulai": 42.313,
+      "selesai": 53.7,
+      "jeda_sesudah": "bagian"
+    }
+  ],
+  "kata": [
+    {
+      "kata": "Kenapa",
+      "mulai": 0.08,
+      "selesai": 0.4
+    },
+    {
+      "kata": "air",
+      "mulai": 0.48,
+      "selesai": 0.56
+    },
+    {
+      "kata": "minum",
+      "mulai": 0.64,
+      "selesai": 0.88
+    },
+    {
+      "kata": "kamu",
+      "mulai": 0.96,
+      "selesai": 1.12
+    },
+    {
+      "kata": "disita",
+      "mulai": 1.2,
+      "selesai": 1.44
+    },
+    {
+      "kata": "di",
+      "mulai": 1.48,
+      "selesai": 1.52
+    },
+    {
+      "kata": "bandara,",
+      "mulai": 1.6,
+      "selesai": 2.24
+    },
+    {
+      "kata": "padahal",
+      "mulai": 2.4,
+      "selesai": 2.64
+    },
+    {
+      "kata": "cuma",
+      "mulai": 2.72,
+      "selesai": 2.96
+    },
+    {
+      "kata": "air?",
+      "mulai": 3.04,
+      "selesai": 3.64
+    },
+    {
+      "kata": "Gara-gara",
+      "mulai": 3.92,
+      "selesai": 4.4
+    },
+    {
+      "kata": "satu",
+      "mulai": 4.44,
+      "selesai": 4.64
+    },
+    {
+      "kata": "rencana",
+      "mulai": 4.76,
+      "selesai": 5.04
+    },
+    {
+      "kata": "bom",
+      "mulai": 5.2,
+      "selesai": 5.36
+    },
+    {
+      "kata": "di",
+      "mulai": 5.44,
+      "selesai": 5.52
+    },
+    {
+      "kata": "London.",
+      "mulai": 5.72,
+      "selesai": 6.24
+    },
+    {
+      "kata": "Agustus",
+      "mulai": 6.56,
+      "selesai": 6.88
+    },
+    {
+      "kata": "2006,",
+      "mulai": 6.96,
+      "selesai": 7.68
+    },
+    {
+      "kata": "polisi",
+      "mulai": 7.84,
+      "selesai": 8.08
+    },
+    {
+      "kata": "Inggris",
+      "mulai": 8.16,
+      "selesai": 8.48
+    },
+    {
+      "kata": "menggagalkan",
+      "mulai": 8.533,
+      "selesai": 9.04
+    },
+    {
+      "kata": "rencana",
+      "mulai": 9.16,
+      "selesai": 9.44
+    },
+    {
+      "kata": "meledakkan",
+      "mulai": 9.48,
+      "selesai": 10.08
+    },
+    {
+      "kata": "tujuh",
+      "mulai": 10.2,
+      "selesai": 10.44
+    },
+    {
+      "kata": "pesawat",
+      "mulai": 10.48,
+      "selesai": 10.88
+    },
+    {
+      "kata": "di",
+      "mulai": 10.96,
+      "selesai": 11.0
+    },
+    {
+      "kata": "udara.",
+      "mulai": 11.04,
+      "selesai": 11.8
+    },
+    {
+      "kata": "Bahannya",
+      "mulai": 11.84,
+      "selesai": 12.4
+    },
+    {
+      "kata": "cairan",
+      "mulai": 12.48,
+      "selesai": 12.8
+    },
+    {
+      "kata": "peledak,",
+      "mulai": 12.84,
+      "selesai": 13.493
+    },
+    {
+      "kata": "yang",
+      "mulai": 13.547,
+      "selesai": 13.6
+    },
+    {
+      "kata": "disamarkan",
+      "mulai": 13.68,
+      "selesai": 14.24
+    },
+    {
+      "kata": "jadi",
+      "mulai": 14.32,
+      "selesai": 14.4
+    },
+    {
+      "kata": "minuman",
+      "mulai": 14.48,
+      "selesai": 14.72
+    },
+    {
+      "kata": "soda.",
+      "mulai": 14.8,
+      "selesai": 15.6
+    },
+    {
+      "kata": "Masalahnya,",
+      "mulai": 15.68,
+      "selesai": 16.453
+    },
+    {
+      "kata": "mesin",
+      "mulai": 16.507,
+      "selesai": 16.64
+    },
+    {
+      "kata": "sinar-eks",
+      "mulai": 16.72,
+      "selesai": 17.12
+    },
+    {
+      "kata": "di",
+      "mulai": 17.2,
+      "selesai": 17.28
+    },
+    {
+      "kata": "bandara",
+      "mulai": 17.4,
+      "selesai": 17.76
+    },
+    {
+      "kata": "tidak",
+      "mulai": 17.84,
+      "selesai": 18.08
+    },
+    {
+      "kata": "bisa",
+      "mulai": 18.12,
+      "selesai": 18.32
+    },
+    {
+      "kata": "membedakan",
+      "mulai": 18.4,
+      "selesai": 18.88
+    },
+    {
+      "kata": "isi",
+      "mulai": 18.96,
+      "selesai": 19.04
+    },
+    {
+      "kata": "botol.",
+      "mulai": 19.12,
+      "selesai": 19.8
+    },
+    {
+      "kata": "Di",
+      "mulai": 19.84,
+      "selesai": 19.92
+    },
+    {
+      "kata": "layarnya,",
+      "mulai": 20.0,
+      "selesai": 20.667
+    },
+    {
+      "kata": "sebotol",
+      "mulai": 20.693,
+      "selesai": 21.04
+    },
+    {
+      "kata": "air",
+      "mulai": 21.12,
+      "selesai": 21.36
+    },
+    {
+      "kata": "dan",
+      "mulai": 21.44,
+      "selesai": 21.52
+    },
+    {
+      "kata": "sebotol",
+      "mulai": 21.6,
+      "selesai": 21.92
+    },
+    {
+      "kata": "cairan",
+      "mulai": 21.96,
+      "selesai": 22.24
+    },
+    {
+      "kata": "peledak…",
+      "mulai": 22.28,
+      "selesai": 22.907
+    },
+    {
+      "kata": "kelihatan",
+      "mulai": 22.933,
+      "selesai": 23.28
+    },
+    {
+      "kata": "hampir",
+      "mulai": 23.36,
+      "selesai": 23.68
+    },
+    {
+      "kata": "sama.",
+      "mulai": 23.72,
+      "selesai": 24.54
+    },
+    {
+      "kata": "Karena",
+      "mulai": 24.61,
+      "selesai": 24.73
+    },
+    {
+      "kata": "isinya",
+      "mulai": 24.81,
+      "selesai": 25.05
+    },
+    {
+      "kata": "tidak",
+      "mulai": 25.13,
+      "selesai": 25.29
+    },
+    {
+      "kata": "bisa",
+      "mulai": 25.343,
+      "selesai": 25.45
+    },
+    {
+      "kata": "dicek,",
+      "mulai": 25.53,
+      "selesai": 26.063
+    },
+    {
+      "kata": "yang",
+      "mulai": 26.117,
+      "selesai": 26.17
+    },
+    {
+      "kata": "dibatasi",
+      "mulai": 26.223,
+      "selesai": 26.73
+    },
+    {
+      "kata": "jumlahnya.",
+      "mulai": 26.93,
+      "selesai": 27.57
+    },
+    {
+      "kata": "Seratus",
+      "mulai": 27.61,
+      "selesai": 28.01
+    },
+    {
+      "kata": "mililiter",
+      "mulai": 28.09,
+      "selesai": 28.57
+    },
+    {
+      "kata": "per",
+      "mulai": 28.65,
+      "selesai": 28.73
+    },
+    {
+      "kata": "botol.",
+      "mulai": 28.85,
+      "selesai": 29.477
+    },
+    {
+      "kata": "Kalaupun",
+      "mulai": 29.503,
+      "selesai": 29.77
+    },
+    {
+      "kata": "ada",
+      "mulai": 29.85,
+      "selesai": 29.93
+    },
+    {
+      "kata": "yang",
+      "mulai": 30.01,
+      "selesai": 30.09
+    },
+    {
+      "kata": "lolos,",
+      "mulai": 30.21,
+      "selesai": 30.61
+    },
+    {
+      "kata": "jumlahnya",
+      "mulai": 30.65,
+      "selesai": 31.05
+    },
+    {
+      "kata": "terlalu",
+      "mulai": 31.09,
+      "selesai": 31.37
+    },
+    {
+      "kata": "sedikit",
+      "mulai": 31.45,
+      "selesai": 31.85
+    },
+    {
+      "kata": "untuk",
+      "mulai": 31.93,
+      "selesai": 32.037
+    },
+    {
+      "kata": "membahayakan",
+      "mulai": 32.063,
+      "selesai": 32.57
+    },
+    {
+      "kata": "pesawat.",
+      "mulai": 32.69,
+      "selesai": 33.49
+    },
+    {
+      "kata": "Maret",
+      "mulai": 33.53,
+      "selesai": 33.77
+    },
+    {
+      "kata": "2007,",
+      "mulai": 33.81,
+      "selesai": 34.69
+    },
+    {
+      "kata": "aturan",
+      "mulai": 34.73,
+      "selesai": 35.05
+    },
+    {
+      "kata": "ini",
+      "mulai": 35.13,
+      "selesai": 35.37
+    },
+    {
+      "kata": "sampai",
+      "mulai": 35.53,
+      "selesai": 35.77
+    },
+    {
+      "kata": "ke",
+      "mulai": 35.85,
+      "selesai": 35.89
+    },
+    {
+      "kata": "Indonesia.",
+      "mulai": 35.93,
+      "selesai": 36.757
+    },
+    {
+      "kata": "Makanya,",
+      "mulai": 36.883,
+      "selesai": 37.51
+    },
+    {
+      "kata": "setiap",
+      "mulai": 37.55,
+      "selesai": 37.79
+    },
+    {
+      "kata": "kali",
+      "mulai": 37.83,
+      "selesai": 38.03
+    },
+    {
+      "kata": "kamu",
+      "mulai": 38.083,
+      "selesai": 38.19
+    },
+    {
+      "kata": "menuang",
+      "mulai": 38.27,
+      "selesai": 38.59
+    },
+    {
+      "kata": "sampo",
+      "mulai": 38.63,
+      "selesai": 38.91
+    },
+    {
+      "kata": "ke",
+      "mulai": 38.95,
+      "selesai": 38.99
+    },
+    {
+      "kata": "botol",
+      "mulai": 39.07,
+      "selesai": 39.31
+    },
+    {
+      "kata": "kecil",
+      "mulai": 39.39,
+      "selesai": 39.63
+    },
+    {
+      "kata": "sebelum",
+      "mulai": 39.67,
+      "selesai": 39.87
+    },
+    {
+      "kata": "terbang…",
+      "mulai": 39.95,
+      "selesai": 40.63
+    },
+    {
+      "kata": "itu",
+      "mulai": 40.67,
+      "selesai": 40.91
+    },
+    {
+      "kata": "gara-gara",
+      "mulai": 40.963,
+      "selesai": 41.31
+    },
+    {
+      "kata": "London.",
+      "mulai": 41.39,
+      "selesai": 42.217
+    },
+    {
+      "kata": "Buktinya,",
+      "mulai": 42.313,
+      "selesai": 43.033
+    },
+    {
+      "kata": "Bandara",
+      "mulai": 43.087,
+      "selesai": 43.3
+    },
+    {
+      "kata": "Dublin",
+      "mulai": 43.38,
+      "selesai": 43.7
+    },
+    {
+      "kata": "yang",
+      "mulai": 43.78,
+      "selesai": 43.86
+    },
+    {
+      "kata": "sudah",
+      "mulai": 43.913,
+      "selesai": 44.06
+    },
+    {
+      "kata": "memakai",
+      "mulai": 44.1,
+      "selesai": 44.42
+    },
+    {
+      "kata": "pemindai",
+      "mulai": 44.46,
+      "selesai": 44.82
+    },
+    {
+      "kata": "tiga",
+      "mulai": 44.9,
+      "selesai": 45.06
+    },
+    {
+      "kata": "dimensi,",
+      "mulai": 45.14,
+      "selesai": 45.833
+    },
+    {
+      "kata": "mirip",
+      "mulai": 45.887,
+      "selesai": 46.02
+    },
+    {
+      "kata": "si",
+      "mulai": 46.06,
+      "selesai": 46.1
+    },
+    {
+      "kata": "ti",
+      "mulai": 46.18,
+      "selesai": 46.26
+    },
+    {
+      "kata": "sken",
+      "mulai": 46.3,
+      "selesai": 46.5
+    },
+    {
+      "kata": "di",
+      "mulai": 46.54,
+      "selesai": 46.58
+    },
+    {
+      "kata": "rumah",
+      "mulai": 46.66,
+      "selesai": 46.82
+    },
+    {
+      "kata": "sakit,",
+      "mulai": 46.86,
+      "selesai": 47.407
+    },
+    {
+      "kata": "kini",
+      "mulai": 47.433,
+      "selesai": 47.62
+    },
+    {
+      "kata": "menghapus",
+      "mulai": 47.7,
+      "selesai": 48.18
+    },
+    {
+      "kata": "aturan",
+      "mulai": 48.26,
+      "selesai": 48.58
+    },
+    {
+      "kata": "ini.",
+      "mulai": 48.86,
+      "selesai": 49.167
+    },
+    {
+      "kata": "Jadi",
+      "mulai": 49.193,
+      "selesai": 49.54
+    },
+    {
+      "kata": "airmu",
+      "mulai": 49.62,
+      "selesai": 49.94
+    },
+    {
+      "kata": "tidak",
+      "mulai": 50.02,
+      "selesai": 50.26
+    },
+    {
+      "kata": "pernah",
+      "mulai": 50.34,
+      "selesai": 50.58
+    },
+    {
+      "kata": "berbahaya.",
+      "mulai": 50.66,
+      "selesai": 51.42
+    },
+    {
+      "kata": "Mesinnya",
+      "mulai": 51.46,
+      "selesai": 51.86
+    },
+    {
+      "kata": "saja",
+      "mulai": 51.9,
+      "selesai": 52.18
+    },
+    {
+      "kata": "yang",
+      "mulai": 52.22,
+      "selesai": 52.26
+    },
+    {
+      "kata": "tidak",
+      "mulai": 52.34,
+      "selesai": 52.5
+    },
+    {
+      "kata": "bisa",
+      "mulai": 52.553,
+      "selesai": 52.66
+    },
+    {
+      "kata": "membedakan.",
+      "mulai": 52.74,
+      "selesai": 53.7
+    }
+  ]
+}

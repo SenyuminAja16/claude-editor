@@ -1,0 +1,14 @@
+{
+  "slug": "gara-gara",
+  "name": "Gara-Gara (nama kerja)",
+  "handle": null,
+  "language": "id",
+  "pillar": "gara-gara",
+  "platforms": {
+    "youtube": {"status": "belum dibuat"},
+    "facebook": {"status": "belum dibuat"}
+  },
+  "active_series": ["panjang", "shorts"],
+  "voice": {"engine": "elevenlabs", "name": null, "voice_id": null, "model": "eleven_turbo_v2_5", "language_code": "id", "wps": 2.37, "note": "belum dipilih; diuji saat video 001"},
+  "created": "2026-11-12"
+}

@@ -1,0 +1,84 @@
+{
+  "lindemann": {
+    "bahu": [
+      520,
+      540
+    ],
+    "ukuran": [
+      1000,
+      2200
+    ]
+  },
+  "lengan_atas": {
+    "sendi_atas": [
+      130.0,
+      40
+    ],
+    "sendi_bawah": [
+      130.0,
+      510
+    ],
+    "ukuran": [
+      260,
+      560
+    ]
+  },
+  "lengan_bawah": {
+    "sendi_atas": [
+      130.0,
+      40
+    ],
+    "sendi_bawah": [
+      130.0,
+      460
+    ],
+    "ukuran": [
+      260,
+      700
+    ]
+  },
+  "lengan_teropong": {
+    "sendi_atas": [
+      130.0,
+      40
+    ],
+    "sendi_bawah": [
+      130.0,
+      460
+    ],
+    "ukuran": [
+      260,
+      700
+    ]
+  },
+  "kapal": {
+    "ukuran": [
+      1600,
+      1000
+    ]
+  },
+  "abu": {
+    "ukuran": [
+      2000,
+      1500
+    ]
+  },
+  "gunung": {
+    "ukuran": [
+      2000,
+      900
+    ]
+  },
+  "ombak_belakang": {
+    "ukuran": [
+      3200,
+      420
+    ]
+  },
+  "ombak_depan": {
+    "ukuran": [
+      3200,
+      380
+    ]
+  }
+}

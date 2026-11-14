@@ -1,0 +1,82 @@
+{
+  "nama": "Finn",
+  "voice_id": "zmTMXWr9TzPTCLvo0Uqr",
+  "model": "eleven_v4",
+  "language_code": "id",
+  "stability": 0.5,
+  "similarity": 0.75,
+  "speed": 1.1,
+  "jeda_dtk": {
+    "kalimat": 0.6,
+    "paragraf": 1.0,
+    "adegan": 1.3,
+    "pindah": 2.0,
+    "bagian": 2.0
+  },
+  "tempo_profil": {
+    "rapat": 0.85,
+    "sedang": 1.0,
+    "lega": 1.3
+  },
+  "ucapan": {
+    "Telukbetung": "Teluk Betung"
+  },
+  "short": {
+    "jeda_dtk": {
+      "paragraf": 0.3,
+      "adegan": 0.4,
+      "bagian": 0.4
+    },
+    "wpm_efektif": {
+      "nilai": 152,
+      "pada_speed": 1.1,
+      "catatan": "kalibrasi Short 001 v4: 130 kata, 53,6 dtk dengan 6 jeda 0,4 → ±152 kata/mnt termasuk jeda alami"
+    },
+    "patokan": {
+      "catatan": "TITIK AWAL (2026-11-14) dari series/shorts.md (110–150 kata, 40–55 dtk) dan Short 001 v4 (145 kata/mnt). Short memang rapat; patokan video panjang (112–122) TIDAK berlaku. Evaluasi ulang setelah 6–10 Short bersama data retensi.",
+      "kata_per_menit": [125, 165],
+      "durasi_narasi_dtk": [40, 55],
+      "batas_video_dtk": 60,
+      "jeda_terpanjang_dtk": 1.2
+    }
+  },
+  "catatan_tempo": "Video panjang 2026-11-13: speed 1.1 dipertahankan (suara Finn natural), tempo diatur lewat jeda → ±118 kata/mnt keseluruhan seperti menit 7 Krakatau v1 yang dinilai pas. v1 (jeda 0,8/1,0/1,6, tanpa jeda kalimat) = 128 kata/mnt, terasa terburu-buru. Short memakai blok 'short' (rapat, tanpa jeda kalimat). tempo_profil (2026-11-13): baris `Tempo: rapat|sedang|lega` per bagian naskah mengalikan jeda kalimat/paragraf/adegan/pindah — ketegangan rapat, sesudah puncak & penutup lega.",
+  "patokan_panjang": {
+    "catatan": "TITIK AWAL, bukan hukum: diturunkan dari 1 video (Krakatau v1) + penilaian pemilik 2026-11-13. Evaluasi ulang setelah 3 video panjang (series/panjang.md). Ukur ulang wpm_efektif bila narator, model, atau speed berganti.",
+    "kata_per_menit": [
+      108,
+      125
+    ],
+    "maks_kata_per_menit_bagian": 132,
+    "pindah_per_menit": 2.5,
+    "bolak_balik_naskah_dtk": 45,
+    "bolak_balik_shot_dtk": 30,
+    "per_menit": {
+      "rapat": [
+        135,
+        10,
+        3.5
+      ],
+      "sedang": [
+        135,
+        12,
+        4.5
+      ],
+      "lega": [
+        122,
+        15,
+        5.5
+      ]
+    },
+    "per_menit_kolom": [
+      "maks kata/mnt",
+      "min jeda dtk/mnt",
+      "min rata-rata shot dtk"
+    ],
+    "wpm_efektif": {
+      "nilai": 141,
+      "pada_speed": 1.1,
+      "diukur": "Finn eleven_v4, termasuk jeda alami antar-kalimat, tanpa jeda sisipan"
+    }
+  }
+}

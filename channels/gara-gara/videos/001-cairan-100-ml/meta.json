@@ -1,0 +1,70 @@
+{
+  "id": "001-cairan-100-ml",
+  "pillar": "gara-gara",
+  "series": "short",
+  "status": "tinjau",
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "001"
+  },
+  "title": {
+    "id": "Kenapa cairan di kabin pesawat dibatasi 100 ml?"
+  },
+  "created": "2026-11-12",
+  "channels": {
+    "gara-gara": {
+      "language": "id",
+      "uploads": {
+        "youtube": {
+          "url": null,
+          "date": null
+        },
+        "facebook": {
+          "url": null,
+          "date": null
+        }
+      },
+      "metrics": {
+        "48h": {},
+        "7d": {}
+      }
+    }
+  },
+  "history": [
+    {
+      "date": "2026-11-12",
+      "status": "riset",
+      "note": "dibuat"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "naskah",
+      "note": "riset 19 klaim + naskah panjang & Short (uji coba konsep)"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "naskah",
+      "note": "pemilik: Short = sebab-akibat 'Tahukah kamu', panjang = peristiwa mengubah dunia → episode ini jadi bahan Short; naskah panjang v4 'Dua Botol' disimpan sebagai contoh gaya"
+    },
+    {
+      "date": "2026-11-13",
+      "status": "naskah",
+      "note": "naskah Short v2 (daftar periksa B laporan riset naskah)"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "tinjau",
+      "note": "render 3D produksi di Colab G4 (1.344 frame, ±15 menit, ±2,5 CU); 7b diulang di laptop (centang terpotong); dirakit HyperFrames → renders/cuma-air-v1.mp4, menunggu tinjauan pemilik"
+    },
+    {
+      "date": "2026-11-13",
+      "status": "tinjau",
+      "note": "v2: teks stabilo (pemilik pilih). v3: perbaikan 7c penumpang berjalan mundur (render ulang 7c di laptop) → renders/cuma-air-v3.mp4"
+    }
+  ],
+  "topik": "Kenapa cairan di kabin pesawat dibatasi 100 ml?",
+  "kode_topik": "GG02",
+  "catatan": "Jalur Shorts. Naskah panjang v4 tidak diproduksi sebagai video panjang (bukan peristiwa yang mengubah dunia)."
+}

@@ -46,7 +46,15 @@ def dom(u):
     return ".".join(parts[-3:]) if len(parts) > 2 and parts[-2] in ("co", "go", "ac", "or", "gov", "org", "com") and len(parts[-1]) == 2 else ".".join(parts[-2:])
 
 
-OFFICIAL = json.loads((REPO / "guidelines/kepatuhan-cek.json").read_text())["sumber_resmi"]
+def official_domains(vdir):
+    """Daftar domain resmi: guidelines/kepatuhan-cek.json bila ada, selain itu channels/<pilar>/kepatuhan-cek.json (sejak reset 2026-11-11)."""
+    for f in (REPO / "guidelines/kepatuhan-cek.json", vdir.parents[1] / "kepatuhan-cek.json"):
+        if f.exists():
+            return json.loads(f.read_text()).get("sumber_resmi", [])
+    return []
+
+
+OFFICIAL = []
 
 
 def official(d):
@@ -72,6 +80,7 @@ def urls_of(C, n, depth=0):
 
 def main(a):
     v = video(a[0]); offline, final, strict = "--offline" in a, "--final" in a, "--strict" in a
+    OFFICIAL[:] = official_domains(v["dir"])
     rows = []; add = lambda lv, m: rows.append((lv, m))
     C = research_claims(v["dir"])
     if not C:

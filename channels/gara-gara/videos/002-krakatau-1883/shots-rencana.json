@@ -1,0 +1,680 @@
+{
+  "fps": 24,
+  "durasi": 569.09,
+  "shots": [
+    {
+      "id": "1a",
+      "set": "B",
+      "mulai": 0.0,
+      "selesai": 5.18
+    },
+    {
+      "id": "1b",
+      "set": "B",
+      "mulai": 5.18,
+      "selesai": 8.18
+    },
+    {
+      "id": "2a",
+      "set": "A",
+      "mulai": 8.18,
+      "selesai": 11.02
+    },
+    {
+      "id": "2b",
+      "set": "A",
+      "mulai": 11.02,
+      "selesai": 12.62
+    },
+    {
+      "id": "2c",
+      "set": "A",
+      "mulai": 12.62,
+      "selesai": 16.11
+    },
+    {
+      "id": "2d",
+      "set": "A",
+      "mulai": 16.11,
+      "selesai": 18.89
+    },
+    {
+      "id": "3a",
+      "set": "B",
+      "mulai": 18.89,
+      "selesai": 22.21
+    },
+    {
+      "id": "3b",
+      "set": "B",
+      "mulai": 22.21,
+      "selesai": 24.85
+    },
+    {
+      "id": "3c",
+      "set": "C",
+      "mulai": 24.85,
+      "selesai": 26.53
+    },
+    {
+      "id": "3d",
+      "set": "C",
+      "mulai": 26.53,
+      "selesai": 30.63
+    },
+    {
+      "id": "4a",
+      "set": "B",
+      "mulai": 30.63,
+      "selesai": 35.5
+    },
+    {
+      "id": "4b",
+      "set": "B",
+      "mulai": 35.5,
+      "selesai": 38.86
+    },
+    {
+      "id": "4c",
+      "set": "E",
+      "mulai": 38.86,
+      "selesai": 43.0
+    },
+    {
+      "id": "5a",
+      "set": "C",
+      "mulai": 43.0,
+      "selesai": 50.62
+    },
+    {
+      "id": "5b",
+      "set": "G",
+      "mulai": 50.62,
+      "selesai": 55.02
+    },
+    {
+      "id": "5c",
+      "set": "D",
+      "mulai": 55.02,
+      "selesai": 58.56
+    },
+    {
+      "id": "6a",
+      "set": "D",
+      "mulai": 58.56,
+      "selesai": 65.28
+    },
+    {
+      "id": "6b",
+      "set": "D",
+      "mulai": 65.28,
+      "selesai": 70.92
+    },
+    {
+      "id": "7a",
+      "set": "E",
+      "mulai": 70.92,
+      "selesai": 74.57
+    },
+    {
+      "id": "7b",
+      "set": "E",
+      "mulai": 74.57,
+      "selesai": 79.5
+    },
+    {
+      "id": "7c",
+      "set": "E",
+      "mulai": 79.5,
+      "selesai": 86.81
+    },
+    {
+      "id": "7d",
+      "set": "E",
+      "mulai": 86.81,
+      "selesai": 89.16
+    },
+    {
+      "id": "7e",
+      "set": "E",
+      "mulai": 89.16,
+      "selesai": 92.01
+    },
+    {
+      "id": "7f",
+      "set": "E",
+      "mulai": 92.01,
+      "selesai": 97.22,
+      "ekor_beku": true
+    },
+    {
+      "id": "8a",
+      "set": "G",
+      "mulai": 97.22,
+      "selesai": 105.95
+    },
+    {
+      "id": "8b",
+      "set": "G",
+      "mulai": 105.95,
+      "selesai": 108.59
+    },
+    {
+      "id": "8c",
+      "set": "G",
+      "mulai": 108.59,
+      "selesai": 111.28
+    },
+    {
+      "id": "8d",
+      "set": "C",
+      "mulai": 111.28,
+      "selesai": 114.43
+    },
+    {
+      "id": "9a",
+      "set": "H",
+      "mulai": 114.43,
+      "selesai": 116.66
+    },
+    {
+      "id": "9b",
+      "set": "H",
+      "mulai": 116.66,
+      "selesai": 121.14
+    },
+    {
+      "id": "9c",
+      "set": "H",
+      "mulai": 121.14,
+      "selesai": 126.45
+    },
+    {
+      "id": "9d",
+      "set": "H",
+      "mulai": 126.45,
+      "selesai": 130.64
+    },
+    {
+      "id": "10a",
+      "set": "E",
+      "mulai": 130.64,
+      "selesai": 135.38
+    },
+    {
+      "id": "10b",
+      "set": "E",
+      "mulai": 135.38,
+      "selesai": 138.66
+    },
+    {
+      "id": "10c",
+      "set": "E",
+      "mulai": 138.66,
+      "selesai": 142.1
+    },
+    {
+      "id": "10d",
+      "set": "B",
+      "mulai": 142.1,
+      "selesai": 147.98
+    },
+    {
+      "id": "11a",
+      "set": "E",
+      "mulai": 147.98,
+      "selesai": 151.5
+    },
+    {
+      "id": "11b",
+      "set": "F",
+      "mulai": 151.5,
+      "selesai": 153.74
+    },
+    {
+      "id": "11c",
+      "set": "E",
+      "mulai": 153.74,
+      "selesai": 159.42
+    },
+    {
+      "id": "11d",
+      "set": "F",
+      "mulai": 159.42,
+      "selesai": 164.87
+    },
+    {
+      "id": "12a",
+      "set": "E",
+      "mulai": 164.87,
+      "selesai": 171.14
+    },
+    {
+      "id": "13a",
+      "set": "B",
+      "mulai": 171.14,
+      "selesai": 174.08
+    },
+    {
+      "id": "13b",
+      "set": "C",
+      "mulai": 174.08,
+      "selesai": 176.72
+    },
+    {
+      "id": "13c",
+      "set": "C",
+      "mulai": 176.72,
+      "selesai": 181.25
+    },
+    {
+      "id": "14a",
+      "set": "E",
+      "mulai": 181.25,
+      "selesai": 186.44
+    },
+    {
+      "id": "14b",
+      "set": "F",
+      "mulai": 186.44,
+      "selesai": 189.72
+    },
+    {
+      "id": "14c",
+      "set": "E",
+      "mulai": 189.72,
+      "selesai": 191.97
+    },
+    {
+      "id": "14d",
+      "set": "E",
+      "mulai": 191.97,
+      "selesai": 199.07,
+      "ekor_beku": true
+    },
+    {
+      "id": "15a",
+      "set": "B",
+      "mulai": 199.07,
+      "selesai": 201.91
+    },
+    {
+      "id": "16a",
+      "set": "C",
+      "mulai": 201.91,
+      "selesai": 203.78
+    },
+    {
+      "id": "16b",
+      "set": "B",
+      "mulai": 203.78,
+      "selesai": 207.42
+    },
+    {
+      "id": "16c",
+      "set": "E",
+      "mulai": 207.42,
+      "selesai": 212.32
+    },
+    {
+      "id": "17a",
+      "set": "B",
+      "mulai": 212.32,
+      "selesai": 218.67
+    },
+    {
+      "id": "17b",
+      "set": "B",
+      "mulai": 218.67,
+      "selesai": 223.79
+    },
+    {
+      "id": "17c",
+      "set": "B",
+      "mulai": 223.79,
+      "selesai": 226.75
+    },
+    {
+      "id": "17d",
+      "set": "B",
+      "mulai": 226.75,
+      "selesai": 231.07
+    },
+    {
+      "id": "17e",
+      "set": "H",
+      "mulai": 231.07,
+      "selesai": 235.47
+    },
+    {
+      "id": "17f",
+      "set": "B",
+      "mulai": 235.47,
+      "selesai": 241.89
+    },
+    {
+      "id": "18a",
+      "set": "B",
+      "mulai": 241.89,
+      "selesai": 253.51
+    },
+    {
+      "id": "18b",
+      "set": "B",
+      "mulai": 253.51,
+      "selesai": 259.42
+    },
+    {
+      "id": "19a",
+      "set": "B",
+      "mulai": 259.42,
+      "selesai": 265.33
+    },
+    {
+      "id": "19b",
+      "set": "B",
+      "mulai": 265.33,
+      "selesai": 270.3
+    },
+    {
+      "id": "19c",
+      "set": "B",
+      "mulai": 270.3,
+      "selesai": 276.77
+    },
+    {
+      "id": "19d",
+      "set": "B",
+      "mulai": 276.77,
+      "selesai": 281.61
+    },
+    {
+      "id": "19e",
+      "set": "C",
+      "mulai": 281.61,
+      "selesai": 284.81
+    },
+    {
+      "id": "20a",
+      "set": "C",
+      "mulai": 284.81,
+      "selesai": 291.05
+    },
+    {
+      "id": "21a",
+      "set": "G",
+      "mulai": 291.05,
+      "selesai": 297.61
+    },
+    {
+      "id": "21b",
+      "set": "G",
+      "mulai": 297.61,
+      "selesai": 300.81
+    },
+    {
+      "id": "21c",
+      "set": "G",
+      "mulai": 300.81,
+      "selesai": 304.95
+    },
+    {
+      "id": "22a",
+      "set": "B",
+      "mulai": 304.95,
+      "selesai": 311.93
+    },
+    {
+      "id": "22b",
+      "set": "B",
+      "mulai": 311.93,
+      "selesai": 317.61
+    },
+    {
+      "id": "22c",
+      "set": "B",
+      "mulai": 317.61,
+      "selesai": 324.36
+    },
+    {
+      "id": "23a",
+      "set": "E",
+      "mulai": 324.36,
+      "selesai": 332.35
+    },
+    {
+      "id": "23b",
+      "set": "E",
+      "mulai": 332.35,
+      "selesai": 335.51
+    },
+    {
+      "id": "23c",
+      "set": "E",
+      "mulai": 335.51,
+      "selesai": 340.47
+    },
+    {
+      "id": "24a",
+      "set": "E",
+      "mulai": 340.47,
+      "selesai": 344.63
+    },
+    {
+      "id": "24b",
+      "set": "E",
+      "mulai": 344.63,
+      "selesai": 348.4
+    },
+    {
+      "id": "25a",
+      "set": "E",
+      "mulai": 348.4,
+      "selesai": 351.93
+    },
+    {
+      "id": "25b",
+      "set": "E",
+      "mulai": 351.93,
+      "selesai": 354.94
+    },
+    {
+      "id": "26a",
+      "set": "E",
+      "mulai": 354.94,
+      "selesai": 359.11
+    },
+    {
+      "id": "26b",
+      "set": "E",
+      "mulai": 359.11,
+      "selesai": 365.31
+    },
+    {
+      "id": "26c",
+      "set": "E",
+      "mulai": 365.31,
+      "selesai": 369.11
+    },
+    {
+      "id": "26d",
+      "set": "E",
+      "mulai": 369.11,
+      "selesai": 373.56
+    },
+    {
+      "id": "27a",
+      "set": "F",
+      "mulai": 373.56,
+      "selesai": 380.35
+    },
+    {
+      "id": "27b",
+      "set": "F",
+      "mulai": 380.35,
+      "selesai": 384.98
+    },
+    {
+      "id": "28a",
+      "set": "D",
+      "mulai": 384.98,
+      "selesai": 388.98
+    },
+    {
+      "id": "28b",
+      "set": "G",
+      "mulai": 388.98,
+      "selesai": 394.22
+    },
+    {
+      "id": "28c",
+      "set": "G",
+      "mulai": 394.22,
+      "selesai": 401.22
+    },
+    {
+      "id": "29a",
+      "set": "J",
+      "mulai": 401.22,
+      "selesai": 407.82
+    },
+    {
+      "id": "30a",
+      "set": "J",
+      "mulai": 407.82,
+      "selesai": 412.94
+    },
+    {
+      "id": "30b",
+      "set": "J",
+      "mulai": 412.94,
+      "selesai": 418.18
+    },
+    {
+      "id": "30c",
+      "set": "J",
+      "mulai": 418.18,
+      "selesai": 425.68
+    },
+    {
+      "id": "31a",
+      "set": "K",
+      "mulai": 425.68,
+      "selesai": 436.58
+    },
+    {
+      "id": "31b",
+      "set": "K",
+      "mulai": 436.58,
+      "selesai": 441.98
+    },
+    {
+      "id": "32a",
+      "set": "C",
+      "mulai": 441.98,
+      "selesai": 450.28
+    },
+    {
+      "id": "33a",
+      "set": "C",
+      "mulai": 450.28,
+      "selesai": 458.22
+    },
+    {
+      "id": "33b",
+      "set": "C",
+      "mulai": 458.22,
+      "selesai": 465.32
+    },
+    {
+      "id": "34a",
+      "set": "E",
+      "mulai": 465.32,
+      "selesai": 467.79
+    },
+    {
+      "id": "34b",
+      "set": "E",
+      "mulai": 467.79,
+      "selesai": 472.19
+    },
+    {
+      "id": "34c",
+      "set": "B",
+      "mulai": 472.19,
+      "selesai": 479.39
+    },
+    {
+      "id": "35a",
+      "set": "H",
+      "mulai": 479.39,
+      "selesai": 489.88
+    },
+    {
+      "id": "35b",
+      "set": "M",
+      "mulai": 489.88,
+      "selesai": 495.58
+    },
+    {
+      "id": "36a",
+      "set": "C",
+      "mulai": 495.58,
+      "selesai": 506.16
+    },
+    {
+      "id": "36b",
+      "set": "C",
+      "mulai": 506.16,
+      "selesai": 512.71
+    },
+    {
+      "id": "37a",
+      "set": "C",
+      "mulai": 512.71,
+      "selesai": 518.29
+    },
+    {
+      "id": "37b",
+      "set": "N",
+      "mulai": 518.29,
+      "selesai": 520.13
+    },
+    {
+      "id": "37c",
+      "set": "N",
+      "mulai": 520.13,
+      "selesai": 522.81
+    },
+    {
+      "id": "38a",
+      "set": "B",
+      "mulai": 522.81,
+      "selesai": 529.48
+    },
+    {
+      "id": "39a",
+      "set": "B",
+      "mulai": 529.48,
+      "selesai": 537.67
+    },
+    {
+      "id": "39b",
+      "set": "B",
+      "mulai": 537.67,
+      "selesai": 544.09
+    },
+    {
+      "id": "39c",
+      "set": "B",
+      "mulai": 544.09,
+      "selesai": 549.09
+    },
+    {
+      "id": "akhir",
+      "set": "B",
+      "mulai": 549.09,
+      "selesai": 569.09
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "durasi": 36.46,
+  "adegan": [
+    {
+      "bagian": "3",
+      "adegan": 1,
+      "visual": "[Senja ke malam. Kapal di teluk, abu turun seperti salju abu-abu. Kilat.]",
+      "teks": "Menjelang malam, Loudon membuang jangkar di depan Telukbetung. Tapi langit di arah selatan… sudah tidak normal. Abu dari Krakatau naik dua puluh tujuh kilometer. Tiga kali tinggi Gunung Everest.",
+      "mulai": 0.06,
+      "selesai": 13.1,
+      "jeda_sesudah": "paragraf"
+    },
+    {
+      "bagian": "3",
+      "adegan": 2,
+      "visual": "[Senja ke malam. Kapal di teluk, abu turun seperti salju abu-abu. Kilat.]",
+      "teks": "Hujan mulai turun. Tapi bukan air. Lumpur. Dalam sepuluh menit, geladak Loudon tertutup lumpur hampir sejengkal. Dan petir mulai menyambar. Tiang utama Loudon kena. Sekali. Lalu lagi. Sampai enam, tujuh kali.",
+      "mulai": 13.9,
+      "selesai": 29.82,
+      "jeda_sesudah": "paragraf"
+    },
+    {
+      "bagian": "3",
+      "adegan": 3,
+      "visual": "[Senja ke malam. Kapal di teluk, abu turun seperti salju abu-abu. Kilat.]",
+      "teks": "Malam itu, tidak ada yang tidur di Selat Sunda. Padahal semua itu… baru pemanasan.",
+      "mulai": 30.62,
+      "selesai": 36.54,
+      "jeda_sesudah": "bagian"
+    }
+  ],
+  "kata": [
+    {
+      "kata": "Menjelang",
+      "mulai": 0.06,
+      "selesai": 0.46
+    },
+    {
+      "kata": "malam,",
+      "mulai": 0.54,
+      "selesai": 1.34
+    },
+    {
+      "kata": "Laudon",
+      "mulai": 1.42,
+      "selesai": 1.82
+    },
+    {
+      "kata": "membuang",
+      "mulai": 1.873,
+      "selesai": 2.22
+    },
+    {
+      "kata": "jangkar",
+      "mulai": 2.3,
+      "selesai": 2.7
+    },
+    {
+      "kata": "di",
+      "mulai": 2.74,
+      "selesai": 2.78
+    },
+    {
+      "kata": "depan",
+      "mulai": 2.86,
+      "selesai": 3.02
+    },
+    {
+      "kata": "Teluk",
+      "mulai": 3.1,
+      "selesai": 3.26
+    },
+    {
+      "kata": "Betung.",
+      "mulai": 3.34,
+      "selesai": 3.74
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 4.3,
+      "selesai": 4.62
+    },
+    {
+      "kata": "langit",
+      "mulai": 4.86,
+      "selesai": 5.18
+    },
+    {
+      "kata": "di",
+      "mulai": 5.22,
+      "selesai": 5.26
+    },
+    {
+      "kata": "arah",
+      "mulai": 5.34,
+      "selesai": 5.5
+    },
+    {
+      "kata": "selatan…",
+      "mulai": 5.58,
+      "selesai": 6.54
+    },
+    {
+      "kata": "sudah",
+      "mulai": 6.58,
+      "selesai": 6.78
+    },
+    {
+      "kata": "tidak",
+      "mulai": 6.86,
+      "selesai": 7.02
+    },
+    {
+      "kata": "normal.",
+      "mulai": 7.1,
+      "selesai": 7.58
+    },
+    {
+      "kata": "Abu",
+      "mulai": 8.14,
+      "selesai": 8.46
+    },
+    {
+      "kata": "dari",
+      "mulai": 8.5,
+      "selesai": 8.62
+    },
+    {
+      "kata": "Krakatau",
+      "mulai": 8.7,
+      "selesai": 9.26
+    },
+    {
+      "kata": "naik",
+      "mulai": 9.34,
+      "selesai": 9.58
+    },
+    {
+      "kata": "dua",
+      "mulai": 9.66,
+      "selesai": 9.78
+    },
+    {
+      "kata": "puluh",
+      "mulai": 9.82,
+      "selesai": 10.007
+    },
+    {
+      "kata": "tujuh",
+      "mulai": 10.06,
+      "selesai": 10.247
+    },
+    {
+      "kata": "kilometer.",
+      "mulai": 10.3,
+      "selesai": 11.18
+    },
+    {
+      "kata": "Tiga",
+      "mulai": 11.26,
+      "selesai": 11.5
+    },
+    {
+      "kata": "kali",
+      "mulai": 11.66,
+      "selesai": 11.98
+    },
+    {
+      "kata": "tinggi",
+      "mulai": 12.06,
+      "selesai": 12.3
+    },
+    {
+      "kata": "Gunung",
+      "mulai": 12.38,
+      "selesai": 12.54
+    },
+    {
+      "kata": "Everest.",
+      "mulai": 12.66,
+      "selesai": 13.1
+    },
+    {
+      "kata": "Hujan",
+      "mulai": 13.9,
+      "selesai": 14.22
+    },
+    {
+      "kata": "mulai",
+      "mulai": 14.3,
+      "selesai": 14.46
+    },
+    {
+      "kata": "turun.",
+      "mulai": 14.54,
+      "selesai": 14.94
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 15.34,
+      "selesai": 15.5
+    },
+    {
+      "kata": "bukan",
+      "mulai": 15.58,
+      "selesai": 15.82
+    },
+    {
+      "kata": "air.",
+      "mulai": 15.9,
+      "selesai": 16.46
+    },
+    {
+      "kata": "Lumpur.",
+      "mulai": 16.7,
+      "selesai": 17.54
+    },
+    {
+      "kata": "Dalam",
+      "mulai": 17.82,
+      "selesai": 17.98
+    },
+    {
+      "kata": "sepuluh",
+      "mulai": 18.06,
+      "selesai": 18.34
+    },
+    {
+      "kata": "menit,",
+      "mulai": 18.38,
+      "selesai": 18.86
+    },
+    {
+      "kata": "geladak",
+      "mulai": 18.94,
+      "selesai": 19.26
+    },
+    {
+      "kata": "Laudon",
+      "mulai": 19.34,
+      "selesai": 19.66
+    },
+    {
+      "kata": "tertutup",
+      "mulai": 19.74,
+      "selesai": 20.22
+    },
+    {
+      "kata": "lumpur",
+      "mulai": 20.3,
+      "selesai": 20.62
+    },
+    {
+      "kata": "hampir",
+      "mulai": 20.7,
+      "selesai": 21.1
+    },
+    {
+      "kata": "sejengkal.",
+      "mulai": 21.18,
+      "selesai": 22.06
+    },
+    {
+      "kata": "Dan",
+      "mulai": 22.14,
+      "selesai": 22.22
+    },
+    {
+      "kata": "petir",
+      "mulai": 22.38,
+      "selesai": 22.78
+    },
+    {
+      "kata": "mulai",
+      "mulai": 22.94,
+      "selesai": 23.26
+    },
+    {
+      "kata": "menyambar.",
+      "mulai": 23.34,
+      "selesai": 24.06
+    },
+    {
+      "kata": "Tiang",
+      "mulai": 24.3,
+      "selesai": 24.46
+    },
+    {
+      "kata": "utama",
+      "mulai": 24.54,
+      "selesai": 24.78
+    },
+    {
+      "kata": "Laudon",
+      "mulai": 24.86,
+      "selesai": 25.18
+    },
+    {
+      "kata": "kena.",
+      "mulai": 25.34,
+      "selesai": 25.98
+    },
+    {
+      "kata": "Sekali.",
+      "mulai": 26.06,
+      "selesai": 26.78
+    },
+    {
+      "kata": "Lalu",
+      "mulai": 26.82,
+      "selesai": 27.02
+    },
+    {
+      "kata": "lagi.",
+      "mulai": 27.1,
+      "selesai": 27.74
+    },
+    {
+      "kata": "Sampai",
+      "mulai": 27.82,
+      "selesai": 28.14
+    },
+    {
+      "kata": "enam,",
+      "mulai": 28.26,
+      "selesai": 28.7
+    },
+    {
+      "kata": "tujuh",
+      "mulai": 28.78,
+      "selesai": 29.02
+    },
+    {
+      "kata": "kali.",
+      "mulai": 29.1,
+      "selesai": 29.82
+    },
+    {
+      "kata": "Malam",
+      "mulai": 30.62,
+      "selesai": 30.86
+    },
+    {
+      "kata": "itu,",
+      "mulai": 31.02,
+      "selesai": 31.42
+    },
+    {
+      "kata": "tidak",
+      "mulai": 31.5,
+      "selesai": 31.74
+    },
+    {
+      "kata": "ada",
+      "mulai": 31.82,
+      "selesai": 31.98
+    },
+    {
+      "kata": "yang",
+      "mulai": 32.06,
+      "selesai": 32.22
+    },
+    {
+      "kata": "tidur",
+      "mulai": 32.3,
+      "selesai": 32.46
+    },
+    {
+      "kata": "di",
+      "mulai": 32.5,
+      "selesai": 32.54
+    },
+    {
+      "kata": "Selat",
+      "mulai": 32.62,
+      "selesai": 32.78
+    },
+    {
+      "kata": "Sunda.",
+      "mulai": 32.86,
+      "selesai": 33.66
+    },
+    {
+      "kata": "Padahal",
+      "mulai": 33.74,
+      "selesai": 34.3
+    },
+    {
+      "kata": "semua",
+      "mulai": 34.38,
+      "selesai": 34.54
+    },
+    {
+      "kata": "itu…",
+      "mulai": 34.62,
+      "selesai": 35.26
+    },
+    {
+      "kata": "baru",
+      "mulai": 35.42,
+      "selesai": 35.58
+    },
+    {
+      "kata": "pemanasan.",
+      "mulai": 35.62,
+      "selesai": 36.54
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "_info": "Domain sumber resmi untuk tools/cek_sumber.py (klaim inti dengan satu sumber resmi = INFO, bukan GAGAL). Channel Gara-Gara, 2026-11-12.",
+  "sumber_resmi": ["who.int", "cdc.gov", "nih.gov", "nhs.uk", "fda.gov", "ntsb.gov", "faa.gov", "tsa.gov", "osha.gov", "nfpa.org",
+    "imo.org", "icao.int", "iaea.org", "unesco.org", "un.org", "noaa.gov", "usgs.gov", "fema.gov", "congress.gov", "govinfo.gov",
+    "legislation.gov.uk", "gov.uk", "parliament.uk", "europa.eu", "go.id", "jdih.go.id", "peraturan.go.id", "kemkes.go.id", "bmkg.go.id",
+    "bnpb.go.id", "knkt.go.id", "bsn.go.id", "pom.go.id", "dephub.go.id", ".gov", ".go.id", ".ac.id", ".edu"]
+}

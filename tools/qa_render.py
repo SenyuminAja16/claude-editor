@@ -3,10 +3,11 @@
   python3 tools/qa_render.py renders/video.mp4 [--at 1.5,7,12] [--frames 6] [--max-dur 90]
 
 Checks (FAIL = must fix, WARN = look at it):
-  16:9      1920x1080, 3-900 s (long-form v1: 600-840 s), + visual tempo: changes/min (ffmpeg scene>0.15) and longest still (target 4-8 s)
+  16:9      1920x1080, 3-780 s (gara-gara long: 480-720 s), + visual tempo: changes/min (ffmpeg scene>0.15) and longest still (target 4-8 s)
   spec      1080x1920, H.264 yuv420p, constant 24-60 fps, AAC stereo 48 kHz, 3-120 s (warn >90 s: FB Reels API; v2 target 45-60 s), keyframe gap <= 5 s, faststart,
             + visual tempo: changes per 10 s >= 2 and longest still <= 5 s (Shorts v2)
   loudness  integrated -14 LUFS (+-1 ok, +-2 warn), true peak <= -1 dBTP
+  spikes    100 ms windows whose sample peak is >= 5 dB above the video's median peak (SFX louder than narration?) — listen there
   black     black stretches >= 0.3 s (a black first frame also makes a bad thumbnail)
   silence   silent stretches >= 1.0 s below -45 dB (dead air)
 Writes <video>.qa.json and <video>.qa.png (frames with the platform UI safe zones shaded red).
@@ -82,6 +83,28 @@ def detect(path, vf=None, af=None):
     return list(zip(starts, ends + [None] * (len(starts) - len(ends))))
 
 
+def spikes(path, over=5.0):
+    """Loud transients: per-100 ms sample peak vs the median peak of the whole mix. Loudness (400 ms) hides short hits
+    like a thumbtack or a bottle drop, peaks do not. Returns [(start_s, peak_dBFS, dB_over_median)] grouped within 0.3 s."""
+    out = run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-vn", "-af",
+               "aresample=48000,asetnsamples=n=4800:p=0,astats=metadata=1:reset=1:measure_overall=Peak_level:measure_perchannel=none,"
+               "ametadata=print:key=lavfi.astats.Overall.Peak_level:file=-", "-f", "null", "-"]).stdout
+    v = [(float(t), float(p)) for t, p in re.findall(r"pts_time:([\d.]+)\s*\nlavfi.astats.Overall.Peak_level=(-?[\d.]+)", out)]
+    if not v:
+        return []
+    med = sorted(p for _, p in v)[len(v) // 2]
+    hits, last = [], None
+    for t, p in v:
+        if p - med >= over:
+            if last is not None and t - last <= 0.3:
+                if p > hits[-1][1]:
+                    hits[-1] = (hits[-1][0], p, p - med)
+            else:
+                hits.append((t, p, p - med))
+            last = t
+    return hits
+
+
 def sheet(path, times, out):
     tiles = []
     for t in times:
@@ -119,7 +142,7 @@ def main():
     ap.add_argument("video")
     ap.add_argument("--at", help="comma-separated seconds for the safe-zone sheet (default: evenly spaced)")
     ap.add_argument("--frames", type=int, default=8)
-    ap.add_argument("--max-dur", type=float, default=None, help="9:16: owner max 120 s (2026-11-07; FB Reels API 90 s = warn) · 16:9: 900 s")
+    ap.add_argument("--max-dur", type=float, default=None, help="9:16: owner max 120 s (2026-11-07; FB Reels API 90 s = warn) · 16:9: 780 s")
     a = ap.parse_args()
     path = pathlib.Path(a.video)
     res = []  # (status, check, detail)
@@ -132,7 +155,7 @@ def main():
     wide = bool(v) and v["width"] > v["height"]
     if wide:
         use_landscape()
-    a.max_dur = a.max_dur or (900.0 if wide else 120.0)
+    a.max_dur = a.max_dur or (780.0 if wide else 120.0)
     if not v:
         add("FAIL", "video", "no video stream")
     else:
@@ -151,8 +174,8 @@ def main():
         add("OK" if au["sample_rate"] == "48000" else "WARN", "sample rate", au["sample_rate"])
         add("OK" if au.get("channels") == 2 else "WARN", "channels", au.get("channels"))
     if wide:   # video panjang v1 (series/panjang.md): 600-840 s, batas keras 900 s
-        add("OK" if 600 <= dur <= 840 else ("WARN" if 3 <= dur <= a.max_dur else "FAIL"), "duration",
-            f"{dur:.2f}s (target 600-840 s, limit {a.max_dur:g} s)")
+        add("OK" if 480 <= dur <= 720 else ("WARN" if 3 <= dur <= a.max_dur else "FAIL"), "duration",
+            f"{dur:.2f}s (target 480-720 s, limit {a.max_dur:g} s; channels/gara-gara/series/panjang.md)")
         ts = tempo(path)
         gaps = [(b - a_, a_) for a_, b in zip([0.0] + ts, ts + [dur])]
         g, at = max(gaps, default=(dur, 0.0))
@@ -163,7 +186,7 @@ def main():
         add("OK" if 3 <= dur <= 90 else ("WARN" if dur <= a.max_dur else "FAIL"), "duration",
             f"{dur:.2f}s (limit 3-{a.max_dur:g}s; >90 s may not post as a Facebook Reel via API)")
         # Shorts v2 (reports/Monetisasi YouTube Facebook Turis Apes.md): 0/10 high performer > 62 s; ganti komposisi tiap <= 5 s (2.0-3.2 per 10 s)
-        add("OK" if dur <= 62 else "WARN", "shorts v2 length", f"{dur:.1f}s (target 45-60 s, hard 62 s; series rules may differ)")
+        add("OK" if 45 <= dur <= 60 else "WARN", "shorts length", f"{dur:.1f}s (target 45-60 s, hard 60 s; channels/gara-gara/series/shorts.md)")
         ts = tempo(path)
         gaps = [(b - a_, a_) for a_, b in zip([0.0] + ts, ts + [dur])]
         g, at = max(gaps, default=(dur, 0.0))
@@ -179,6 +202,10 @@ def main():
         add("OK", "loudness range", f"{lra:.1f} LU")
         sil = [(s, e if e is not None else dur) for s, e in detect(path, af="silencedetect=noise=-45dB:d=1.0")]
         add("OK" if not sil else "WARN", "silence", ", ".join(f"{s:.1f}-{e:.1f}s" for s, e in sil) or "none")
+        sp = spikes(path)
+        add("OK" if not sp else "WARN", "loud spikes",
+            (", ".join(f"{t:.1f}s (+{d:.1f} dB)" for t, p, d in sorted(sp, key=lambda x: -x[2])[:8])
+             + " — listen: SFX louder than the narration?") if sp else "none")
     blk = detect(path, vf="blackdetect=d=0.3:pix_th=0.10")
     add("OK" if not blk else "WARN", "black frames", ", ".join(f"{s:.1f}-{e:.1f}s" for s, e in blk) or "none")
     if blk and blk[0][0] < 0.05:
