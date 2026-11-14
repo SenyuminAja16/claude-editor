@@ -1,4 +1,4 @@
-# Pilar: Gara-Gara (nama kerja) — kejadian besar yang melahirkan aturan & kebiasaan hari ini
+# Pilar: Gara-Gara (nama final 2026-11-14; slogan "Semua yang biasa, ada gara-garanya.") — kejadian besar yang melahirkan aturan & kebiasaan hari ini
 
 Dibuat 2026-11-12 atas arahan pemilik: "channel yang membahas kejadian besar di masa lalu sehingga menyebabkan habit
 atau aturan yang ada sekarang". Nama channel belum final; slug `gara-gara` dipakai sementara.
