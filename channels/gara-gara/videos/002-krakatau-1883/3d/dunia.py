@@ -744,9 +744,9 @@ def laporan_ik():
     print(f"IK: {len(IKLOG)} hitungan")
     for (nm, sisi, n), (c, bad, mx) in grup.items():
         if bad: print(f"  IK {n} {nm} {sisi}: {bad}/{c} meleset, maks {mx:.3f} m")
-    for k, v in sorted(HADIR.items()): print("  hadir", k, sorted(v, key=SET_SHOTS.index))
+    for k, v in sorted(HADIR.items()): print("  hadir", k, sorted((n for n in v if n in SET_SHOTS), key=SET_SHOTS.index))
 
 
 def tampilkan_tokoh():
     for k, Pp in TKH.items():
-        VIS.append((Pp["root"], sorted(HADIR.get(k, set()), key=SET_SHOTS.index)))
+        VIS.append((Pp["root"], sorted((n for n in HADIR.get(k, set()) if n in SET_SHOTS), key=SET_SHOTS.index)))   # tanpa shot dibuang

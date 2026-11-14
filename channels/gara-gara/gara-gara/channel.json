@@ -1,14 +1,36 @@
 {
   "slug": "gara-gara",
-  "name": "Gara-Gara (nama kerja)",
+  "name": "Gara-Gara",
   "handle": null,
   "language": "id",
   "pillar": "gara-gara",
   "platforms": {
-    "youtube": {"status": "belum dibuat"},
-    "facebook": {"status": "belum dibuat"}
+    "youtube": {
+      "status": "belum dibuat"
+    },
+    "facebook": {
+      "status": "belum dibuat"
+    }
   },
-  "active_series": ["panjang", "shorts"],
-  "voice": {"engine": "elevenlabs", "name": null, "voice_id": null, "model": "eleven_turbo_v2_5", "language_code": "id", "wps": 2.37, "note": "belum dipilih; diuji saat video 001"},
-  "created": "2026-11-12"
+  "active_series": [
+    "panjang",
+    "shorts"
+  ],
+  "voice": {
+    "engine": "elevenlabs",
+    "name": "Finn",
+    "voice_id": null,
+    "model": "eleven_v4",
+    "language_code": "id",
+    "wps": 2.37,
+    "note": "dipilih pemilik 2026-11-13"
+  },
+  "created": "2026-11-12",
+  "slogan": "Semua yang biasa, ada gara-garanya.",
+  "handle_usulan": [
+    "@garagara.id",
+    "@garagarakisah",
+    "@ceritagaragara"
+  ],
+  "brand": "brand/final/about.md"
 }

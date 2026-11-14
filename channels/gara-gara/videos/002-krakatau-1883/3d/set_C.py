@@ -522,7 +522,7 @@ def s_32_33():
     lampu("lentera32a_cahaya", "POINT", 4000.0, "#ffb357", (0, 0, 6.0), ukuran=1.0, parent=r)
     tampak_shot(r, ("32a",))
     kolom("abu32a", ("32a",), (-5, 80, 0), 1200, 140, 320, n=24, payung=10, warna="#2e2a28", seed=15)
-    cam("32a", (540, 1210, 6), (400, 1100, 3), 40, goyang=0.001)
+    cam("32a", (540, 1210, 6), (400, 1100, 3), 40, keys_loc=[(1.0, (523, 1197, 5.6))], goyang=0.001)   # v2: dorong pelan (9 dtk, bukan diam)
     # batu apung: lapisan berderau di atas air (tampak hanya 33a/33b)
     m = bpy.data.materials.new("batu_apung"); m.use_nodes = True
     N = m.node_tree.nodes; L = m.node_tree.links; bs = N["Principled BSDF"]; bs.inputs["Roughness"].default_value = 0.95
@@ -607,11 +607,11 @@ def s_36_37():
     per_shot(kw, "default_value", lambda n: 20.0 if n in ("36b", "37a") else 0.0)
     gl = lampu("cahaya_ak", "POINT", 0.0, "#ff6a20", (-30, 110, 60), ukuran=20)
     per_shot(gl.data, "energy", lambda n: 7e5 if n == "36b" else (2.5e6 if n == "37a" else 0.0))
-    cam("36b", (720, 640, 14), (-40, 100, 20), 28, goyang=0.0012)
+    cam("36b", (720, 640, 14), (-40, 100, 20), 28, keys_loc=[(1.0, (644, 586, 14.6))], goyang=0.0012)   # v2: dorong pelan
     # 37a: lava pijar mengalir
     a, b, _ = RANGE["37a"]
     for i, lv in enumerate(AK["lava"]):
         kunci(lv.data, "bevel_factor_end", [(1, 0.0), (a, 0.15 + 0.1 * i), (b, 0.9)], interp="LINEAR")
         tampak_shot(lv, ("37a",))
     kolom("asap37a", ("37a",), (-30, 110, 28), 260, 14, 50, n=14, warna="#3a3030", bawah="#ff5a2a", seed=23)
-    cam("37a", (-200, 640, 9), (-30, 100, 30), 24, keys_loc=[(1.0, (-190, 620, 9))], goyang=0.0015)
+    cam("37a", (-200, 640, 9), (-30, 100, 30), 24, keys_loc=[(1.0, (-180, 575, 11.5))], goyang=0.0015)   # v2: dorong lebih terasa

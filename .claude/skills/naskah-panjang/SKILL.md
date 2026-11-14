@@ -57,7 +57,9 @@ Laporan `cek_tempo.py --narasi` keluar otomatis: setiap menit ≤135 kata/mnt da
 Di `storyboard_data.py` video (simpan lewat `tools/rencana_shot.py`, isi `TRANSISI` dan `EKOR_BEKU`): shot pertama tiap adegan `pindah` = **shot pembuka lebar** (±3–4 dtk, kamera pelan) + label tanggal-lokasi,
 dan tulis kolom `transisi` ke `shots-rencana.json` untuk shot itu: `{"jenis": "larut", "dtk": 0.8}` (tempat lain, hari sama),
 `{"jenis": "gelap", "dtk": 1.2}` (lompatan waktu/akhir babak; masa kini ±1,5), `putih` hanya kilatan. Jangan potong antara dua sudut dekat
-benda yang sama. Lalu:
+benda yang sama. `TEMPAT = {shot: set}` untuk shot set lain yang masih di tempat cerita yang sama (pemandangan pantai dari geladak kapal):
+potong langsung boleh, tidak dihitung pindah. Revisi: pakai ulang ID shot lama (skrip 3D tetap cocok); shot yang tak dipakai masuk
+`DIBUANG = {shot: set}` (rentang hantu di `3d/umum.py`, fungsi shot-nya tidak perlu dihapus). Lalu:
 ```bash
 python3 -I tools/cek_tempo.py <folder-video>
 ```

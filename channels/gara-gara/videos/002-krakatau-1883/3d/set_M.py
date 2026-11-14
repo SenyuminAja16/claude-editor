@@ -1,8 +1,9 @@
-"""Set M — New York, akhir November 1883 (35b). Satuan meter.
+"""Set M — New York, akhir November 1883 (34m, 35b). Satuan meter.
 
 Jalan berbatu di antara deret rumah bata cokelat, lampu gas menyala. Ujung jalan (+X) = barat, langitnya merah menyala.
 Kereta pemadam uap ditarik dua kuda melaju ke +X lalu melambat; pemadam & warga di trotoar menatap langit barat.
-Kamera 24 mm mengikuti kereta dari samping.
+Kamera 24 mm mengikuti kereta dari samping (35b). 34m (v2, pembuka adegan "di belahan bumi lain"): jalan sepi lebar, warga & pemadam
+di trotoar menatap langit barat yang merah; kamera mendongak pelan dari jalan ke langit. Kereta belum datang (masih di luar bingkai).
 """
 import math, random
 import bpy
@@ -14,7 +15,7 @@ from dunia import *
 import dunia as D
 
 SELESAI = dict(lebar_pandang=50, bloom_kuat=0.55, bloom_ambang=0.95)
-SUASANA = {"35b": (("#ff4a2a", "#8a2a30", "#1a1020", 1.2), 0.35)}
+SUASANA = {"34m": (("#ff4a2a", "#8a2a30", "#1a1020", 1.2), 0.3), "35b": (("#ff4a2a", "#8a2a30", "#1a1020", 1.2), 0.35)}
 
 
 def atur_suasana():
@@ -66,6 +67,22 @@ def bangun_tokoh():
 SHOT_FN = []
 def shot(fn):
     SHOT_FN.append(fn); return fn
+
+
+@shot
+def s_34m():
+    """Pembuka New York: jalan lebar di bawah langit merah, orang-orang di trotoar mendongak; kamera naik pelan ke langit."""
+    n = "34m"; a, b, _ = RANGE[n]
+    # orang di trotoar kanan dekat kamera (QA v2: di x 10–15 terlalu jauh & gelap, tak terlihat); menghadap barat (+X) & mendongak
+    atur(n, pm1=dict(loc=(1.5, 5.4, 0.2), rz=math.pi / 2 - 0.25, lihat=(0.0, -0.45), ekspr="terpana"),
+         warga1=dict(loc=(0.2, 5.9, 0.2), rz=math.pi / 2 - 0.35, lihat=(0.0, -0.4), ekspr="terpana"),
+         warga2=dict(loc=(4.0, 5.6, 0.2), rz=math.pi / 2 - 0.2, lihat=(0.0, -0.35), ekspr="khawatir"),
+         warga3=dict(loc=(4.15, 6.05, 0.2), rz=math.pi / 2 - 0.3, lihat=(0.0, -0.5), ekspr="terpana"))
+    lihat(TKH["warga1"], a + int((b - a) * 0.4), yaw=0.2, pitch=-0.3, dur=14)                     # menoleh ke tetangga, lalu ke langit lagi
+    lihat(TKH["warga1"], a + int((b - a) * 0.7), yaw=0.0, pitch=-0.45, dur=14)
+    c, rg, tg = cam(n, (-14, -3.5, 1.7), (20, 2.0, 3.0), 24, goyang=0.0012)
+    kunci(rg, "location", [(a, (-14, -3.5, 1.7)), (b, (-11.5, -3.3, 2.1))])
+    kunci(tg, "location", [(a, (20, 2.0, 3.0)), (b, (40, 3.0, 16.0))])
 
 
 @shot

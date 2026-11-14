@@ -2,7 +2,7 @@
   "id": "002-krakatau-1883",
   "pillar": "gara-gara",
   "series": "panjang",
-  "status": "naskah",
+  "status": "disetujui",
   "bahasa": [
     "id"
   ],
@@ -47,6 +47,16 @@
       "date": "2026-11-13",
       "status": "naskah",
       "note": "naskah panjang v2 (daftar periksa A laporan riset naskah)"
+    },
+    {
+      "date": "2026-11-14",
+      "status": "tinjau",
+      "note": "v2 dirender: renders/krakatau-v2.mp4 (10:35, 1080p24, -14,0 LUFS / -1,4 dBTP); narasi v5, storyboard v2 (97 shot, 28 transisi), menunggu tinjauan pemilik"
+    },
+    {
+      "date": "2026-11-14",
+      "status": "disetujui",
+      "note": "disetujui pemilik: renders/krakatau-v2.mp4; perbaikan berikutnya menunggu data penonton"
     }
   ],
   "topik": "Krakatau 1883: hari ketika dunia mendengar Indonesia",

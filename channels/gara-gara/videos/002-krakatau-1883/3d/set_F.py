@@ -269,7 +269,9 @@ def s_27a():
 def s_27b():
     """Berouw tergeletak miring jauh di darat di antara pohon tumbang."""
     n = "27b"
-    cam(n, (10, -72, zp(-72) + 9.0), (-18, -98, 1.5), 35, keys_loc=[(1.0, (9, -73, zp(-73) + 8.6))], goyang=0.0005)
+    # v2: shot 9 dtk (mulai di "Kapal uap Berouw") → dorong pelan ±20% ke arah kapal + geser sedikit (paralaks pohon), bukan gambar diam
+    cam(n, (10, -72, zp(-72) + 9.0), (-18, -98, 1.5), 35, keys_loc=[(1.0, (5.5, -78.5, zp(-78.5) + 7.4))],
+        keys_tgt=[(1.0, (-19, -99, 1.3))], goyang=0.0005)
 
 
 def air_bah():

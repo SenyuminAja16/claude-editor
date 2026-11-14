@@ -243,7 +243,7 @@ SFX = [
     ("s_bandara2", "airport-terminal-fs680664.mp3", 15.6, 17.8, 20.0, 0.24, 0.05, 0.1),
     ("s_ban", "metal-rollers-fs454082.mp3", 15.6, 5.2, 2.0, 0.28, 0.05, 0.6),
     ("s_tirai", "plastic-bag-fs365520.mp3", r(f(436) - 0.1), 0.7, 2.0, 0.3, 0, 0.2),
-    ("s_pop100", "pop_mouth.mp3", 27.6, 0.6, 0.0, 0.35, 0, 0.1),
+    ("s_pop100", "pop-pixabay.mp3", 27.6, 0.6, 0.0, 0.35, 0, 0.1),
 ]
 for n, fr in enumerate((697, 710, 723, 736)):
     SFX.append((f"s_kecil{n}", "bottle-hit-fs693091.mp3", r(f(fr) - 0.4), 0.7, 0.53, 0.3, 0, 0.1))
@@ -251,7 +251,7 @@ SFX += [
     ("s_zip", "zip-bag-fs326466.mp3", r(f(745) - 0.05), 0.9, 0.05, 0.5, 0, 0.1),
     # globe di ruang baca: detak jam, pin muncul
     ("s_jam2", "clock-tick-fs154906.mp3", 33.4, 2.1, 4.0, 0.25, 0.1, 0.05),
-    ("s_pin", "pop_bubble.mp3", r(f(846) - 0.02), 0.6, 0.0, 0.4, 0, 0.1),
+    ("s_pin", "pop-pixabay.mp3", r(f(846) - 0.02), 0.6, 0.0, 0.4, 0, 0.1),
     # 5c antrean ramai
     ("s_ramai", "airport-crowd-light-fs453712.mp3", 35.5, 1.35, 30.0, 0.32, 0.05, 0.05),
     # kamar mandi pagi
@@ -311,7 +311,7 @@ index = f"""<!doctype html>
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="{DUR}" data-width="{W}" data-height="{H}">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="{DUR}" data-fps="24" data-width="{W}" data-height="{H}">
       <video id="latar" class="clip" data-start="0" data-duration="{DUR}" data-track-index="0" src="assets/video/latar.mp4" muted playsinline></video>
       <div id="label" data-composition-id="label" data-composition-src="compositions/label.html" data-start="0" data-duration="{DUR}"
         data-track-index="1" data-track-kind="graphics" data-width="{W}" data-height="{H}"></div>

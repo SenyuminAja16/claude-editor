@@ -1,680 +1,736 @@
 {
   "fps": 24,
-  "durasi": 569.09,
+  "durasi": 635.59,
   "shots": [
     {
       "id": "1a",
       "set": "B",
       "mulai": 0.0,
-      "selesai": 5.18
+      "selesai": 5.31
     },
     {
       "id": "1b",
       "set": "B",
-      "mulai": 5.18,
-      "selesai": 8.18
+      "mulai": 5.31,
+      "selesai": 8.81
     },
     {
       "id": "2a",
       "set": "A",
-      "mulai": 8.18,
-      "selesai": 11.02
+      "mulai": 8.81,
+      "selesai": 12.15,
+      "transisi": {
+        "jenis": "putih",
+        "dtk": 0.8
+      }
     },
     {
       "id": "2b",
       "set": "A",
-      "mulai": 11.02,
-      "selesai": 12.62
+      "mulai": 12.15,
+      "selesai": 13.97
     },
     {
       "id": "2c",
       "set": "A",
-      "mulai": 12.62,
-      "selesai": 16.11
+      "mulai": 13.97,
+      "selesai": 17.92
     },
     {
       "id": "2d",
       "set": "A",
-      "mulai": 16.11,
-      "selesai": 18.89
+      "mulai": 17.92,
+      "selesai": 20.86
     },
     {
       "id": "3a",
       "set": "B",
-      "mulai": 18.89,
-      "selesai": 22.21
+      "mulai": 20.86,
+      "selesai": 24.66,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
     },
     {
       "id": "3b",
       "set": "B",
-      "mulai": 22.21,
-      "selesai": 24.85
+      "mulai": 24.66,
+      "selesai": 27.56
     },
     {
       "id": "3c",
       "set": "C",
-      "mulai": 24.85,
-      "selesai": 26.53
+      "mulai": 27.56,
+      "selesai": 29.52,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      }
     },
     {
       "id": "3d",
       "set": "C",
-      "mulai": 26.53,
-      "selesai": 30.63
-    },
-    {
-      "id": "4a",
-      "set": "B",
-      "mulai": 30.63,
-      "selesai": 35.5
-    },
-    {
-      "id": "4b",
-      "set": "B",
-      "mulai": 35.5,
-      "selesai": 38.86
+      "mulai": 29.52,
+      "selesai": 39.36
     },
     {
       "id": "4c",
       "set": "E",
-      "mulai": 38.86,
-      "selesai": 43.0
+      "mulai": 39.36,
+      "selesai": 47.58,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      }
     },
     {
       "id": "5a",
       "set": "C",
-      "mulai": 43.0,
-      "selesai": 50.62
-    },
-    {
-      "id": "5b",
-      "set": "G",
-      "mulai": 50.62,
-      "selesai": 55.02
-    },
-    {
-      "id": "5c",
-      "set": "D",
-      "mulai": 55.02,
-      "selesai": 58.56
+      "mulai": 47.58,
+      "selesai": 64.16,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      }
     },
     {
       "id": "6a",
       "set": "D",
-      "mulai": 58.56,
-      "selesai": 65.28
+      "mulai": 64.16,
+      "selesai": 71.99,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      }
     },
     {
       "id": "6b",
       "set": "D",
-      "mulai": 65.28,
-      "selesai": 70.92
+      "mulai": 71.99,
+      "selesai": 78.1
     },
     {
       "id": "7a",
       "set": "E",
-      "mulai": 70.92,
-      "selesai": 74.57
+      "mulai": 78.1,
+      "selesai": 82.3,
+      "tempat": "D"
     },
     {
       "id": "7b",
       "set": "E",
-      "mulai": 74.57,
-      "selesai": 79.5
+      "mulai": 82.3,
+      "selesai": 87.57,
+      "tempat": "D"
     },
     {
       "id": "7c",
       "set": "E",
-      "mulai": 79.5,
-      "selesai": 86.81
+      "mulai": 87.57,
+      "selesai": 94.93,
+      "tempat": "D"
     },
     {
       "id": "7d",
       "set": "E",
-      "mulai": 86.81,
-      "selesai": 89.16
+      "mulai": 94.93,
+      "selesai": 97.58,
+      "tempat": "D"
     },
     {
       "id": "7e",
       "set": "E",
-      "mulai": 89.16,
-      "selesai": 92.01
+      "mulai": 97.58,
+      "selesai": 101.09,
+      "tempat": "D"
     },
     {
       "id": "7f",
       "set": "E",
-      "mulai": 92.01,
-      "selesai": 97.22,
-      "ekor_beku": true
+      "mulai": 101.09,
+      "selesai": 107.12,
+      "ekor_beku": true,
+      "tempat": "D"
     },
     {
       "id": "8a",
       "set": "G",
-      "mulai": 97.22,
-      "selesai": 105.95
+      "mulai": 107.12,
+      "selesai": 117.33,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
     },
     {
       "id": "8b",
       "set": "G",
-      "mulai": 105.95,
-      "selesai": 108.59
+      "mulai": 117.33,
+      "selesai": 123.98
     },
     {
       "id": "8c",
       "set": "G",
-      "mulai": 108.59,
-      "selesai": 111.28
-    },
-    {
-      "id": "8d",
-      "set": "C",
-      "mulai": 111.28,
-      "selesai": 114.43
+      "mulai": 123.98,
+      "selesai": 131.06
     },
     {
       "id": "9a",
       "set": "H",
-      "mulai": 114.43,
-      "selesai": 116.66
+      "mulai": 131.06,
+      "selesai": 134.19,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
     },
     {
       "id": "9b",
       "set": "H",
-      "mulai": 116.66,
-      "selesai": 121.14
+      "mulai": 134.19,
+      "selesai": 138.79
     },
     {
       "id": "9c",
       "set": "H",
-      "mulai": 121.14,
-      "selesai": 126.45
+      "mulai": 138.79,
+      "selesai": 144.73
     },
     {
       "id": "9d",
       "set": "H",
-      "mulai": 126.45,
-      "selesai": 130.64
+      "mulai": 144.73,
+      "selesai": 150.5
     },
     {
       "id": "10a",
       "set": "E",
-      "mulai": 130.64,
-      "selesai": 135.38
+      "mulai": 150.5,
+      "selesai": 157.24,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
     },
     {
       "id": "10b",
       "set": "E",
-      "mulai": 135.38,
-      "selesai": 138.66
+      "mulai": 157.24,
+      "selesai": 160.76
     },
     {
       "id": "10c",
       "set": "E",
-      "mulai": 138.66,
-      "selesai": 142.1
-    },
-    {
-      "id": "10d",
-      "set": "B",
-      "mulai": 142.1,
-      "selesai": 147.98
+      "mulai": 160.76,
+      "selesai": 171.49
     },
     {
       "id": "11a",
       "set": "E",
-      "mulai": 147.98,
-      "selesai": 151.5
-    },
-    {
-      "id": "11b",
-      "set": "F",
-      "mulai": 151.5,
-      "selesai": 153.74
+      "mulai": 171.49,
+      "selesai": 175.06
     },
     {
       "id": "11c",
       "set": "E",
-      "mulai": 153.74,
-      "selesai": 159.42
+      "mulai": 175.06,
+      "selesai": 179.86
+    },
+    {
+      "id": "11b",
+      "set": "F",
+      "mulai": 179.86,
+      "selesai": 183.36,
+      "tempat": "E"
     },
     {
       "id": "11d",
       "set": "F",
-      "mulai": 159.42,
-      "selesai": 164.87
+      "mulai": 183.36,
+      "selesai": 188.93,
+      "tempat": "E"
     },
     {
       "id": "12a",
       "set": "E",
-      "mulai": 164.87,
-      "selesai": 171.14
-    },
-    {
-      "id": "13a",
-      "set": "B",
-      "mulai": 171.14,
-      "selesai": 174.08
+      "mulai": 188.93,
+      "selesai": 196.22
     },
     {
       "id": "13b",
       "set": "C",
-      "mulai": 174.08,
-      "selesai": 176.72
+      "mulai": 196.22,
+      "selesai": 202.21,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      },
+      "tempat": "E"
     },
     {
       "id": "13c",
       "set": "C",
-      "mulai": 176.72,
-      "selesai": 181.25
+      "mulai": 202.21,
+      "selesai": 206.83,
+      "tempat": "E"
     },
     {
       "id": "14a",
       "set": "E",
-      "mulai": 181.25,
-      "selesai": 186.44
+      "mulai": 206.83,
+      "selesai": 212.5
     },
     {
       "id": "14b",
       "set": "F",
-      "mulai": 186.44,
-      "selesai": 189.72
-    },
-    {
-      "id": "14c",
-      "set": "E",
-      "mulai": 189.72,
-      "selesai": 191.97
+      "mulai": 212.5,
+      "selesai": 216.16,
+      "tempat": "E"
     },
     {
       "id": "14d",
       "set": "E",
-      "mulai": 191.97,
-      "selesai": 199.07,
+      "mulai": 216.16,
+      "selesai": 223.39,
       "ekor_beku": true
     },
     {
       "id": "15a",
       "set": "B",
-      "mulai": 199.07,
-      "selesai": 201.91
+      "mulai": 223.39,
+      "selesai": 226.87,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
     },
     {
       "id": "16a",
       "set": "C",
-      "mulai": 201.91,
-      "selesai": 203.78
+      "mulai": 226.87,
+      "selesai": 230.04,
+      "transisi": {
+        "jenis": "putih",
+        "dtk": 0.5
+      }
     },
     {
       "id": "16b",
       "set": "B",
-      "mulai": 203.78,
-      "selesai": 207.42
-    },
-    {
-      "id": "16c",
-      "set": "E",
-      "mulai": 207.42,
-      "selesai": 212.32
+      "mulai": 230.04,
+      "selesai": 239.31,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      }
     },
     {
       "id": "17a",
       "set": "B",
-      "mulai": 212.32,
-      "selesai": 218.67
+      "mulai": 239.31,
+      "selesai": 246.01
     },
     {
       "id": "17b",
       "set": "B",
-      "mulai": 218.67,
-      "selesai": 223.79
+      "mulai": 246.01,
+      "selesai": 251.48
     },
     {
       "id": "17c",
       "set": "B",
-      "mulai": 223.79,
-      "selesai": 226.75
+      "mulai": 251.48,
+      "selesai": 254.79
     },
     {
       "id": "17d",
       "set": "B",
-      "mulai": 226.75,
-      "selesai": 231.07
-    },
-    {
-      "id": "17e",
-      "set": "H",
-      "mulai": 231.07,
-      "selesai": 235.47
+      "mulai": 254.79,
+      "selesai": 263.72
     },
     {
       "id": "17f",
       "set": "B",
-      "mulai": 235.47,
-      "selesai": 241.89
+      "mulai": 263.72,
+      "selesai": 270.24
     },
     {
       "id": "18a",
       "set": "B",
-      "mulai": 241.89,
-      "selesai": 253.51
+      "mulai": 270.24,
+      "selesai": 283.91
     },
     {
       "id": "18b",
       "set": "B",
-      "mulai": 253.51,
-      "selesai": 259.42
+      "mulai": 283.91,
+      "selesai": 290.26
     },
     {
       "id": "19a",
       "set": "B",
-      "mulai": 259.42,
-      "selesai": 265.33
+      "mulai": 290.26,
+      "selesai": 297.24
     },
     {
       "id": "19b",
       "set": "B",
-      "mulai": 265.33,
-      "selesai": 270.3
+      "mulai": 297.24,
+      "selesai": 302.53
     },
     {
       "id": "19c",
       "set": "B",
-      "mulai": 270.3,
-      "selesai": 276.77
+      "mulai": 302.53,
+      "selesai": 309.34
     },
     {
       "id": "19d",
       "set": "B",
-      "mulai": 276.77,
-      "selesai": 281.61
+      "mulai": 309.34,
+      "selesai": 314.64
     },
     {
       "id": "19e",
       "set": "C",
-      "mulai": 281.61,
-      "selesai": 284.81
+      "mulai": 314.64,
+      "selesai": 317.99,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      }
     },
     {
       "id": "20a",
       "set": "C",
-      "mulai": 284.81,
-      "selesai": 291.05
-    },
-    {
-      "id": "21a",
-      "set": "G",
-      "mulai": 291.05,
-      "selesai": 297.61
-    },
-    {
-      "id": "21b",
-      "set": "G",
-      "mulai": 297.61,
-      "selesai": 300.81
-    },
-    {
-      "id": "21c",
-      "set": "G",
-      "mulai": 300.81,
-      "selesai": 304.95
+      "mulai": 317.99,
+      "selesai": 328.58
     },
     {
       "id": "22a",
       "set": "B",
-      "mulai": 304.95,
-      "selesai": 311.93
+      "mulai": 328.58,
+      "selesai": 336.09,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      }
     },
     {
       "id": "22b",
       "set": "B",
-      "mulai": 311.93,
-      "selesai": 317.61
+      "mulai": 336.09,
+      "selesai": 342.0
     },
     {
       "id": "22c",
       "set": "B",
-      "mulai": 317.61,
-      "selesai": 324.36
+      "mulai": 342.0,
+      "selesai": 349.06
     },
     {
       "id": "23a",
       "set": "E",
-      "mulai": 324.36,
-      "selesai": 332.35
+      "mulai": 349.06,
+      "selesai": 362.59,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
     },
     {
       "id": "23b",
       "set": "E",
-      "mulai": 332.35,
-      "selesai": 335.51
+      "mulai": 362.59,
+      "selesai": 365.86
     },
     {
       "id": "23c",
       "set": "E",
-      "mulai": 335.51,
-      "selesai": 340.47
+      "mulai": 365.86,
+      "selesai": 370.72
     },
     {
       "id": "24a",
       "set": "E",
-      "mulai": 340.47,
-      "selesai": 344.63
+      "mulai": 370.72,
+      "selesai": 375.41
     },
     {
       "id": "24b",
       "set": "E",
-      "mulai": 344.63,
-      "selesai": 348.4
+      "mulai": 375.41,
+      "selesai": 379.15
     },
     {
       "id": "25a",
       "set": "E",
-      "mulai": 348.4,
-      "selesai": 351.93
+      "mulai": 379.15,
+      "selesai": 383.09
     },
     {
       "id": "25b",
       "set": "E",
-      "mulai": 351.93,
-      "selesai": 354.94
+      "mulai": 383.09,
+      "selesai": 386.1
     },
     {
       "id": "26a",
       "set": "E",
-      "mulai": 354.94,
-      "selesai": 359.11
+      "mulai": 386.1,
+      "selesai": 391.61
     },
     {
       "id": "26b",
       "set": "E",
-      "mulai": 359.11,
-      "selesai": 365.31
+      "mulai": 391.61,
+      "selesai": 397.78
     },
     {
       "id": "26c",
       "set": "E",
-      "mulai": 365.31,
-      "selesai": 369.11
+      "mulai": 397.78,
+      "selesai": 401.94
     },
     {
       "id": "26d",
       "set": "E",
-      "mulai": 369.11,
-      "selesai": 373.56
+      "mulai": 401.94,
+      "selesai": 411.8
     },
     {
       "id": "27a",
       "set": "F",
-      "mulai": 373.56,
-      "selesai": 380.35
+      "mulai": 411.8,
+      "selesai": 415.59,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
     },
     {
       "id": "27b",
       "set": "F",
-      "mulai": 380.35,
-      "selesai": 384.98
-    },
-    {
-      "id": "28a",
-      "set": "D",
-      "mulai": 384.98,
-      "selesai": 388.98
-    },
-    {
-      "id": "28b",
-      "set": "G",
-      "mulai": 388.98,
-      "selesai": 394.22
-    },
-    {
-      "id": "28c",
-      "set": "G",
-      "mulai": 394.22,
-      "selesai": 401.22
+      "mulai": 415.59,
+      "selesai": 424.71
     },
     {
       "id": "29a",
       "set": "J",
-      "mulai": 401.22,
-      "selesai": 407.82
+      "mulai": 424.71,
+      "selesai": 431.89,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
     },
     {
       "id": "30a",
       "set": "J",
-      "mulai": 407.82,
-      "selesai": 412.94
+      "mulai": 431.89,
+      "selesai": 437.45
     },
     {
       "id": "30b",
       "set": "J",
-      "mulai": 412.94,
-      "selesai": 418.18
+      "mulai": 437.45,
+      "selesai": 442.83
     },
     {
       "id": "30c",
       "set": "J",
-      "mulai": 418.18,
-      "selesai": 425.68
+      "mulai": 442.83,
+      "selesai": 450.32
+    },
+    {
+      "id": "28b",
+      "set": "G",
+      "mulai": 450.32,
+      "selesai": 455.91,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      }
+    },
+    {
+      "id": "28c",
+      "set": "G",
+      "mulai": 455.91,
+      "selesai": 466.27
     },
     {
       "id": "31a",
       "set": "K",
-      "mulai": 425.68,
-      "selesai": 436.58
+      "mulai": 466.27,
+      "selesai": 477.87,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      }
     },
     {
       "id": "31b",
       "set": "K",
-      "mulai": 436.58,
-      "selesai": 441.98
+      "mulai": 477.87,
+      "selesai": 483.47
     },
     {
       "id": "32a",
       "set": "C",
-      "mulai": 441.98,
-      "selesai": 450.28
+      "mulai": 483.47,
+      "selesai": 492.69,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      }
     },
     {
       "id": "33a",
       "set": "C",
-      "mulai": 450.28,
-      "selesai": 458.22
+      "mulai": 492.69,
+      "selesai": 501.56
     },
     {
       "id": "33b",
       "set": "C",
-      "mulai": 458.22,
-      "selesai": 465.32
+      "mulai": 501.56,
+      "selesai": 509.77
     },
     {
-      "id": "34a",
-      "set": "E",
-      "mulai": 465.32,
-      "selesai": 467.79
-    },
-    {
-      "id": "34b",
-      "set": "E",
-      "mulai": 467.79,
-      "selesai": 472.19
-    },
-    {
-      "id": "34c",
-      "set": "B",
-      "mulai": 472.19,
-      "selesai": 479.39
-    },
-    {
-      "id": "35a",
-      "set": "H",
-      "mulai": 479.39,
-      "selesai": 489.88
+      "id": "34m",
+      "set": "M",
+      "mulai": 509.77,
+      "selesai": 524.62,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
     },
     {
       "id": "35b",
       "set": "M",
-      "mulai": 489.88,
-      "selesai": 495.58
+      "mulai": 524.62,
+      "selesai": 531.1
+    },
+    {
+      "id": "34a",
+      "set": "E",
+      "mulai": 531.1,
+      "selesai": 538.69,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "34b",
+      "set": "E",
+      "mulai": 538.69,
+      "selesai": 543.53
+    },
+    {
+      "id": "34c",
+      "set": "B",
+      "mulai": 543.53,
+      "selesai": 554.61,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      }
     },
     {
       "id": "36a",
       "set": "C",
-      "mulai": 495.58,
-      "selesai": 506.16
+      "mulai": 554.61,
+      "selesai": 566.87,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.5
+      }
     },
     {
       "id": "36b",
       "set": "C",
-      "mulai": 506.16,
-      "selesai": 512.71
+      "mulai": 566.87,
+      "selesai": 574.63
     },
     {
       "id": "37a",
       "set": "C",
-      "mulai": 512.71,
-      "selesai": 518.29
+      "mulai": 574.63,
+      "selesai": 581.89,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      }
     },
     {
       "id": "37b",
       "set": "N",
-      "mulai": 518.29,
-      "selesai": 520.13
+      "mulai": 581.89,
+      "selesai": 584.19,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      }
     },
     {
       "id": "37c",
       "set": "N",
-      "mulai": 520.13,
-      "selesai": 522.81
+      "mulai": 584.19,
+      "selesai": 587.21
     },
     {
       "id": "38a",
       "set": "B",
-      "mulai": 522.81,
-      "selesai": 529.48
+      "mulai": 587.21,
+      "selesai": 595.0,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      }
     },
     {
       "id": "39a",
       "set": "B",
-      "mulai": 529.48,
-      "selesai": 537.67
+      "mulai": 595.0,
+      "selesai": 604.17
     },
     {
       "id": "39b",
       "set": "B",
-      "mulai": 537.67,
-      "selesai": 544.09
+      "mulai": 604.17,
+      "selesai": 610.59
     },
     {
       "id": "39c",
       "set": "B",
-      "mulai": 544.09,
-      "selesai": 549.09
+      "mulai": 610.5889999999999,
+      "selesai": 615.59
     },
     {
       "id": "akhir",
       "set": "B",
-      "mulai": 549.09,
-      "selesai": 569.09
+      "mulai": 615.5889999999999,
+      "selesai": 635.59
     }
-  ]
+  ],
+  "dibuang": {
+    "4a": "B",
+    "4b": "B",
+    "5b": "G",
+    "5c": "D",
+    "8d": "C",
+    "10d": "B",
+    "13a": "B",
+    "14c": "E",
+    "16c": "E",
+    "17e": "H",
+    "21a": "G",
+    "21b": "G",
+    "21c": "G",
+    "28a": "D",
+    "35a": "H"
+  }
 }

@@ -2,7 +2,7 @@
   "id": "001-cairan-100-ml",
   "pillar": "gara-gara",
   "series": "short",
-  "status": "tinjau",
+  "status": "disetujui",
   "bahasa": [
     "id"
   ],
@@ -62,6 +62,21 @@
       "date": "2026-11-13",
       "status": "tinjau",
       "note": "v2: teks stabilo (pemilik pilih). v3: perbaikan 7c penumpang berjalan mundur (render ulang 7c di laptop) → renders/cuma-air-v3.mp4"
+    },
+    {
+      "date": "2026-11-14",
+      "status": "tinjau",
+      "note": "v4 disetujui pemilik ('short sudah oke'); v5 = v4 + J-cut suasana 0,3 dtk di 8 potongan ganti tempat (pemilik pilih). Gambar identik v4 (SSIM min 0,983). renders/cuma-air-v5.mp4: −14,0 LUFS, −1,5 dBTP, qa_render PASS. Menunggu paket upload & akun."
+    },
+    {
+      "date": "2026-11-14",
+      "status": "tinjau",
+      "note": "pemilik menonton v5 (J-cut): 'sudah oke'. Final = renders/cuma-air-v5.mp4."
+    },
+    {
+      "date": "2026-11-14",
+      "status": "disetujui",
+      "note": "disetujui pemilik: renders/cuma-air-v5.mp4; perbaikan berikutnya menunggu data penonton"
     }
   ],
   "topik": "Kenapa cairan di kabin pesawat dibatasi 100 ml?",

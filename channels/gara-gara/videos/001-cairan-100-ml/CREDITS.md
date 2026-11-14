@@ -5,7 +5,7 @@
 | Adegan 3D, tokoh, tekstur, peta globe | Dibuat studio dengan Blender 4.5 dari primitif (`3d/`), peta dari Natural Earth (domain publik) | Milik sendiri / domain publik |
 | Narasi | ElevenLabs, suara Finn (eleven_v4) | Lisensi komersial akun ElevenLabs |
 | Huruf | Plus Jakarta Sans, Fraunces, Courier Prime (`library/hf-base/assets/fonts`) | SIL Open Font License |
-| Efek pop (`pop_mouth.mp3` kartu 100 ml, `pop_bubble.mp3` pin globe) | Aset dasar studio `library/hf-base/assets/sfx` | **Asal lisensi belum tercatat — cek sebelum upload**, atau ganti dengan `pop.mp3` bawaan skill media-use |
+| Efek pop (`pop-pixabay.mp3`, kartu 100 ml & pin globe; sejak v6 menggantikan `pop_mouth`/`pop_bubble` yang asal lisensinya tak tercatat) | Pixabay, lewat pustaka skill media-use (`~/.claude/skills/media-use/audio/assets/sfx/CREDITS.md`) | Pixabay Content License — boleh komersial, tanpa atribusi wajib |
 
 ## Efek suara (Freesound, CC0 1.0 — tanpa atribusi wajib, dicatat sebagai bukti)
 | File | Judul asli | Kreator | Halaman sumber |

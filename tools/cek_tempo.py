@@ -7,9 +7,9 @@
   python3 -I tools/cek_tempo.py <folder-video> --narasi   # sesudah TTS saja (dipanggil otomatis oleh narasi.py)
 
 Membaca audio/narasi/timing.json + narasi.wav (+ shots-rencana.json). Per menit: kata/mnt, detik jeda (hening ≥0,25 dtk
-di narasi.wav), jumlah shot & rata-rata panjang, ganti set, ganti set tanpa transisi. Patokan (gaya-tutur.md, gaya-visual.md):
-  keseluruhan 112–122 kata/mnt · tiap menit ≤135 kata/mnt dan ≥12 dtk jeda · ganti set ≤2,5/mnt rata-rata ·
-  tidak bolak-balik A→B→A dalam 30 dtk · tiap ganti set & tiap adegan `pindah` punya transisi (shot.transisi) ·
+di narasi.wav), jumlah shot & rata-rata panjang, ganti tempat, ganti tempat tanpa transisi (tempat = kolom shot "tempat" bila ada, selain itu set). Patokan (gaya-tutur.md, gaya-visual.md):
+  keseluruhan 112–122 kata/mnt · tiap menit ≤135 kata/mnt dan ≥12 dtk jeda · ganti tempat ≤2,5/mnt rata-rata ·
+  tidak bolak-balik A→B→A dalam 30 dtk · tiap ganti tempat & tiap adegan `pindah` punya transisi (shot.transisi) ·
   rata-rata shot ≥4,5 dtk per menit. Acuan pas: menit 7 Krakatau v1 = 118 kata/mnt, ±17 dtk jeda, shot 6,7 dtk.
   Batas per menit ikut `Tempo:` bagian naskah (timing.json adegan.tempo) — suara.json patokan_panjang.per_menit.
 Hasil peringatan saja (exit 0), kecuali file tidak ada.
@@ -18,6 +18,10 @@ SHORT (meta.json series "short", atau naskah tabel beat): patokan video panjang 
 short.patokan (kata/mnt keseluruhan, durasi narasi, jeda terpanjang di tengah) dan tabel per 10 dtk. Short memang rapat.
 """
 import argparse, json, pathlib, re, subprocess, sys
+
+
+def tempat(s):
+    return s.get("tempat") or s["set"]     # sama dengan tools/rencana_shot.tempat
 
 
 # tempo bagian → (maks kata/mnt, min jeda dtk/mnt, min rata-rata shot dtk). Rapat = ketegangan, lega = sesudah puncak / penutup.
@@ -110,7 +114,7 @@ def main():
             m1 = adg[k + 1][0] if k + 1 < len(adg) else dur + g
             hit[tp] = hit.get(tp, 0) + max(0, min(m1, b) - max(m0, a))
         return max(hit, key=hit.get) if hit else "sedang"
-    print(f"{'menit':>5} {'tempo':>6} {'kata/mnt':>8} {'jeda dtk':>8}" + (f" {'shot':>4} {'rata dtk':>8} {'ganti set':>9} {'tanpa trans':>11}" if shots else ""))
+    print(f"{'menit':>5} {'tempo':>6} {'kata/mnt':>8} {'jeda dtk':>8}" + (f" {'shot':>4} {'rata dtk':>8} {'ganti tmp':>9} {'tanpa trans':>11}" if shots else ""))
     for m in range(nm):
         a, b = m * 60, min((m + 1) * 60, akhir); lebar = b - a
         if lebar <= 0: continue
@@ -125,7 +129,7 @@ def main():
             if jpm < mj: peringatan.append(f"menit {m} ({tp}): jeda {jpm:.1f} dtk/mnt < {mj} (terasa terburu-buru)")
         if shots:
             di = [s for s in shots if a <= s["mulai"] < b]
-            gs = [s for k, s in enumerate(shots) if k and a <= s["mulai"] < b and s["set"] != shots[k - 1]["set"]]
+            gs = [s for k, s in enumerate(shots) if k and a <= s["mulai"] < b and tempat(s) != tempat(shots[k - 1])]
             tt = [s for s in gs if not s.get("transisi")]
             rata = sum(min(s["selesai"], b) - s["mulai"] for s in di) / len(di) if di else 0
             baris += f" {len(di):>4} {rata:>8.1f} {len(gs):>9} {len(tt):>11}"
@@ -139,17 +143,17 @@ def main():
     if w < lo: peringatan.insert(0, f"keseluruhan {w:.0f} kata/mnt < {lo} (mulai lambat)")
     pindah = [s for s in t["adegan"] if s.get("pindah")]
     if shots:
-        gs = [(k, s) for k, s in enumerate(shots) if k and s["set"] != shots[k - 1]["set"]]
-        print(f"ganti set: {len(gs)} ({len(gs) / (akhir / 60):.1f}/mnt, batas {pm}) · {sum(1 for _, s in gs if not s.get('transisi'))} tanpa transisi")
-        if len(gs) / (akhir / 60) > pm: peringatan.append(f"ganti set {len(gs) / (akhir / 60):.1f}/mnt > {pm}: kelompokkan adegan per tempat")
+        gs = [(k, s) for k, s in enumerate(shots) if k and tempat(s) != tempat(shots[k - 1])]
+        print(f"ganti tempat: {len(gs)} ({len(gs) / (akhir / 60):.1f}/mnt, batas {pm}) · {sum(1 for _, s in gs if not s.get('transisi'))} tanpa transisi")
+        if len(gs) / (akhir / 60) > pm: peringatan.append(f"ganti tempat {len(gs) / (akhir / 60):.1f}/mnt > {pm}: kelompokkan adegan per tempat")
         for k in range(2, len(shots)):
-            x, y, z = shots[k - 2]["set"], shots[k - 1]["set"], shots[k]["set"]
+            x, y, z = tempat(shots[k - 2]), tempat(shots[k - 1]), tempat(shots[k])
             if x == z != y and shots[k]["mulai"] - shots[k - 1]["mulai"] < bb:
                 peringatan.append(f"{shots[k]['mulai'] // 60:.0f}:{shots[k]['mulai'] % 60:04.1f} bolak-balik set {x}→{y}→{z} "
                                   f"({shots[k - 1]['id']} hanya {shots[k]['mulai'] - shots[k - 1]['mulai']:.1f} dtk)")
         tanpa = [s for _, s in gs if not s.get("transisi")]
         if tanpa:
-            peringatan.append(f"{len(tanpa)} ganti set tanpa transisi: " + ", ".join(
+            peringatan.append(f"{len(tanpa)} ganti tempat tanpa transisi: " + ", ".join(
                 f"{s['id']}@{s['mulai'] // 60:.0f}:{s['mulai'] % 60:02.0f}" for s in tanpa[:12]) + (" …" if len(tanpa) > 12 else ""))
         for p in pindah:
             mulai = p["mulai"] + g

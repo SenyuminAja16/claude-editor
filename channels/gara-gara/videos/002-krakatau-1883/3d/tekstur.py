@@ -210,25 +210,32 @@ def label_tag(nama, teks, sub=None, W=640, H=300):
     simpan(out, nama)
 
 
-def muka_jam():
-    S = 1024; im = Image.new("RGB", (S, S), "#f4ecd8"); d = ImageDraw.Draw(im); c = S / 2
+def muka_jam(nama="muka_jam.png", latar="#f4ecd8", tinta="#1e1a17", garis="#2a2420", tebal=0, vinyet=None):
+    """Muka jam saku. Varian (pemilik 2026-11-13: v1 terlalu silau, angka kurang terbaca): latar lebih gelap/hangat,
+    angka lebih tebal (`tebal` = stroke px), vinyet = warna tepi (gelap ke pinggir, kesan enamel tua)."""
+    S = 1024; im = Image.new("RGB", (S, S), latar); d = ImageDraw.Draw(im); c = S / 2
     nz = Image.effect_noise((S // 8, S // 8), 14).resize((S, S)).convert("RGB")
     im = ImageChops.multiply(im, Image.eval(nz, lambda v: 230 + v // 10)); d = ImageDraw.Draw(im)
     d.ellipse((24, 24, S - 24, S - 24), outline="#b08d4a", width=10)
     for i in range(60):
         a = math.radians(i * 6 - 90); r0 = c - 64 if i % 5 else c - 92
         d.line([(c + r0 * math.cos(a), c + r0 * math.sin(a)), (c + (c - 48) * math.cos(a), c + (c - 48) * math.sin(a))],
-               fill="#2a2420", width=8 if i % 5 == 0 else 3)
+               fill=garis, width=(8 if i % 5 == 0 else 3) + tebal)
     rom = ["XII", "I", "II", "III", "IIII", "V", "VI", "VII", "VIII", "IX", "X", "XI"]
     for i, t in enumerate(rom):
         if t == "VI": continue                                   # tempat sub-detik
         a = math.radians(i * 30 - 90); r = c - 170
-        d.text((c + r * math.cos(a), c + r * math.sin(a)), t, font=FELL(96), fill="#1e1a17", anchor="mm")
+        d.text((c + r * math.cos(a), c + r * math.sin(a)), t, font=FELL(96 + 8 * (tebal > 0)), fill=tinta, anchor="mm",
+               stroke_width=tebal, stroke_fill=tinta)
     d.ellipse((c - 110, c + 160, c + 110, c + 380), outline="#6b5a44", width=4)              # sub-detik
     for i in range(12):
         a = math.radians(i * 30 - 90)
         d.line([(c + 95 * math.cos(a), c + 270 + 95 * math.sin(a)), (c + 110 * math.cos(a), c + 270 + 110 * math.sin(a))], fill="#3a3028", width=3)
-    simpan(im, "muka_jam.png")
+    if vinyet:
+        m = Image.new("L", (S, S), 0); ImageDraw.Draw(m).ellipse((90, 90, S - 90, S - 90), fill=255)
+        m = m.filter(ImageFilter.GaussianBlur(120))
+        im = Image.composite(im, ImageChops.multiply(im, Image.new("RGB", (S, S), vinyet)), m)
+    simpan(im, nama)
 
 
 def catatan_310():
@@ -443,7 +450,9 @@ SEMUA = {
     "selat": lambda: relief("relief_selat", 104.55, 107.15, -7.05, -5.15, 2048, bukit=0.75, seed=3, pedalaman=110,
                             tambah=[(106.55, -5.55, 2.2), (106.6, -5.68, 1.8), (106.5, -5.75, 1.6), (106.62, -5.82, 1.6), (106.45, -5.62, 1.5), (106.7, -5.6, 1.4)],
                             buang=[(105.42, -6.12, 9)]),
-    "jam": muka_jam, "catatan": catatan_310, "jurnal": jurnal, "buku": buku_kapal, "morris": peta_morris,
+    "jam": muka_jam,
+    "jam_krem": lambda: muka_jam("muka_jam_krem.png", latar="#e4d4ae", tinta="#100c09", garis="#16110d", tebal=3),
+    "jam_tua": lambda: muka_jam("muka_jam_tua.png", latar="#dcc596", tinta="#140e09", garis="#1a130d", tebal=3, vinyet="#cdb48c"), "catatan": catatan_310, "jurnal": jurnal, "buku": buku_kapal, "morris": peta_morris,
     "grafik": kertas_grafik, "potongan": potongan, "soda": label_soda, "rak": punggung_buku,
     "laporan": lambda: [laporan(1, "Report on the Eruption · 1883", ["Sounds as of distant heavy guns were heard on the morning of the 27th.",
                                                                      "The barometer was seen to oscillate in a most remarkable manner.",

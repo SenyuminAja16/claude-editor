@@ -84,7 +84,7 @@ for _n in ("24a", "24b", "25a", "25b"): SUASANA[_n] = dict(GELAP, langit=("#6a5c
 SUASANA["25b"]["ombak"] = 0.8                         # ombak 2,2 naik melewati geladak & menutupi kamera di awal 25b (QA)
 for _n in ("26a", "26b", "26c", "26d"): SUASANA[_n] = dict(GELAP, ombak=1.3, goyang=1.3)
 SUASANA["34a"] = dict(PAGI2); SUASANA["34b"] = dict(PAGI2)
-assert set(SUASANA) == set(SH), set(SH) ^ set(SUASANA)
+assert set(SH) <= set(SUASANA), set(SH) - set(SUASANA)    # SUASANA boleh memuat shot dibuang (storyboard v2)
 
 
 def atur_suasana():
@@ -810,7 +810,7 @@ def bangun_gunung():
     k, m = kolom_gunung("abu_malam", antara("10a", "12a"), 820, 60, 200, 30, payung=11, warna="#4a423d", bawah="#ff6a2a", seed=4)
     m.node_tree.nodes["Principled BSDF"].inputs["Emission Color"].default_value = (*lin("#d8c8ff"), 1)
     OBJ["abu_malam_m"] = m
-    kolom_gunung("abu_pagi", antara("14a", "16c"), 1000, 80, 280, 30, payung=12, warna="#5e5650", seed=5)
+    kolom_gunung("abu_pagi", antara("14a", "14d"), 1000, 80, 280, 30, payung=12, warna="#5e5650", seed=5)
 
 
 def kilat_kolom(m, frames):
@@ -1140,10 +1140,11 @@ def s_11c():
     bicara(mu, a + 4, b - 6, "khawatir", buka=0.55, seed=4)
     fk1 = K(n, "tidak"); pose(mu, fk1, dur=4, overshoot=0, neck=(0, 0, 0.25)); pose(mu, fk1 + 5, dur=4, overshoot=0, neck=(0, 0, -0.25))
     pose(mu, fk1 + 10, dur=4, neck=(0, 0, 0))
-    fa = K(n, "Arusnya"); pose(mu, fa - 2, dur=8, shR=(-1.2, 1.0, 0), elR=0.4)                 # menunjuk ke darat
-    fo = K(n, "Ombaknya"); pose(mu, fo - 2, dur=8, shR=(-2.4, 0.5, 0), elR=0.5)               # tinggi ombak
+    # v2: shot ini berakhir sebelum "Arusnya…" (arus & ombak tampil di 11b/11d) → isyarat pada "tidak bisa mendarat"
+    fa = K(n, "mendarat"); pose(mu, fa - 2, dur=8, shR=(-1.2, 1.0, 0), elR=0.4)                # menunjuk ke darat
+    fo = min(fa + 18, b - 22); pose(mu, fo - 2, dur=8, shR=(-2.4, 0.5, 0), elR=0.5)           # tinggi ombak
     pose(mu, b - 16, dur=10, shR=(0, 0.05, 0), elR=0.12)
-    ekspresi(cap, K(n, "Arusnya"), "khawatir", dur=8)
+    ekspresi(cap, fa, "khawatir", dur=8)
     lihat_ke(cap, fa + 4, (-7.0, -12.0, 1.0), dur=10); lihat_ke(cap, fo + 6, (-7.0, 0.35, DK + 1.3), dur=10)
     angguk(cap, b - 20)
     # air menetes dari mualim
@@ -1171,7 +1172,7 @@ def s_12a():
     atur(n, cap=dict(loc=(-3.2, -3.52, DK), rz=0.0, pose=dict(spine=(0.1, 0, 0)), lihat=(0.0, 0.08), ekspr="khawatir", ubah=dict(kl=-1.1)))
     cap = TKH["cap"]
     raih(cap, "L", (-3.5, -3.92, 2.99), a - 1, dur=1, tahan=False, titik=(0, -0.02, -0.06)); raih(cap, "R", (-2.9, -3.92, 2.99), a - 1, dur=1, tahan=False, titik=(0, -0.02, -0.06))
-    fp = K(n, "Padahal"); ekspresi(cap, fp, "khawatir", dur=12, kl=-1.0, an=0.006)
+    fp = K(n, "belum"); ekspresi(cap, fp, "khawatir", dur=12, kl=-1.0, an=0.006)
     lihat(cap, fp + 10, yaw=0.0, pitch=-0.05, dur=16)
     head = empty("fokus_12a", (0, -0.1, 0.0), cap["head"])
     isi(n, (-1.6, -5.4, 4.0), (-3.2, -3.6, 3.4), 160, 2.0)
@@ -1257,7 +1258,7 @@ def s_23a():
         for j in range(3):                                            # batuk
             f = a + 30 + j * 55 + (12 if k == "juru2" else 0)
             pose(Pk, f, dur=3, overshoot=0, spine=(0.35, 0, 0)); pose(Pk, f + 5, dur=6, overshoot=0, spine=(0.15, 0, 0))
-    fa = K(n, "berlabuh"); OBJ["jangkar_turun"].append(fa)
+    fa = K(n, "membuang"); OBJ["jangkar_turun"].append(fa)
     pose(TKH["kelasi"], fa - 8, dur=6, shR=(-1.2, 0.2, 0), elR=0.4, spine=(0.4, 0, 0))
     cam(n, (-17.6, -2.9, 5.1), (2.0, 0.6, 3.1), 24, parent=OBJ["kapal"], target_parent=OBJ["kapal"], goyang=0.0015)
 
@@ -1678,7 +1679,7 @@ def bangun():
     VIS.insert(1, (NH["root"], ["16c"]))
     VIS.insert(2, (OBJ["sekoci"]["root"], ["11a"]))
     for k, Pk in TKH.items():
-        VIS.append((Pk["root"], sorted(HADIR.get(k, set()), key=SH.index)))
+        VIS.append((Pk["root"], sorted((n for n in HADIR.get(k, set()) if n in SH), key=SH.index)))
     for o in an: VIS.append((o, ["16c"]))
     VIS.append((OBJ["jam"], ["7a"])); VIS.append((OBJ["pena"], ["7c", "23c"])); VIS.append((OBJ["keranjang"], antara("7a", "7f")))
     VIS.append((OBJ["peti_dagang"], antara("7a", "7f"))); VIS.append((OBJ.get("teropong"), ["7d"]))
@@ -1700,4 +1701,4 @@ def laporan():
         g = grup.setdefault((nm, sisi, shot_di(f)), [0, 0, 0.0]); g[0] += 1; g[1] += e > 0.03; g[2] = max(g[2], e)
     for (nm, sisi, n), (c, bad, mx) in grup.items():
         if bad: print(f"  IK {n} {nm} {sisi}: {bad}/{c} meleset, maks {mx:.3f} m")
-    for k, v in sorted(HADIR.items()): print("  hadir", k, sorted(v, key=SH.index))
+    for k, v in sorted(HADIR.items()): print("  hadir", k, sorted((n for n in v if n in SH), key=SH.index))

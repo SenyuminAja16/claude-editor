@@ -208,19 +208,27 @@ def pernak_pernik():
 
 # ---------------------------------------------------------------- jam saku
 JAM = {}
+# Varian jam saku (pemilik 2026-11-13: v1 terlalu silau, angka kurang terbaca, lompatan sudut 1a→1b bikin pusing).
+# --jam v1 (default, render v1) | krem | atas | lampu — dipilih pemilik dari gambar cek Colab, lalu jadi default v2.
+JAM_V = opt("--jam", "krem")   # pemilik pilih A · krem untuk v2 (2026-11-14); render v1 = --jam v1
+JAM_MUKA = {"v1": ("muka_jam.png", 0.35), "krem": ("muka_jam_krem.png", 0.65), "atas": ("muka_jam_krem.png", 0.65),
+            "lampu": ("muka_jam_tua.png", 0.7)}[JAM_V]
 def jam_saku(loc):
-    root = empty("jam", loc); root.rotation_euler = (0, 0, 0.25)
+    root = empty("jam", loc); root.rotation_euler = (0, 0, 0.25 if JAM_V == "v1" else 0.0)
     G(cyl("jam_badan", 0.032, 0.012, (0, 0, 0.006), KUNINGAN, parent=root, seg=48), 0.0012)
     G(torus("jam_bibir", 0.0305, 0.0022, (0, 0, 0.0122), KUNINGAN, parent=root, seg=48), 0.001)
-    piringan("jam_muka", 0.0285, (0, 0, 0.0124), mat_tex("m_jam", "muka_jam.png", rough=0.35), parent=root)
+    piringan("jam_muka", 0.0285, (0, 0, 0.0124), mat_tex("m_jam", JAM_MUKA[0], rough=JAM_MUKA[1]), parent=root)
     # mahkota & gelang di +Y (angka XII)
     G(cyl("jam_leher", 0.004, 0.006, (0, 0.034, 0.006), KUNINGAN, rot=(math.pi / 2, 0, 0), parent=root), 0.001)
     G(cyl("jam_mahkota", 0.0055, 0.004, (0, 0.039, 0.006), KUNINGAN_TUA, rot=(math.pi / 2, 0, 0), parent=root), 0.001)
     G(torus("jam_gelang", 0.008, 0.0015, (0, 0.047, 0.006), KUNINGAN, rot=(math.pi / 2, 0, 0), parent=root), 0.001)
     # tutup terbuka (engsel di −X) berdiri miring
-    eng = empty("jam_engsel", (-0.032, 0, 0.012), root); eng.rotation_euler = (0, -1.95, 0)
+    eng = empty("jam_engsel", (-0.032, 0, 0.012), root)
+    eng.rotation_euler = (0, -1.95 if JAM_V == "v1" else -2.95, 0)      # varian: tutup rebah ke meja, tidak menghalangi kamera
     G(cyl("jam_tutup", 0.032, 0.004, (0.032, 0, 0.0), KUNINGAN, parent=eng, seg=48), 0.0012)
     cyl("jam_tutup_dalam", 0.029, 0.001, (0.032, 0, -0.0022), KUNINGAN_TUA, parent=eng, bevel=0)
+    if JAM_V != "v1":   # tutup rebah tampak sebagai bulatan emas kabur di kiri layar → disembunyikan (jam saku muka terbuka)
+        for o in eng.children: o.hide_render = True; o.hide_viewport = True
     # rantai berkelok
     for i in range(18):
         a = i * 0.32
@@ -728,6 +736,11 @@ def jam_pos():
 T_1002 = 10 * 3600 + 2 * 60
 
 
+KAM_JAM = {"krem": ((0.012, -0.13, 0.16), (0.008, -0.085, 0.11), 60, 8.0),      # kamera jam saku varian v2: (awal, akhir, lensa, f-stop)
+           "atas": ((0.0, -0.045, 0.21), (0.0, -0.032, 0.15), 50, 11.0),
+           "lampu": ((0.06, -0.32, 0.15), (0.045, -0.24, 0.115), 85, 5.6)}
+
+
 @shot
 def s_1():
     """1a jam mendekati 10.02 · 1b jarum menyentuh 10.02 → getar, layar memutih, hening."""
@@ -737,9 +750,16 @@ def s_1():
     jalan_jam(a, sentuh, t0, tick=True)
     setel_jam(b2, T_1002)
     w = jam_pos()
-    cam("1a", tuple(w + Vector((0.02, -0.16, 0.12))), tuple(w + Vector((0, 0.004, 0.006))), 60,
-        keys_loc=[(1.0, tuple(w + Vector((0.012, -0.115, 0.09))))], dof=(JAM["root"], 2.8), goyang=0.0008)
-    c, r_, t_ = cam("1b", tuple(w + Vector((-0.05, -0.07, 0.12))), tuple(w + Vector((0, 0.002, 0.006))), 60, dof=(JAM["root"], 2.8), goyang=0.0006)
+    if JAM_V == "v1":
+        cam("1a", tuple(w + Vector((0.02, -0.16, 0.12))), tuple(w + Vector((0, 0.004, 0.006))), 60,
+            keys_loc=[(1.0, tuple(w + Vector((0.012, -0.115, 0.09))))], dof=(JAM["root"], 2.8), goyang=0.0008)
+        c, r_, t_ = cam("1b", tuple(w + Vector((-0.05, -0.07, 0.12))), tuple(w + Vector((0, 0.002, 0.006))), 60, dof=(JAM["root"], 2.8), goyang=0.0006)
+    else:
+        # satu sudut saja: 1b melanjutkan posisi akhir 1a (tanpa lompatan sudut), ruang tajam lebih dalam (angka terbaca)
+        a0, a1, lens, fs = KAM_JAM[JAM_V]
+        tg = tuple(w + Vector((0, 0.0, 0.0125)))
+        cam("1a", tuple(w + Vector(a0)), tg, lens, keys_loc=[(1.0, tuple(w + Vector(a1)))], dof=(JAM["root"], fs), goyang=0.0005)
+        c, r_, t_ = cam("1b", tuple(w + Vector(a1)), tg, lens, dof=(JAM["root"], fs), goyang=0.0004)
     # jam bergetar saat menyentuh, lalu cahaya memutih memenuhi layar
     rt = JAM["root"]; p0 = rt.location.copy()
     for k in range(0, 14):
@@ -749,7 +769,8 @@ def s_1():
     getar(c, sentuh, 0.012, 10)
     vs = scn.view_settings
     ev = vs.exposure
-    kunci(vs, "exposure", [(1, ev), (sentuh + 2, ev), (sentuh + 9, 7.0), (b2, 7.0), (b2 + 1, ev)])
+    e1 = ev - (0.5 if JAM_V == "lampu" else 0.25 if JAM_V != "v1" else 0.0)   # varian: muka jam tidak terbakar
+    kunci(vs, "exposure", [(1, e1), (sentuh + 2, e1), (sentuh + 9, 7.0), (b2, 7.0), (b2 + 1, ev)])
 
 
 @shot
@@ -767,13 +788,22 @@ def s_13_15_39():
         u = (f - a) / max(1, b - a)
         t = T_1002 - 4.0 + 3.9 * (1 - (1 - u) ** 2)              # 10.01.56 → 10.01.59,9 melambat
         setel_jam(f, math.floor(t * 5) / 5)
-    cam("15a", tuple(w + Vector((0.0, -0.12, 0.11))), tuple(w + Vector((0, 0.002, 0.006))), 60, dof=(JAM["root"], 2.8), goyang=0.0005)
+    if JAM_V != "v1":
+        a0, a1, lens, fs = KAM_JAM[JAM_V]; tg = tuple(w + Vector((0, 0.0, 0.0125)))
+    if JAM_V == "v1":
+        cam("15a", tuple(w + Vector((0.0, -0.12, 0.11))), tuple(w + Vector((0, 0.002, 0.006))), 60, dof=(JAM["root"], 2.8), goyang=0.0005)
+    else:   # v2: sudut & ketajaman sama dengan pembuka (varian pilihan pemilik), dorong pelan → tidak beku, angka terbaca
+        cam("15a", tuple(w + Vector(a0)), tg, lens, keys_loc=[(1.0, tuple(w + Vector(a1)))], dof=(JAM["root"], fs), goyang=0.0005)
     # 39b–akhir: 10.02 lalu berjalan; cahaya meredup di 39c; layar akhir gelap tenang
     a, b, _ = RANGE["39b"]; a3, b3, _ = RANGE["akhir"]
     jalan_jam(a, b3, T_1002, tick=True)
-    cam("39b", tuple(w + Vector((0.09, -0.14, 0.12))), tuple(w + Vector((0, 0.002, 0.006))), 60, dof=(JAM["root"], 2.8), goyang=0.0005,
-        keys_loc=[(1.0, tuple(w + Vector((0.07, -0.11, 0.095))))])
-    cam("39c", tuple(w + Vector((0.065, -0.105, 0.09))), tuple(w + Vector((0, 0.002, 0.006))), 60, dof=(JAM["root"], 2.8), goyang=0.0004)
+    if JAM_V == "v1":
+        cam("39b", tuple(w + Vector((0.09, -0.14, 0.12))), tuple(w + Vector((0, 0.002, 0.006))), 60, dof=(JAM["root"], 2.8), goyang=0.0005,
+            keys_loc=[(1.0, tuple(w + Vector((0.07, -0.11, 0.095))))])
+        cam("39c", tuple(w + Vector((0.065, -0.105, 0.09))), tuple(w + Vector((0, 0.002, 0.006))), 60, dof=(JAM["root"], 2.8), goyang=0.0004)
+    else:   # penutup menggema pembuka: dorong pelan ke posisi akhir 1a, lalu diam saat cahaya meredup
+        cam("39b", tuple(w + Vector(a0)), tg, lens, keys_loc=[(1.0, tuple(w + Vector(a1)))], dof=(JAM["root"], fs), goyang=0.0005)
+        cam("39c", tuple(w + Vector(a1)), tg, lens, dof=(JAM["root"], fs), goyang=0.0004)
     cam("akhir", (-0.1, -1.45, TZ + 0.5), (-0.2, 0.0, TZ + 0.05), 35, dof=(JAM["root"], 4.0), goyang=0.0004)
     a39, b39, _ = RANGE["39c"]
     l = OBJ["lampu"]

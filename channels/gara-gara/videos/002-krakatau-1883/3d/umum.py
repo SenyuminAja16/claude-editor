@@ -35,6 +35,10 @@ RANGE = {}
 for i, (n, s, st) in enumerate(SHOTS):
     e = SHOTS[i + 1][1] if i + 1 < len(SHOTS) else DUR
     RANGE[n] = (F(s), F(e) - 1, st)
+# shot lama yang tidak dipakai lagi (storyboard v2: "dibuang") → rentang hantu sesudah akhir video: fungsi shot-nya tetap jalan
+# tanpa galat, tapi tidak pernah dirender (bukan anggota SET_SHOTS, kamera & kunci di luar rentang frame)
+for n, st in PLAN.get("dibuang", {}).items():
+    RANGE.setdefault(n, (END + 2, END + 3, st))
 SET_SHOTS = [n for n, s, st in SHOTS if st == SET]          # semua shot set ini (urut)
 MINE = [x for x in opt("--shot").split(",")] if opt("--shot") else list(SET_SHOTS)
 for n in MINE:
@@ -70,6 +74,9 @@ def K(shot, frasa=None, akhir=False, n=1, geser=0.0):
             if hit == n:
                 w = kk[i + len(cari) - 1] if akhir else kk[i]
                 return F((w["selesai"] if akhir else w["mulai"]) + geser)
+    if shot not in MINE:   # shot lain di set ini tidak dirender sekarang (mis. --shot 1a,1b sesudah narasi berubah): cukup peringatan
+        print(f"PERINGATAN: kata '{frasa}' tidak ada di shot {shot} (tidak dirender sekarang) → awal shot dipakai")
+        return a
     raise SystemExit(f"kata '{frasa}' (ke-{n}) tidak ada di shot {shot}: " + " ".join(k["kata"] for k in kk))
 
 

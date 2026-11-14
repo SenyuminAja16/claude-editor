@@ -3,7 +3,8 @@
 Sumber waktu: ../audio/narasi/timing.json (per kata), ../shots-rencana.json (batas shot), ../storyboard.md (teks khusus & suara).
 Latar = render Blender (assets/video/latar.mp4, 1920x1080 24 fps), narasi = assets/audio/narasi.wav, efek suara = assets/sfx/ (CC0 / buatan
 studio, sumber di library/sfx/README.md). Tanpa musik latar (gaya-visual.md).
-Teks khusus yang SUDAH tergambar di adegan 3D tidak ditumpuk lagi: 3a, 3b, 10d, 16b, 18b, 22b, 22c, 38a (label kertas di diorama),
+v2 (2026-11-14): narasi v5 + storyboard v2 (shot v1 yang dibuang tidak dipakai lagi; label & efek ikut kata narasi bila shot-nya bergeser).
+Teks khusus yang SUDAH tergambar di adegan 3D tidak ditumpuk lagi: 3a, 3b, 16b (Perth, Rodrigues), 18b, 22b, 22c, 38a (label kertas di diorama),
 17a/17c (catatan "310 desibel?"), 17f (surat berbahasa Inggris — terjemahannya muncul sebagai kutipan).
 Setelah pemilik menyunting di HyperFrames, JANGAN jalankan ulang tanpa memeriksa `npx hyperframes history` (akan menimpa suntingan).
 Jalankan: python3 -I rakit.py
@@ -41,11 +42,12 @@ def kata_di(teks, n, ke=0):
 # ---------------- token layar: ejaan nama asli & angka digit (satu token boleh mewakili beberapa kata ucapan) ----------------
 TULIS = [  # (urutan kata ucapan, huruf kecil tanpa tanda baca) → tulisan di layar
     ("pukul sepuluh lewat dua menit", "pukul 10.02"), ("pukul sepuluh lewat dua", "pukul 10.02"), ("pukul enam lewat empat puluh empat", "pukul 06.44"),
-    ("pukul sepuluh lewat empat puluh satu", "pukul 10.41"), ("pukul sebelas lewat seperempat", "pukul 11.15"), ("pukul tiga kurang seperempat", "pukul 14.45"),
+    ("pukul sepuluh lewat empat puluh satu", "pukul 10.41"), ("pukul tiga kurang seperempat", "pukul 14.45"),
+    ("pukul setengah empat", "pukul 15.30"), ("pukul empat lewat seperempat", "pukul 16.15"),
     ("pukul setengah enam", "pukul 05.30"), ("pukul setengah delapan", "pukul 07.30"), ("pukul tujuh", "pukul 07.00"), ("pukul satu", "pukul 01.00"),
     ("pukul empat sore", "pukul 16.00"), ("pukul dua siang", "pukul 14.00"), ("pukul sepuluh", "pukul 10.00"),
     ("dua puluh mei", "20 Mei"), ("tiga bulan", "3 bulan"), ("dua puluh tujuh kilometer", "27 kilometer"), ("tiga kali", "3 kali"),
-    ("tujuh kali", "7 kali"), ("lima hari", "5 hari"), ("lima puluh kilometer", "50 kilometer"), ("tiga puluh meter", "30 meter"),
+    ("tujuh kali", "7 kali"), ("lima hari", "5 hari"), ("tiga puluh meter", "30 meter"),
     ("sepuluh lantai", "10 lantai"), ("sepuluh menit", "10 menit"), ("enam tujuh kali", "6, 7 kali"), ("dua puluh delapan", "28"),
     ("tiga puluh enam ribu empat ratus tujuh belas", "36.417"), ("dua setengah hari", "2,5 hari"), ("seratus empat puluh", "140"), ("empat puluh", "40"),
     ("laudon", "Loudon"), ("lindeman", "Lindemann"), ("teluk betung", "Telukbetung"), ("perbuwatan", "Perboewatan"), ("carls bal", "Charles Bal"),
@@ -177,7 +179,7 @@ for n, f in enumerate(frasa, 1):
 teks = f"""<template>
   <style>{FONT}
     #root {{ position: absolute; inset: 0; }}
-    #root .grup {{ position: absolute; left: 0; top: 760px; width: {W}px; height: 210px; overflow: visible; }}
+    #root .grup {{ position: absolute; left: 0; top: 705px; width: {W}px; height: 210px; overflow: visible; }}
     #root .isi {{ position: absolute; left: 300px; right: 300px; bottom: 0; text-align: center; font-family: "Plus Jakarta Sans"; font-weight: 800;
       font-size: 66px; line-height: 1.14; color: #ffffff; -webkit-text-stroke: 10px {GELAP}; paint-order: stroke fill;
       text-shadow: 0 6px 0 rgba(0, 0, 0, 0.35); }}
@@ -204,31 +206,34 @@ TAG = [("tag1a", A("1a") + 0.6, 4.4, "27 Agustus 1883", "Senin", False),
        ("tag3c", A("3c") + 0.1, 3.4, "Krakatau", "Selat Sunda", True),
        ("tag5a", A("5a") + 0.4, 5.0, "20 Mei 1883", "Selat Sunda", True),
        ("tag6a", A("6a") + 0.4, 5.0, "Minggu, 26 Agustus", "14.00 · Anyer", True),
+       ("tag8a", A("8a") + 0.4, 4.6, "Minggu sore", "Selat Sunda", True),
        ("tag9a", A("9a") + 0.2, 4.6, "16.00", "Batavia", True),
        ("tag10a", A("10a") + 0.4, 4.4, "Minggu malam", "Teluk Lampung", True),
-       ("tag13a", A("13a") + 0.2, 4.6, "Senin, 27 Agustus", "05.30", False),
+       ("tag13b", A("13b") + 0.4, 4.6, "Senin, 27 Agustus", "05.30 · Teluk Lampung", True),
        ("tag23a", A("23a") + 0.4, 5.0, "10.00", "Teluk Lampung", True),
+       ("tag27a", A("27a") + 0.3, 4.4, "Telukbetung", "di darat", True),
        ("tag28b", A("28b") + 0.3, 4.8, "2 September 1883", "Kabin Chyebassa", False),
        ("tag29a", A("29a") + 0.4, 5.0, "Ketimbang", "Sumatra", True),
-       ("tag35b", A("35b") + 0.3, 5.0, "New York", "akhir November 1883", True),
+       ("tag34m", A("34m") + 0.4, 5.0, "New York", "akhir November 1883", True),
        ("tag36a", A("36a") + 0.5, 5.0, "Hari ini", "Selat Sunda", True)]
 # label kecil (jam, angka, nama tempat/kapal): (id, mulai, durasi, teks)
-LBL = [("l7f", A("7f") + 0.3, 4.4, "14.45"), ("l13c", A("13c") + 0.3, 4.0, "06.44"), ("l14a", A("14a") + 0.3, 4.6, "07.00"),
-       ("l14d", A("14d") + 0.4, 4.6, "07.30"), ("l15a", A("15a") + 0.2, 2.5, "10.02"), ("l16c", A("16c") + 0.3, 4.4, "Norham Castle"),
-       ("l20a", A("20a") + 0.3, 4.6, "10.41"), ("l21a", A("21a") + 0.3, 4.6, "11.15"), ("l21b", A("21b") + 0.2, 3.0, "±50 km"),
+LBL = [("l7f", A("7f") + 0.3, 4.4, "14.45"), ("l10c", kata_di("dua", "10c") - 0.1, 5.0, "27 km · 3× Everest"),
+       ("l13c", A("13c") + 0.3, 4.0, "06.44"), ("l14a", A("14a") + 0.3, 4.6, "07.00"),
+       ("l14d", A("14d") + 0.4, 4.6, "07.30"), ("l15a", A("15a") + 0.2, 2.5, "10.02"), ("l16b", kata_di("noram", "16b") - 0.2, 4.4, "Norham Castle · di selat"),
+       ("l17d", kata_di("batavia", "17d") - 0.1, 4.4, "Batavia · pabrik gas kota"), ("l20a", A("20a") + 0.3, 4.6, "10.41"),
        ("l27b", A("27b") + 0.4, 4.0, "Berouw"), ("l32a", A("32a") + 0.4, 5.0, "2,5 hari"), ("l34b", A("34b") + 0.6, 3.6, "Batavia → London"),
        ("l36b", A("36b") + 0.3, 4.6, "Desember 2018"), ("l37a", A("37a") + 0.3, 4.6, "September 2026")]
 # kartu nama: (id, mulai, durasi, nama, peran)
 KARTU = [("k7a", A("7a") + 0.3, 3.3, "Kapten Lindemann", "nakhoda kapal pos Loudon"),
-         ("k8a", A("8a") + 0.6, 5.0, "Kapten Watson", "kapal dagang Charles Bal"),
+         ("k8b", A("8b") + 0.3, 4.6, "Kapten Watson", "kapal layar Charles Bal"),
          ("k30b", A("30b") + 0.4, 4.7, "Nyonya Beyerinck", "istri kontrolir Ketimbang")]
 # kutipan: (id, mulai, durasi, teks, sumber)
 KUTIP = [("q8c", A("8c") + 0.2, B("8c") - A("8c") - 0.3, "“…seperti api besar yang berderak.”", "Kapten Watson"),
          ("q17f", A("17f") + 0.4, 5.6, "“Kami mendengar meriam.”", "surat-surat dari banyak tempat, 27 Agustus 1883"),
-         ("q28c", A("28c") + 0.3, B("28c") - A("28c") - 0.5, "“Anyer dan mercusuarnya tersapu sama sekali.”", "catatan Kapten Morris"),
+         ("q28c", kata_di("anyer", "28c", 1) - 0.3, B("28c") - kata_di("anyer", "28c", 1) - 0.2, "“Anyer dan mercusuarnya tersapu sama sekali.”", "catatan Kapten Morris"),
          ("q30c", A("30c") + 0.4, B("30c") - A("30c") - 0.6, "“Saya tidak tahu bahwa saya terbakar.”", "Nyonya Beyerinck")]
 TELEGRAM = ("tg9c", A("9c") + 0.3, B("9c") - A("9c") - 0.5, "LETUSAN GUNUNG BERAPI YANG KUAT, PULAU KRAKATOWA")
-JUDUL = ("j4c", A("4c") + 0.3, B("4c") - A("4c") - 0.6, "Krakatau", "1883")
+JUDUL = ("j4c", kata_di("ini", "4c") - 0.1, B("4c") - kata_di("ini", "4c") - 0.5, "Krakatau", "1883")
 ANGKA = ("a31a", A("31a") + 0.8, B("31a") - A("31a") - 1.2, "36.417", "jiwa")
 
 lbl, ljs = [], []
@@ -376,7 +381,7 @@ SUASANA = {
     "29a": [("angin_lolong", 0.24), ("gemuruh", 0.16)], "30a": [("angin_kencang", 0.18)], "30b": [("angin", 0.14)], "30c": [("angin", 0.04)],
     "31a": [("angin", 0.10)], "32a": [("angin", 0.16), ("ombak", 0.12)], "33a": [("ombak", 0.20), ("kerikil", 0.0)], "33b": [("ombak", 0.20), ("pelabuhan", 0.10)],
     "34a": [("burung", 0.14), ("ombak", 0.16)], "34b": [("ombak", 0.10)], "34c": [("lampu", 0.10)], "35a": [("ramai", 0.16), ("pelabuhan", 0.12)],
-    "35b": [("kota", 0.10)], "36a": [("mesin_perahu", 0.18), ("ombak", 0.22), ("pelabuhan", 0.12)], "36b": [("gemuruh", 0.24), ("ombak", 0.16)],
+    "34m": [("kota", 0.10), ("ramai", 0.08)], "35b": [("kota", 0.10)], "36a": [("mesin_perahu", 0.18), ("ombak", 0.22), ("pelabuhan", 0.12)], "36b": [("gemuruh", 0.24), ("ombak", 0.16)],
     "37a": [("gemuruh", 0.24)], "37b": [("kota", 0.22)], "37c": [("bandara", 0.22)], "38a": [("lampu", 0.10)], "39a": [("lampu", 0.10)],
     "39b": [("jam", 0.30)], "39c": [("jam", 0.26)], "akhir": [("lampu", 0.07)],
 }
@@ -386,10 +391,8 @@ EF = [
     ("dentum", A("2c") + 0.3, 4.5, 0.5, 0.46, 0, 1.5),
     ("kertas", A("3a") + 0.2, 2.5, 13.6, 0.55, 0.1, 0.4), ("kertas", A("3b") + 0.1, 2.2, 18.2, 0.45, 0.1, 0.4),
     ("gempa", A("3d") + 0.1, 4.0, 2.2, 0.32, 0.4, 1.2),
-    ("pasir", A("4a") + 0.6, 3.4, 0.4, 0.40, 0.1, 0.6), ("pasir", A("4a") + 2.4, 2.0, 0.4, 0.30, 0.1, 0.6),
-    ("peluit", A("4b") + 0.6, 3.0, 0.0, 0.20, 0.2, 1.0),
+    ("peluit", A("4c") + 0.4, 3.0, 0.0, 0.20, 0.2, 1.0),
     ("layar", A("5a") + 0.3, 6.5, 0.2, 0.30, 0.4, 1.0),
-    ("pena", A("5b") + 0.3, 3.8, 3.5, 0.55, 0.1, 0.4),
     ("peluit", A("6a") + 0.8, 3.2, 0.0, 0.32, 0.1, 1.0),
     ("langkah", A("6b") + 0.2, 5.0, 6.5, 0.45, 0.2, 0.6), ("karung", A("6b") + 1.8, 1.2, 0.1, 0.45, 0, 0.3),
     ("langkah", A("7b") + 0.3, 4.5, 16.4, 0.35, 0.2, 0.6),
@@ -398,9 +401,9 @@ EF = [
     ("percik", A("7e") + 0.4, 2.2, 0.0, 0.30, 0.1, 0.6),
     ("peluit", A("7f") + 0.3, 4.0, 0.0, 0.40, 0.05, 1.4),
     ("layar", A("8a") + 0.4, 8.0, 7.8, 0.32, 0.4, 1.0),
-    ("api", A("8b") + 0.1, 2.6, 8.2, 0.22, 0.4, 0.2), ("api", A("8c"), 2.7, 10.8, 0.30, 0, 0.6),
+    ("api", kata_di("setengah", "8b") + 0.1, 2.6, 8.2, 0.22, 0.4, 0.2), ("api", A("8c"), 2.7, 10.8, 0.30, 0, 0.6),
     ("lentera", A("8c") + 0.2, 2.4, 0.6, 0.30, 0.1, 0.4),
-    ("guruh", A("8d") + 0.2, 3.0, 1.0, 0.30, 0.1, 0.8),
+    ("guruh", kata_di("empat", "8c") + 0.2, 3.0, 1.0, 0.30, 0.1, 0.8),        # "Pukul empat lewat seperempat, bunyinya makin hebat"
     ("dentum2", A("9a") + 0.1, 2.3, 0.0, 0.42, 0, 0.6), ("kuda", A("9a") + 0.7, 1.6, 0.1, 0.34, 0, 0.4),
     ("kaca", A("9b") + 0.4, 2.0, 0.6, 0.55, 0, 0.4), ("dentum", A("9b") + 0.3, 3.0, 0.5, 0.30, 0, 1.0),
     ("telegraf", A("9c") + 0.4, 5.0, 0.2, 0.55, 0, 0.4),
@@ -408,7 +411,6 @@ EF = [
     ("dentum", A("9d") + 2.2, 1.9, 0.5, 0.50, 0, 0.6), ("kaca", A("9d") + 2.35, 1.6, 0.6, 0.40, 0, 0.3),
     ("rantai", A("10a") + 0.4, 4.0, 0.7, 0.40, 0, 0.8),
     ("guruh", A("10c") + 0.3, 3.2, 1.0, 0.26, 0.2, 1.0),
-    ("kertas", A("10d") + 0.3, 2.6, 27.4, 0.50, 0.1, 0.4),
     ("dayung", A("11a"), 3.5, 12.0, 0.28, 0.3, 0.4), ("lentera", A("11a") + 0.3, 3.0, 4.2, 0.20, 0.2, 0.4),
     ("percik", A("11b") + 0.3, 2.0, 0.0, 0.42, 0, 0.6),
     ("tetes", A("11c"), 5.6, 2.0, 0.30, 0.2, 0.4),
@@ -418,18 +420,17 @@ EF = [
     ("rantai", A("14d") + 0.2, 3.5, 4.0, 0.40, 0, 0.8),
     ("ledakan", A("16a") + 0.05, 2.0, 0.1, 0.42, 0, 0.9),
     ("dengung", A("16a") + 0.9, 5.5, 0.0, 0.22, 0.2, 2.0),
-    ("dengung", A("16c") + 0.1, 4.8, 0.0, 0.26, 0.1, 1.6),
+    ("dengung", kata_di("noram", "16b") + 0.4, 4.8, 0.0, 0.26, 0.1, 1.6),     # gendang telinga awak Norham Castle
     ("garpu", A("17b") + 0.6, 4.2, 1.2, 0.30, 0, 1.6),
     ("pena", A("17c") + 0.2, 2.8, 21.2, 0.60, 0, 0.4),
     ("kertas", A("17d") + 0.2, 4.0, 31.5, 0.55, 0.1, 0.5),
-    ("logam", A("17e") + 0.9, 1.0, 2.1, 0.30, 0, 0.3),
+    ("logam", kata_di("jarum", "17d") + 0.3, 1.0, 2.1, 0.30, 0, 0.3),           # jarum pengukur pabrik gas melonjak
     ("kertas", A("17f") + 0.2, 3.0, 34.0, 0.45, 0.1, 0.4), ("dentum", A("17f") + 3.0, 3.0, 0.5, 0.22, 0, 1.2),
     ("pena", A("18b") + 0.4, 5.0, 26.4, 0.45, 0.2, 0.4),
     ("gas", A("19a") + 0.6, 5.0, 4.0, 0.30, 0.3, 1.0),
     ("uap", A("19c") + 0.8, 4.0, 0.0, 0.40, 0.1, 1.2),
     ("pop", A("19d") + 1.0, 0.4, 0.0, 0.55, 0, 0.05),
     ("gempa", A("20a") + 0.2, 4.2, 2.2, 0.36, 0.2, 1.2), ("air_deras", A("20a") + 1.8, 4.2, 4.0, 0.30, 0.4, 1.2),
-    ("pena", A("21a") + 0.5, 5.0, 8.4, 0.45, 0.2, 0.4),
     ("air", A("22c") + 0.2, 4.0, 6.0, 0.18, 0.4, 1.0),
     ("kertas", A("22b") + 0.3, 2.4, 19.2, 0.45, 0.1, 0.4),
     ("pasir", A("23a") + 0.5, 3.8, 0.4, 0.22, 0.6, 1.0),
@@ -534,7 +535,7 @@ index = f"""<!doctype html>
     </style>
   </head>
   <body>
-    <div id="root" data-composition-id="main" data-start="0" data-duration="{DUR}" data-width="{W}" data-height="{H}">
+    <div id="root" data-composition-id="main" data-start="0" data-duration="{DUR}" data-fps="24" data-width="{W}" data-height="{H}">
       <video id="latar" class="clip" data-start="0" data-duration="{DUR}" data-track-index="0" src="assets/video/latar.mp4" muted playsinline></video>
       <div id="label" data-composition-id="label" data-composition-src="compositions/label.html" data-start="0" data-duration="{DUR}"
         data-track-index="1" data-track-kind="graphics" data-width="{W}" data-height="{H}"></div>
