@@ -1,6 +1,6 @@
 {
   "slug": "gara-gara",
-  "name": "Gara-Gara",
+  "name": "Efek Domino",
   "handle": null,
   "language": "id",
   "pillar": "gara-gara",
@@ -26,11 +26,12 @@
     "note": "dipilih pemilik 2026-11-13"
   },
   "created": "2026-11-12",
-  "slogan": "Semua yang biasa, ada gara-garanya.",
+  "slogan": "Satu peristiwa, berantai sampai hari ini.",
   "handle_usulan": [
-    "@garagara.id",
-    "@garagarakisah",
-    "@ceritagaragara"
+    "@efekdomino.id",
+    "@efekdominoid",
+    "@kisahefekdomino"
   ],
-  "brand": "brand/final/about.md"
+  "brand": "brand/final/about.md",
+  "catatan_nama": "Nama final dipilih pemilik 2026-11-14 (menggantikan nama kerja Gara-Gara). Slug folder tetap gara-gara."
 }
