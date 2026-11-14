@@ -1,0 +1,7 @@
+Tiga varian selesai, masing-masing **1254 × 1254 px**, tanpa teks atau angka. Sudah diperiksa pada ukuran 98 px dengan potongan lingkaran.
+
+- [avatar-1.png](avatar-1.png)
+- [avatar-2.png](avatar-2.png)
+- [avatar-3.png](avatar-3.png)
+
+Dibuat dengan imagegen bawaan; prompt tersimpan di [avatar-prompts.json](avatar-prompts.json).

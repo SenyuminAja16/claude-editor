@@ -41,7 +41,7 @@ Sumber utama:
 Animasi 3D dibuat sendiri dengan Blender. Narasi memakai suara sintetis (ElevenLabs). Efek suara dari Freesound (CC0).
 Adegan adalah rekonstruksi bergaya kartun berdasarkan sumber di atas, bukan rekaman asli.
 
-#Krakatau #SejarahIndonesia #EfekDomino
+#Krakatau #SejarahIndonesia #HariItu
 ```
 
 Kategori: Pendidikan (27) · Bahasa: Indonesia · Untuk anak-anak: Tidak · Konten sintetis/diubah: tidak perlu dicentang
@@ -63,7 +63,7 @@ Deskripsi:
 Menurut kamu, kalau Krakatau meletus sekeras itu hari ini, apa yang akan terjadi?
 
 Sumber lengkap ada di deskripsi YouTube. Animasi 3D buatan sendiri; narasi suara sintetis.
-#Krakatau #SejarahIndonesia #EfekDomino
+#Krakatau #SejarahIndonesia #HariItu
 ```
 Thumbnail: `thumbnail-1280.jpg`. Subtitel: `captions.srt` (Facebook menerima .srt; nama file `captions.id_ID.srt` bila diminta format bahasa).
 

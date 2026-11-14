@@ -22,7 +22,7 @@ Sumber:
 
 Animasi 3D buatan sendiri (Blender); narasi suara sintetis (ElevenLabs); efek suara Freesound (CC0) & Pixabay.
 
-#shorts #faktaunik #EfekDomino
+#shorts #faktaunik #HariItu
 ```
 
 Kategori: Pendidikan (27) · Untuk anak-anak: Tidak · Subtitel: `captions.srt`.
@@ -38,7 +38,7 @@ Pernah kena sita juga waktu di bandara? Barang apa yang disita? 👇
 Unggah sebagai **Reels** (≤ 90 dtk). Teks:
 ```
 Cuma air, kok disita? Gara-gara satu rencana bom di London tahun 2006. 💧✈️
-#faktaunik #bandara #EfekDomino
+#faktaunik #bandara #HariItu
 ```
 Sampul Reels: `thumbnail.jpg`.
 

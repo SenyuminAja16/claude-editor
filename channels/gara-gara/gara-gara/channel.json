@@ -1,6 +1,6 @@
 {
   "slug": "gara-gara",
-  "name": "Efek Domino",
+  "name": "Hari Itu",
   "handle": null,
   "language": "id",
   "pillar": "gara-gara",
@@ -26,12 +26,12 @@
     "note": "dipilih pemilik 2026-11-13"
   },
   "created": "2026-11-12",
-  "slogan": "Satu peristiwa, berantai sampai hari ini.",
+  "slogan": "Satu hari yang mengubah hari ini.",
   "handle_usulan": [
-    "@efekdomino.id",
-    "@efekdominoid",
-    "@kisahefekdomino"
+    "@hariitu.id",
+    "@kisahhariitu",
+    "@hariitu.kisah"
   ],
   "brand": "brand/final/about.md",
-  "catatan_nama": "Nama final dipilih pemilik 2026-11-14 (menggantikan nama kerja Gara-Gara). Slug folder tetap gara-gara."
+  "catatan_nama": "Nama final dipilih pemilik 2026-11-14 (sesudah nama kerja Gara-Gara dan Efek Domino). Slug folder tetap gara-gara."
 }
