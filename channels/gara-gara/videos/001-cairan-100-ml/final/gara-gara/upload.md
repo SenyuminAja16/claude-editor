@@ -2,7 +2,7 @@
 
 File: `video.mp4` (hard link ke `renders/cuma-air-v6.mp4`, 56 dtk, 1080×1920, 24 fps, −14 LUFS) · `thumbnail.jpg` (1080×1920) · `captions.srt` (30 baris).
 v6 = v5 yang disetujui pemilik, hanya dua bunyi "pop" diganti dengan bunyi berlisensi jelas (Pixabay) — gambar & narasi sama.
-Status: disetujui pemilik 2026-11-14. **Belum diunggah** — akun YouTube/Facebook channel belum dibuat.
+Status: disetujui pemilik 2026-11-14. **Belum diunggah** — channel YouTube @JarumSejarah sudah siap (2026-11-14); Facebook belum dibuat.
 
 ## YouTube
 Judul: Kenapa Cairan di Pesawat Dibatasi 100 ml? #shorts
@@ -22,7 +22,7 @@ Sumber:
 
 Animasi 3D buatan sendiri (Blender); narasi suara sintetis (ElevenLabs); efek suara Freesound (CC0) & Pixabay.
 
-#shorts #faktaunik #HariItu
+#shorts #faktaunik #JarumSejarah
 ```
 
 Kategori: Pendidikan (27) · Untuk anak-anak: Tidak · Subtitel: `captions.srt`.
@@ -38,7 +38,7 @@ Pernah kena sita juga waktu di bandara? Barang apa yang disita? 👇
 Unggah sebagai **Reels** (≤ 90 dtk). Teks:
 ```
 Cuma air, kok disita? Gara-gara satu rencana bom di London tahun 2006. 💧✈️
-#faktaunik #bandara #HariItu
+#faktaunik #bandara #JarumSejarah
 ```
 Sampul Reels: `thumbnail.jpg`.
 

@@ -5,7 +5,8 @@
 """Upload & jadwal ke YouTube lewat YouTube Data API (OAuth Desktop app milik studio).
 
 Jalankan dengan uv (dependensi dipasang otomatis, Python sistem tidak diubah):
-  uv run tools/upload_yt.py login turis-apes                     # sekali per channel: login di browser, pilih channel
+  uv run tools/upload_yt.py login gara-gara                      # sekali per channel: login di browser, pilih channel "Jarum Sejarah"
+  uv run tools/upload_yt.py setup gara-gara [--dry-run]          # deskripsi, kata kunci, banner, tanda air dari brand/final
   uv run tools/upload_yt.py upload <folder-video> --dry-run       # lihat metadata tanpa mengirim apa pun
   uv run tools/upload_yt.py upload <folder-video> --jadwal "2026-11-11 18:00"   # private + tayang otomatis (WIB)
   uv run tools/upload_yt.py upload <folder-video>                 # private tanpa jadwal (pemilik publish manual)
@@ -73,10 +74,19 @@ def creds(slug: str, login: bool = False):
 def client(slug: str, login: bool = False):
     from googleapiclient.discovery import build
     yt = build("youtube", "v3", credentials=creds(slug, login), cache_discovery=False)
-    want = channel_cfg(slug)["platforms"]["youtube"]["channel_id"]
+    cfg = channel_cfg(slug)
+    want = cfg["platforms"]["youtube"].get("channel_id")
     items = yt.channels().list(part="id,snippet", mine=True).execute().get("items", [])
     got = items[0]["id"] if items else None
     name = items[0]["snippet"]["title"] if items else "?"
+    if not want and login and got and name.strip().lower() == cfg["name"].strip().lower():
+        # login pertama channel baru: catat channel_id bila judul channel sama persis dengan channel.json → name
+        p = next((ROOT / "channels").glob(f"*/{slug}/channel.json"))
+        d = json.loads(p.read_text())
+        d["platforms"]["youtube"] = {"status": "aktif", "channel_id": got, "url": f"https://www.youtube.com/channel/{got}"}
+        p.write_text(json.dumps(d, indent=2, ensure_ascii=False) + "\n")
+        print(f"channel_id {got} ('{name}') dicatat di {p.relative_to(ROOT)}")
+        want = got
     if got != want:
         (CONF / f"youtube-token-{slug}.json").unlink(missing_ok=True)
         sys.exit(f"Token milik channel {name} ({got}), bukan {slug} ({want}). Token dihapus, tidak ada yang dikirim. "
@@ -175,14 +185,54 @@ def cmd_upload(a):
     print("Ingat: komentar sematan (upload.md) ditempel & disematkan manual setelah tayang.")
 
 
+def about(slug: str) -> tuple[str, str]:
+    """Deskripsi + kata kunci channel dari <channel>/brand/final/about.md."""
+    p = next((ROOT / "channels").glob(f"*/{slug}/brand/final/about.md"))
+    t = p.read_text()
+    desc = re.search(r"## Deskripsi YouTube[^\n]*\n```\n(.*?)```", t, re.S).group(1).strip()
+    kw = re.search(r"## Kata kunci channel[^\n]*\n(.+)", t).group(1)
+    words = [w.strip() for w in kw.split(",") if w.strip()]
+    return desc, " ".join(f'"{w}"' if " " in w else w for w in words)
+
+
+def cmd_setup(a):
+    """Isi profil channel lewat API: deskripsi, kata kunci, negara, bahasa, banner, tanda air.
+    Foto profil & handle TIDAK bisa lewat API → pasang manual di YouTube Studio (about.md)."""
+    from googleapiclient.http import MediaFileUpload
+    yt, name = client(a.channel)
+    fin = next((ROOT / "channels").glob(f"*/{a.channel}/brand/final"))
+    cid = channel_cfg(a.channel)["platforms"]["youtube"]["channel_id"]
+    desc, kw = about(a.channel)
+    cur = yt.channels().list(part="brandingSettings", id=cid).execute()["items"][0]["brandingSettings"]
+    ch = cur.setdefault("channel", {})
+    ch.update({"description": desc, "keywords": kw, "country": "ID", "defaultLanguage": "id"})
+    if not a.dry_run:
+        r = yt.channelBanners().insert(media_body=MediaFileUpload(str(fin / "banner.png"), mimetype="image/png")).execute()
+        cur.setdefault("image", {})["bannerExternalUrl"] = r["url"]
+    print(json.dumps({"channel": ch, "banner": bool(cur.get("image"))}, ensure_ascii=False, indent=1))
+    if a.dry_run:
+        return
+    yt.channels().update(part="brandingSettings", body={"id": cid, "brandingSettings": cur}).execute()
+    print(f"OK: deskripsi, kata kunci, negara ID, bahasa id, banner → {name}")
+    try:
+        yt.watermarks().set(channelId=cid, body={"timing": {"type": "offsetFromStart", "offsetMs": "0"},
+                                                 "position": {"type": "corner", "cornerPosition": "topRight"}},
+                            media_body=MediaFileUpload(str(fin / "watermark.png"), mimetype="image/png")).execute()
+        print("OK: tanda air (pojok kanan atas, sepanjang video)")
+    except Exception as e:   # API tanda air kadang ditolak untuk channel baru → pasang manual di Studio
+        print(f"tanda air gagal ({e}); pasang manual: Studio → Penyesuaian → Branding")
+    print("Manual di Studio: foto profil (logo.png), handle (about.md), verifikasi nomor HP.")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("login"); s.add_argument("channel"); s.set_defaults(fn=cmd_login)
-    s = sub.add_parser("upload"); s.add_argument("video"); s.add_argument("--channel", default="turis-apes")
+    s = sub.add_parser("upload"); s.add_argument("video"); s.add_argument("--channel", default="gara-gara")
     s.add_argument("--jadwal", help='waktu tayang WIB "YYYY-MM-DD HH:MM" (tanpa = private)')
     s.add_argument("--sintetis", action="store_true", help="centang label konten sintetis/realistis (default: tidak, about.md)")
     s.add_argument("--dry-run", action="store_true"); s.set_defaults(fn=cmd_upload)
+    s = sub.add_parser("setup"); s.add_argument("channel"); s.add_argument("--dry-run", action="store_true"); s.set_defaults(fn=cmd_setup)
     a = ap.parse_args(); a.fn(a)
 
 

@@ -1,7 +1,7 @@
 # Paket upload — Krakatau 1883 (video panjang 001)
 
 File: `video.mp4` (hard link ke `renders/krakatau-v2.mp4`, 10:35, 1080p24, −14 LUFS) · `thumbnail-1280.jpg` · `captions.srt` (274 baris, bahasa Indonesia).
-Status: disetujui pemilik 2026-11-14. **Belum diunggah** — akun YouTube/Facebook channel belum dibuat.
+Status: disetujui pemilik 2026-11-14. **Belum diunggah** — channel YouTube @JarumSejarah sudah siap (2026-11-14); Facebook belum dibuat.
 
 ## YouTube
 Judul: Krakatau 1883: Hari Ketika Dunia Mendengar Indonesia
@@ -41,7 +41,7 @@ Sumber utama:
 Animasi 3D dibuat sendiri dengan Blender. Narasi memakai suara sintetis (ElevenLabs). Efek suara dari Freesound (CC0).
 Adegan adalah rekonstruksi bergaya kartun berdasarkan sumber di atas, bukan rekaman asli.
 
-#Krakatau #SejarahIndonesia #HariItu
+#Krakatau #SejarahIndonesia #JarumSejarah
 ```
 
 Kategori: Pendidikan (27) · Bahasa: Indonesia · Untuk anak-anak: Tidak · Konten sintetis/diubah: tidak perlu dicentang
@@ -63,7 +63,7 @@ Deskripsi:
 Menurut kamu, kalau Krakatau meletus sekeras itu hari ini, apa yang akan terjadi?
 
 Sumber lengkap ada di deskripsi YouTube. Animasi 3D buatan sendiri; narasi suara sintetis.
-#Krakatau #SejarahIndonesia #HariItu
+#Krakatau #SejarahIndonesia #JarumSejarah
 ```
 Thumbnail: `thumbnail-1280.jpg`. Subtitel: `captions.srt` (Facebook menerima .srt; nama file `captions.id_ID.srt` bila diminta format bahasa).
 

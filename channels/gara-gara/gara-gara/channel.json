@@ -1,12 +1,15 @@
 {
   "slug": "gara-gara",
-  "name": "Hari Itu",
-  "handle": null,
+  "name": "Jarum Sejarah",
+  "handle": "@JarumSejarah",
   "language": "id",
   "pillar": "gara-gara",
   "platforms": {
     "youtube": {
-      "status": "belum dibuat"
+      "status": "aktif",
+      "channel_id": "UCC5aWSdDd8gbkipZCHC_RZw",
+      "url": "https://www.youtube.com/@JarumSejarah",
+      "dibuat": "2026-11-14"
     },
     "facebook": {
       "status": "belum dibuat"
@@ -28,10 +31,8 @@
   "created": "2026-11-12",
   "slogan": "Satu hari yang mengubah hari ini.",
   "handle_usulan": [
-    "@hariitu.id",
-    "@kisahhariitu",
-    "@hariitu.kisah"
+    "@jarumsejarah"
   ],
   "brand": "brand/final/about.md",
-  "catatan_nama": "Nama final dipilih pemilik 2026-11-14 (sesudah nama kerja Gara-Gara dan Efek Domino). Slug folder tetap gara-gara."
+  "catatan_nama": "Nama final dipilih pemilik 2026-11-14 (setelah Gara-Gara, Efek Domino, Hari Itu; handle @hariitu.id sudah terpakai). Handle @jarumsejarah & nama dicek kosong 2026-11-14. Slug folder tetap gara-gara."
 }

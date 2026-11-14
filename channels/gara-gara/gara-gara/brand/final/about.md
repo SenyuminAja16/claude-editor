@@ -1,19 +1,18 @@
-# Profil channel — Hari Itu
+# Profil channel — Jarum Sejarah
 
-**Nama:** Hari Itu (dipilih pemilik 2026-11-14; sebelumnya nama kerja "Gara-Gara", sempat "Efek Domino"; slug folder tetap `gara-gara`)
+**Nama:** Jarum Sejarah (dipilih pemilik 2026-11-14; sebelumnya "Gara-Gara", "Efek Domino", "Hari Itu"; slug folder tetap `gara-gara`)
 **Slogan:** Satu hari yang mengubah hari ini.
-**Handle (pilih yang masih tersedia saat membuat akun, urut prioritas):** @hariitu.id · @kisahhariitu · @hariitu.kisah
-**Facebook (Halaman):** nama "Hari Itu", kategori *Situs Web Pendidikan* (Education website); nama pengguna sama dengan handle YouTube.
+**Handle:** @JarumSejarah (aktif sejak 2026-11-14) · channel ID UCC5aWSdDd8gbkipZCHC_RZw
+**Facebook (Halaman):** nama "Jarum Sejarah", kategori *Situs Web Pendidikan* (Education website); nama pengguna sama dengan handle YouTube.
 
-Kenapa nama ini (pilihan pemilik): setiap video berpusat pada satu hari — "Senin, 27 Agustus 1883, pukul 10.02" (video panjang) atau
-"Agustus 2006, London" (Short) — dan apa yang ditinggalkannya sampai hari ini. Logo = jam saku (sama dengan jam di video Krakatau).
-Catatan: "hari itu" frasa umum → nama sulit dicari lewat kata saja; bantu dengan handle unik, logo jam yang konsisten, dan nama di setiap thumbnail/akhir video.
+Kenapa nama ini (pilihan pemilik): jarum jam menunjuk satu saat dalam sejarah — "Senin, 27 Agustus 1883, pukul 10.02" — yang jejaknya
+terasa sampai hari ini. Logo = jam saku (sama dengan jam di video Krakatau), jadi nama, logo, dan isi video saling menguatkan.
 
 ## Deskripsi YouTube (≤ 1.000 karakter)
 ```
 Kenapa air minummu disita di bandara? Kenapa suara gunung di Selat Sunda bisa terdengar sampai 4.800 km?
 
-Hari Itu menceritakan ulang satu hari dalam sejarah yang mengubah dunia, dan kebiasaan sehari-hari yang ternyata lahir darinya. Semua diceritakan lewat orang-orang nyata dari sumber sejarah, dalam animasi 3D, dengan bahasa yang santai.
+Jarum Sejarah menceritakan ulang satu hari dalam sejarah yang mengubah dunia, dan kebiasaan sehari-hari yang ternyata lahir darinya. Semua diceritakan lewat orang-orang nyata dari sumber sejarah, dalam animasi 3D, dengan bahasa yang santai.
 
 🎬 Video panjang: kisah hari yang mengubah dunia, jam demi jam.
 ⚡ Shorts: "Kenapa…?" — satu kebiasaan, satu hari asal-usulnya, kurang dari semenit.
@@ -24,7 +23,7 @@ Satu hari yang mengubah hari ini.
 ```
 
 ## Kata kunci channel (YouTube Studio → Setelan → Channel)
-hari itu, sejarah, sejarah indonesia, sejarah dunia, fakta unik, kenapa, asal usul, peristiwa bersejarah, animasi sejarah, bencana alam, krakatau
+jarum sejarah, sejarah, sejarah indonesia, sejarah dunia, fakta unik, kenapa, asal usul, peristiwa bersejarah, animasi sejarah, bencana alam, krakatau
 
 ## Deskripsi Facebook (Intro, ≤ 101 karakter)
 ```
