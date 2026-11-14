@@ -5,3 +5,4 @@ Catat setiap permintaan revisi/temuan. Kolom "Dinaikkan ke" diisi bila aturan be
 
 | Tanggal | Dari | Permintaan / temuan | Tindakan | Dinaikkan ke |
 |---|---|---|---|---|
+| 2026-11-14 | Persiapan upload | `pop_mouth`/`pop_bubble` (hf-base) tanpa catatan lisensi | Diganti `pop-pixabay.mp3` (Pixabay Content License) → v6, gambar & narasi sama | channels/gara-gara: hanya SFX dengan lisensi tercatat |

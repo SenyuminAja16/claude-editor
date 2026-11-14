@@ -2,7 +2,7 @@
   "id": "002-krakatau-1883",
   "pillar": "gara-gara",
   "series": "panjang",
-  "status": "disetujui",
+  "status": "siap-upload",
   "bahasa": [
     "id"
   ],
@@ -57,6 +57,11 @@
       "date": "2026-11-14",
       "status": "disetujui",
       "note": "disetujui pemilik: renders/krakatau-v2.mp4; perbaikan berikutnya menunggu data penonton"
+    },
+    {
+      "date": "2026-11-14",
+      "status": "siap-upload",
+      "note": "paket upload siap: final/gara-gara/ (video = renders/krakatau-v2.mp4, thumbnail-1280, captions.srt, upload.md); menunggu akun channel"
     }
   ],
   "topik": "Krakatau 1883: hari ketika dunia mendengar Indonesia",

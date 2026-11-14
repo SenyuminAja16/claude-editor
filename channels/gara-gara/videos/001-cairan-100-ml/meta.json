@@ -2,7 +2,7 @@
   "id": "001-cairan-100-ml",
   "pillar": "gara-gara",
   "series": "short",
-  "status": "disetujui",
+  "status": "siap-upload",
   "bahasa": [
     "id"
   ],
@@ -77,6 +77,11 @@
       "date": "2026-11-14",
       "status": "disetujui",
       "note": "disetujui pemilik: renders/cuma-air-v5.mp4; perbaikan berikutnya menunggu data penonton"
+    },
+    {
+      "date": "2026-11-14",
+      "status": "siap-upload",
+      "note": "paket upload siap: final/gara-gara/ (video = renders/cuma-air-v6.mp4: v5 + bunyi pop berlisensi Pixabay; thumbnail, captions.srt, upload.md); menunggu akun channel"
     }
   ],
   "topik": "Kenapa cairan di kabin pesawat dibatasi 100 ml?",

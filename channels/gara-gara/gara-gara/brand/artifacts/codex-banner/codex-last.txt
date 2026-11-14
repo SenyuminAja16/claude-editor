@@ -1,0 +1,6 @@
+Dua varian sudah disimpan, tanpa teks, logo, atau watermark:
+
+- [banner-1.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/gara-gara/brand/artifacts/codex-banner/banner-1.png)
+- [banner-2.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/gara-gara/brand/artifacts/codex-banner/banner-2.png)
+
+Resolusi keluaran imagegen **1672×941**, belum mencapai 2560×1440. [Prompt lengkap](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/gara-gara/brand/artifacts/codex-banner/banner-prompts.md) turut disimpan.

@@ -1,0 +1,7 @@
+Selesai. Tiga varian PNG 1:1, masing-masing **1254 × 1254 px**, sudah disimpan di folder ini, tanpa teks atau tanda air:
+
+- [avatar-1.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/gara-gara/brand/artifacts/codex-avatar/avatar-1.png)
+- [avatar-2.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/gara-gara/brand/artifacts/codex-avatar/avatar-2.png)
+- [avatar-3.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/gara-gara/brand/artifacts/codex-avatar/avatar-3.png)
+
+Dibuat dengan imagegen; [prompt tersimpan di sini](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/gara-gara/brand/artifacts/codex-avatar/avatar-prompts.md).

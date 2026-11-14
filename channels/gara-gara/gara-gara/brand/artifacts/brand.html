@@ -1,0 +1,62 @@
+<!doctype html>
+<!-- Aset brand Gara-Gara. Dirender oleh tools/render_brand.py: brand.html#logo|watermark|banner|fbcover (ukuran jendela = ukuran aset).
+     Ilustrasi: codex-avatar/avatar-2.png, codex-banner/banner-1.png (Codex, tanpa teks). Nama & slogan ditempel di sini. -->
+<html><head><meta charset="utf-8"><style>
+@font-face { font-family: PJS; font-weight: 800; src: url("../../../../../library/hf-base/assets/fonts/plus-jakarta-sans-latin-800-normal.woff2"); }
+@font-face { font-family: Fr; font-weight: 900; src: url("../../../../../library/hf-base/assets/fonts/fraunces-latin-900-normal.woff2"); }
+:root { --kuning: #FFD43B; --jingga: #FF8A2A; --krem: #F4E7C9; --merah: #C8322A; --gelap: #17181C; --coklat: #2A2019; }
+html, body { margin: 0; overflow: hidden; background: transparent; }
+.aset { display: none; position: relative; overflow: hidden; }
+.aktif { display: block; }
+.isi { position: absolute; }
+.kabur { position: absolute; inset: -60px; background-size: cover; background-position: center; filter: blur(38px) saturate(1.1); }
+.tajam { position: absolute; -webkit-mask-image: radial-gradient(ellipse 72% 80% at 50% 50%, #000 62%, transparent 100%);
+  mask-image: radial-gradient(ellipse 72% 80% at 50% 50%, #000 62%, transparent 100%); }
+.nama { font-family: PJS; font-weight: 800; color: var(--kuning); white-space: nowrap; letter-spacing: -0.01em;
+  paint-order: stroke fill; -webkit-text-stroke-color: var(--gelap); }
+.chip { display: inline-flex; align-items: center; background: var(--krem); border-style: solid; border-color: #D9C49A; color: var(--coklat);
+  font-family: Fr; font-weight: 900; white-space: nowrap; }
+.paku { border-radius: 50%; background: var(--merah); flex: none; }
+.tengah { left: 0; right: 0; text-align: center; }
+</style></head><body>
+
+<!-- 800×800: foto profil (lingkaran) -->
+<div class="aset" id="a-logo" style="width:800px;height:800px">
+  <img class="isi" src="codex-avatar/avatar-2.png" style="left:-60px;top:-110px;width:920px;height:920px">
+</div>
+
+<!-- 300×300 transparan: tanda air video -->
+<div class="aset" id="a-watermark" style="width:300px;height:300px">
+  <div class="isi" style="left:10px;top:10px;width:280px;height:280px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 8px rgba(244,231,201,.9)">
+    <img src="codex-avatar/avatar-2.png" style="position:absolute;left:-30px;top:-55px;width:340px;height:340px">
+  </div>
+</div>
+
+<!-- 2560×1440: banner YouTube. Pita desktop = y 508–932; area aman semua perangkat = 1546×423 di tengah (x 507–2053). -->
+<div class="aset" id="a-banner" style="width:2560px;height:1440px">
+  <div class="kabur" style="background-image:url(codex-banner/banner-1.png)"></div>
+  <img class="isi" src="codex-banner/banner-1.png" style="left:0;top:-300px;width:2560px;height:1440px">
+  <div class="isi" style="left:0;top:1060px;width:2560px;height:380px;background:linear-gradient(to bottom, rgba(84,34,13,0) 0%, rgb(84,34,13) 22%, rgb(52,20,8) 100%)"></div>
+  <div class="isi tengah" style="top:514px">
+    <div class="nama" style="font-size:150px;line-height:1;-webkit-text-stroke-width:22px;text-shadow:0 10px 0 rgba(0,0,0,.3)">Gara-Gara</div>
+    <div class="chip" style="margin-top:22px;gap:16px;padding:12px 30px 12px 22px;border-width:3px;border-radius:10px;font-size:44px;box-shadow:0 7px 0 rgba(60,40,20,.3)">
+      <span class="paku" style="width:16px;height:16px"></span>Semua yang biasa, ada gara-garanya.</div>
+  </div>
+</div>
+
+<!-- 1640×624: sampul Halaman Facebook (ponsel memotong sisi kiri-kanan ±90 px) -->
+<div class="aset" id="a-fbcover" style="width:1640px;height:624px">
+  <div class="kabur" style="background-image:url(codex-banner/banner-1.png)"></div>
+  <img class="isi" src="codex-banner/banner-1.png" style="left:0;top:-300px;width:1640px;height:923px">
+  <div class="isi tengah" style="top:92px">
+    <div class="nama" style="font-size:118px;line-height:1;-webkit-text-stroke-width:18px;text-shadow:0 8px 0 rgba(0,0,0,.3)">Gara-Gara</div>
+    <div class="chip" style="margin-top:18px;gap:13px;padding:10px 24px 10px 18px;border-width:3px;border-radius:9px;font-size:36px;box-shadow:0 6px 0 rgba(60,40,20,.3)">
+      <span class="paku" style="width:13px;height:13px"></span>Semua yang biasa, ada gara-garanya.</div>
+  </div>
+</div>
+
+<script>
+const id = (location.hash || "#banner").slice(1);
+document.getElementById("a-" + id).classList.add("aktif");
+</script>
+</body></html>
