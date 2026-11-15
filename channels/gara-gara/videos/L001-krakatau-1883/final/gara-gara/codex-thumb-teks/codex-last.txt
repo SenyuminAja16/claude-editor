@@ -1,0 +1,10 @@
+Selesai. Ejaan sudah diperiksa dan ilustrasi tetap utuh.
+
+- [A-teks.png](A-teks.png)
+- [B-teks.png](B-teks.png)
+- [C-teks.png](C-teks.png)
+- [S-teks.png](S-teks.png)
+
+A/B/C: **3840×2160**. S: **2160×3840**. B/C/S diperbesar dari sumber.
+
+Prompt imagegen tersimpan di [teks-prompts.md](teks-prompts.md).

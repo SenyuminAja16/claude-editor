@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Thumbnail Gara-Gara: frame 3D (bebas teks, dari latar.mp4) + 1–3 kata besar + chip krem (gaya label video) + sisipan bulat opsional.
 
-  python3 tools/thumb_gg.py --latar F.png --besar "TERDENGAR" --kecil "4.800 KM" [--chip "1883"] [--sisip jam.png]
+  python3 tools/thumb_gg.py --latar F.png --besar "TERDENGAR" --kecil "4.800 KM" [--chip "1883"] [--sisip jam.png] [--atas --pra "…"]
                             [--sisi kiri|kanan] [--ukuran 1280x720|1080x1920] [--geser-x 0.0] --keluar OUT.jpg
 
 Teks thumbnail ≠ judul (judul memuat pertanyaan/konteks; thumbnail = 1–3 kata pemancing + objek).
@@ -25,6 +25,8 @@ def main():
     ap.add_argument("--ukuran", default="1280x720")
     ap.add_argument("--geser-x", type=float, default=0.5, help="posisi horizontal latar (object-position 0–1)")
     ap.add_argument("--skala-teks", type=float, default=1.0)
+    ap.add_argument("--atas", action="store_true", help="teks di sepertiga atas (latar ilustrasi Codex dengan ruang kosong di atas)")
+    ap.add_argument("--pra", default="", help="baris kecil putih DI ATAS kata besar, mis. 'TERDENGAR' di atas '4.800 KM'")
     ap.add_argument("--keluar", required=True)
     a = ap.parse_args()
     w, h = map(int, a.ukuran.split("x"))
@@ -37,6 +39,10 @@ def main():
             f"left:0; right:0; top:{h * 0.13}px; text-align:center;")
     if not tegak and a.sisi == "kanan":
         blok = f"right:{60 * s}px; bottom:{70 * s}px; text-align:right;"
+    if a.atas and not tegak:
+        blok = blok.replace(f"bottom:{70 * s}px", f"top:{55 * s}px")
+    if a.atas and tegak:
+        blok = f"left:0; right:0; top:{h * 0.07}px; text-align:center;"
     sisip = ""
     if a.sisip:
         d = (330 if not tegak else 520) * s
@@ -51,7 +57,7 @@ def main():
 @font-face {{ font-family: Fr; font-weight: 900; src: url("file://{FONT}/fraunces-latin-900-normal.woff2"); }}
 html, body {{ margin: 0; width: {w}px; height: {h}px; overflow: hidden; background: #17181c; }}
 .bg {{ position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: {a.geser_x * 100}% 50%; }}
-.gelap {{ position: absolute; inset: 0; background: {"linear-gradient(to top, rgba(10,8,6,.78) 0%, rgba(10,8,6,0) 55%)" if not tegak else
+.gelap {{ position: absolute; inset: 0; background: {"none" if a.atas else "linear-gradient(to top, rgba(10,8,6,.78) 0%, rgba(10,8,6,0) 55%)" if not tegak else
   "linear-gradient(to bottom, rgba(10,8,6,.7) 0%, rgba(10,8,6,0) 38%, rgba(10,8,6,0) 70%, rgba(10,8,6,.5) 100%)"}; }}
 .teks {{ position: absolute; {blok} }}
 .b {{ font-family: PJS; font-weight: 800; font-size: {besar}px; line-height: .95; color: #FFD43B; letter-spacing: -.01em;
@@ -64,7 +70,7 @@ html, body {{ margin: 0; width: {w}px; height: {h}px; overflow: hidden; backgrou
 .paku {{ width: {16 * s}px; height: {16 * s}px; border-radius: 50%; background: #c8322a; }}
 </style></head><body>
 <img class="bg" src="file://{Path(a.latar).resolve()}"><div class="gelap"></div>{sisip}
-<div class="teks">{chip}<div class="b">{html.escape(a.besar)}</div>{f'<div class="k">{html.escape(a.kecil)}</div>' if a.kecil else ''}</div>
+<div class="teks">{chip}{f'<div class="k" style="margin:0 0 {6 * s}px">{html.escape(a.pra)}</div>' if a.pra else ''}<div class="b">{html.escape(a.besar)}</div>{f'<div class="k">{html.escape(a.kecil)}</div>' if a.kecil else ''}</div>
 </body></html>"""
     out = Path(a.keluar).resolve()
     out.parent.mkdir(parents=True, exist_ok=True)

@@ -33,11 +33,21 @@
       "catatan": "kalibrasi Short 001 v4: 130 kata, 53,6 dtk dengan 6 jeda 0,4 → ±152 kata/mnt termasuk jeda alami"
     },
     "patokan": {
-      "catatan": "TITIK AWAL (2026-11-14) dari series/shorts.md (110–150 kata, 40–55 dtk) dan Short 001 v4 (145 kata/mnt). Short memang rapat; patokan video panjang (112–122) TIDAK berlaku. Evaluasi ulang setelah 6–10 Short bersama data retensi.",
-      "kata_per_menit": [125, 165],
-      "durasi_narasi_dtk": [40, 55],
-      "batas_video_dtk": 60,
-      "jeda_terpanjang_dtk": 1.2
+      "catatan": "Pemilik 2026-11-14 (Short 002): durasi boleh lebih dari 1 menit agar penjelasan jelas, sekitar 1 menit 15 detik; 'tidak papa lebih dikit asal bagus, jangan terlalu ketat soal durasi' → batas ini LUNAK (narasi ≤78 dtk, video ≤80 dtk sebelum diperingatkan). Yang dijaga: tempo stabil seperti Short 001 (±140–145 kata/mnt) dan sesuai suasana (hening singkat sesudah momen berat lewat '[hening N detik]' di kolom visual). Titik awal; evaluasi ulang setelah 6–10 Short bersama data retensi.",
+      "kata_per_menit": [
+        125,
+        165
+      ],
+      "durasi_narasi_dtk": [
+        40,
+        78
+      ],
+      "batas_video_dtk": 80,
+      "jeda_terpanjang_dtk": 1.2,
+      "kata": [
+        110,
+        190
+      ]
     }
   },
   "catatan_tempo": "Video panjang 2026-11-13: speed 1.1 dipertahankan (suara Finn natural), tempo diatur lewat jeda → ±118 kata/mnt keseluruhan seperti menit 7 Krakatau v1 yang dinilai pas. v1 (jeda 0,8/1,0/1,6, tanpa jeda kalimat) = 128 kata/mnt, terasa terburu-buru. Short memakai blok 'short' (rapat, tanpa jeda kalimat). tempo_profil (2026-11-13): baris `Tempo: rapat|sedang|lega` per bagian naskah mengalikan jeda kalimat/paragraf/adegan/pindah — ketegangan rapat, sesudah puncak & penutup lega.",

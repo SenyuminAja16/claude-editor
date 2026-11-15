@@ -88,7 +88,9 @@ def parse_short(t):
         if not l.startswith("|"): break
         c = [x.strip() for x in l.strip().strip("|").split("|")]
         if len(c) <= ni or not c[ni]: continue
-        b["adegan"].append({"teks": c[ni], "visual": c[vi] if vi is not None else "", "jeda_sesudah": "adegan", "hening": None})
+        vis = c[vi] if vi is not None else ""
+        hs = [hening(x) for x in re.findall(r"\[[^\]]*\]", vis)]   # "[hening satu detik]" di kolom visual = hening sesudah beat (suasana)
+        b["adegan"].append({"teks": c[ni], "visual": vis, "jeda_sesudah": "adegan", "hening": next((h for h in hs if h is not None), None)})
     if b["adegan"]: b["adegan"][-1]["jeda_sesudah"] = "bagian"
     return [b], {}
 
@@ -331,12 +333,13 @@ CTA = re.compile(r"\b(halo|hai|guys|teman-teman|sobat|subscribe|langganan|like|k
                  r"nantikan|jangan lupa|tonton sampai)\b", re.I)
 
 
-def cek_short_naskah(b, wpm, J):
+def cek_short_naskah(b, wpm, J, ps=None):
+    k0, k1 = (ps or {}).get("kata", [110, 150])
     teks = [s["teks"] for s in b["adegan"]]; semua = " ".join(teks)
     kata = len(semua.split()); hook = re.split(r"(?<=[?!.…])\s+", teks[0])[0] if teks else ""
     per = []
     print(f"  NASKAH SHORT: {kata} kata · hook {len(hook.split())} kata: \"{hook}\"")
-    if not 110 <= kata <= 150: per.append(f"{kata} kata di luar 110–150")
+    if not k0 <= kata <= k1: per.append(f"{kata} kata di luar {k0}–{k1}")
     if len(hook.split()) > 12: per.append(f"hook {len(hook.split())} kata > 12")
     if not (re.match(r"kenapa\b", hook, re.I) and re.search(r"\bpadahal\b", hook, re.I) and hook.endswith("?")):
         if re.match(r"tahukah kamu\b", hook, re.I): print("  · hook \"Tahukah kamu\": klaim anehnya harus selesai di kalimat yang sama")
@@ -394,13 +397,13 @@ def cek(secs, uc, cfg, short):
     print(f"\nPERKIRAAN TEMPO: {kata} kata, bicara (dgn jeda alami) ±{bicara:.0f} dtk + jeda sisipan ±{jeda:.0f} dtk "
           f"= ±{total / 60:.1f} mnt · ±{kata / total * 60:.0f} kata/mnt keseluruhan")
     if short:   # patokan Short sendiri (suara.json → short.patokan); patokan video panjang tidak berlaku
-        ps = cfg.get("patokan", {}); lo_s, hi_s = ps.get("kata_per_menit", [125, 165]); d0, d1 = ps.get("durasi_narasi_dtk", [40, 55])
+        ps = cfg.get("patokan", {}); lo_s, hi_s = ps.get("kata_per_menit", [125, 165]); d0, d1 = ps.get("durasi_narasi_dtk", [40, 78])
         ws = kata / total * 60
         print(f"  patokan Short: {lo_s}–{hi_s} kata/mnt, narasi {d0}–{d1} dtk")
         if not lo_s <= ws <= hi_s: print(f"  ⚠ ±{ws:.0f} kata/mnt di luar {lo_s}–{hi_s}")
         if not d0 <= total <= d1: print(f"  ⚠ narasi ±{total:.0f} dtk di luar {d0}–{d1}")
         if lalu: print(f"  ⚠ {len(lalu)} beat dibuka \"Lalu/Kemudian\" (pakai sebab/belokan: karena itu, tapi, makanya): " + "; ".join(lalu[:6]))
-        cek_short_naskah(secs[0], wpm, jeda_b(cfg, secs[0]))
+        cek_short_naskah(secs[0], wpm, jeda_b(cfg, secs[0]), ps)
         return
     w = kata / total * 60
     print("  per bagian:")

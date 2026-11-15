@@ -1,0 +1,7 @@
+Tiga thumbnail selesai dibuat dengan imagegen bawaan. Ejaan **“27 AGUSTUS 1883”** sudah diperiksa pada semuanya.
+
+- [L1.png](./L1.png) — dari balik bahu, buku log terbuka.
+- [L2.png](./L2.png) — potret kapten dengan buku dan lentera.
+- [L3.png](./L3.png) — panorama epik, kapten kecil bersiluet.
+
+Resolusi native keluaran tool: **1672 × 941 px**, mendekati 16:9. Prompt akhir dan revisi tersimpan di [thumb-prompts.md](./thumb-prompts.md).

@@ -44,7 +44,7 @@ def is_short(v):
     return sc.exists() and re.search(r"^\|\s*#\s*\|.*\|\s*Narasi\s*\|", sc.read_text(), re.M) is not None
 
 
-CADANGAN_SHORT = {"kata_per_menit": [125, 165], "durasi_narasi_dtk": [40, 55], "batas_video_dtk": 60, "jeda_terpanjang_dtk": 1.2}
+CADANGAN_SHORT = {"kata_per_menit": [125, 165], "durasi_narasi_dtk": [40, 78], "batas_video_dtk": 80, "jeda_terpanjang_dtk": 1.2}
 
 
 def patokan_short(v):

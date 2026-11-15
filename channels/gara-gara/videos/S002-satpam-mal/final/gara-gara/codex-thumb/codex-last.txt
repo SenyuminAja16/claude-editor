@@ -1,0 +1,7 @@
+Selesai, tersimpan di folder ini:
+
+- [short-1.png](short-1.png) — pengunjung heran dan pemeriksaan ransel.
+- [short-2.png](short-2.png) — satpam dan pantulan masa lalu.
+- [thumb-prompts.md](thumb-prompts.md) — prompt akhir image_gen dan catatan ekspor.
+
+Keduanya tanpa teks, PNG **2160 × 3840 (9:16)**, diperbesar dari keluaran native 941 × 1672.

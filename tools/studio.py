@@ -30,7 +30,7 @@ def videos(pilar=None):
     out = []
     for pat in pats:
         for p in sorted(CH.glob(pat)):
-            if p.is_dir() and re.match(r"\d{3}-", p.name):
+            if p.is_dir() and re.match(r"[LS]?\d{3}-", p.name):
                 out.append(p)
     return out
 
@@ -40,7 +40,7 @@ def video(p):
     p = pathlib.Path(p).resolve()
     meta = jload(p / "meta.json")
     cfg = jload(p / "composition/script.json")
-    return {"dir": p, "name": p.name, "num": int(p.name[:3]), "pilar": p.parents[1].name,
+    return {"dir": p, "name": p.name, "num": int(re.match(r"[LS]?(\d{3})", p.name).group(1)), "pilar": p.parents[1].name,
             "series": cfg.get("series") or meta.get("series"), "meta": meta, "cfg": cfg,
             "build": {g: jload(p / f"composition/build-{g}.json") for g in ("id", "en")}}
 

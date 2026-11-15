@@ -7,6 +7,8 @@
 Jalankan dengan uv (dependensi dipasang otomatis, Python sistem tidak diubah):
   uv run tools/upload_yt.py login gara-gara                      # sekali per channel: login di browser, pilih channel "Jarum Sejarah"
   uv run tools/upload_yt.py setup gara-gara [--dry-run]          # deskripsi, kata kunci, banner, tanda air dari brand/final
+  uv run tools/upload_yt.py update <folder-video> [--dry-run]     # judul/deskripsi/tag dari upload.md (jadwal tetap)
+  uv run tools/upload_yt.py thumbnail <folder-video>             # pasang ulang thumbnail (mis. sesudah verifikasi HP)
   uv run tools/upload_yt.py upload <folder-video> --dry-run       # lihat metadata tanpa mengirim apa pun
   uv run tools/upload_yt.py upload <folder-video> --jadwal "2026-11-11 18:00"   # private + tayang otomatis (WIB)
   uv run tools/upload_yt.py upload <folder-video>                 # private tanpa jadwal (pemilik publish manual)
@@ -64,8 +66,11 @@ def creds(slug: str, login: bool = False):
             sys.exit(f"Belum login / token kedaluwarsa. Jalankan: uv run tools/upload_yt.py login {slug}")
         if not CLIENT.exists():
             sys.exit(f"{CLIENT} belum ada (OAuth client Desktop dari Google Cloud Console)")
-        print("Browser akan terbuka: pilih AKUN + CHANNEL", slug, "→ 'Lanjutkan' di layar 'aplikasi belum diverifikasi'.")
-        c = InstalledAppFlow.from_client_secrets_file(str(CLIENT), SCOPES).run_local_server(port=0)
+        nama = json.loads(next((ROOT / "channels").glob(f"*/{slug}/channel.json")).read_text())["name"]
+        print(f"Browser akan terbuka: di daftar akun pilih CHANNEL '{nama}' (bukan channel lain di akun yang sama) "
+              "→ 'Lanjutkan' di layar 'aplikasi belum diverifikasi'.")
+        c = InstalledAppFlow.from_client_secrets_file(str(CLIENT), SCOPES).run_local_server(
+            port=0, prompt="select_account consent")   # selalu tampilkan pemilih akun/channel
         token.write_text(c.to_json())
         token.chmod(0o600)
     return c
@@ -107,6 +112,11 @@ def video_parts(vid: Path, slug: str) -> dict:
     fin = vid / "final" / slug
     title, desc = parse_upload_md(fin / "upload.md")
     tags = re.findall(r"#(\w+)", desc)
+    sec = (fin / "upload.md").read_text().split("## YouTube", 1)[1].split("\n## ", 1)[0]
+    for m in re.finditer(r"^Tag(?: tambahan)?[^:\n]*:\s*(.+)$", sec, re.M):   # "Tag: a, b" / "Tag tambahan (…): a, b"
+        tags += [t.strip() for t in m.group(1).split(",") if t.strip() and t.strip().lower() not in map(str.lower, tags)]
+    while len(",".join(tags)) > 480:   # batas YouTube 500 karakter
+        tags.pop()
     return {"meta": meta, "fin": fin, "title": title, "desc": desc, "tags": tags}
 
 
@@ -170,8 +180,10 @@ def cmd_upload(a):
                              media_body=MediaFileUpload(str(fin / "captions.srt"))).execute()
     except HttpError as e:
         notes.append(f"subtitle gagal ({e.status_code}): unggah captions.srt manual di Studio.")
-    sj = vid / "composition" / "script.json"   # video panjang 16:9 (2026-11-11) → tautan watch, bukan /shorts/
-    wide = sj.exists() and json.loads(sj.read_text()).get("format") == "16:9"
+    import subprocess   # tegak (Short) → /shorts/, mendatar → watch; dibaca dari video, bukan script.json (bisa salah)
+    wh = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height",
+                         "-of", "csv=p=0", str(fin / "video.mp4")], capture_output=True, text=True).stdout.strip().split(",")
+    wide = len(wh) == 2 and int(wh[0]) > int(wh[1])
     url = f"https://youtu.be/{vid_id}" if wide else f"https://youtube.com/shorts/{vid_id}"
     up.update({"id": vid_id, "url": url, "uploaded": datetime.now(WIB).strftime("%Y-%m-%d %H:%M WIB"),
                "date": a.jadwal[:10] if a.jadwal else None, "scheduled_wib": a.jadwal,
@@ -193,6 +205,39 @@ def about(slug: str) -> tuple[str, str]:
     kw = re.search(r"## Kata kunci channel[^\n]*\n(.+)", t).group(1)
     words = [w.strip() for w in kw.split(",") if w.strip()]
     return desc, " ".join(f'"{w}"' if " " in w else w for w in words)
+
+
+def cmd_update(a):
+    """Perbarui judul/deskripsi/tag video yang sudah diunggah dari upload.md (status & jadwal tidak disentuh)."""
+    vid = Path(a.video).resolve()
+    p = video_parts(vid, a.channel)
+    vid_id = p["meta"]["channels"][a.channel]["uploads"]["youtube"].get("id")
+    if not vid_id:
+        sys.exit("Video ini belum diunggah (tidak ada id di meta.json).")
+    snip = {"title": p["title"][:100], "description": p["desc"][:4900], "tags": p["tags"],
+            "categoryId": CATEGORY_EDUCATION, "defaultLanguage": "id", "defaultAudioLanguage": "id"}
+    print(json.dumps(snip, ensure_ascii=False, indent=1))
+    if a.dry_run:
+        print("\n--dry-run: tidak ada yang dikirim.")
+        return
+    yt, name = client(a.channel)
+    r = yt.videos().update(part="snippet", body={"id": vid_id, "snippet": snip}).execute()
+    print(f"diperbarui {vid_id} ('{name}'):", r["snippet"]["title"])
+
+
+def cmd_thumbnail(a):
+    """Pasang (ulang) thumbnail video yang sudah diunggah, mis. sesudah verifikasi nomor HP."""
+    from googleapiclient.http import MediaFileUpload
+    vid = Path(a.video).resolve()
+    meta = json.loads((vid / "meta.json").read_text())
+    vid_id = meta["channels"][a.channel]["uploads"]["youtube"].get("id")
+    if not vid_id:
+        sys.exit("Video ini belum diunggah (tidak ada id di meta.json).")
+    fin = vid / "final" / a.channel
+    th = fin / "thumbnail-1280.jpg" if (fin / "thumbnail-1280.jpg").exists() else fin / "thumbnail.jpg"
+    yt, name = client(a.channel)
+    r = yt.thumbnails().set(videoId=vid_id, media_body=MediaFileUpload(str(th))).execute()
+    print(f"thumbnail {th.name} → {vid_id} ('{name}'):", r.get("items", [{}])[0].get("maxres", r.get("items", [{}])[0].get("high", {})).get("url"))
 
 
 def cmd_setup(a):
@@ -232,6 +277,10 @@ def main():
     s.add_argument("--jadwal", help='waktu tayang WIB "YYYY-MM-DD HH:MM" (tanpa = private)')
     s.add_argument("--sintetis", action="store_true", help="centang label konten sintetis/realistis (default: tidak, about.md)")
     s.add_argument("--dry-run", action="store_true"); s.set_defaults(fn=cmd_upload)
+    s = sub.add_parser("update"); s.add_argument("video"); s.add_argument("--channel", default="gara-gara")
+    s.add_argument("--dry-run", action="store_true"); s.set_defaults(fn=cmd_update)
+    s = sub.add_parser("thumbnail"); s.add_argument("video"); s.add_argument("--channel", default="gara-gara")
+    s.set_defaults(fn=cmd_thumbnail)
     s = sub.add_parser("setup"); s.add_argument("channel"); s.add_argument("--dry-run", action="store_true"); s.set_defaults(fn=cmd_setup)
     a = ap.parse_args(); a.fn(a)
 

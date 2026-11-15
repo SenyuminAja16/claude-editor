@@ -5,7 +5,7 @@ Pemakaian: python3 tools/new_video.py <pilar> <seri> <slug> [--title "Judul ID"]
   Sejak 2026-11-09 studio fokus channel Indonesia (channel EN diarsip di arsip/2026-11-09-channel-en/), jadi --bahasa default "id".
   --bahasa en / id,en hanya jalan bila channel EN pilar itu dihidupkan lagi (channel.json ada di channels/<pilar>/).
 Contoh:    python3 tools/new_video.py dunia-negara fakta longyearbyen-dilarang-mati
-Nomor folder unik per pilar; nomor episode tampil (stempel "No. 004") dihitung per channel → script.json "nomor".
+Nomor folder per seri (panjang → L001…, short → S001…, sejak 2026-11-14); nomor episode tampil (stempel "No. 004") dihitung per channel → script.json "nomor".
 Juga menyiapkan composition/ (aset dasar + script.json kerangka) lewat tools/hf/init_comp.py.
 Lalu: isi script.json → tools/produce.sh --animatic <folder> → --preview → tools/produce.sh <folder>.
 """
@@ -32,8 +32,8 @@ def main():
         sys.exit(f"pilar tidak dikenal: {a.pilar} (pilihan: {[p.name for p in CH.iterdir() if (p/'pilar.md').exists()]})")
     if not (pil / "series" / f"{a.seri}.md").exists():
         sys.exit(f"seri tidak dikenal: {a.seri} (pilihan: {[p.stem for p in (pil/'series').glob('*.md')]})")
-    if re.match(r"\d{3}-", a.slug):  # nomor dipasang otomatis; "002-rendang" → "rendang" (temuan 2026-11-10)
-        a.slug = a.slug[4:]; print(f"catatan: nomor di slug dibuang, dipakai '{a.slug}'")
+    if m0 := re.match(r"[LS]?\d{3}-", a.slug):  # nomor dipasang otomatis; "002-rendang" → "rendang" (temuan 2026-11-10)
+        a.slug = a.slug[m0.end():]; print(f"catatan: nomor di slug dibuang, dipakai '{a.slug}'")
     if not re.fullmatch(r"[a-z0-9]+(-[a-z0-9]+)*", a.slug):
         sys.exit("slug harus huruf kecil/angka dengan tanda '-'")
     import subprocess
@@ -51,14 +51,16 @@ def main():
     if missing := [l for l in langs if l not in by_lang]:
         sys.exit(f"tidak ada channel aktif berbahasa {missing} di {a.pilar} (channel EN diarsip 2026-11-09: arsip/2026-11-09-channel-en/)")
     vids = pil / "videos"; vids.mkdir(exist_ok=True)
-    nums = [int(m.group(1)) for p in vids.iterdir() if (m := re.match(r"(\d{3})-", p.name))]
-    vid = f"{(max(nums) + 1 if nums else 1):03d}-{a.slug}"
+    # nomor PER SERI (pemilik 2026-11-14): video panjang L001, L002 …; Short S001, S002 … (seri lain: tanpa huruf, nomor bersama)
+    huruf = {"panjang": "L", "short": "S", "shorts": "S"}.get(a.seri, "")
+    nums = [int(m.group(1)) for p in vids.iterdir() if (m := re.fullmatch(rf"{huruf}(\d{{3}})-.+", p.name))]
+    vid = f"{huruf}{(max(nums) + 1 if nums else 1):03d}-{a.slug}"
     # nomor episode per CHANNEL = 1 + jumlah video pilar ini untuk channel itu (meta.json → channels.<slug>).
     # Bukan per bahasa: channel baru (Turis Apes, rombak 2026-11-09) mulai dari 001 walau channel lama sebahasa punya video (temuan 001 Finlandia).
     def has(p, lang):
         m = json.loads((p / "meta.json").read_text()) if (p / "meta.json").exists() else {}
         return by_lang[lang]["slug"] in m.get("channels", {})
-    nomor = {l: f"{1 + sum(1 for p in vids.iterdir() if re.match(r'\d{3}-', p.name) and has(p, l)):03d}" for l in langs}
+    nomor = {l: f"{1 + sum(1 for p in vids.iterdir() if re.fullmatch(rf'{huruf}\d{{3}}-.+', p.name) and has(p, l)):03d}" for l in langs}
     dst = vids / vid
     shutil.copytree(CH / "_template" / "video", dst)
     title = a.title or a.slug.replace("-", " ").capitalize()

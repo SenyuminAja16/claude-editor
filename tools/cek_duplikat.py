@@ -41,14 +41,14 @@ def L(v, lang):
 def load(v):
     j = lambda p: json.loads(p.read_text()) if p.exists() else {}
     meta, cfg = j(v / "meta.json"), j(v / "composition/script.json")
-    return {"dir": v, "name": v.name, "num": int(v.name[:3]), "meta": meta, "cfg": cfg,
+    return {"dir": v, "name": v.name, "num": int(re.match(r"[LS]?(\d{3})", v.name).group(1)), "meta": meta, "cfg": cfg,
             "build": {g: j(v / f"composition/build-{g}.json") for g in ("id", "en")}}
 
 
 def topic_keys(x):
     m = x["meta"]
     t = " ".join([L(m.get("title", {}), "id"), L(m.get("title", {}), "en"), m.get("topik", ""),
-                  re.sub(r"^\d{3}-", "", x["name"]).replace("-", " ")])
+                  re.sub(r"^[LS]?\d{3}-", "", x["name"]).replace("-", " ")])
     return keys(t)
 
 
@@ -94,7 +94,7 @@ def jac(a, b):
 def all_videos(extra=()):
     out = {}
     for p in list(REPO.glob("channels/*/videos/*")) + list(extra):
-        if p.is_dir() and re.match(r"\d{3}-", p.name):
+        if p.is_dir() and re.match(r"[LS]?\d{3}-", p.name):
             out[p.resolve()] = p.resolve()
     return [load(p) for p in sorted(out)]
 

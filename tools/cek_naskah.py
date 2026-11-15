@@ -46,7 +46,7 @@ def main(a):
         add(soft, f"research.md hanya punya {len(claims)} klaim bernomor (min. 3). Jalankan /riset-topik dulu.")
     lo, hi = series_duration(v["pilar"], v["series"])
     R = series_rules(v["pilar"], v["series"])
-    prev = [video(p) for p in videos(v["pilar"]) if int(p.name[:3]) < v["num"]]
+    prev = [video(p) for p in videos(v["pilar"]) if p.name[:1] == v["name"][:1] and int(re.match(r"[LS]?(\d{3})", p.name).group(1)) < v["num"]]   # per seri (L/S)
     hb = cfg.get("hook_bank") or {}
     pats = {}
     for lang in ("id", "en"):

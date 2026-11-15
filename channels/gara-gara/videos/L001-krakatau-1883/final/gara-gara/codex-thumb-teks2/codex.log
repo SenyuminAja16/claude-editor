@@ -1,0 +1,717 @@
+Reading additional input from stdin...
+OpenAI Codex v0.163.0
+--------
+workdir: /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2
+model: gpt-6.1-sol
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, /home/ahmad-mafaza-afnani/.codex/generated_images]
+reasoning effort: high
+reasoning summaries: none
+session id: 01a1d939-bec0-7c62-b4f9-e91358f112fe
+--------
+user
+Tambahkan TULISAN THUMBNAIL YouTube yang JAUH LEBIH MENCOLOK ke gambar di folder ini. Ilustrasi 3D kartunnya JANGAN diubah
+(tokoh, komposisi, warna tetap); hanya tambahkan tulisan di area langit/kosong yang ditunjuk.
+
+contoh-lama.png = versi sebelumnya; pemilik bilang tulisannya "biasa saja". Buat tulisan yang terasa MELEDAK dan dramatis:
+- Huruf kapital sangat tebal, 3D extrude dalam, sedikit miring/condong dinamis (bukan lurus datar), ukuran kata tidak seragam
+  (kata kunci 1,5–2× lebih besar).
+- KATA KUNCI berwarna lain dari sisanya: putih-panas → kuning menyala dengan inti jingga-merah (#C8322A di tepi), seolah terbakar,
+  dengan retakan halus di permukaan huruf DAN gelombang kejut/garis getaran melingkar pecah di belakangnya, sedikit serpihan.
+- Kata lainnya kuning-jingga (#FFD43B → #FF8A2A) dengan garis tepi gelap tebal (#17181C), bayangan jatuh tegas.
+- Boleh ada bentuk ledakan/bintang bergerigi (burst) jingga gelap transparan di belakang kata kunci agar terpisah dari langit.
+- WAJIB tetap sangat mudah dibaca di layar HP kecil; jangan menutupi wajah/topi tokoh atau kapal; pojok kanan-bawah kosong.
+- EJAAN PERSIS seperti di bawah (bahasa Indonesia). Periksa setiap huruf; bila meleset, buat ulang. Tanpa tulisan lain, logo, tanda air.
+
+1. src-B.png → B1.png (16:9): kiri-atas, tiga baris: "GENDANG" / "TELINGA" / "PECAH!" — kata kunci "PECAH!" (paling besar, retak).
+2. src-B.png → B2.png (16:9): kiri-atas, dua baris: "SUARA TERKERAS" / "DI BUMI" — kata kunci "TERKERAS".
+3. src-C.png → C1.png (16:9): kanan-atas, dua baris: "SUARA TERKERAS" / "DI BUMI" — kata kunci "TERKERAS".
+4. src-C.png → C2.png (16:9): kanan-atas, dua baris: "TERDENGAR" / "SAMPAI AUSTRALIA!" — kata kunci "AUSTRALIA!".
+
+Resolusi setinggi mungkin. Catat prompt akhir di teks-prompts.md.
+codex
+Saya akan memakai skill imagegen untuk membuat empat versi tulisan yang lebih dramatis, lalu memeriksa ejaan dan penempatannya agar ilustrasi tetap terjaga.
+exec
+/bin/bash -lc "pwd && rg --files -g 'AGENTS.md' -g '*.png' -g '*.jpg' -g '*.md' -g '*.webp' . /home/ahmad-mafaza-afnani/.codex/skills/.system/imagegen 2>/dev/null" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2
+ succeeded in 0ms:
+/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2
+/home/ahmad-mafaza-afnani/.codex/skills/.system/imagegen/references/cli.md
+/home/ahmad-mafaza-afnani/.codex/skills/.system/imagegen/SKILL.md
+/home/ahmad-mafaza-afnani/.codex/skills/.system/imagegen/references/image-api.md
+/home/ahmad-mafaza-afnani/.codex/skills/.system/imagegen/references/prompting.md
+/home/ahmad-mafaza-afnani/.codex/skills/.system/imagegen/references/sample-prompts.md
+/home/ahmad-mafaza-afnani/.codex/skills/.system/imagegen/references/codex-network.md
+/home/ahmad-mafaza-afnani/.codex/skills/.system/imagegen/assets/imagegen.png
+./src-B.png
+./prompt.md
+./contoh-lama.png
+./src-C.png
+
+exec
+/bin/bash -lc 'cat /home/ahmad-mafaza-afnani/.codex/skills/.system/imagegen/SKILL.md' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2
+ succeeded in 0ms:
+---
+name: "imagegen"
+description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
+---
+
+# Image Generation Skill
+
+Generates or edits images for the current project (for example website assets, game assets, UI mockups, product mockups, wireframes, logo design, photorealistic images, or infographics).
+
+## Top-level modes and rules
+
+This skill has exactly two top-level modes:
+
+- **Default built-in tool mode (preferred):** built-in `image_gen` tool for image generation, editing, and transparent-image requests. Does not require `OPENAI_API_KEY`.
+- **Fallback CLI mode:** `scripts/image_gen.py` CLI. Use when the user explicitly asks for or confirms the CLI/API/model path. Requires `OPENAI_API_KEY`.
+
+Within CLI fallback, the CLI exposes three subcommands:
+
+- `generate`
+- `edit`
+- `generate-batch`
+
+Rules:
+- Use the built-in `image_gen` tool by default for normal image generation and editing requests.
+- Do not switch to CLI fallback for ordinary quality, size, or file-path control.
+- For transparent images, ask built-in `image_gen` for a transparent background and preserve the generated alpha.
+- Never silently switch from built-in `image_gen` or CLI `gpt-image-2` to CLI `gpt-image-1.5`; ask the user first unless they explicitly requested `gpt-image-1.5`.
+- The word `batch` by itself does not mean CLI fallback. If the user asks for many assets or says to batch-generate assets without explicitly asking for CLI/API/model controls, stay on the built-in path and issue one built-in call per requested asset or variant.
+- If the built-in tool fails or is unavailable, tell the user the CLI fallback exists and that it requires `OPENAI_API_KEY`. Proceed only if the user explicitly asks for that fallback.
+- If the user explicitly asks for CLI mode, use the bundled `scripts/image_gen.py` workflow. Do not create one-off SDK runners.
+- Never modify `scripts/image_gen.py`. If something is missing, ask the user before doing anything else.
+
+Built-in save-path policy:
+- In built-in tool mode, Codex saves generated images under `$CODEX_HOME/*` by default.
+- Do not describe or rely on OS temp as the default built-in destination.
+- Do not describe or rely on a destination-path argument (if any) on the built-in `image_gen` tool. If a specific location is needed, generate first and then move or copy the selected output from `$CODEX_HOME/generated_images/...`.
+- Save-path precedence in built-in mode:
+  1. If the user names a destination, move or copy the selected output there.
+  2. If the image is meant for the current project, move or copy the final selected image into the workspace before finishing.
+  3. If the image is only for preview or brainstorming, render it inline; the underlying file can remain at the default `$CODEX_HOME/*` path.
+- Never leave a project-referenced asset only at the default `$CODEX_HOME/*` path.
+- Do not overwrite an existing asset unless the user explicitly asked for replacement; otherwise create a sibling versioned filename such as `hero-v2.png` or `item-icon-edited.png`.
+
+Shared prompt guidance for both modes lives in `references/prompting.md` and `references/sample-prompts.md`.
+
+Fallback-only docs/resources for CLI mode:
+- `references/cli.md`
+- `references/image-api.md`
+- `references/codex-network.md`
+- `scripts/image_gen.py`
+
+## When to use
+- Generate a new image (concept art, product shot, cover, website hero)
+- Generate a new image using one or more reference images for style, composition, or mood
+- Edit an existing image (inpainting, lighting or weather transformations, background replacement, object removal, compositing, transparent background)
+- Produce many assets or variants for one task
+
+## When not to use
+- Extending or matching an existing SVG/vector icon set, logo system, or illustration library inside the repo
+- Creating simple shapes, diagrams, wireframes, or icons that are better produced directly in SVG, HTML/CSS, or canvas
+- Making a small project-local asset edit when the source file already exists in an editable native format
+- Any task where the user clearly wants deterministic code-native output instead of a generated bitmap
+
+## Decision tree
+
+Think about two separate questions:
+
+1. **Intent:** is this a new image or an edit of an existing image?
+2. **Execution strategy:** is this one asset or many assets/variants?
+
+Intent:
+- If the user wants to modify an existing image while preserving parts of it, treat the request as **edit**.
+- If the user provides images only as references for style, composition, mood, or subject guidance, treat the request as **generate**.
+- If the user provides no images, treat the request as **generate**.
+
+Built-in edit semantics:
+- Built-in edit mode is for images already visible in the conversation context, such as attached images or images generated earlier in the thread.
+- If the user wants to edit a local image file with the built-in tool, first load it with built-in `view_image` tool so the image is visible in the conversation context, then proceed with the built-in edit flow.
+- Do not promise arbitrary filesystem-path editing through the built-in tool.
+- If a local file still needs direct file-path control, masks, or other explicit CLI-only parameters, use the explicit CLI fallback only when the user asks for it.
+- For edits, preserve invariants aggressively and save non-destructively by default.
+
+Execution strategy:
+- In the built-in default path, produce many assets or variants by issuing one `image_gen` call per requested asset or variant.
+- In the CLI fallback path, use the CLI `generate-batch` subcommand only when the user explicitly chose CLI mode and needs many prompts/assets.
+- For many distinct assets, do not use `n` as a substitute for separate prompts. `n` is for variants of one prompt; distinct assets need distinct built-in calls or distinct CLI `generate-batch` jobs.
+
+Assume the user wants a new image unless they clearly ask to change an existing one.
+
+## Workflow
+1. Decide the top-level mode: built-in by default, including transparent-output requests; fallback CLI only if explicitly requested or confirmed.
+2. Decide the intent: `generate` or `edit`.
+3. Decide whether the output is preview-only or meant to be consumed by the current project.
+4. Decide the execution strategy: single asset vs repeated built-in calls vs CLI `generate-batch`.
+5. Collect inputs up front: prompt(s), exact text (verbatim), constraints/avoid list, and any input images.
+6. For every input image, label its role explicitly:
+   - reference image
+   - edit target
+   - supporting insert/style/compositing input
+7. If the edit target is only on the local filesystem and you are staying on the built-in path, inspect it with `view_image` first so the image is available in conversation context.
+8. If the user asked for a photo, illustration, sprite, product image, banner, or other explicitly raster-style asset, use `image_gen` rather than substituting SVG/HTML/CSS placeholders. If the request is for an icon, logo, or UI graphic that should match existing repo-native SVG/vector/code assets, prefer editing those directly instead.
+9. Augment the prompt based on specificity:
+   - If the user's prompt is already specific and detailed, normalize it into a clear spec without adding creative requirements.
+   - If the user's prompt is generic, add tasteful augmentation only when it materially improves output quality.
+10. Use the built-in `image_gen` tool by default.
+11. For transparent-output requests, ask built-in `image_gen` for a transparent background and preserve the generated alpha channel.
+12. Inspect outputs and validate: subject, style, composition, text accuracy, and invariants/avoid items.
+13. Iterate with a single targeted change, then re-check.
+14. For preview-only work, render the image inline; the underlying file may remain at the default `$CODEX_HOME/generated_images/...` path.
+15. For project-bound work, move or copy the selected artifact into the workspace and update any consuming code or references. Never leave a project-referenced asset only at the default `$CODEX_HOME/generated_images/...` path.
+16. For batches or multi-asset requests, persist every requested deliverable final in the workspace unless the user explicitly asked to keep outputs preview-only. Discarded variants do not need to be kept unless requested.
+17. If the user explicitly chooses or confirms the CLI fallback, then use the fallback-only docs for model, quality, size, `input_fidelity`, masks, output format, output paths, and network setup.
+18. Always report the final saved path(s) for any workspace-bound asset(s), plus the final prompt or prompt set and whether the built-in tool or fallback CLI mode was used.
+
+## Transparent image requests
+
+Ask built-in `image_gen` for a genuinely transparent background and preserve its alpha.
+
+## Prompt augmentation
+
+Reformat user prompts into a structured, production-oriented spec. Make the user's goal clearer and more actionable, but do not blindly add detail.
+
+Treat this as prompt-shaping guidance, not a closed schema. Use only the lines that help, and add a short extra labeled line when it materially improves clarity.
+
+### Specificity policy
+
+Use the user's prompt specificity to decide how much augmentation is appropriate:
+
+- If the prompt is already specific and detailed, preserve that specificity and only normalize/structure it.
+- If the prompt is generic, you may add tasteful augmentation when it will materially improve the result.
+
+Allowed augmentations:
+- composition or framing hints
+- polish level or intended-use hints
+- practical layout guidance
+- reasonable scene concreteness that supports the stated request
+
+Not allowed augmentations:
+- extra characters or objects that are not implied by the request
+- brand names, slogans, palettes, or narrative beats that are not implied
+- arbitrary side-specific placement unless the surrounding layout supports it
+
+## Use-case taxonomy (exact slugs)
+
+Classify each request into one of these buckets and keep the slug consistent across prompts and references.
+
+Generate:
+- photorealistic-natural — candid/editorial lifestyle scenes with real texture and natural lighting.
+- product-mockup — product/packaging shots, catalog imagery, merch concepts.
+- ui-mockup — app/web interface mockups and wireframes; specify the desired fidelity.
+- infographic-diagram — diagrams/infographics with structured layout and text.
+- scientific-educational — classroom explainers, scientific diagrams, and learning visuals with required labels and accuracy constraints.
+- ads-marketing — campaign concepts and ad creatives with audience, brand position, scene, and exact tagline/copy.
+- productivity-visual — slide, chart, workflow, and data-heavy business visuals.
+- logo-brand — logo/mark exploration, vector-friendly.
+- illustration-story — comics, children’s book art, narrative scenes.
+- stylized-concept — style-driven concept art, 3D/stylized renders.
+- historical-scene — period-accurate/world-knowledge scenes.
+
+Edit:
+- text-localization — translate/replace in-image text, preserve layout.
+- identity-preserve — try-on, person-in-scene; lock face/body/pose.
+- precise-object-edit — remove/replace a specific element (including interior swaps).
+- lighting-weather — time-of-day/season/atmosphere changes only.
+- background-extraction — transparent background / clean cutout. Ask built-in `image_gen` for actual transparency.
+- style-transfer — apply reference style while changing subject/scene.
+- compositing — multi-image insert/merge with matched lighting/perspective.
+- sketch-to-render — drawing/line art to photoreal render.
+
+## Shared prompt schema
+
+Use the following labeled spec as shared prompt scaffolding for both top-level modes:
+
+```text
+Use case: <taxonomy slug>
+Asset type: <where the asset will be used>
+Primary request: <user's main prompt>
+Input images: <Image 1: role; Image 2: role> (optional)
+Scene/backdrop: <environment>
+Subject: <main subject>
+Style/medium: <photo/illustration/3D/etc>
+Composition/framing: <wide/close/top-down; placement>
+Lighting/mood: <lighting + mood>
+Color palette: <palette notes>
+Materials/textures: <surface details>
+Text (verbatim): "<exact text>"
+Constraints: <must keep/must avoid>
+Avoid: <negative constraints>
+```
+
+Notes:
+- `Asset type` and `Input images` are prompt scaffolding, not dedicated CLI flags.
+- `Scene/backdrop` refers to the visual setting. It is not the same as the fallback CLI `background` parameter, which controls output transparency behavior.
+- Fallback-only execution notes such as `Quality:`, `Input fidelity:`, masks, output format, and output paths belong in the CLI path only. Do not treat them as built-in `image_gen` tool arguments.
+
+Augmentation rules:
+- Keep it short.
+- Add only the details needed to improve the prompt materially.
+- For edits, explicitly list invariants (`change only X; keep Y unchanged`).
+- If any critical detail is missing and blocks success, ask a question; otherwise proceed.
+
+## Examples
+
+### Generation example (hero image)
+```text
+Use case: product-mockup
+Asset type: landing page hero
+Primary request: a minimal hero image of a ceramic coffee mug
+Style/medium: clean product photography
+Composition/framing: wide composition with usable negative space for page copy if needed
+Lighting/mood: soft studio lighting
+Constraints: no logos, no text, no watermark
+```
+
+### Edit example (invariants)
+```text
+Use case: precise-object-edit
+Asset type: product photo background replacement
+Primary request: replace only the background with a warm sunset gradient
+Constraints: change only the background; keep the product and its edges unchanged; no text; no watermark
+```
+
+## Prompting best practices
+- Structure prompt as scene/backdrop -> subject -> details -> constraints.
+- Include intended use (ad, UI mock, infographic) to set the mode and polish level.
+- Use camera/composition language for photorealism.
+- Only use SVG/vector stand-ins when the user explicitly asked for vector output or a non-image placeholder.
+- Quote exact text and specify typography + placement.
+- For tricky words, spell them letter-by-letter and require verbatim rendering.
+- For multi-image inputs, reference images by index and describe how they should be used.
+- For edits, repeat invariants every iteration to reduce drift.
+- Iterate with single-change follow-ups.
+- If the prompt is generic, add only the extra detail that will materially help.
+- If the prompt is already detailed, normalize it instead of expanding it.
+- For CLI fallback only, see `references/cli.md` and `references/image-api.md` for model, `quality`, `input_fidelity`, masks, output format, and output-path guidance.
+- For transparent images, ask built-in `image_gen` for actual transparency and preserve its alpha.
+
+More principles shared by both modes: `references/prompting.md`.
+Copy/paste specs shared by both modes: `references/sample-prompts.md`.
+
+## Guidance by asset type
+Asset-type templates (website assets, game assets, wireframes, logo) are consolidated in `references/sample-prompts.md`.
+
+## gpt-image-2 guidance for CLI fallback
+
+The fallback CLI defaults to `gpt-image-2`.
+
+- Use `gpt-image-2` for new CLI/API workflows unless the user confirms a different model.
+- CLI `gpt-image-2` does not support `background=transparent`; ask before using `gpt-image-1.5` unless the user explicitly requested that model.
+- `gpt-image-2` always uses high fidelity for image inputs; do not set `input_fidelity` with this model.
+- `gpt-image-2` supports `quality` values `low`, `medium`, `high`, and `auto`.
+- Use `quality low` for fast drafts, thumbnails, and quick iterations. Use `medium`, `high`, or `auto` for final assets, dense text, diagrams, identity-sensitive edits, or high-resolution outputs.
+- Square images are typically fastest to generate. Use `1024x1024` for fast square drafts.
+- If the user asks for 4K-style output, use `3840x2160` for landscape or `2160x3840` for portrait.
+- `gpt-image-2` size may be `auto` or `WIDTHxHEIGHT` if all constraints hold: max edge `<= 3840px`, both edges multiples of `16px`, long-to-short ratio `<= 3:1`, total pixels between `655,360` and `8,294,400`.
+
+Popular `gpt-image-2` sizes:
+- `1024x1024` square
+- `1536x1024` landscape
+- `1024x1536` portrait
+- `2048x2048` 2K square
+- `2048x1152` 2K landscape
+- `3840x2160` 4K landscape
+- `2160x3840` 4K portrait
+- `auto`
+
+## Fallback CLI mode only
+
+### Temp and output conventions
+These conventions apply only to the CLI fallback. They do not describe built-in `image_gen` output behavior.
+- Use `tmp/imagegen/` for intermediate files (for example JSONL batches); delete them when done.
+- Write final artifacts under `output/imagegen/`.
+- Use `--out` or `--out-dir` to control output paths; keep filenames stable and descriptive.
+
+### Dependencies
+Prefer `uv` for dependency management in this repo.
+
+Required Python package:
+```bash
+uv pip install openai
+```
+
+Optional for image inspection and downscaling:
+```bash
+uv pip install pillow
+```
+
+Portability note:
+- If you are using the installed skill outside this repo, install dependencies into that environment with its package manager.
+- In uv-managed environments, `uv pip install ...` remains the preferred path.
+
+### Environment
+- `OPENAI_API_KEY` must be set for live API calls.
+- Do not ask the user for `OPENAI_API_KEY` when using the built-in `image_gen` tool.
+- Never ask the user to paste the full key in chat. Ask them to set it locally and confirm when ready.
+
+If the key is missing, give the user these steps:
+1. Create an API key in the OpenAI platform UI: https://platform.openai.com/api-keys
+2. Set `OPENAI_API_KEY` as an environment variable in their system.
+3. Offer to guide them through setting the environment variable for their OS/shell if needed.
+
+If installation is not possible in this environment, tell the user which dependency is missing and how to install it into their active environment.
+
+### Script-mode notes
+- CLI commands + examples: `references/cli.md`
+- API parameter quick reference: `references/image-api.md`
+- Network approvals / sandbox settings for CLI mode: `references/codex-network.md`
+
+## Reference map
+- `references/prompting.md`: shared prompting principles for both modes.
+- `references/sample-prompts.md`: shared copy/paste prompt recipes for both modes.
+- `references/cli.md`: fallback-only CLI usage via `scripts/image_gen.py`.
+- `references/image-api.md`: fallback-only API/CLI parameter reference.
+- `references/codex-network.md`: fallback-only network/sandbox troubleshooting for CLI mode.
+- `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
+
+exec
+/bin/bash -lc 'for p in /AGENTS.md /home/AGENTS.md /home/ahmad-mafaza-afnani/AGENTS.md /home/ahmad-mafaza-afnani/Documents/AGENTS.md /home/ahmad-mafaza-afnani/Documents/claude-editor/AGENTS.md /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/AGENTS.md /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/AGENTS.md /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/AGENTS.md /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/AGENTS.md /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/AGENTS.md /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/AGENTS.md ./AGENTS.md; do if [ -f "$p" ]; then echo "$p"; cat "$p"; fi; done
+cat prompt.md
+file src-B.png src-C.png contoh-lama.png' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2
+ succeeded in 0ms:
+Tambahkan TULISAN THUMBNAIL YouTube yang JAUH LEBIH MENCOLOK ke gambar di folder ini. Ilustrasi 3D kartunnya JANGAN diubah
+(tokoh, komposisi, warna tetap); hanya tambahkan tulisan di area langit/kosong yang ditunjuk.
+
+contoh-lama.png = versi sebelumnya; pemilik bilang tulisannya "biasa saja". Buat tulisan yang terasa MELEDAK dan dramatis:
+- Huruf kapital sangat tebal, 3D extrude dalam, sedikit miring/condong dinamis (bukan lurus datar), ukuran kata tidak seragam
+  (kata kunci 1,5–2× lebih besar).
+- KATA KUNCI berwarna lain dari sisanya: putih-panas → kuning menyala dengan inti jingga-merah (#C8322A di tepi), seolah terbakar,
+  dengan retakan halus di permukaan huruf DAN gelombang kejut/garis getaran melingkar pecah di belakangnya, sedikit serpihan.
+- Kata lainnya kuning-jingga (#FFD43B → #FF8A2A) dengan garis tepi gelap tebal (#17181C), bayangan jatuh tegas.
+- Boleh ada bentuk ledakan/bintang bergerigi (burst) jingga gelap transparan di belakang kata kunci agar terpisah dari langit.
+- WAJIB tetap sangat mudah dibaca di layar HP kecil; jangan menutupi wajah/topi tokoh atau kapal; pojok kanan-bawah kosong.
+- EJAAN PERSIS seperti di bawah (bahasa Indonesia). Periksa setiap huruf; bila meleset, buat ulang. Tanpa tulisan lain, logo, tanda air.
+
+1. src-B.png → B1.png (16:9): kiri-atas, tiga baris: "GENDANG" / "TELINGA" / "PECAH!" — kata kunci "PECAH!" (paling besar, retak).
+2. src-B.png → B2.png (16:9): kiri-atas, dua baris: "SUARA TERKERAS" / "DI BUMI" — kata kunci "TERKERAS".
+3. src-C.png → C1.png (16:9): kanan-atas, dua baris: "SUARA TERKERAS" / "DI BUMI" — kata kunci "TERKERAS".
+4. src-C.png → C2.png (16:9): kanan-atas, dua baris: "TERDENGAR" / "SAMPAI AUSTRALIA!" — kata kunci "AUSTRALIA!".
+
+Resolusi setinggi mungkin. Catat prompt akhir di teks-prompts.md.
+src-B.png:       PNG image data, 1664 x 936, 8-bit/color RGB, non-interlaced
+src-C.png:       PNG image data, 1664 x 936, 8-bit/color RGB, non-interlaced
+contoh-lama.png: PNG image data, 3840 x 2160, 8-bit/color RGB, non-interlaced
+
+codex
+Area kosongnya sudah jelas: kiri atas untuk B, kanan atas untuk C. Saya akan membuat tulisan sebagai lapisan transparan terpisah agar tokoh, topi, kapal, warna, dan komposisi gambar sumber tetap utuh.
+exec
+/bin/bash -lc "command -v magick || command -v convert
+python - <<'PY'
+from PIL import Image
+print('Pillow available')
+PY" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2
+ succeeded in 0ms:
+Pillow available
+
+exec
+/bin/bash -lc "command -v ffmpeg
+command -v node
+node -e \"try{ console.log(require.resolve('sharp')) }catch(e){console.log('sharp unavailable')}\"
+python - <<'PY'
+from PIL import Image
+im=Image.open('/home/ahmad-mafaza-afnani/.codex/generated_images/01a1d939-bec0-7c62-b4f9-e91358f112fe/exec-8f098fb9-1156-4a85-865b-29e89e2f2a42.png')
+print(im.size,im.mode)
+print(im.getextrema())
+PY" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2
+ succeeded in 61ms:
+/usr/bin/ffmpeg
+/usr/bin/node
+sharp unavailable
+(1672, 941) RGBA
+((0, 255), (0, 255), (0, 255), (0, 255))
+
+codex
+Ejaan keempat judul sudah sesuai. Tulisan sudah memiliki ekstrusi tebal, retakan, warna pijar, dan gelombang kejut; saya sedang memasangnya ke gambar asli dan memeriksa keterbacaan pada ukuran kecil sebelum menyimpan PNG 4K.
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+from pathlib import Path
+p=Path('/home/ahmad-mafaza-afnani/.codex/generated_images/01a1d939-bec0-7c62-b4f9-e91358f112fe')
+for f in p.glob('*.png'):
+ im=Image.open(f)
+ print(f.name,im.size,im.mode,im.getchannel('A').getbbox())
+PY
+ffmpeg -hide_banner -h filter=overlay 2>/dev/null" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2
+ succeeded in 88ms:
+exec-8f098fb9-1156-4a85-865b-29e89e2f2a42.png (1672, 941) RGBA (0, 14, 1648, 925)
+exec-7193e397-a3ba-433c-9f25-65de33088363.png (1672, 941) RGBA (32, 27, 1557, 907)
+exec-24c4b4f4-f08b-4e89-9f9c-4128ce61ffb2.png (1672, 941) RGBA (31, 21, 1652, 931)
+exec-8031adc2-4f97-4aeb-bae0-5e228b9c5ee2.png (1672, 941) RGBA (39, 0, 1672, 941)
+Filter overlay
+  Overlay a video source on top of the input.
+    slice threading supported
+    Inputs:
+       #0: main (video)
+       #1: overlay (video)
+    Outputs:
+       #0: default (video)
+overlay AVOptions:
+   x                 <string>     ..FV.....T. set the x expression (default "0")
+   y                 <string>     ..FV.....T. set the y expression (default "0")
+   eof_action        <int>        ..FV....... Action to take when encountering EOF from secondary input  (from 0 to 2) (default repeat)
+     repeat          0            ..FV....... Repeat the previous frame.
+     endall          1            ..FV....... End both streams.
+     pass            2            ..FV....... Pass through the main input.
+   eval              <int>        ..FV....... specify when to evaluate expressions (from 0 to 1) (default frame)
+     init            0            ..FV....... eval expressions once during initialization
+     frame           1            ..FV....... eval expressions per-frame
+   shortest          <boolean>    ..FV....... force termination when the shortest input terminates (default false)
+   format            <int>        ..FV....... set output format (from 0 to 8) (default yuv420)
+     yuv420          0            ..FV....... 
+     yuv420p10       1            ..FV....... 
+     yuv422          2            ..FV....... 
+     yuv422p10       3            ..FV....... 
+     yuv444          4            ..FV....... 
+     yuv444p10       5            ..FV....... 
+     rgb             6            ..FV....... 
+     gbrp            7            ..FV....... 
+     auto            8            ..FV....... 
+   repeatlast        <boolean>    ..FV....... repeat overlay of the last overlay frame (default true)
+   alpha             <int>        ..FV....... alpha format (from 0 to 1) (default straight)
+     straight        0            ..FV....... 
+     premultiplied   1            ..FV....... 
+
+framesync AVOptions:
+   eof_action        <int>        ..FV....... Action to take when encountering EOF from secondary input  (from 0 to 2) (default repeat)
+     repeat          0            ..FV....... Repeat the previous frame.
+     endall          1            ..FV....... End both streams.
+     pass            2            ..FV....... Pass through the main input.
+   shortest          <boolean>    ..FV....... force termination when the shortest input terminates (default false)
+   repeatlast        <boolean>    ..FV....... extend last frame of secondary streams beyond EOF (default true)
+   ts_sync_mode      <int>        ..FV....... How strictly to sync streams based on secondary input timestamps (from 0 to 1) (default default)
+     default         0            ..FV....... Frame from secondary input with the nearest lower or equal timestamp to the primary input frame
+     nearest         1            ..FV....... Frame from secondary input with the absolute nearest timestamp to the primary input frame
+
+This filter has support for timeline through the 'enable' option.
+
+Exiting with exit code 0
+
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+from pathlib import Path
+p=Path('/home/ahmad-mafaza-afnani/.codex/generated_images/01a1d939-bec0-7c62-b4f9-e91358f112fe')
+for f in p.glob('*.png'):
+ im=Image.open(f); a=im.getchannel('A')
+ print(f.name)
+ for t in (4,16,32,64,128,200):
+  print(t, a.point(lambda x:255 if x>=t else 0).getbbox())
+PY" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2
+ succeeded in 68ms:
+exec-8f098fb9-1156-4a85-865b-29e89e2f2a42.png
+4 (18, 15, 863, 598)
+16 (22, 17, 863, 596)
+32 (24, 17, 863, 593)
+64 (24, 17, 862, 591)
+128 (25, 18, 862, 587)
+200 (27, 18, 861, 587)
+exec-7193e397-a3ba-433c-9f25-65de33088363.png
+4 (33, 48, 882, 524)
+16 (34, 49, 882, 524)
+32 (34, 50, 882, 524)
+64 (35, 52, 881, 524)
+128 (35, 69, 881, 523)
+200 (35, 75, 881, 523)
+exec-24c4b4f4-f08b-4e89-9f9c-4128ce61ffb2.png
+4 (558, 44, 1649, 574)
+16 (560, 46, 1648, 570)
+32 (560, 46, 1648, 567)
+64 (561, 46, 1648, 561)
+128 (561, 47, 1647, 546)
+200 (561, 47, 1647, 540)
+exec-8031adc2-4f97-4aeb-bae0-5e228b9c5ee2.png
+4 (654, 0, 1672, 570)
+16 (664, 0, 1672, 568)
+32 (664, 0, 1672, 568)
+64 (664, 65, 1653, 568)
+128 (665, 65, 1647, 568)
+200 (665, 66, 1642, 567)
+
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -i 'src-B.png' -i '/home/ahmad-mafaza-afnani/.codex/generated_images/01a1d939-bec0-7c62-b4f9-e91358f112fe/exec-8f098fb9-1156-4a85-865b-29e89e2f2a42.png' -filter_complex '[0:v]scale=3840:2160:flags=lanczos,format=rgb24[bg];[1:v]format=rgba,crop=870:610:8:5,lut=a='\\''if(lt(val,4),0,val)'\\'',scale=1615:1132:flags=lanczos,format=rgba[title];[bg][title]overlay=x=74:y=55:format=rgb:alpha=straight,format=rgb24[out]' -map '[out]' -frames:v 1 -update 1 'B1.png'" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2
+ succeeded in 1710ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -i 'src-B.png' -i '/home/ahmad-mafaza-afnani/.codex/generated_images/01a1d939-bec0-7c62-b4f9-e91358f112fe/exec-7193e397-a3ba-433c-9f25-65de33088363.png' -filter_complex '[0:v]scale=3840:2160:flags=lanczos,format=rgb24[bg];[1:v]format=rgba,crop=870:505:24:35,lut=a='\\''if(lt(val,4),0,val)'\\'',scale=1708:991:flags=lanczos,format=rgba[title];[bg][title]overlay=x=74:y=138:format=rgb:alpha=straight,format=rgb24[out]' -map '[out]' -frames:v 1 -update 1 'B2.png'" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2
+ succeeded in 1616ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -i 'src-C.png' -i '/home/ahmad-mafaza-afnani/.codex/generated_images/01a1d939-bec0-7c62-b4f9-e91358f112fe/exec-7193e397-a3ba-433c-9f25-65de33088363.png' -filter_complex '[0:v]scale=3840:2160:flags=lanczos,format=rgb24[bg];[1:v]format=rgba,crop=870:505:24:35,lut=a='\\''if(lt(val,4),0,val)'\\'',scale=1731:1005:flags=lanczos,format=rgba[title];[bg][title]overlay=x=2012:y=162:format=rgb:alpha=straight,format=rgb24[out]' -map '[out]' -frames:v 1 -update 1 'C1.png'" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2
+ succeeded in 1681ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -i 'src-C.png' -i '/home/ahmad-mafaza-afnani/.codex/generated_images/01a1d939-bec0-7c62-b4f9-e91358f112fe/exec-24c4b4f4-f08b-4e89-9f9c-4128ce61ffb2.png' -filter_complex '[0:v]scale=3840:2160:flags=lanczos,format=rgb24[bg];[1:v]format=rgba,crop=1110:550:548:34,lut=a='\\''if(lt(val,4),0,val)'\\'',scale=1800:892:flags=lanczos,format=rgba[title];[bg][title]overlay=x=1962:y=208:format=rgb:alpha=straight,format=rgb24[out]' -map '[out]' -frames:v 1 -update 1 'C2.png'" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2
+ succeeded in 1730ms:
+apply patch
+patch: completed
+/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/teks-prompts.md
+diff --git a/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/teks-prompts.md b/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/teks-prompts.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..9dcbf005eb936ece84b0b7792d34b872af967fdd
+--- /dev/null
++++ b/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/teks-prompts.md
+@@ -0,0 +1,87 @@
++# Prompt akhir thumbnail
++
++Empat keluaran: B1.png, B2.png, C1.png, C2.png — PNG RGB 3840 × 2160, rasio 16:9.
++
++Metode: built-in image_gen dengan transparent_background=true untuk membuat lapisan tulisan; FFmpeg untuk crop, penempatan alpha, dan ekspor. Ilustrasi bersumber langsung dari src-B.png atau src-C.png; tidak digenerasi ulang. Gambar sumber 1664 × 936 dan hasil generasi lapisan 1672 × 941 diperbesar dengan Lanczos untuk ekspor 4K; ini bukan detail sumber 4K native. Ejaan dan penempatan diperiksa secara visual.
++
++C1 memakai lapisan tulisan yang sama dengan B2 agar gaya konsisten. Lapisan dipindahkan ke langit kanan atas di src-C.png. Percobaan generasi terpisah C1 tidak dipakai karena efek cahayanya terlalu luas.
++
++## B1.png
++
++Sumber ilustrasi: src-B.png.
++Lapisan generasi: /home/ahmad-mafaza-afnani/.codex/generated_images/01a1d939-bec0-7c62-b4f9-e91358f112fe/exec-8f098fb9-1156-4a85-865b-29e89e2f2a42.png.
++Crop lapisan (lebar, tinggi, x, y): 870, 610, 8, 5. Lebar penempatan 700 px, posisi x=32, y=24, pada koordinat gambar sumber 1664 × 936; proporsi lapisan dipertahankan. Koordinat dan ukuran dikalikan 3840/1664 pada ekspor final. Alpha di bawah 4/255 dibersihkan untuk menghindari bintik tipis di luar tulisan.
++
++```text
++Use case: compositing. Asset: a premium explosive Indonesian YouTube-thumbnail typography overlay, landscape 16:9 canvas, request 3840 x 2160 highest available resolution.
++The reference image is ONLY a positioning guide. OUTPUT ONLY THE NEW TYPOGRAPHY AND ITS LOCAL EFFECTS ON A GENUINELY TRANSPARENT ALPHA BACKGROUND, on the same full 16:9 canvas. Do not output, repaint, or include any part of the reference illustration: no person, hat, ocean, sky, volcano, island, ship, scenery, background rectangle or full-screen color. All unused canvas must have alpha zero. This text layer will be composited over the completely unchanged source image.
++Typography: uppercase extremely heavy condensed bold sans-serif with generous, clear letter counters, deep sculpted 3D extrusion, very thick dark outline #17181C, hard offset drop shadow. Energetic slightly forward italic letters and upward tilted word baselines, varying word sizes. Keyword cap height 1.5–2x supporting word cap height, exceptionally prominent and dramatic. Keyword face hot-white at the upper face to incandescent yellow with orange-red molten recesses and #C8322A edges, subtle branching hairline cracks across solid readable faces. Supporting words have yellow-orange #FFD43B to #FF8A2A faces. Behind keyword only: broken elliptical shockwave arcs and jagged vibration rings, modest translucent dark-orange jagged explosion burst, a few tiny flying debris chips. Keep effects tight and subordinate to the legible words, not noisy. Dramatic force, depth and impact, much more explosive than ordinary rounded orange lettering. Preserve exact spelling, no added text, logo or watermark. All strokes and punctuation must be unambiguous at small phone thumbnail size.
++
++B1 overlay. Use src-B.png reference only as positioning guide. Keep ALL typography and ALL effects within the empty upper LEFT sky: normalized x=0.025 to 0.465, y=0.045 to 0.51 of full canvas. Stay well away from the captain's hat and face on the right and the small volcano below. Leave the ENTIRE right half and bottom half transparent, especially bottom right. Exactly THREE lines, reading:
++"GENDANG"
++"TELINGA"
++"PECAH!"
++The first two lines are large yellow-orange supporting words. The third line PECAH! is the largest, blazing hot-white/yellow/red keyword, about 1.7 times their cap height, with visible fine cracks. Arrange as a tightly packed dynamic upward-slanting explosive typographic stack, not three level straight rows. Use almost all available upper-left width, retaining canvas margins.
++Spell check G E N D A N G / T E L I N G A / P E C A H !. No quote marks. Do not include the source image in output; transparency everywhere outside the text/effect overlay.
++```
++
++## B2.png
++
++Sumber ilustrasi: src-B.png.
++Lapisan generasi: /home/ahmad-mafaza-afnani/.codex/generated_images/01a1d939-bec0-7c62-b4f9-e91358f112fe/exec-7193e397-a3ba-433c-9f25-65de33088363.png.
++Crop lapisan (lebar, tinggi, x, y): 870, 505, 24, 35. Lebar penempatan 740 px, posisi x=32, y=60, pada koordinat gambar sumber 1664 × 936; proporsi lapisan dipertahankan. Koordinat dan ukuran dikalikan 3840/1664 pada ekspor final. Alpha di bawah 4/255 dibersihkan untuk menghindari bintik tipis di luar tulisan.
++
++```text
++Use case: compositing. Asset: a premium explosive Indonesian YouTube-thumbnail typography overlay, landscape 16:9 canvas, request 3840 x 2160 highest available resolution.
++The reference image is ONLY a positioning guide. OUTPUT ONLY THE NEW TYPOGRAPHY AND ITS LOCAL EFFECTS ON A GENUINELY TRANSPARENT ALPHA BACKGROUND, on the same full 16:9 canvas. Do not output, repaint, or include any part of the reference illustration: no person, hat, ocean, sky, volcano, island, ship, scenery, background rectangle or full-screen color. All unused canvas must have alpha zero. This text layer will be composited over the completely unchanged source image.
++Typography: uppercase extremely heavy condensed bold sans-serif with generous, clear letter counters, deep sculpted 3D extrusion, very thick dark outline #17181C, hard offset drop shadow. Energetic slightly forward italic letters and upward tilted word baselines, varying word sizes. Keyword cap height 1.5–2x supporting word cap height, exceptionally prominent and dramatic. Keyword face hot-white at the upper face to incandescent yellow with orange-red molten recesses and #C8322A edges, subtle branching hairline cracks across solid readable faces. Supporting words have yellow-orange #FFD43B to #FF8A2A faces. Behind keyword only: broken elliptical shockwave arcs and jagged vibration rings, modest translucent dark-orange jagged explosion burst, a few tiny flying debris chips. Keep effects tight and subordinate to the legible words, not noisy. Dramatic force, depth and impact, much more explosive than ordinary rounded orange lettering. Preserve exact spelling, no added text, logo or watermark. All strokes and punctuation must be unambiguous at small phone thumbnail size.
++
++B2 overlay. src-B.png is ONLY a positioning guide. ALL text/effects must stay in upper LEFT empty sky x=0.025..0.465, y=0.055..0.49; do not touch the captain's hat/face to the right or small volcano below. Entire right half and lower half must be transparent.
++Exactly TWO reading lines:
++"SUARA TERKERAS"
++"DI BUMI"
++CRITICAL: SUARA and TERKERAS are on the SAME first line. SUARA is a much smaller yellow-orange word immediately to the left of the blazing keyword TERKERAS; align their baselines. TERKERAS is the largest hot white/yellow molten keyword at 1.7 times SUARA's cap height, cracked, thick 3D extrusions, tight surrounding shockwave rings and burst. Condense keyword letterforms to fit comfortably. Second line DI BUMI centered under the first line in large yellow-orange supporting letters, about the height of SUARA. Dynamic upward-slanted baselines. Do not put SUARA above TERKERAS. Make the entire title powerful and readable.
++Spell check S U A R A [space] T E R K E R A S / D I [space] B U M I. No exclamation point and no quotation marks. Nothing else.
++```
++
++## C1.png
++
++Sumber ilustrasi: src-C.png.
++Lapisan generasi: /home/ahmad-mafaza-afnani/.codex/generated_images/01a1d939-bec0-7c62-b4f9-e91358f112fe/exec-7193e397-a3ba-433c-9f25-65de33088363.png.
++Crop lapisan (lebar, tinggi, x, y): 870, 505, 24, 35. Lebar penempatan 750 px, posisi x=872, y=70, pada koordinat gambar sumber 1664 × 936; proporsi lapisan dipertahankan. Koordinat dan ukuran dikalikan 3840/1664 pada ekspor final. Alpha di bawah 4/255 dibersihkan untuk menghindari bintik tipis di luar tulisan.
++
++Prompt generasi yang dipakai adalah prompt B2 di bawah; petunjuk kiri atas hanya digunakan saat generasi lapisan, lalu lapisan diposisikan di kanan atas saat komposit.
++
++```text
++Use case: compositing. Asset: a premium explosive Indonesian YouTube-thumbnail typography overlay, landscape 16:9 canvas, request 3840 x 2160 highest available resolution.
++The reference image is ONLY a positioning guide. OUTPUT ONLY THE NEW TYPOGRAPHY AND ITS LOCAL EFFECTS ON A GENUINELY TRANSPARENT ALPHA BACKGROUND, on the same full 16:9 canvas. Do not output, repaint, or include any part of the reference illustration: no person, hat, ocean, sky, volcano, island, ship, scenery, background rectangle or full-screen color. All unused canvas must have alpha zero. This text layer will be composited over the completely unchanged source image.
++Typography: uppercase extremely heavy condensed bold sans-serif with generous, clear letter counters, deep sculpted 3D extrusion, very thick dark outline #17181C, hard offset drop shadow. Energetic slightly forward italic letters and upward tilted word baselines, varying word sizes. Keyword cap height 1.5–2x supporting word cap height, exceptionally prominent and dramatic. Keyword face hot-white at the upper face to incandescent yellow with orange-red molten recesses and #C8322A edges, subtle branching hairline cracks across solid readable faces. Supporting words have yellow-orange #FFD43B to #FF8A2A faces. Behind keyword only: broken elliptical shockwave arcs and jagged vibration rings, modest translucent dark-orange jagged explosion burst, a few tiny flying debris chips. Keep effects tight and subordinate to the legible words, not noisy. Dramatic force, depth and impact, much more explosive than ordinary rounded orange lettering. Preserve exact spelling, no added text, logo or watermark. All strokes and punctuation must be unambiguous at small phone thumbnail size.
++
++B2 overlay. src-B.png is ONLY a positioning guide. ALL text/effects must stay in upper LEFT empty sky x=0.025..0.465, y=0.055..0.49; do not touch the captain's hat/face to the right or small volcano below. Entire right half and lower half must be transparent.
++Exactly TWO reading lines:
++"SUARA TERKERAS"
++"DI BUMI"
++CRITICAL: SUARA and TERKERAS are on the SAME first line. SUARA is a much smaller yellow-orange word immediately to the left of the blazing keyword TERKERAS; align their baselines. TERKERAS is the largest hot white/yellow molten keyword at 1.7 times SUARA's cap height, cracked, thick 3D extrusions, tight surrounding shockwave rings and burst. Condense keyword letterforms to fit comfortably. Second line DI BUMI centered under the first line in large yellow-orange supporting letters, about the height of SUARA. Dynamic upward-slanted baselines. Do not put SUARA above TERKERAS. Make the entire title powerful and readable.
++Spell check S U A R A [space] T E R K E R A S / D I [space] B U M I. No exclamation point and no quotation marks. Nothing else.
++```
++
++## C2.png
++
++Sumber ilustrasi: src-C.png.
++Lapisan generasi: /home/ahmad-mafaza-afnani/.codex/generated_images/01a1d939-bec0-7c62-b4f9-e91358f112fe/exec-24c4b4f4-f08b-4e89-9f9c-4128ce61ffb2.png.
++Crop lapisan (lebar, tinggi, x, y): 1110, 550, 548, 34. Lebar penempatan 780 px, posisi x=850, y=90, pada koordinat gambar sumber 1664 × 936; proporsi lapisan dipertahankan. Koordinat dan ukuran dikalikan 3840/1664 pada ekspor final. Alpha di bawah 4/255 dibersihkan untuk menghindari bintik tipis di luar tulisan.
++
++```text
++Use case: compositing. Asset: a premium explosive Indonesian YouTube-thumbnail typography overlay, landscape 16:9 canvas, request 3840 x 2160 highest available resolution.
++The reference image is ONLY a positioning guide. OUTPUT ONLY THE NEW TYPOGRAPHY AND ITS LOCAL EFFECTS ON A GENUINELY TRANSPARENT ALPHA BACKGROUND, on the same full 16:9 canvas. Do not output, repaint, or include any part of the reference illustration: no person, hat, ocean, sky, volcano, island, ship, scenery, background rectangle or full-screen color. All unused canvas must have alpha zero. This text layer will be composited over the completely unchanged source image.
++Typography: uppercase extremely heavy condensed bold sans-serif with generous, clear letter counters, deep sculpted 3D extrusion, very thick dark outline #17181C, hard offset drop shadow. Energetic slightly forward italic letters and upward tilted word baselines, varying word sizes. Keyword cap height 1.5–2x supporting word cap height, exceptionally prominent and dramatic. Keyword face hot-white at the upper face to incandescent yellow with orange-red molten recesses and #C8322A edges, subtle branching hairline cracks across solid readable faces. Supporting words have yellow-orange #FFD43B to #FF8A2A faces. Behind keyword only: broken elliptical shockwave arcs and jagged vibration rings, modest translucent dark-orange jagged explosion burst, a few tiny flying debris chips. Keep effects tight and subordinate to the legible words, not noisy. Dramatic force, depth and impact, much more explosive than ordinary rounded orange lettering. Preserve exact spelling, no added text, logo or watermark. All strokes and punctuation must be unambiguous at small phone thumbnail size.
++
++C2 overlay. src-C.png is ONLY a positioning guide. ALL text/effects within upper RIGHT empty sky x=0.515..0.975, y=0.065..0.53. The huge volcano and smoke on the left are NOT part of output. The small ship below right must remain unobstructed. Entire left half and lower 45% of canvas transparent; bottom right transparent.
++Exactly TWO reading lines:
++"TERDENGAR"
++"SAMPAI AUSTRALIA!"
++CRITICAL: SAMPAI and AUSTRALIA! are on the SAME second line, not stacked. TERDENGAR is the first line in yellow-orange. On the second line SAMPAI is a smaller yellow-orange word immediately to the left of the much larger hot white/yellow molten cracked keyword AUSTRALIA!, with aligned baselines. Keyword cap height approximately 1.6x supporting words. Use condensed extremely bold letters so every letter of AUSTRALIA! remains clear and fits inside this right-hand sky area. Deep 3D extrusion, huge impact and tight broken shockwave arcs behind the keyword, small debris, no distracting scenery. Dynamic slight upward-slant.
++Spell check T E R D E N G A R / S A M P A I [space] A U S T R A L I A !. Correct spelling AUSTRALIA! with one exclamation point. No quotation marks. Nothing else.
++```
++
++
+
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -i src-B.png -vf 'scale=3840:2160:flags=lanczos,format=rgb24' -frames:v 1 -update 1 /tmp/krakatau-base-B.png
+ffmpeg -hide_banner -loglevel error -i src-C.png -vf 'scale=3840:2160:flags=lanczos,format=rgb24' -frames:v 1 -update 1 /tmp/krakatau-base-C.png
+ffmpeg -hide_banner -loglevel error -i B1.png -i B2.png -i C1.png -i C2.png -filter_complex '[0:v]scale=320:180[a];[1:v]scale=320:180[b];[2:v]scale=320:180[c];[3:v]scale=320:180[d];[a][b][c][d]xstack=inputs=4:layout=0_0|320_0|0_180|320_180[out]' -map '[out]' -frames:v 1 -update 1 /tmp/krakatau-preview.png" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2
+ succeeded in 4101ms:
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+import numpy as np
+from pathlib import Path
+k=3840/1664
+specs={'B1':(32,24,700,610/870),'B2':(32,60,740,505/870),'C1':(872,70,750,505/870),'C2':(850,90,780,550/1110)}
+for name,(x,y,w,ratio) in specs.items():
+ im=Image.open(name+'.png'); a=np.array(im)
+ baseline=np.array(Image.open('/tmp/krakatau-base-'+name[0]+'.png'))
+ x=round(x*k);y=round(y*k);w=round(w*k);h=round(w*ratio)
+ mask=np.ones(a.shape[:2],dtype=bool)
+ mask[max(0,y-3):y+h+3,max(0,x-3):x+w+3]=False
+ diff=np.abs(a.astype(np.int16)-baseline.astype(np.int16))
+ print(name,im.size,im.mode,'maximum RGB difference outside text overlay:',diff[mask].max(),'bytes:',Path(name+'.png').stat().st_size)
+ assert im.size==(3840,2160)
+ assert diff[mask].max()==0
+print('All protected illustration areas match the resized originals exactly.')
+assert Path('teks-prompts.md').exists()
+PY" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2
+ exited 1 in 0ms:
+Traceback (most recent call last):
+  File "<stdin>", line 2, in <module>
+ModuleNotFoundError: No module named 'numpy'
+
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image, ImageChops
+from pathlib import Path
+k=3840/1664
+specs={'B1':(32,24,700,610/870),'B2':(32,60,740,505/870),'C1':(872,70,750,505/870),'C2':(850,90,780,550/1110)}
+for name,(x,y,w,ratio) in specs.items():
+ im=Image.open(name+'.png')
+ baseline=Image.open('/tmp/krakatau-base-'+name[0]+'.png')
+ x=round(x*k); y=round(y*k); w=round(w*k); h=round(w*ratio)
+ d=ImageChops.difference(im,baseline)
+ protected=[(0,0,3840,y-3),(0,y+h+3,3840,2160),(0,0,x-3,2160),(x+w+3,0,3840,2160)]
+ maximum=max(max(v[1] for v in d.crop(rect).getextrema()) for rect in protected)
+ print(name,im.size,im.mode,'maximum RGB difference outside text overlay:',maximum,'bytes:',Path(name+'.png').stat().st_size)
+ assert im.size==(3840,2160)
+ assert maximum==0
+print('All protected illustration areas match the resized originals exactly.')
+assert Path('teks-prompts.md').exists()
+PY" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2
+ succeeded in 1347ms:
+B1 (3840, 2160) RGB maximum RGB difference outside text overlay: 0 bytes: 5736064
+B2 (3840, 2160) RGB maximum RGB difference outside text overlay: 0 bytes: 5602703
+C1 (3840, 2160) RGB maximum RGB difference outside text overlay: 0 bytes: 5437913
+C2 (3840, 2160) RGB maximum RGB difference outside text overlay: 0 bytes: 5390607
+All protected illustration areas match the resized originals exactly.
+
+codex
+Selesai: empat PNG **3840 × 2160 (16:9)**. Ejaan sudah diperiksa, ilustrasi asli tetap terjaga.
+
+- [B1.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/B1.png)
+- [B2.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/B2.png)
+- [C1.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/C1.png)
+- [C2.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/C2.png)
+
+Prompt imagegen dan catatan ekspor tersimpan di [teks-prompts.md](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/teks-prompts.md).
+tokens used
+45,784
+Selesai: empat PNG **3840 × 2160 (16:9)**. Ejaan sudah diperiksa, ilustrasi asli tetap terjaga.
+
+- [B1.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/B1.png)
+- [B2.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/B2.png)
+- [C1.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/C1.png)
+- [C2.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/C2.png)
+
+Prompt imagegen dan catatan ekspor tersimpan di [teks-prompts.md](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/teks-prompts.md).
+exit 0

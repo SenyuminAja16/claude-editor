@@ -12,9 +12,11 @@ args = sys.argv[1:]
 N = int(args[args.index("--n") + 1]) if "--n" in args else 5
 STRICT = "--strict" in args
 vid = pathlib.Path(args[0]).resolve()
-num = int(vid.name[:3])
-videos = sorted(p for p in vid.parent.iterdir() if re.match(r"\d{3}-", p.name))
-prev = [p for p in videos if int(p.name[:3]) < num][-N:]
+nomor = lambda p: int(re.match(r"[LS]?(\d{3})", p.name).group(1))
+num = nomor(vid)
+huruf = re.match(r"[LS]?", vid.name).group()   # bandingkan hanya dengan seri yang sama (L = panjang, S = Short)
+videos = sorted(p for p in vid.parent.iterdir() if re.fullmatch(huruf + r"\d{3}-.+", p.name))
+prev = [p for p in videos if nomor(p) < num][-N:]
 
 
 def man(v, lang):
@@ -25,12 +27,12 @@ def man(v, lang):
 fails = []
 pillar_has_om = vid.parent.parent.name == "dunia-negara"   # tokoh Om Apes (Turis Apes)
 out = [f"# Cek variasi — {vid.name}", "", f"Dibanding {len(prev)} episode sebelumnya: "
-       + (", ".join(p.name[:3] for p in prev) or "—"), ""]
+       + (", ".join(p.name.split("-")[0] for p in prev) or "—"), ""]
 for lang in ("id", "en"):
     m = man(vid, lang)
     if not m or "scenes" not in m:
         out.append(f"## {lang.upper()}: belum ada build (jalankan tools/hf/build.py)"); continue
-    ps = [(p.name[:3], man(p, lang)) for p in prev]
+    ps = [(p.name.split("-")[0], man(p, lang)) for p in prev]
     ps = [(n, x) for n, x in ps if x and "scenes" in x]
     fmt = m.get("format", "9:16")   # Shorts dibanding Shorts, video panjang dibanding video panjang (2026-11-11)
     ps = [(n, x) for n, x in ps if x.get("format", "9:16") == fmt]
@@ -90,7 +92,7 @@ for lang in ("id", "en"):
         sj = lambda v: json.loads((v / "composition/script.json").read_text()) if (v / "composition/script.json").exists() else {}
         akhir_of = lambda d: (d.get("misi") or {}).get("akhir") or d.get("nasib")
         akhir = akhir_of(sj(vid))
-        same_fmt = [q for q in prev if q.name[:3] in {n for n, _ in ps}]
+        same_fmt = [q for q in prev if q.name.split("-")[0] in {n for n, _ in ps}]
         hist = [akhir_of(sj(q)) for q in same_fmt]
         if pillar_has_om and not akhir:
             add("PERINGATAN", "script.json belum punya `\"misi\": {\"isi\": …, \"akhir\": …}` (atau `\"nasib\"` di Shorts) — akhir cerita Om Apes.")

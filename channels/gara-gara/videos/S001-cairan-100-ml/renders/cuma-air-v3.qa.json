@@ -1,0 +1,107 @@
+{
+ "video": "channels/gara-gara/videos/S001-cairan-100-ml/renders/cuma-air-v3.mp4",
+ "result": "PASS",
+ "checks": [
+  {
+   "status": "OK",
+   "check": "resolution",
+   "detail": "1080x1920"
+  },
+  {
+   "status": "OK",
+   "check": "video codec",
+   "detail": "h264"
+  },
+  {
+   "status": "OK",
+   "check": "pixel format",
+   "detail": "yuv420p"
+  },
+  {
+   "status": "OK",
+   "check": "fps",
+   "detail": "24"
+  },
+  {
+   "status": "OK",
+   "check": "constant fps",
+   "detail": "r=24 avg=24.000"
+  },
+  {
+   "status": "WARN",
+   "check": "keyframe gap",
+   "detail": "max 8.92s (12 keyframes)"
+  },
+  {
+   "status": "OK",
+   "check": "audio codec",
+   "detail": "aac"
+  },
+  {
+   "status": "OK",
+   "check": "sample rate",
+   "detail": "48000"
+  },
+  {
+   "status": "OK",
+   "check": "channels",
+   "detail": "2"
+  },
+  {
+   "status": "OK",
+   "check": "duration",
+   "detail": "56.00s (limit 3-120s; >90 s may not post as a Facebook Reel via API)"
+  },
+  {
+   "status": "OK",
+   "check": "shorts length",
+   "detail": "56.0s (target 45-60 s, hard 60 s; channels/gara-gara/series/shorts.md)"
+  },
+  {
+   "status": "OK",
+   "check": "visual tempo",
+   "detail": "3.4 changes/10 s (target >= 2; high performers 2.0-3.2, 001 Finlandia 0.1)"
+  },
+  {
+   "status": "OK",
+   "check": "longest still",
+   "detail": "5.0s from 28.4s (max 5 s)"
+  },
+  {
+   "status": "OK",
+   "check": "faststart",
+   "detail": "moov before mdat"
+  },
+  {
+   "status": "WARN",
+   "check": "loudness",
+   "detail": "-15.5 LUFS (target -14)"
+  },
+  {
+   "status": "OK",
+   "check": "true peak",
+   "detail": "-1.4 dBTP (max -1)"
+  },
+  {
+   "status": "OK",
+   "check": "loudness range",
+   "detail": "1.9 LU"
+  },
+  {
+   "status": "OK",
+   "check": "silence",
+   "detail": "none"
+  },
+  {
+   "status": "WARN",
+   "check": "loud spikes",
+   "detail": "30.6s (+6.2 dB), 10.2s (+5.2 dB), 30.1s (+5.2 dB), 42.9s (+5.1 dB), 43.3s (+5.0 dB) \u2014 listen: SFX louder than the narration?"
+  },
+  {
+   "status": "OK",
+   "check": "black frames",
+   "detail": "none"
+  }
+ ],
+ "sheet": "channels/gara-gara/videos/S001-cairan-100-ml/renders/cuma-air-v3.qa.png"
+}

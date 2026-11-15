@@ -1,0 +1,8 @@
+Selesai. Tiga varian tanpa teks sudah disimpan, **1664 × 936 px, tepat 16:9**, dan diperiksa pada ukuran 160 × 90 px.
+
+- [thumb-1.png](thumb-1.png) — wajah kapten
+- [thumb-2.png](thumb-2.png) — skala letusan
+- [thumb-3.png](thumb-3.png) — suara dari kejauhan
+- [thumb-prompts.md](thumb-prompts.md) — prompt akhir
+
+Dibuat memakai imagegen; resolusi mengikuti hasil native generator.

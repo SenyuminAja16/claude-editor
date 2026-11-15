@@ -1,0 +1,74 @@
+# Prompt thumbnail Krakatau 1883
+
+## L3.png — prompt revisi final
+
+Sumber edit: /home/ahmad-mafaza-afnani/.codex/generated_images/01a1d944-bb53-70e3-acbf-53e7c93bef5f/exec-4bca99e9-0b8b-4d67-b9af-743e18193725.png
+
+```text
+Use case: precise-object-edit / historical-scene.
+Edit this existing L3 historical 3D cartoon thumbnail. Preserve the excellent eruption, sea, ash rain, wet wooden steamship deck, black-and-red funnel, ropes, cinematic colors and EXACT top-center title "27 AGUSTUS 1883". Preserve typography, exact Indonesian spelling AGUSTUS with U, legibility, placement and no other text. Preserve landscape 16:9 framing, request highest possible native resolution ideally 3840 x 2160.
+ONE correction: make the captain a SMALL DISTANT backlit SILHOUETTE at the far wooden railing, total cap-to-shoes height ONLY ABOUT 22% of the image height, positioned at x=39% near the far railing. He must feel tiny against the colossal eruption. Show MORE of the stern deck stretching from the viewer toward his distant position, creating an epic wide establishing view. Do not keep the large foreground captain. Preserve his established large-headed smooth Blender cartoon proportions and navy gold-band cap, white moustache hinted in profile, serious bearing. The captain holds a small brass oil lantern in his RIGHT HAND low beside his body, with a small warm pool of light. His other hand supports his open leather logbook on the railing, tiny unreadable scribbles, no clear letters. His coat and body are mostly dark silhouette against orange sky. Keep hands natural.
+Remove the large hanging lantern on left post so the single small handheld lantern is the intimate witness light. Keep the lower-right 20% width x 15% height dark and calm, no important details. No modern items, no logo, no watermark. The only readable text must remain exactly "27 AGUSTUS 1883".
+```
+
+
+Hasil final: L1.png, L2.png, L3.png. Resolusi native keluaran tool: 1672 × 941 piksel per gambar (landscape, mendekati 16:9). Permintaan 3840 × 2160 dikirim dalam prompt, tetapi tool mengembalikan ukuran native ini. Tidak dilakukan pembesaran buatan.
+
+Pemeriksaan visual: ketiga gambar bertuliskan persis “27 AGUSTUS 1883”; tidak ada logo/tanda air atau teks tambahan yang terbaca. L1 menampilkan buku log terbuka dan pena; L2 buku tertutup, lentera tangan, dan awak menunjuk; L3 final menggunakan kapten kecil bersiluet dengan lentera di tangan dan buku log di pagar. Area kanan-bawah dipertahankan relatif tenang.
+
+Metode: imagegen bawaan, tiga generasi terpisah berbasis referensi lokal. Target 16:9, resolusi native tertinggi tersedia (diminta 3840 × 2160). Teks dibuat langsung di gambar.
+
+Referensi: ref1–ref2 gaya/gunung, ref3 dek, ref4 identitas kapten.
+
+## L1.png
+
+```text
+Use case: historical-scene.
+Asset type: finished YouTube thumbnail for the Indonesian history video "Krakatau 1883: Hari Ketika Dunia Mendengar Indonesia". Single full-bleed landscape 16:9 image, highest available native resolution, ideally 3840 x 2160.
+Input images: ref1.jpg and ref2.jpg are references for the established softly modeled Blender 3D cartoon volcano and visual world; ref3.jpg is a reference for the wooden steamship deck and stylized proportions; ref4.jpg is the PRIMARY CHARACTER IDENTITY reference for Captain Lindemann. Use as visual references, not layouts to reproduce.
+Character: retain ref4's SAME elderly captain: very large round head, large dark eyes, round nose, gray/white eyebrows and short side hair, neatly shaped WHITE MOUSTACHE, no beard, dark navy peaked captain cap with one gold band and black visor, compact stylized body. Smooth rounded Blender 3D cartoon modeling consistent with references, elevated to a cinematic historical film poster. SERIOUS, tense, quietly awestruck expression, mouth closed, brows drawn; no funny surprise or open-mouthed reaction.
+Setting: Captain Lindemann aboard the Dutch postal steamship Loudon anchored in Lampung Bay, looking across the Sunda Strait toward Krakatau during 26–27 August 1883. Eyewitness story told through his logbook. Ash-dark sky, immense turbulent ash column with orange-red incandescent core, branching volcanic lightning, ash and muddy rain, rough dark sea. Volcano across open water, not touching ship; low volcanic island silhouette beneath column.
+Period details: weathered wet wooden deck and railings, thick hemp ropes and rigging, a black-and-red steamship funnel, brass oil lanterns with visible flame, worn leather logbook and dip pen when pages are open, 19th-century Dutch captain uniform. Warm amber lantern light versus orange-red eruption and charcoal-blue ash shadows, volumetric haze, layered depth, drifting ash. Smooth stylized 3D, NOT live action, not photoreal humans, not 2D.
+The ONLY readable text is exactly "27 AGUSTUS 1883". Indonesian spelling A-G-U-S-T-U-S, U after T. Bold classical serif historical film-poster lettering, thick stems and robust serifs, cream-gold gradient #F4E7C9 to #FFD43B, thick dark outline, modest orange glow and shadow, very legible at phone thumbnail size. Crisp correctly formed letters, no script. No other titles, captions, ship labels, logos, signatures or watermarks. Logbook marks are tiny abstract illegible scribbles, NO readable letters.
+Keep bottom-right 20% width by 15% height quiet and low contrast for duration overlay: no face, book, lantern, bright lightning, key ship detail or type there. No modern objects, electric lights, modern ships or clothes, silly expressions, extra limbs, malformed hands, collage panels.
+Variant L1 — OVER THE SHOULDER, intimate eyewitness story.
+Camera just behind captain's left shoulder; waist-up captain in LEFT THIRD, back/shoulder visible, head turned right enough to reveal a recognizable serious three-quarter side face and white moustache. His head sits below the title. He stands at wooden deck railing, left forearm supporting a visibly OPEN aged leather logbook at chest/waist height, right hand naturally holding dip pen poised over page: he has paused writing to witness eruption. Book has thickness, cream pages, unreadable scribbles. Brass oil lantern hanging on timber post near his face illuminates cheek, moustache and book. Two natural hands only.
+Colossal ash column and orange-red core dominate RIGHT BACKGROUND beyond a substantial strip of rough open sea; lightning, falling ash and mist give cinematic depth. A small portion of Loudon's black-and-red funnel and rigging at far left/midground if natural.
+TOP LEFT text on two lines: "27 AGUSTUS" then "1883". Left 45% width and top 26% for large type on dark sky with safe margins. Do not overlap face, lantern or eruption core. Lower-right waves subdued.
+```
+
+## L2.png
+
+```text
+Use case: historical-scene.
+Asset type: finished YouTube thumbnail for the Indonesian history video "Krakatau 1883: Hari Ketika Dunia Mendengar Indonesia". Single full-bleed landscape 16:9 image, highest available native resolution, ideally 3840 x 2160.
+Input images: ref1.jpg and ref2.jpg are references for the established softly modeled Blender 3D cartoon volcano and visual world; ref3.jpg is a reference for the wooden steamship deck and stylized proportions; ref4.jpg is the PRIMARY CHARACTER IDENTITY reference for Captain Lindemann. Use as visual references, not layouts to reproduce.
+Character: retain ref4's SAME elderly captain: very large round head, large dark eyes, round nose, gray/white eyebrows and short side hair, neatly shaped WHITE MOUSTACHE, no beard, dark navy peaked captain cap with one gold band and black visor, compact stylized body. Smooth rounded Blender 3D cartoon modeling consistent with references, elevated to a cinematic historical film poster. SERIOUS, tense, quietly awestruck expression, mouth closed, brows drawn; no funny surprise or open-mouthed reaction.
+Setting: Captain Lindemann aboard the Dutch postal steamship Loudon anchored in Lampung Bay, looking across the Sunda Strait toward Krakatau during 26–27 August 1883. Eyewitness story told through his logbook. Ash-dark sky, immense turbulent ash column with orange-red incandescent core, branching volcanic lightning, ash and muddy rain, rough dark sea. Volcano across open water, not touching ship; low volcanic island silhouette beneath column.
+Period details: weathered wet wooden deck and railings, thick hemp ropes and rigging, a black-and-red steamship funnel, brass oil lanterns with visible flame, worn leather logbook and dip pen when pages are open, 19th-century Dutch captain uniform. Warm amber lantern light versus orange-red eruption and charcoal-blue ash shadows, volumetric haze, layered depth, drifting ash. Smooth stylized 3D, NOT live action, not photoreal humans, not 2D.
+The ONLY readable text is exactly "27 AGUSTUS 1883". Indonesian spelling A-G-U-S-T-U-S, U after T. Bold classical serif historical film-poster lettering, thick stems and robust serifs, cream-gold gradient #F4E7C9 to #FFD43B, thick dark outline, modest orange glow and shadow, very legible at phone thumbnail size. Crisp correctly formed letters, no script. No other titles, captions, ship labels, logos, signatures or watermarks. Logbook marks are tiny abstract illegible scribbles, NO readable letters.
+Keep bottom-right 20% width by 15% height quiet and low contrast for duration overlay: no face, book, lantern, bright lightning, key ship detail or type there. No modern objects, electric lights, modern ships or clothes, silly expressions, extra limbs, malformed hands, collage panels.
+Variant L2 — THE CAPTAIN AND HIS LOGBOOK, close three-quarter portrait.
+Captain in RIGHT THIRD, torso/waist-up with recognizable large face, turned three-quarters toward camera. Closed mouth, serious intent gaze, tense brows, no comic exaggeration. One arm hugs CLOSED worn leather logbook against chest, plain cover without letters. Other hand holds brass oil lantern by handle at lower chest/waist, to INNER LEFT of torso and away from bottom-right. Amber lantern light illuminates face and moustache from below-left; eruption gives red rim light. Preserve ref4 identity and proportions.
+Wet wooden deck recedes behind him, with hemp rigging, timber railings, black-and-red steam funnel and two SMALL background crew in 1883 sailor clothes, one pointing to sky. Enormous eruptive ash column, orange-red core and lightning occupy LEFT BACKGROUND across water, dark ash sky at upper left for type. Strong layered depth.
+TOP LEFT text on two lines: "27 AGUSTUS" then "1883", roughly left half width and top 30%. Bold broad serif, dark outline, separated from face and bright eruption core, safe margins. Lower-right is dark quiet deck/shadow.
+```
+
+## L3.png
+
+```text
+Use case: historical-scene.
+Asset type: finished YouTube thumbnail for the Indonesian history video "Krakatau 1883: Hari Ketika Dunia Mendengar Indonesia". Single full-bleed landscape 16:9 image, highest available native resolution, ideally 3840 x 2160.
+Input images: ref1.jpg and ref2.jpg are references for the established softly modeled Blender 3D cartoon volcano and visual world; ref3.jpg is a reference for the wooden steamship deck and stylized proportions; ref4.jpg is the PRIMARY CHARACTER IDENTITY reference for Captain Lindemann. Use as visual references, not layouts to reproduce.
+Character: retain ref4's SAME elderly captain: very large round head, large dark eyes, round nose, gray/white eyebrows and short side hair, neatly shaped WHITE MOUSTACHE, no beard, dark navy peaked captain cap with one gold band and black visor, compact stylized body. Smooth rounded Blender 3D cartoon modeling consistent with references, elevated to a cinematic historical film poster. SERIOUS, tense, quietly awestruck expression, mouth closed, brows drawn; no funny surprise or open-mouthed reaction.
+Setting: Captain Lindemann aboard the Dutch postal steamship Loudon anchored in Lampung Bay, looking across the Sunda Strait toward Krakatau during 26–27 August 1883. Eyewitness story told through his logbook. Ash-dark sky, immense turbulent ash column with orange-red incandescent core, branching volcanic lightning, ash and muddy rain, rough dark sea. Volcano across open water, not touching ship; low volcanic island silhouette beneath column.
+Period details: weathered wet wooden deck and railings, thick hemp ropes and rigging, a black-and-red steamship funnel, brass oil lanterns with visible flame, worn leather logbook and dip pen when pages are open, 19th-century Dutch captain uniform. Warm amber lantern light versus orange-red eruption and charcoal-blue ash shadows, volumetric haze, layered depth, drifting ash. Smooth stylized 3D, NOT live action, not photoreal humans, not 2D.
+The ONLY readable text is exactly "27 AGUSTUS 1883". Indonesian spelling A-G-U-S-T-U-S, U after T. Bold classical serif historical film-poster lettering, thick stems and robust serifs, cream-gold gradient #F4E7C9 to #FFD43B, thick dark outline, modest orange glow and shadow, very legible at phone thumbnail size. Crisp correctly formed letters, no script. No other titles, captions, ship labels, logos, signatures or watermarks. Logbook marks are tiny abstract illegible scribbles, NO readable letters.
+Keep bottom-right 20% width by 15% height quiet and low contrast for duration overlay: no face, book, lantern, bright lightning, key ship detail or type there. No modern objects, electric lights, modern ships or clothes, silly expressions, extra limbs, malformed hands, collage panels.
+Variant L3 — WIDE EPIC VIEW FROM LOUDON'S STERN.
+Wide cinematic shot from back of stern deck toward wooden railing and open sea. Wet timber planks form strong perspective; wooden railings and thick hemp rigging frame sides. Partly seen period black-and-red steam funnel toward a side in midground, not blocking horizon.
+Captain is SMALL, solitary recognizable large-headed silhouette near CENTER-LEFT railing, from behind, navy cap shape, thin gold rim, white moustache barely in profile as he turns toward eruption. Brass oil lantern makes small amber pool on wet wood; other hand holds open logbook against rail with suggestion of dip pen, no readable writing. His vulnerability emphasizes event's scale.
+Broad rough sea reflects broken orange light. COLOSSAL distant Krakatau eruption fills sky: towering layered ash column, rolling dark umbrella cloud, incandescent orange-red center and forks of volcanic lightning. Ash falling like snow with particles of varied scale, muddy rain, haze, dramatic depth. Low island silhouette across sea, no tall pointed fantasy mountain.
+TOP CENTER text on ONE line exactly "27 AGUSTUS 1883", very large bold classical serif cream-gold with thick dark outline, centered with safe margins. Top 18% reserved for type against dark ash, strongest eruption detail below it. Lower-right 20% x 15% is quiet dark deck, no key object or bright foam.
+```
+

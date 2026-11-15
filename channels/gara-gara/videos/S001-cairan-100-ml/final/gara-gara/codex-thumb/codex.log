@@ -1,0 +1,762 @@
+Reading additional input from stdin...
+OpenAI Codex v0.163.0
+--------
+workdir: /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb
+model: gpt-6.1-sol
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, /home/ahmad-mafaza-afnani/.codex/generated_images]
+reasoning effort: high
+reasoning summaries: none
+session id: 01a1d915-fe4d-7b30-9d9c-1aaf4a438111
+--------
+user
+Buat ilustrasi SAMPUL YouTube Shorts VERTIKAL (9:16, tanpa teks) untuk video "Kenapa Cairan di Pesawat Dibatasi 100 ml?".
+Isi video: botol air minum penumpang disita di pemeriksaan bandara; alasannya rencana bom cairan di London 2006 (mesin sinar-X
+tidak bisa membedakan air dan cairan peledak). Teks "CUMA AIR?" akan saya tempel sendiri di atas.
+
+GAYA (WAJIB): lihat gambar acuan di folder ini (ref1.jpg … ref5.jpg) — frame dari video kami sendiri. Ikuti persis gayanya:
+render 3D kartun halus ala Blender, tokoh berkepala bulat besar, mata putih besar ekspresif, kulit cokelat (penumpang
+Indonesia), petugas berseragam gelap, bandara terang putih-abu, garis tepi gelap tipis. Jangan menyalin komposisi acuan.
+
+PRINSIP (hasil riset): satu subjek besar, emosi jelas, kontras tinggi, terbaca di ukuran kecil HP; latar sederhana (bandara
+sedikit buram). Taruh semua yang penting di TENGAH (60–70% tengah bingkai); 30% bawah dan kolom kanan tertutup tombol aplikasi —
+biarkan tenang. Area atas (±25% tinggi) agak polos untuk teks.
+
+Buat 2 VARIAN, potret 9:16, resolusi setinggi mungkin:
+
+short-1.png — WAJAH PENUMPANG: close-up penumpang (kepala besar, cokelat, rambut hitam pendek) di tengah, mata membelalak tak
+percaya, alis naik, mulut terbuka "hah?"; di depan wajahnya, tangan bersarung petugas memegang botol air minum bening berlabel
+polos (tutup biru, air terlihat jernih berkilau) seolah sedang mengambilnya. Botol harus besar dan jelas. Latar: lorong
+pemeriksaan bandara buram, cahaya terang.
+
+short-2.png — SINAR-X: botol air bening besar di tengah, setengah berada di dalam mesin sinar-X sehingga bagian itu tampak
+seperti gambar sinar-X neon biru/oranye (cairan di dalamnya bercahaya misterius); di belakang, petugas kartun mengintip layar
+dengan alis berkerut curiga. Kontras tinggi: latar biru tua gelap, botol bercahaya.
+
+LARANGAN MUTLAK: TANPA TEKS, HURUF, ANGKA, LOGO, label bertulisan, papan bertulisan, tanda air. Bukan foto realistis, bukan 2D.
+Simpan sebagai short-1.png dan short-2.png di folder ini, dan catat prompt akhir di thumb-prompts.md.
+codex
+Saya akan memakai skill imagegen, memeriksa gambar acuan, lalu membuat dua sampul dengan area aman untuk teks dan tombol Shorts.
+exec
+/bin/bash -lc 'cat /home/ahmad-mafaza-afnani/.codex/skills/.system/imagegen/SKILL.md' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb
+ succeeded in 0ms:
+---
+name: "imagegen"
+description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
+---
+
+# Image Generation Skill
+
+Generates or edits images for the current project (for example website assets, game assets, UI mockups, product mockups, wireframes, logo design, photorealistic images, or infographics).
+
+## Top-level modes and rules
+
+This skill has exactly two top-level modes:
+
+- **Default built-in tool mode (preferred):** built-in `image_gen` tool for image generation, editing, and transparent-image requests. Does not require `OPENAI_API_KEY`.
+- **Fallback CLI mode:** `scripts/image_gen.py` CLI. Use when the user explicitly asks for or confirms the CLI/API/model path. Requires `OPENAI_API_KEY`.
+
+Within CLI fallback, the CLI exposes three subcommands:
+
+- `generate`
+- `edit`
+- `generate-batch`
+
+Rules:
+- Use the built-in `image_gen` tool by default for normal image generation and editing requests.
+- Do not switch to CLI fallback for ordinary quality, size, or file-path control.
+- For transparent images, ask built-in `image_gen` for a transparent background and preserve the generated alpha.
+- Never silently switch from built-in `image_gen` or CLI `gpt-image-2` to CLI `gpt-image-1.5`; ask the user first unless they explicitly requested `gpt-image-1.5`.
+- The word `batch` by itself does not mean CLI fallback. If the user asks for many assets or says to batch-generate assets without explicitly asking for CLI/API/model controls, stay on the built-in path and issue one built-in call per requested asset or variant.
+- If the built-in tool fails or is unavailable, tell the user the CLI fallback exists and that it requires `OPENAI_API_KEY`. Proceed only if the user explicitly asks for that fallback.
+- If the user explicitly asks for CLI mode, use the bundled `scripts/image_gen.py` workflow. Do not create one-off SDK runners.
+- Never modify `scripts/image_gen.py`. If something is missing, ask the user before doing anything else.
+
+Built-in save-path policy:
+- In built-in tool mode, Codex saves generated images under `$CODEX_HOME/*` by default.
+- Do not describe or rely on OS temp as the default built-in destination.
+- Do not describe or rely on a destination-path argument (if any) on the built-in `image_gen` tool. If a specific location is needed, generate first and then move or copy the selected output from `$CODEX_HOME/generated_images/...`.
+- Save-path precedence in built-in mode:
+  1. If the user names a destination, move or copy the selected output there.
+  2. If the image is meant for the current project, move or copy the final selected image into the workspace before finishing.
+  3. If the image is only for preview or brainstorming, render it inline; the underlying file can remain at the default `$CODEX_HOME/*` path.
+- Never leave a project-referenced asset only at the default `$CODEX_HOME/*` path.
+- Do not overwrite an existing asset unless the user explicitly asked for replacement; otherwise create a sibling versioned filename such as `hero-v2.png` or `item-icon-edited.png`.
+
+Shared prompt guidance for both modes lives in `references/prompting.md` and `references/sample-prompts.md`.
+
+Fallback-only docs/resources for CLI mode:
+- `references/cli.md`
+- `references/image-api.md`
+- `references/codex-network.md`
+- `scripts/image_gen.py`
+
+## When to use
+- Generate a new image (concept art, product shot, cover, website hero)
+- Generate a new image using one or more reference images for style, composition, or mood
+- Edit an existing image (inpainting, lighting or weather transformations, background replacement, object removal, compositing, transparent background)
+- Produce many assets or variants for one task
+
+## When not to use
+- Extending or matching an existing SVG/vector icon set, logo system, or illustration library inside the repo
+- Creating simple shapes, diagrams, wireframes, or icons that are better produced directly in SVG, HTML/CSS, or canvas
+- Making a small project-local asset edit when the source file already exists in an editable native format
+- Any task where the user clearly wants deterministic code-native output instead of a generated bitmap
+
+## Decision tree
+
+Think about two separate questions:
+
+1. **Intent:** is this a new image or an edit of an existing image?
+2. **Execution strategy:** is this one asset or many assets/variants?
+
+Intent:
+- If the user wants to modify an existing image while preserving parts of it, treat the request as **edit**.
+- If the user provides images only as references for style, composition, mood, or subject guidance, treat the request as **generate**.
+- If the user provides no images, treat the request as **generate**.
+
+Built-in edit semantics:
+- Built-in edit mode is for images already visible in the conversation context, such as attached images or images generated earlier in the thread.
+- If the user wants to edit a local image file with the built-in tool, first load it with built-in `view_image` tool so the image is visible in the conversation context, then proceed with the built-in edit flow.
+- Do not promise arbitrary filesystem-path editing through the built-in tool.
+- If a local file still needs direct file-path control, masks, or other explicit CLI-only parameters, use the explicit CLI fallback only when the user asks for it.
+- For edits, preserve invariants aggressively and save non-destructively by default.
+
+Execution strategy:
+- In the built-in default path, produce many assets or variants by issuing one `image_gen` call per requested asset or variant.
+- In the CLI fallback path, use the CLI `generate-batch` subcommand only when the user explicitly chose CLI mode and needs many prompts/assets.
+- For many distinct assets, do not use `n` as a substitute for separate prompts. `n` is for variants of one prompt; distinct assets need distinct built-in calls or distinct CLI `generate-batch` jobs.
+
+Assume the user wants a new image unless they clearly ask to change an existing one.
+
+## Workflow
+1. Decide the top-level mode: built-in by default, including transparent-output requests; fallback CLI only if explicitly requested or confirmed.
+2. Decide the intent: `generate` or `edit`.
+3. Decide whether the output is preview-only or meant to be consumed by the current project.
+4. Decide the execution strategy: single asset vs repeated built-in calls vs CLI `generate-batch`.
+5. Collect inputs up front: prompt(s), exact text (verbatim), constraints/avoid list, and any input images.
+6. For every input image, label its role explicitly:
+   - reference image
+   - edit target
+   - supporting insert/style/compositing input
+7. If the edit target is only on the local filesystem and you are staying on the built-in path, inspect it with `view_image` first so the image is available in conversation context.
+8. If the user asked for a photo, illustration, sprite, product image, banner, or other explicitly raster-style asset, use `image_gen` rather than substituting SVG/HTML/CSS placeholders. If the request is for an icon, logo, or UI graphic that should match existing repo-native SVG/vector/code assets, prefer editing those directly instead.
+9. Augment the prompt based on specificity:
+   - If the user's prompt is already specific and detailed, normalize it into a clear spec without adding creative requirements.
+   - If the user's prompt is generic, add tasteful augmentation only when it materially improves output quality.
+10. Use the built-in `image_gen` tool by default.
+11. For transparent-output requests, ask built-in `image_gen` for a transparent background and preserve the generated alpha channel.
+12. Inspect outputs and validate: subject, style, composition, text accuracy, and invariants/avoid items.
+13. Iterate with a single targeted change, then re-check.
+14. For preview-only work, render the image inline; the underlying file may remain at the default `$CODEX_HOME/generated_images/...` path.
+15. For project-bound work, move or copy the selected artifact into the workspace and update any consuming code or references. Never leave a project-referenced asset only at the default `$CODEX_HOME/generated_images/...` path.
+16. For batches or multi-asset requests, persist every requested deliverable final in the workspace unless the user explicitly asked to keep outputs preview-only. Discarded variants do not need to be kept unless requested.
+17. If the user explicitly chooses or confirms the CLI fallback, then use the fallback-only docs for model, quality, size, `input_fidelity`, masks, output format, output paths, and network setup.
+18. Always report the final saved path(s) for any workspace-bound asset(s), plus the final prompt or prompt set and whether the built-in tool or fallback CLI mode was used.
+
+## Transparent image requests
+
+Ask built-in `image_gen` for a genuinely transparent background and preserve its alpha.
+
+## Prompt augmentation
+
+Reformat user prompts into a structured, production-oriented spec. Make the user's goal clearer and more actionable, but do not blindly add detail.
+
+Treat this as prompt-shaping guidance, not a closed schema. Use only the lines that help, and add a short extra labeled line when it materially improves clarity.
+
+### Specificity policy
+
+Use the user's prompt specificity to decide how much augmentation is appropriate:
+
+- If the prompt is already specific and detailed, preserve that specificity and only normalize/structure it.
+- If the prompt is generic, you may add tasteful augmentation when it will materially improve the result.
+
+Allowed augmentations:
+- composition or framing hints
+- polish level or intended-use hints
+- practical layout guidance
+- reasonable scene concreteness that supports the stated request
+
+Not allowed augmentations:
+- extra characters or objects that are not implied by the request
+- brand names, slogans, palettes, or narrative beats that are not implied
+- arbitrary side-specific placement unless the surrounding layout supports it
+
+## Use-case taxonomy (exact slugs)
+
+Classify each request into one of these buckets and keep the slug consistent across prompts and references.
+
+Generate:
+- photorealistic-natural — candid/editorial lifestyle scenes with real texture and natural lighting.
+- product-mockup — product/packaging shots, catalog imagery, merch concepts.
+- ui-mockup — app/web interface mockups and wireframes; specify the desired fidelity.
+- infographic-diagram — diagrams/infographics with structured layout and text.
+- scientific-educational — classroom explainers, scientific diagrams, and learning visuals with required labels and accuracy constraints.
+- ads-marketing — campaign concepts and ad creatives with audience, brand position, scene, and exact tagline/copy.
+- productivity-visual — slide, chart, workflow, and data-heavy business visuals.
+- logo-brand — logo/mark exploration, vector-friendly.
+- illustration-story — comics, children’s book art, narrative scenes.
+- stylized-concept — style-driven concept art, 3D/stylized renders.
+- historical-scene — period-accurate/world-knowledge scenes.
+
+Edit:
+- text-localization — translate/replace in-image text, preserve layout.
+- identity-preserve — try-on, person-in-scene; lock face/body/pose.
+- precise-object-edit — remove/replace a specific element (including interior swaps).
+- lighting-weather — time-of-day/season/atmosphere changes only.
+- background-extraction — transparent background / clean cutout. Ask built-in `image_gen` for actual transparency.
+- style-transfer — apply reference style while changing subject/scene.
+- compositing — multi-image insert/merge with matched lighting/perspective.
+- sketch-to-render — drawing/line art to photoreal render.
+
+## Shared prompt schema
+
+Use the following labeled spec as shared prompt scaffolding for both top-level modes:
+
+```text
+Use case: <taxonomy slug>
+Asset type: <where the asset will be used>
+Primary request: <user's main prompt>
+Input images: <Image 1: role; Image 2: role> (optional)
+Scene/backdrop: <environment>
+Subject: <main subject>
+Style/medium: <photo/illustration/3D/etc>
+Composition/framing: <wide/close/top-down; placement>
+Lighting/mood: <lighting + mood>
+Color palette: <palette notes>
+Materials/textures: <surface details>
+Text (verbatim): "<exact text>"
+Constraints: <must keep/must avoid>
+Avoid: <negative constraints>
+```
+
+Notes:
+- `Asset type` and `Input images` are prompt scaffolding, not dedicated CLI flags.
+- `Scene/backdrop` refers to the visual setting. It is not the same as the fallback CLI `background` parameter, which controls output transparency behavior.
+- Fallback-only execution notes such as `Quality:`, `Input fidelity:`, masks, output format, and output paths belong in the CLI path only. Do not treat them as built-in `image_gen` tool arguments.
+
+Augmentation rules:
+- Keep it short.
+- Add only the details needed to improve the prompt materially.
+- For edits, explicitly list invariants (`change only X; keep Y unchanged`).
+- If any critical detail is missing and blocks success, ask a question; otherwise proceed.
+
+## Examples
+
+### Generation example (hero image)
+```text
+Use case: product-mockup
+Asset type: landing page hero
+Primary request: a minimal hero image of a ceramic coffee mug
+Style/medium: clean product photography
+Composition/framing: wide composition with usable negative space for page copy if needed
+Lighting/mood: soft studio lighting
+Constraints: no logos, no text, no watermark
+```
+
+### Edit example (invariants)
+```text
+Use case: precise-object-edit
+Asset type: product photo background replacement
+Primary request: replace only the background with a warm sunset gradient
+Constraints: change only the background; keep the product and its edges unchanged; no text; no watermark
+```
+
+## Prompting best practices
+- Structure prompt as scene/backdrop -> subject -> details -> constraints.
+- Include intended use (ad, UI mock, infographic) to set the mode and polish level.
+- Use camera/composition language for photorealism.
+- Only use SVG/vector stand-ins when the user explicitly asked for vector output or a non-image placeholder.
+- Quote exact text and specify typography + placement.
+- For tricky words, spell them letter-by-letter and require verbatim rendering.
+- For multi-image inputs, reference images by index and describe how they should be used.
+- For edits, repeat invariants every iteration to reduce drift.
+- Iterate with single-change follow-ups.
+- If the prompt is generic, add only the extra detail that will materially help.
+- If the prompt is already detailed, normalize it instead of expanding it.
+- For CLI fallback only, see `references/cli.md` and `references/image-api.md` for model, `quality`, `input_fidelity`, masks, output format, and output-path guidance.
+- For transparent images, ask built-in `image_gen` for actual transparency and preserve its alpha.
+
+More principles shared by both modes: `references/prompting.md`.
+Copy/paste specs shared by both modes: `references/sample-prompts.md`.
+
+## Guidance by asset type
+Asset-type templates (website assets, game assets, wireframes, logo) are consolidated in `references/sample-prompts.md`.
+
+## gpt-image-2 guidance for CLI fallback
+
+The fallback CLI defaults to `gpt-image-2`.
+
+- Use `gpt-image-2` for new CLI/API workflows unless the user confirms a different model.
+- CLI `gpt-image-2` does not support `background=transparent`; ask before using `gpt-image-1.5` unless the user explicitly requested that model.
+- `gpt-image-2` always uses high fidelity for image inputs; do not set `input_fidelity` with this model.
+- `gpt-image-2` supports `quality` values `low`, `medium`, `high`, and `auto`.
+- Use `quality low` for fast drafts, thumbnails, and quick iterations. Use `medium`, `high`, or `auto` for final assets, dense text, diagrams, identity-sensitive edits, or high-resolution outputs.
+- Square images are typically fastest to generate. Use `1024x1024` for fast square drafts.
+- If the user asks for 4K-style output, use `3840x2160` for landscape or `2160x3840` for portrait.
+- `gpt-image-2` size may be `auto` or `WIDTHxHEIGHT` if all constraints hold: max edge `<= 3840px`, both edges multiples of `16px`, long-to-short ratio `<= 3:1`, total pixels between `655,360` and `8,294,400`.
+
+Popular `gpt-image-2` sizes:
+- `1024x1024` square
+- `1536x1024` landscape
+- `1024x1536` portrait
+- `2048x2048` 2K square
+- `2048x1152` 2K landscape
+- `3840x2160` 4K landscape
+- `2160x3840` 4K portrait
+- `auto`
+
+## Fallback CLI mode only
+
+### Temp and output conventions
+These conventions apply only to the CLI fallback. They do not describe built-in `image_gen` output behavior.
+- Use `tmp/imagegen/` for intermediate files (for example JSONL batches); delete them when done.
+- Write final artifacts under `output/imagegen/`.
+- Use `--out` or `--out-dir` to control output paths; keep filenames stable and descriptive.
+
+### Dependencies
+Prefer `uv` for dependency management in this repo.
+
+Required Python package:
+```bash
+uv pip install openai
+```
+
+Optional for image inspection and downscaling:
+```bash
+uv pip install pillow
+```
+
+Portability note:
+- If you are using the installed skill outside this repo, install dependencies into that environment with its package manager.
+- In uv-managed environments, `uv pip install ...` remains the preferred path.
+
+### Environment
+- `OPENAI_API_KEY` must be set for live API calls.
+- Do not ask the user for `OPENAI_API_KEY` when using the built-in `image_gen` tool.
+- Never ask the user to paste the full key in chat. Ask them to set it locally and confirm when ready.
+
+If the key is missing, give the user these steps:
+1. Create an API key in the OpenAI platform UI: https://platform.openai.com/api-keys
+2. Set `OPENAI_API_KEY` as an environment variable in their system.
+3. Offer to guide them through setting the environment variable for their OS/shell if needed.
+
+If installation is not possible in this environment, tell the user which dependency is missing and how to install it into their active environment.
+
+### Script-mode notes
+- CLI commands + examples: `references/cli.md`
+- API parameter quick reference: `references/image-api.md`
+- Network approvals / sandbox settings for CLI mode: `references/codex-network.md`
+
+## Reference map
+- `references/prompting.md`: shared prompting principles for both modes.
+- `references/sample-prompts.md`: shared copy/paste prompt recipes for both modes.
+- `references/cli.md`: fallback-only CLI usage via `scripts/image_gen.py`.
+- `references/image-api.md`: fallback-only API/CLI parameter reference.
+- `references/codex-network.md`: fallback-only network/sandbox troubleshooting for CLI mode.
+- `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
+
+exec
+/bin/bash -lc "pwd && rg --files -g 'AGENTS.md' -g 'ref*' -g '*.png' -g '*.md'" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb
+ succeeded in 0ms:
+/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb
+ref3.jpg
+ref5.jpg
+ref4.jpg
+ref1.jpg
+prompt.md
+ref2.jpg
+
+exec
+/bin/bash -lc 'for p in /AGENTS.md /home/AGENTS.md /home/ahmad-mafaza-afnani/AGENTS.md /home/ahmad-mafaza-afnani/Documents/AGENTS.md /home/ahmad-mafaza-afnani/Documents/claude-editor/AGENTS.md /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/AGENTS.md /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/AGENTS.md /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/AGENTS.md /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/AGENTS.md /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/AGENTS.md /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/AGENTS.md; do if [ -f "$p" ]; then echo "$p"; cat "$p"; fi; done' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb
+ succeeded in 0ms:
+codex
+Acuannya memakai kepala sangat bulat, mata putih besar, material 3D sederhana, dan kontur gelap. Saya akan mempertahankan ciri itu dengan komposisi baru: ekspresi penumpang dan botol jelas di tengah, serta ruang atas yang polos.
+exec
+/bin/bash -lc 'ls -la' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb
+ succeeded in 0ms:
+total 336
+drwxrwxr-x 6 ahmad-mafaza-afnani ahmad-mafaza-afnani  4096 Nov 14 15:05 .
+drwxrwxr-x 3 ahmad-mafaza-afnani ahmad-mafaza-afnani  4096 Nov 14 14:59 ..
+dr-xr-xr-x 2 ahmad-mafaza-afnani ahmad-mafaza-afnani    40 Nov 14 15:05 .agents
+dr-xr-xr-x 2 ahmad-mafaza-afnani ahmad-mafaza-afnani    40 Nov 14 15:05 .aws
+dr-xr-xr-x 2 ahmad-mafaza-afnani ahmad-mafaza-afnani    40 Nov 14 15:05 .codex
+dr-xr-xr-x 2 ahmad-mafaza-afnani ahmad-mafaza-afnani    40 Nov 14 15:05 .git
+-rw-rw-r-- 1 ahmad-mafaza-afnani ahmad-mafaza-afnani 23724 Nov 14 15:05 codex.log
+-rw-rw-r-- 1 ahmad-mafaza-afnani ahmad-mafaza-afnani  2078 Nov 14 15:04 prompt.md
+-rw-rw-r-- 1 ahmad-mafaza-afnani ahmad-mafaza-afnani 48772 Nov 14 14:59 ref1.jpg
+-rw-rw-r-- 1 ahmad-mafaza-afnani ahmad-mafaza-afnani 64694 Nov 14 14:59 ref2.jpg
+-rw-rw-r-- 1 ahmad-mafaza-afnani ahmad-mafaza-afnani 58881 Nov 14 14:59 ref3.jpg
+-rw-rw-r-- 1 ahmad-mafaza-afnani ahmad-mafaza-afnani 56144 Nov 14 14:59 ref4.jpg
+-rw-rw-r-- 1 ahmad-mafaza-afnani ahmad-mafaza-afnani 70152 Nov 14 14:59 ref5.jpg
+
+apply patch
+patch: completed
+/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md
+diff --git a/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md b/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..a48d99fb5f5f998a08db6a12721cc195b5513f5f
+--- /dev/null
++++ b/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md
+@@ -0,0 +1,18 @@
++# Prompt sampul YouTube Shorts
++
++Metode: imagegen bawaan (referensi gaya: ref1.jpg–ref5.jpg). Dua gambar terpisah, potret 9:16, tanpa teks. Resolusi yang diminta: 2160 × 3840 atau resolusi native tertinggi yang tersedia.
++
++## short-1.png
++
++```text
++Use case: stylized-concept.
++Asset type: YouTube Shorts cover illustration, portrait EXACTLY 9:16. Generate at the highest available native resolution, preferably 2160 x 3840 pixels.
++Primary request: A large Indonesian cartoon passenger reacts in disbelief as an airport security officer confiscates his clear drinking-water bottle. No text anywhere.
++Input images: ref1.jpg and ref2.jpg are STYLE and passenger character-design references; ref3.jpg is a 3D material/lighting reference; ref4.jpg is an airport equipment style reference; ref5.jpg is a STYLE and character proportion reference. Follow the same visual language very closely, but create a NEW composition, camera angle, facial expression, and interaction. Never reproduce their compositions or any writing in the references.
++Style/medium: smooth Blender-like 3D cartoon render, simple rounded modeled forms, enormous spherical head, small body, enormous expressive white oval eyes with black pupils and small white highlights, raised chunky black eyebrows, simple rounded protruding nose, short sculpted black hair, warm medium-dark brown Indonesian skin, thin dark contour lines like the references. Clearly volumetric 3D materials and soft lighting, not a photograph, not a flat 2D drawing. Keep the character's simple design faithful to the supplied references.
++Scene/backdrop: bright white and pale-gray airport security corridor, softly blurred, minimal architectural shapes, no signs, no visible writing.
++Subject: one dominant close-up passenger head, almost frontal with a slight three-quarter turn. Eyes wide in disbelief looking at the confiscated bottle, both eyebrows lifted, mouth open in a clear rounded surprised 'huh?' expression. Do not write the expression. A single anatomically coherent gloved security-officer hand with a dark navy uniform cuff enters from the lower left and grips a LARGE transparent drinking-water bottle in front of the passenger, pulling it away. Officer's face is outside the frame. Bottle has a BLUE cap and a completely blank plain pale-blue label band, bright clear sparkling water visibly inside; readable large bottle silhouette, crisp reflections and a visible waterline. The gloved hand grips the lower part of the bottle so the clear water remains visible.
++Composition/framing: mobile-thumbnail legibility, one strong visual grouping, high contrast. The head is very large and central, slightly left of center; the bottle is large in the foreground, slightly right of center, without hiding the wide eyes or open mouth. Keep all key content inside the central 65% of frame width (roughly x18% to x80%) and the middle height band y27% to y69%. Passenger hair begins below y26%, eyes approximately y38-43%, mouth approximately y51-55%; bottle from roughly y39% to y68%. Top 25% is quiet pale blurred airport wall, wholly empty of subjects and objects, reserved for text added later. Bottom 30% is quiet softly blurred neutral foreground with no important features. Rightmost 18% is calm background for app buttons. No decorative elements in the reserved areas. Full-bleed artwork with no frames or bars.
++Lighting/mood: brighter than reference frames, soft bright airport lighting, dimensional shading, expressive warm face against cooler pale background, brilliant clean bottle highlights, strong readable silhouettes.
++ABSOLUTE EXCLUSIONS: no text, no letters, no numerals, no words, no logos, no writing on labels, no signs, no symbols, no captions, no watermarks, no UI elements, no arrows, no bombs, no extra bottles, no extra hands, no photorealism, no 2D illustration.
++```
+
+exec
+/bin/bash -lc "python - <<'PY'
+from PIL import Image
+from pathlib import Path
+for p in Path('/home/ahmad-mafaza-afnani/.codex/generated_images/01a1d915-fe4d-7b30-9d9c-1aaf4a438111').glob('*.png'):
+ im=Image.open(p)
+ print(str(p), im.size)
+PY" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb
+ succeeded in 0ms:
+/home/ahmad-mafaza-afnani/.codex/generated_images/01a1d915-fe4d-7b30-9d9c-1aaf4a438111/exec-8bc5b7cf-0bb2-488a-80fa-159559271102.png (941, 1672)
+
+2026-11-14T08:06:51.598624Z ERROR codex_core::tools::router: error=apply_patch verification failed: Failed to find expected lines in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md:
+ABSOLUTE EXCLUSIONS: no text, no letters, no numerals, no words, no logos, no writing on labels, no signs, no symbols, no captions, no watermarks, no UI elements, no arrows, no bombs, no extra bottles, no extra hands, no photorealism, no 2D illustration.
+```
+codex
+Dua versi awal sudah terbentuk. Saya akan menyesuaikan ukurannya agar botol dan ekspresi wajah tetap terlihat di atas area bawah yang tertutup antarmuka Shorts.
+exec
+/bin/bash -lc 'cat thumb-prompts.md' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb
+ succeeded in 0ms:
+# Prompt sampul YouTube Shorts
+
+Metode: imagegen bawaan (referensi gaya: ref1.jpg–ref5.jpg). Dua gambar terpisah, potret 9:16, tanpa teks. Resolusi yang diminta: 2160 × 3840 atau resolusi native tertinggi yang tersedia.
+
+## short-1.png
+
+```text
+Use case: stylized-concept.
+Asset type: YouTube Shorts cover illustration, portrait EXACTLY 9:16. Generate at the highest available native resolution, preferably 2160 x 3840 pixels.
+Primary request: A large Indonesian cartoon passenger reacts in disbelief as an airport security officer confiscates his clear drinking-water bottle. No text anywhere.
+Input images: ref1.jpg and ref2.jpg are STYLE and passenger character-design references; ref3.jpg is a 3D material/lighting reference; ref4.jpg is an airport equipment style reference; ref5.jpg is a STYLE and character proportion reference. Follow the same visual language very closely, but create a NEW composition, camera angle, facial expression, and interaction. Never reproduce their compositions or any writing in the references.
+Style/medium: smooth Blender-like 3D cartoon render, simple rounded modeled forms, enormous spherical head, small body, enormous expressive white oval eyes with black pupils and small white highlights, raised chunky black eyebrows, simple rounded protruding nose, short sculpted black hair, warm medium-dark brown Indonesian skin, thin dark contour lines like the references. Clearly volumetric 3D materials and soft lighting, not a photograph, not a flat 2D drawing. Keep the character's simple design faithful to the supplied references.
+Scene/backdrop: bright white and pale-gray airport security corridor, softly blurred, minimal architectural shapes, no signs, no visible writing.
+Subject: one dominant close-up passenger head, almost frontal with a slight three-quarter turn. Eyes wide in disbelief looking at the confiscated bottle, both eyebrows lifted, mouth open in a clear rounded surprised 'huh?' expression. Do not write the expression. A single anatomically coherent gloved security-officer hand with a dark navy uniform cuff enters from the lower left and grips a LARGE transparent drinking-water bottle in front of the passenger, pulling it away. Officer's face is outside the frame. Bottle has a BLUE cap and a completely blank plain pale-blue label band, bright clear sparkling water visibly inside; readable large bottle silhouette, crisp reflections and a visible waterline. The gloved hand grips the lower part of the bottle so the clear water remains visible.
+Composition/framing: mobile-thumbnail legibility, one strong visual grouping, high contrast. The head is very large and central, slightly left of center; the bottle is large in the foreground, slightly right of center, without hiding the wide eyes or open mouth. Keep all key content inside the central 65% of frame width (roughly x18% to x80%) and the middle height band y27% to y69%. Passenger hair begins below y26%, eyes approximately y38-43%, mouth approximately y51-55%; bottle from roughly y39% to y68%. Top 25% is quiet pale blurred airport wall, wholly empty of subjects and objects, reserved for text added later. Bottom 30% is quiet softly blurred neutral foreground with no important features. Rightmost 18% is calm background for app buttons. No decorative elements in the reserved areas. Full-bleed artwork with no frames or bars.
+Lighting/mood: brighter than reference frames, soft bright airport lighting, dimensional shading, expressive warm face against cooler pale background, brilliant clean bottle highlights, strong readable silhouettes.
+ABSOLUTE EXCLUSIONS: no text, no letters, no numerals, no words, no logos, no writing on labels, no signs, no symbols, no captions, no watermarks, no UI elements, no arrows, no bombs, no extra bottles, no extra hands, no photorealism, no 2D illustration.
+```
+
+apply patch
+patch: completed
+/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md
+diff --git a/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md b/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..35fafad4912ce6568901d7463b002594b48f6bf8
+--- /dev/null
++++ b/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md
+@@ -0,0 +1,18 @@
++# Prompt sampul YouTube Shorts
++
++Metode: imagegen bawaan (referensi gaya: ref1.jpg–ref5.jpg). Dua gambar terpisah, potret 9:16, tanpa teks. Resolusi yang diminta: 2160 × 3840 atau resolusi native tertinggi yang tersedia. Prompt generasi dan penyempurnaan dicatat lengkap di bawah.
++
++## short-1.png
++
++```text
++Use case: stylized-concept.
++Asset type: YouTube Shorts cover illustration, portrait EXACTLY 9:16. Generate at the highest available native resolution, preferably 2160 x 3840 pixels.
++Primary request: A large Indonesian cartoon passenger reacts in disbelief as an airport security officer confiscates his clear drinking-water bottle. No text anywhere.
++Input images: ref1.jpg and ref2.jpg are STYLE and passenger character-design references; ref3.jpg is a 3D material/lighting reference; ref4.jpg is an airport equipment style reference; ref5.jpg is a STYLE and character proportion reference. Follow the same visual language very closely, but create a NEW composition, camera angle, facial expression, and interaction. Never reproduce their compositions or any writing in the references.
++Style/medium: smooth Blender-like 3D cartoon render, simple rounded modeled forms, enormous spherical head, small body, enormous expressive white oval eyes with black pupils and small white highlights, raised chunky black eyebrows, simple rounded protruding nose, short sculpted black hair, warm medium-dark brown Indonesian skin, thin dark contour lines like the references. Clearly volumetric 3D materials and soft lighting, not a photograph, not a flat 2D drawing. Keep the character's simple design faithful to the supplied references.
++Scene/backdrop: bright white and pale-gray airport security corridor, softly blurred, minimal architectural shapes, no signs, no visible writing.
++Subject: one dominant close-up passenger head, almost frontal with a slight three-quarter turn. Eyes wide in disbelief looking at the confiscated bottle, both eyebrows lifted, mouth open in a clear rounded surprised 'huh?' expression. Do not write the expression. A single anatomically coherent gloved security-officer hand with a dark navy uniform cuff enters from the lower left and grips a LARGE transparent drinking-water bottle in front of the passenger, pulling it away. Officer's face is outside the frame. Bottle has a BLUE cap and a completely blank plain pale-blue label band, bright clear sparkling water visibly inside; readable large bottle silhouette, crisp reflections and a visible waterline. The gloved hand grips the lower part of the bottle so the clear water remains visible.
++Composition/framing: mobile-thumbnail legibility, one strong visual grouping, high contrast. The head is very large and central, slightly left of center; the bottle is large in the foreground, slightly right of center, without hiding the wide eyes or open mouth. Keep all key content inside the central 65% of frame width (roughly x18% to x80%) and the middle height band y27% to y69%. Passenger hair begins below y26%, eyes approximately y38-43%, mouth approximately y51-55%; bottle from roughly y39% to y68%. Top 25% is quiet pale blurred airport wall, wholly empty of subjects and objects, reserved for text added later. Bottom 30% is quiet softly blurred neutral foreground with no important features. Rightmost 18% is calm background for app buttons. No decorative elements in the reserved areas. Full-bleed artwork with no frames or bars.
++Lighting/mood: brighter than reference frames, soft bright airport lighting, dimensional shading, expressive warm face against cooler pale background, brilliant clean bottle highlights, strong readable silhouettes.
++ABSOLUTE EXCLUSIONS: no text, no letters, no numerals, no words, no logos, no writing on labels, no signs, no symbols, no captions, no watermarks, no UI elements, no arrows, no bombs, no extra bottles, no extra hands, no photorealism, no 2D illustration.
++```
+
+apply patch
+patch: completed
+/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md
+diff --git a/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md b/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..aaaf6b9fe6081c3b72ebf3ddabd28ca233f3d5b2
+--- /dev/null
++++ b/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md
+@@ -0,0 +1,55 @@
++# Prompt sampul YouTube Shorts
++
++Metode: imagegen bawaan (referensi gaya: ref1.jpg–ref5.jpg). Dua gambar terpisah, potret 9:16, tanpa teks. Resolusi yang diminta: 2160 × 3840 atau resolusi native tertinggi yang tersedia. Prompt generasi dan penyempurnaan dicatat lengkap di bawah.
++
++## short-1.png
++
++```text
++Use case: stylized-concept.
++Asset type: YouTube Shorts cover illustration, portrait EXACTLY 9:16. Generate at the highest available native resolution, preferably 2160 x 3840 pixels.
++Primary request: A large Indonesian cartoon passenger reacts in disbelief as an airport security officer confiscates his clear drinking-water bottle. No text anywhere.
++Input images: ref1.jpg and ref2.jpg are STYLE and passenger character-design references; ref3.jpg is a 3D material/lighting reference; ref4.jpg is an airport equipment style reference; ref5.jpg is a STYLE and character proportion reference. Follow the same visual language very closely, but create a NEW composition, camera angle, facial expression, and interaction. Never reproduce their compositions or any writing in the references.
++Style/medium: smooth Blender-like 3D cartoon render, simple rounded modeled forms, enormous spherical head, small body, enormous expressive white oval eyes with black pupils and small white highlights, raised chunky black eyebrows, simple rounded protruding nose, short sculpted black hair, warm medium-dark brown Indonesian skin, thin dark contour lines like the references. Clearly volumetric 3D materials and soft lighting, not a photograph, not a flat 2D drawing. Keep the character's simple design faithful to the supplied references.
++Scene/backdrop: bright white and pale-gray airport security corridor, softly blurred, minimal architectural shapes, no signs, no visible writing.
++Subject: one dominant close-up passenger head, almost frontal with a slight three-quarter turn. Eyes wide in disbelief looking at the confiscated bottle, both eyebrows lifted, mouth open in a clear rounded surprised 'huh?' expression. Do not write the expression. A single anatomically coherent gloved security-officer hand with a dark navy uniform cuff enters from the lower left and grips a LARGE transparent drinking-water bottle in front of the passenger, pulling it away. Officer's face is outside the frame. Bottle has a BLUE cap and a completely blank plain pale-blue label band, bright clear sparkling water visibly inside; readable large bottle silhouette, crisp reflections and a visible waterline. The gloved hand grips the lower part of the bottle so the clear water remains visible.
++Composition/framing: mobile-thumbnail legibility, one strong visual grouping, high contrast. The head is very large and central, slightly left of center; the bottle is large in the foreground, slightly right of center, without hiding the wide eyes or open mouth. Keep all key content inside the central 65% of frame width (roughly x18% to x80%) and the middle height band y27% to y69%. Passenger hair begins below y26%, eyes approximately y38-43%, mouth approximately y51-55%; bottle from roughly y39% to y68%. Top 25% is quiet pale blurred airport wall, wholly empty of subjects and objects, reserved for text added later. Bottom 30% is quiet softly blurred neutral foreground with no important features. Rightmost 18% is calm background for app buttons. No decorative elements in the reserved areas. Full-bleed artwork with no frames or bars.
++Lighting/mood: brighter than reference frames, soft bright airport lighting, dimensional shading, expressive warm face against cooler pale background, brilliant clean bottle highlights, strong readable silhouettes.
++ABSOLUTE EXCLUSIONS: no text, no letters, no numerals, no words, no logos, no writing on labels, no signs, no symbols, no captions, no watermarks, no UI elements, no arrows, no bombs, no extra bottles, no extra hands, no photorealism, no 2D illustration.
++```
++
++
++### Penyempurnaan komposisi short-1.png
++
++```text
++Edit the FIRST generated passenger-and-bottle image, using the other images ONLY as original style references.
++Keep exactly the same rounded brown Indonesian passenger design, black hair, huge expressive white eyes, raised eyebrows, shocked open mouth, clear sparkling drinking water bottle with blue cap and blank blue label, white-gloved officer hand, navy officer sleeve, thin dark outlines, bright Blender-like 3D rendering, and softly blurred pale airport.
++ONLY correct layout for YouTube Shorts safe areas: make the entire face/bottle/white-glove focal grouping approximately 72% of its current size, move it into the CENTRAL middle band. The whole head must fit inside x18%-76%, from y27% to y59%. The complete bottle, including cap and bottom, must fit inside x53%-77%, y38%-68%. Officer's white glove holds the bottle in front of the chin, between y57% and y68%, with its sleeve receding toward lower left. Remove the passenger's two outstretched hands for a simpler composition. Keep the huge eyes and open mouth fully visible, with bottle beside the mouth rather than overlapping it.
++Make the top 25% a plain bright softly blurred airport background, without any subjects or bright distracting fixtures. Make the bottom 30% a quiet softly blurred pale-gray foreground, with NO important object, bottle, hand, or face. Make rightmost 18% quiet blurred background. This is a single full-bleed coherent illustration, no boxes or collage, no panel boundaries. Do not make the passenger look small: the spherical head still spans about 60% of image width, dominating the middle. Preserve high contrast and the exact 3D cartoon visual style.
++Absolutely no text, lettering, digits, logos, symbols, signage, watermark or UI anywhere. Output a portrait canvas with EXACT 9:16 dimensions, request highest available native resolution 2160 x 3840 pixels.
++```
++
++## short-2.png
++
++```text
++Use case: stylized-concept.
++Asset type: YouTube Shorts cover illustration, portrait EXACTLY 9:16. Highest available native resolution, preferably 2160 x 3840 pixels.
++Primary request: one LARGE clear drinking-water bottle halfway inside an airport X-ray scanner, with the inside half appearing as a luminous blue/orange X-ray visualization. A suspicious cartoon security officer peers at a nearby screen behind it. Absolutely NO text.
++Input images: ref1.jpg and ref2.jpg are references for the cartoon visual language and character facial design; ref3.jpg is a 3D material and atmospheric lighting reference; ref4.jpg is the style reference for airport scanner machinery; ref5.jpg is the character-proportion and officer-style reference. Use their style closely, never their compositions or writing.
++Style/medium: smooth simple Blender-like 3D cartoon rendering, thin dark contour outlines, rounded geometric forms, soft dimensional shading and modeled materials. Officer has the same simple huge spherical head, very large expressive white eyes, thick eyebrows, small round nose as the reference characters, Indonesian warm medium-brown skin and short black hair, wearing a plain dark navy security uniform without badges or writing. Avoid realistic human anatomy or detailed skin; maintain cartoon proportions from references. Not a photograph and not 2D.
++Scene/backdrop: minimal stylized airport X-ray inspection area, cool blue-gray scanner equipment, background subdued into deep navy blue and softly blurred. Intense contrast between the dark backdrop and the luminous bottle; clean simple equipment, no warning signs or signage.
++Subject: the BOTTLE is the single dominant subject and visual anchor, centered, much larger in perspective than the supporting officer. One upright clear plastic bottle with a blue cap, completely blank plain pale-blue label band, and visible clear water. A scanner entrance boundary passes vertically through the bottle so approximately one half of its width is ordinary transparent PET with clear water while its other half, inside the scanner, is rendered as a stylized blue/orange X-ray image of the SAME water bottle. Seamless contiguous single bottle, one cap, no doubled outline or extra bottle. A thin cyan scan boundary visually separates normal transparent left half and glowing blue/orange right half. On the X-ray half show a neon cyan-blue bottle contour and mysterious luminous orange liquid interior, translucent and softly glowing. No bomb components, no wires, no detonators, no symbols: this is ordinary water rendered mysteriously in X-ray colors. The machine opening partially surrounds the right half, with a subtle cutaway revealing that half. This is a 3D narrative illustration, not an actual radiograph or a split-screen poster.
++Supporting officer is BEHIND and to the upper left of the bottle, smaller than the bottle, peeking around a simple small monitor toward its screen, eyebrows deeply furrowed, eyes narrowed with clear suspicious concentration. Officer face and screen are visible, but secondary. Show the monitor at a three-quarter rear angle, no text or interface markings, only a dim cyan glow on the face.
++Composition/framing: Keep every IMPORTANT feature fully inside the central 65% of frame width, approximately x18% to x80%, and y27% to y68%. Bottle centered around x49%, upright from y36% to y67%, width approximately 27% of frame. Officer head around x31%, y35%, entirely below the top quarter; monitor and scanner mouth behind the bottle inside the central area. Strong single focal grouping easily readable on a tiny phone screen. Top 25% is an empty calm deep navy gradient wall reserved for text added later, with no head, object or bright lights in it. Bottom 30% is a quiet dark navy foreground with no important details. Rightmost 18% is calm dark background reserved for app buttons. Keep scanner body simple and subdued, no busy conveyor texture or foreground object. Full-bleed, no borders or letterbox.
++Lighting: bottle luminous neon cyan and warm orange, controlled bloom, clear water highlights on the unscanned half, cool rim lighting on the officer, face readable through soft neutral fill. Preserve the simple 3D cartoon materials of the references.
++ABSOLUTE EXCLUSIONS: no text, no letters, no numbers, no words, no logo, no written labels, no signage, no watermark, no captions, no symbols, no icons, no UI, no arrows, no explosives or bomb parts, no extra bottles, no photo realism, no 2D illustration.
++```
++
++### Penyempurnaan komposisi short-2.png
++
++```text
++Edit the supplied X-ray bottle illustration. Preserve its exact Blender-like 3D cartoon style, materials, thin dark contour lines, deep blue background, cyan scanner, orange X-ray water, one bottle with blue cap and blank blue label, and suspicious brown-skinned officer with huge white eyes and dark uniform behind the monitor. No new objects.
++Correct ONLY the spatial layout for Shorts safe areas. Move the entire bottle/officer/monitor/scanner grouping UP by about 6% of total canvas height. Shrink the officer and monitor slightly and move them RIGHT so the entire officer face and monitor sit inside x18%-42%. Keep the bottle centered at x50%; its entire silhouette from cap to base MUST fit between y32% and y68%. The bottle remains the largest dominant subject. Keep the seamless split through this one bottle: clear water on left, cyan X-ray outline and glowing orange liquid on right. Preserve the current expression of suspicion and clear view of the monitor's unmarked back.
++Top 25% remains totally calm empty navy background. Bottom 30% is totally calm dark softly blurred background/foreground with NO bottle, face, hands, glowing rim, or monitor; machine base may fade into darkness here. Rightmost 18% is quiet subdued scanner body or dark background, no important features. No panels or borders. Do not add detail.
++Absolutely no text, letters, digits, words, logos, written labels, signage, icons, symbols, watermark, UI, arrows, bomb components. Portrait EXACT 9:16, highest available native resolution requested: 2160 x 3840 pixels.
++```
++
+
+apply patch
+patch: completed
+/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md
+diff --git a/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md b/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..69a81989a84d2186994d46556f51ac5da9afc1e4
+--- /dev/null
++++ b/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md
+@@ -0,0 +1,61 @@
++# Prompt sampul YouTube Shorts
++
++Metode: imagegen bawaan (referensi gaya: ref1.jpg–ref5.jpg). Dua gambar terpisah, potret 9:16, tanpa teks. Resolusi yang diminta: 2160 × 3840 atau resolusi native tertinggi yang tersedia. Prompt generasi dan penyempurnaan dicatat lengkap di bawah.
++
++## short-1.png
++
++```text
++Use case: stylized-concept.
++Asset type: YouTube Shorts cover illustration, portrait EXACTLY 9:16. Generate at the highest available native resolution, preferably 2160 x 3840 pixels.
++Primary request: A large Indonesian cartoon passenger reacts in disbelief as an airport security officer confiscates his clear drinking-water bottle. No text anywhere.
++Input images: ref1.jpg and ref2.jpg are STYLE and passenger character-design references; ref3.jpg is a 3D material/lighting reference; ref4.jpg is an airport equipment style reference; ref5.jpg is a STYLE and character proportion reference. Follow the same visual language very closely, but create a NEW composition, camera angle, facial expression, and interaction. Never reproduce their compositions or any writing in the references.
++Style/medium: smooth Blender-like 3D cartoon render, simple rounded modeled forms, enormous spherical head, small body, enormous expressive white oval eyes with black pupils and small white highlights, raised chunky black eyebrows, simple rounded protruding nose, short sculpted black hair, warm medium-dark brown Indonesian skin, thin dark contour lines like the references. Clearly volumetric 3D materials and soft lighting, not a photograph, not a flat 2D drawing. Keep the character's simple design faithful to the supplied references.
++Scene/backdrop: bright white and pale-gray airport security corridor, softly blurred, minimal architectural shapes, no signs, no visible writing.
++Subject: one dominant close-up passenger head, almost frontal with a slight three-quarter turn. Eyes wide in disbelief looking at the confiscated bottle, both eyebrows lifted, mouth open in a clear rounded surprised 'huh?' expression. Do not write the expression. A single anatomically coherent gloved security-officer hand with a dark navy uniform cuff enters from the lower left and grips a LARGE transparent drinking-water bottle in front of the passenger, pulling it away. Officer's face is outside the frame. Bottle has a BLUE cap and a completely blank plain pale-blue label band, bright clear sparkling water visibly inside; readable large bottle silhouette, crisp reflections and a visible waterline. The gloved hand grips the lower part of the bottle so the clear water remains visible.
++Composition/framing: mobile-thumbnail legibility, one strong visual grouping, high contrast. The head is very large and central, slightly left of center; the bottle is large in the foreground, slightly right of center, without hiding the wide eyes or open mouth. Keep all key content inside the central 65% of frame width (roughly x18% to x80%) and the middle height band y27% to y69%. Passenger hair begins below y26%, eyes approximately y38-43%, mouth approximately y51-55%; bottle from roughly y39% to y68%. Top 25% is quiet pale blurred airport wall, wholly empty of subjects and objects, reserved for text added later. Bottom 30% is quiet softly blurred neutral foreground with no important features. Rightmost 18% is calm background for app buttons. No decorative elements in the reserved areas. Full-bleed artwork with no frames or bars.
++Lighting/mood: brighter than reference frames, soft bright airport lighting, dimensional shading, expressive warm face against cooler pale background, brilliant clean bottle highlights, strong readable silhouettes.
++ABSOLUTE EXCLUSIONS: no text, no letters, no numerals, no words, no logos, no writing on labels, no signs, no symbols, no captions, no watermarks, no UI elements, no arrows, no bombs, no extra bottles, no extra hands, no photorealism, no 2D illustration.
++```
++
++
++### Penyempurnaan komposisi short-1.png
++
++```text
++Edit the FIRST generated passenger-and-bottle image, using the other images ONLY as original style references.
++Keep exactly the same rounded brown Indonesian passenger design, black hair, huge expressive white eyes, raised eyebrows, shocked open mouth, clear sparkling drinking water bottle with blue cap and blank blue label, white-gloved officer hand, navy officer sleeve, thin dark outlines, bright Blender-like 3D rendering, and softly blurred pale airport.
++ONLY correct layout for YouTube Shorts safe areas: make the entire face/bottle/white-glove focal grouping approximately 72% of its current size, move it into the CENTRAL middle band. The whole head must fit inside x18%-76%, from y27% to y59%. The complete bottle, including cap and bottom, must fit inside x53%-77%, y38%-68%. Officer's white glove holds the bottle in front of the chin, between y57% and y68%, with its sleeve receding toward lower left. Remove the passenger's two outstretched hands for a simpler composition. Keep the huge eyes and open mouth fully visible, with bottle beside the mouth rather than overlapping it.
++Make the top 25% a plain bright softly blurred airport background, without any subjects or bright distracting fixtures. Make the bottom 30% a quiet softly blurred pale-gray foreground, with NO important object, bottle, hand, or face. Make rightmost 18% quiet blurred background. This is a single full-bleed coherent illustration, no boxes or collage, no panel boundaries. Do not make the passenger look small: the spherical head still spans about 60% of image width, dominating the middle. Preserve high contrast and the exact 3D cartoon visual style.
++Absolutely no text, lettering, digits, logos, symbols, signage, watermark or UI anywhere. Output a portrait canvas with EXACT 9:16 dimensions, request highest available native resolution 2160 x 3840 pixels.
++```
++
++### Penyesuaian akhir short-1.png
++
++```text
++Make ONE precise layout adjustment to the supplied passenger illustration: shift the passenger, bottle, and gloved hand UPWARD together by exactly 6% of total image height, keeping their current sizes, proportions, expression, materials and horizontal positions unchanged. The top of the hair should end up near y25%, and the bottom of the bottle must end up at y68%, above the bottom 30% safe area. Fill the newly vacated lower area with the same softly blurred pale airport foreground. Keep the top quarter calm and clear. Keep the same shocked brown Indonesian spherical-headed cartoon passenger, raised brows, huge white eyes, black hair, open mouth, single clear bottle with blank blue band and blue cap, white security glove and dark sleeve. No other changes to the visual design. Smooth volumetric Blender-like 3D with thin dark outlines. No text, letters, digits, logos, marks, signs or watermarks. Output portrait EXACTLY 9:16, at highest available native resolution, requested 2160 x 3840 pixels.
++```
++
++## short-2.png
++
++```text
++Use case: stylized-concept.
++Asset type: YouTube Shorts cover illustration, portrait EXACTLY 9:16. Highest available native resolution, preferably 2160 x 3840 pixels.
++Primary request: one LARGE clear drinking-water bottle halfway inside an airport X-ray scanner, with the inside half appearing as a luminous blue/orange X-ray visualization. A suspicious cartoon security officer peers at a nearby screen behind it. Absolutely NO text.
++Input images: ref1.jpg and ref2.jpg are references for the cartoon visual language and character facial design; ref3.jpg is a 3D material and atmospheric lighting reference; ref4.jpg is the style reference for airport scanner machinery; ref5.jpg is the character-proportion and officer-style reference. Use their style closely, never their compositions or writing.
++Style/medium: smooth simple Blender-like 3D cartoon rendering, thin dark contour outlines, rounded geometric forms, soft dimensional shading and modeled materials. Officer has the same simple huge spherical head, very large expressive white eyes, thick eyebrows, small round nose as the reference characters, Indonesian warm medium-brown skin and short black hair, wearing a plain dark navy security uniform without badges or writing. Avoid realistic human anatomy or detailed skin; maintain cartoon proportions from references. Not a photograph and not 2D.
++Scene/backdrop: minimal stylized airport X-ray inspection area, cool blue-gray scanner equipment, background subdued into deep navy blue and softly blurred. Intense contrast between the dark backdrop and the luminous bottle; clean simple equipment, no warning signs or signage.
++Subject: the BOTTLE is the single dominant subject and visual anchor, centered, much larger in perspective than the supporting officer. One upright clear plastic bottle with a blue cap, completely blank plain pale-blue label band, and visible clear water. A scanner entrance boundary passes vertically through the bottle so approximately one half of its width is ordinary transparent PET with clear water while its other half, inside the scanner, is rendered as a stylized blue/orange X-ray image of the SAME water bottle. Seamless contiguous single bottle, one cap, no doubled outline or extra bottle. A thin cyan scan boundary visually separates normal transparent left half and glowing blue/orange right half. On the X-ray half show a neon cyan-blue bottle contour and mysterious luminous orange liquid interior, translucent and softly glowing. No bomb components, no wires, no detonators, no symbols: this is ordinary water rendered mysteriously in X-ray colors. The machine opening partially surrounds the right half, with a subtle cutaway revealing that half. This is a 3D narrative illustration, not an actual radiograph or a split-screen poster.
++Supporting officer is BEHIND and to the upper left of the bottle, smaller than the bottle, peeking around a simple small monitor toward its screen, eyebrows deeply furrowed, eyes narrowed with clear suspicious concentration. Officer face and screen are visible, but secondary. Show the monitor at a three-quarter rear angle, no text or interface markings, only a dim cyan glow on the face.
++Composition/framing: Keep every IMPORTANT feature fully inside the central 65% of frame width, approximately x18% to x80%, and y27% to y68%. Bottle centered around x49%, upright from y36% to y67%, width approximately 27% of frame. Officer head around x31%, y35%, entirely below the top quarter; monitor and scanner mouth behind the bottle inside the central area. Strong single focal grouping easily readable on a tiny phone screen. Top 25% is an empty calm deep navy gradient wall reserved for text added later, with no head, object or bright lights in it. Bottom 30% is a quiet dark navy foreground with no important details. Rightmost 18% is calm dark background reserved for app buttons. Keep scanner body simple and subdued, no busy conveyor texture or foreground object. Full-bleed, no borders or letterbox.
++Lighting: bottle luminous neon cyan and warm orange, controlled bloom, clear water highlights on the unscanned half, cool rim lighting on the officer, face readable through soft neutral fill. Preserve the simple 3D cartoon materials of the references.
++ABSOLUTE EXCLUSIONS: no text, no letters, no numbers, no words, no logo, no written labels, no signage, no watermark, no captions, no symbols, no icons, no UI, no arrows, no explosives or bomb parts, no extra bottles, no photo realism, no 2D illustration.
++```
++
++### Penyempurnaan komposisi short-2.png
++
++```text
++Edit the supplied X-ray bottle illustration. Preserve its exact Blender-like 3D cartoon style, materials, thin dark contour lines, deep blue background, cyan scanner, orange X-ray water, one bottle with blue cap and blank blue label, and suspicious brown-skinned officer with huge white eyes and dark uniform behind the monitor. No new objects.
++Correct ONLY the spatial layout for Shorts safe areas. Move the entire bottle/officer/monitor/scanner grouping UP by about 6% of total canvas height. Shrink the officer and monitor slightly and move them RIGHT so the entire officer face and monitor sit inside x18%-42%. Keep the bottle centered at x50%; its entire silhouette from cap to base MUST fit between y32% and y68%. The bottle remains the largest dominant subject. Keep the seamless split through this one bottle: clear water on left, cyan X-ray outline and glowing orange liquid on right. Preserve the current expression of suspicion and clear view of the monitor's unmarked back.
++Top 25% remains totally calm empty navy background. Bottom 30% is totally calm dark softly blurred background/foreground with NO bottle, face, hands, glowing rim, or monitor; machine base may fade into darkness here. Rightmost 18% is quiet subdued scanner body or dark background, no important features. No panels or borders. Do not add detail.
++Absolutely no text, letters, digits, words, logos, written labels, signage, icons, symbols, watermark, UI, arrows, bomb components. Portrait EXACT 9:16, highest available native resolution requested: 2160 x 3840 pixels.
++```
++
+
+codex
+Kedua sampul sudah selesai dan sudah saya periksa: tanpa tulisan atau logo, dengan ruang atas untuk teks. Generator menghasilkan resolusi native 941 × 1672 piksel; saya akan menyimpan hasil asli beserta seluruh prompt akhirnya di folder ini.
+exec
+/bin/bash -lc "python - <<'PY'
+from pathlib import Path
+from shutil import copy2
+from PIL import Image
+base=Path('/home/ahmad-mafaza-afnani/.codex/generated_images/01a1d915-fe4d-7b30-9d9c-1aaf4a438111')
+items=[('exec-a4476774-7cfd-4b67-9f81-b1d828da7553.png','short-1.png'),('exec-6d85f8cc-bbfc-436f-8103-9c3c10895dab.png','short-2.png')]
+for src,name in items:
+ out=Path(name)
+ if out.exists():
+  raise RuntimeError(f'Destination already exists: {out}')
+ copy2(base/src,out)
+ with Image.open(out) as im:
+  im.verify()
+ with Image.open(out) as im:
+  print(f'{out.resolve()} | {im.format} | {im.size[0]} x {im.size[1]} | {im.mode} | {out.stat().st_size} bytes')
+PY" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb
+ succeeded in 0ms:
+/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/short-1.png | PNG | 941 x 1672 | RGB | 1666809 bytes
+/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/short-2.png | PNG | 941 x 1672 | RGB | 1488859 bytes
+
+apply patch
+patch: completed
+/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md
+diff --git a/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md b/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b34adaab637303dc4aabc4f8a66e084fb301fc79
+--- /dev/null
++++ b/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md
+@@ -0,0 +1,67 @@
++# Prompt sampul YouTube Shorts
++
++Metode: imagegen bawaan (referensi gaya: ref1.jpg–ref5.jpg). Dua gambar terpisah, potret 9:16, tanpa teks. Resolusi yang diminta: 2160 × 3840 atau resolusi native tertinggi yang tersedia. Prompt generasi dan penyempurnaan dicatat lengkap di bawah.
++
++Hasil akhir: `short-1.png` dan `short-2.png`, masing-masing PNG RGB 941 × 1672 piksel, rasio potret mendekati 9:16 (pembulatan piksel generator). Generator mengembalikan ukuran ini meskipun prompt meminta 2160 × 3840; file disimpan pada resolusi native tanpa pembesaran. Area atas dibiarkan polos untuk teks tambahan; elemen utama dipusatkan dan area bawah dibuat tenang.
++
++Sumber hasil final (disalin ke folder proyek):
++- short-1.png: `/home/ahmad-mafaza-afnani/.codex/generated_images/01a1d915-fe4d-7b30-9d9c-1aaf4a438111/exec-a4476774-7cfd-4b67-9f81-b1d828da7553.png`
++- short-2.png: `/home/ahmad-mafaza-afnani/.codex/generated_images/01a1d915-fe4d-7b30-9d9c-1aaf4a438111/exec-6d85f8cc-bbfc-436f-8103-9c3c10895dab.png`
++
++## short-1.png
++
++```text
++Use case: stylized-concept.
++Asset type: YouTube Shorts cover illustration, portrait EXACTLY 9:16. Generate at the highest available native resolution, preferably 2160 x 3840 pixels.
++Primary request: A large Indonesian cartoon passenger reacts in disbelief as an airport security officer confiscates his clear drinking-water bottle. No text anywhere.
++Input images: ref1.jpg and ref2.jpg are STYLE and passenger character-design references; ref3.jpg is a 3D material/lighting reference; ref4.jpg is an airport equipment style reference; ref5.jpg is a STYLE and character proportion reference. Follow the same visual language very closely, but create a NEW composition, camera angle, facial expression, and interaction. Never reproduce their compositions or any writing in the references.
++Style/medium: smooth Blender-like 3D cartoon render, simple rounded modeled forms, enormous spherical head, small body, enormous expressive white oval eyes with black pupils and small white highlights, raised chunky black eyebrows, simple rounded protruding nose, short sculpted black hair, warm medium-dark brown Indonesian skin, thin dark contour lines like the references. Clearly volumetric 3D materials and soft lighting, not a photograph, not a flat 2D drawing. Keep the character's simple design faithful to the supplied references.
++Scene/backdrop: bright white and pale-gray airport security corridor, softly blurred, minimal architectural shapes, no signs, no visible writing.
++Subject: one dominant close-up passenger head, almost frontal with a slight three-quarter turn. Eyes wide in disbelief looking at the confiscated bottle, both eyebrows lifted, mouth open in a clear rounded surprised 'huh?' expression. Do not write the expression. A single anatomically coherent gloved security-officer hand with a dark navy uniform cuff enters from the lower left and grips a LARGE transparent drinking-water bottle in front of the passenger, pulling it away. Officer's face is outside the frame. Bottle has a BLUE cap and a completely blank plain pale-blue label band, bright clear sparkling water visibly inside; readable large bottle silhouette, crisp reflections and a visible waterline. The gloved hand grips the lower part of the bottle so the clear water remains visible.
++Composition/framing: mobile-thumbnail legibility, one strong visual grouping, high contrast. The head is very large and central, slightly left of center; the bottle is large in the foreground, slightly right of center, without hiding the wide eyes or open mouth. Keep all key content inside the central 65% of frame width (roughly x18% to x80%) and the middle height band y27% to y69%. Passenger hair begins below y26%, eyes approximately y38-43%, mouth approximately y51-55%; bottle from roughly y39% to y68%. Top 25% is quiet pale blurred airport wall, wholly empty of subjects and objects, reserved for text added later. Bottom 30% is quiet softly blurred neutral foreground with no important features. Rightmost 18% is calm background for app buttons. No decorative elements in the reserved areas. Full-bleed artwork with no frames or bars.
++Lighting/mood: brighter than reference frames, soft bright airport lighting, dimensional shading, expressive warm face against cooler pale background, brilliant clean bottle highlights, strong readable silhouettes.
++ABSOLUTE EXCLUSIONS: no text, no letters, no numerals, no words, no logos, no writing on labels, no signs, no symbols, no captions, no watermarks, no UI elements, no arrows, no bombs, no extra bottles, no extra hands, no photorealism, no 2D illustration.
++```
++
++
++### Penyempurnaan komposisi short-1.png
++
++```text
++Edit the FIRST generated passenger-and-bottle image, using the other images ONLY as original style references.
++Keep exactly the same rounded brown Indonesian passenger design, black hair, huge expressive white eyes, raised eyebrows, shocked open mouth, clear sparkling drinking water bottle with blue cap and blank blue label, white-gloved officer hand, navy officer sleeve, thin dark outlines, bright Blender-like 3D rendering, and softly blurred pale airport.
++ONLY correct layout for YouTube Shorts safe areas: make the entire face/bottle/white-glove focal grouping approximately 72% of its current size, move it into the CENTRAL middle band. The whole head must fit inside x18%-76%, from y27% to y59%. The complete bottle, including cap and bottom, must fit inside x53%-77%, y38%-68%. Officer's white glove holds the bottle in front of the chin, between y57% and y68%, with its sleeve receding toward lower left. Remove the passenger's two outstretched hands for a simpler composition. Keep the huge eyes and open mouth fully visible, with bottle beside the mouth rather than overlapping it.
++Make the top 25% a plain bright softly blurred airport background, without any subjects or bright distracting fixtures. Make the bottom 30% a quiet softly blurred pale-gray foreground, with NO important object, bottle, hand, or face. Make rightmost 18% quiet blurred background. This is a single full-bleed coherent illustration, no boxes or collage, no panel boundaries. Do not make the passenger look small: the spherical head still spans about 60% of image width, dominating the middle. Preserve high contrast and the exact 3D cartoon visual style.
++Absolutely no text, lettering, digits, logos, symbols, signage, watermark or UI anywhere. Output a portrait canvas with EXACT 9:16 dimensions, request highest available native resolution 2160 x 3840 pixels.
++```
++
++### Penyesuaian akhir short-1.png
++
++```text
++Make ONE precise layout adjustment to the supplied passenger illustration: shift the passenger, bottle, and gloved hand UPWARD together by exactly 6% of total image height, keeping their current sizes, proportions, expression, materials and horizontal positions unchanged. The top of the hair should end up near y25%, and the bottom of the bottle must end up at y68%, above the bottom 30% safe area. Fill the newly vacated lower area with the same softly blurred pale airport foreground. Keep the top quarter calm and clear. Keep the same shocked brown Indonesian spherical-headed cartoon passenger, raised brows, huge white eyes, black hair, open mouth, single clear bottle with blank blue band and blue cap, white security glove and dark sleeve. No other changes to the visual design. Smooth volumetric Blender-like 3D with thin dark outlines. No text, letters, digits, logos, marks, signs or watermarks. Output portrait EXACTLY 9:16, at highest available native resolution, requested 2160 x 3840 pixels.
++```
++
++## short-2.png
++
++```text
++Use case: stylized-concept.
++Asset type: YouTube Shorts cover illustration, portrait EXACTLY 9:16. Highest available native resolution, preferably 2160 x 3840 pixels.
++Primary request: one LARGE clear drinking-water bottle halfway inside an airport X-ray scanner, with the inside half appearing as a luminous blue/orange X-ray visualization. A suspicious cartoon security officer peers at a nearby screen behind it. Absolutely NO text.
++Input images: ref1.jpg and ref2.jpg are references for the cartoon visual language and character facial design; ref3.jpg is a 3D material and atmospheric lighting reference; ref4.jpg is the style reference for airport scanner machinery; ref5.jpg is the character-proportion and officer-style reference. Use their style closely, never their compositions or writing.
++Style/medium: smooth simple Blender-like 3D cartoon rendering, thin dark contour outlines, rounded geometric forms, soft dimensional shading and modeled materials. Officer has the same simple huge spherical head, very large expressive white eyes, thick eyebrows, small round nose as the reference characters, Indonesian warm medium-brown skin and short black hair, wearing a plain dark navy security uniform without badges or writing. Avoid realistic human anatomy or detailed skin; maintain cartoon proportions from references. Not a photograph and not 2D.
++Scene/backdrop: minimal stylized airport X-ray inspection area, cool blue-gray scanner equipment, background subdued into deep navy blue and softly blurred. Intense contrast between the dark backdrop and the luminous bottle; clean simple equipment, no warning signs or signage.
++Subject: the BOTTLE is the single dominant subject and visual anchor, centered, much larger in perspective than the supporting officer. One upright clear plastic bottle with a blue cap, completely blank plain pale-blue label band, and visible clear water. A scanner entrance boundary passes vertically through the bottle so approximately one half of its width is ordinary transparent PET with clear water while its other half, inside the scanner, is rendered as a stylized blue/orange X-ray image of the SAME water bottle. Seamless contiguous single bottle, one cap, no doubled outline or extra bottle. A thin cyan scan boundary visually separates normal transparent left half and glowing blue/orange right half. On the X-ray half show a neon cyan-blue bottle contour and mysterious luminous orange liquid interior, translucent and softly glowing. No bomb components, no wires, no detonators, no symbols: this is ordinary water rendered mysteriously in X-ray colors. The machine opening partially surrounds the right half, with a subtle cutaway revealing that half. This is a 3D narrative illustration, not an actual radiograph or a split-screen poster.
++Supporting officer is BEHIND and to the upper left of the bottle, smaller than the bottle, peeking around a simple small monitor toward its screen, eyebrows deeply furrowed, eyes narrowed with clear suspicious concentration. Officer face and screen are visible, but secondary. Show the monitor at a three-quarter rear angle, no text or interface markings, only a dim cyan glow on the face.
++Composition/framing: Keep every IMPORTANT feature fully inside the central 65% of frame width, approximately x18% to x80%, and y27% to y68%. Bottle centered around x49%, upright from y36% to y67%, width approximately 27% of frame. Officer head around x31%, y35%, entirely below the top quarter; monitor and scanner mouth behind the bottle inside the central area. Strong single focal grouping easily readable on a tiny phone screen. Top 25% is an empty calm deep navy gradient wall reserved for text added later, with no head, object or bright lights in it. Bottom 30% is a quiet dark navy foreground with no important details. Rightmost 18% is calm dark background reserved for app buttons. Keep scanner body simple and subdued, no busy conveyor texture or foreground object. Full-bleed, no borders or letterbox.
++Lighting: bottle luminous neon cyan and warm orange, controlled bloom, clear water highlights on the unscanned half, cool rim lighting on the officer, face readable through soft neutral fill. Preserve the simple 3D cartoon materials of the references.
++ABSOLUTE EXCLUSIONS: no text, no letters, no numbers, no words, no logo, no written labels, no signage, no watermark, no captions, no symbols, no icons, no UI, no arrows, no explosives or bomb parts, no extra bottles, no photo realism, no 2D illustration.
++```
++
++### Penyempurnaan komposisi short-2.png
++
++```text
++Edit the supplied X-ray bottle illustration. Preserve its exact Blender-like 3D cartoon style, materials, thin dark contour lines, deep blue background, cyan scanner, orange X-ray water, one bottle with blue cap and blank blue label, and suspicious brown-skinned officer with huge white eyes and dark uniform behind the monitor. No new objects.
++Correct ONLY the spatial layout for Shorts safe areas. Move the entire bottle/officer/monitor/scanner grouping UP by about 6% of total canvas height. Shrink the officer and monitor slightly and move them RIGHT so the entire officer face and monitor sit inside x18%-42%. Keep the bottle centered at x50%; its entire silhouette from cap to base MUST fit between y32% and y68%. The bottle remains the largest dominant subject. Keep the seamless split through this one bottle: clear water on left, cyan X-ray outline and glowing orange liquid on right. Preserve the current expression of suspicion and clear view of the monitor's unmarked back.
++Top 25% remains totally calm empty navy background. Bottom 30% is totally calm dark softly blurred background/foreground with NO bottle, face, hands, glowing rim, or monitor; machine base may fade into darkness here. Rightmost 18% is quiet subdued scanner body or dark background, no important features. No panels or borders. Do not add detail.
++Absolutely no text, letters, digits, words, logos, written labels, signage, icons, symbols, watermark, UI, arrows, bomb components. Portrait EXACT 9:16, highest available native resolution requested: 2160 x 3840 pixels.
++```
++
+
+exec
+/bin/bash -lc "rg -n '"'^(#|```)|Hasil akhir'"' thumb-prompts.md" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb
+ succeeded in 0ms:
+1:# Prompt sampul YouTube Shorts
+5:Hasil akhir: `short-1.png` dan `short-2.png`, masing-masing PNG RGB 941 × 1672 piksel, rasio potret mendekati 9:16 (pembulatan piksel generator). Generator mengembalikan ukuran ini meskipun prompt meminta 2160 × 3840; file disimpan pada resolusi native tanpa pembesaran. Area atas dibiarkan polos untuk teks tambahan; elemen utama dipusatkan dan area bawah dibuat tenang.
+11:## short-1.png
+13:```text
+24:```
+27:### Penyempurnaan komposisi short-1.png
+29:```text
+35:```
+37:### Penyesuaian akhir short-1.png
+39:```text
+41:```
+43:## short-2.png
+45:```text
+57:```
+59:### Penyempurnaan komposisi short-2.png
+61:```text
+66:```
+
+codex
+Tersimpan di folder ini, dibuat dengan imagegen tanpa teks atau logo:
+
+- [short-1.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/short-1.png) — penumpang terkejut.
+- [short-2.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/short-2.png) — botol sinar-X.
+- [thumb-prompts.md](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md) — seluruh prompt akhir.
+
+Resolusi native keduanya **941 × 1672**, mendekati 9:16; generator tidak menghasilkan ukuran 4K yang diminta.
+tokens used
+48,258
+Tersimpan di folder ini, dibuat dengan imagegen tanpa teks atau logo:
+
+- [short-1.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/short-1.png) — penumpang terkejut.
+- [short-2.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/short-2.png) — botol sinar-X.
+- [thumb-prompts.md](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md) — seluruh prompt akhir.
+
+Resolusi native keduanya **941 × 1672**, mendekati 9:16; generator tidak menghasilkan ukuran 4K yang diminta.
+exit 0

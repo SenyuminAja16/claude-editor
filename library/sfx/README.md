@@ -1,6 +1,6 @@
 # Efek suara bersama (CC0 1.0, boleh komersial tanpa atribusi)
 
-Sumber: Freesound, dicari lewat Openverse (filter `license=cc0`), diunduh 2026-11-11, 2026-11-12, dan 2026-11-13 (set Krakatau) (preview HQ mp3). Suasana panjang dinormalisasi ke −18 LUFS; efek sekali bunyi (botol, paku payung, zip, langkah, dll.) ke puncak −3 dB. Simpan halaman sumber sebagai bukti bila ada klaim.
+Sumber: Freesound, dicari lewat Openverse (filter `license=cc0`), diunduh 2026-11-11, 2026-11-12, 2026-11-13 (set Krakatau), dan 2026-11-15 (set Short 002: mobil, kota, kaca, lobi) (preview HQ mp3). Suasana panjang dinormalisasi ke −18 LUFS; efek sekali bunyi (botol, paku payung, zip, langkah, dll.) ke puncak −3 dB. Simpan halaman sumber sebagai bukti bila ada klaim.
 Pakai di video: salin ke `composition/assets/sfx/` lalu daftarkan di `composition/sfx.json` (`scene`, `at`/`atD`, `dur`, `from`, `vol`, `fade`).
 Efek antarmuka (whoosh, pop, chime, impact…) ada di `library/hf-base/assets/sfx/` dan skill `media-use`.
 
@@ -80,3 +80,19 @@ Efek antarmuka (whoosh, pop, chime, impact…) ada di `library/hf-base/assets/sf
 | `telegraph-clicks-studio.mp3` | Klik pengetuk telegraf 1880-an (pola acak, 13,7 dtk) | dibuat studio dengan ffmpeg (2026-11-13), milik sendiri | — |
 | `tinnitus-ring-studio.mp3` | Dengung telinga sesudah ledakan (3,8 kHz, 6 dtk) | dibuat studio dengan ffmpeg (2026-11-13), milik sendiri | — |
 | `cork-pop-studio.mp3` | Pop tutup botol (0,35 dtk) | dibuat studio dengan ffmpeg (2026-11-13), milik sendiri | — |
+| `auto-door-fs153423.mp3` | automatic door.wav | Kyodon | https://freesound.org/people/Kyodon/sounds/153423 |
+| `busy-street-fs538952.mp3` | Moderate Busy Street | Rico_Casazza | https://freesound.org/people/Rico_Casazza/sounds/538952 |
+| `car-alarm-fs383219.mp3` | Car Alarm Siren | Kinoton | https://freesound.org/people/Kinoton/sounds/383219 |
+| `car-alarm-distant-fs588245.mp3` | Car Alarm Distant.wav | Romeo_Kaleikau | https://freesound.org/people/Romeo_Kaleikau/sounds/588245 |
+| `car-arrive-leave-fs429405.mp3` | Car Arriving Idling And Pulling Away | leonelmail | https://freesound.org/people/leonelmail/sounds/429405 |
+| `car-horn-beeps-fs254678.mp3` | Car Horn Beeps.mp3 | hsaunier10 | https://freesound.org/people/hsaunier10/sounds/254678 |
+| `car-horn-distant-fs553149.mp3` | Car Horn Honk 02 - Single, Distant - EXT Day Brooklyn Street corner | Brett+Butter | https://freesound.org/people/Brett+Butter/sounds/553149 |
+| `car-idle-fs349171.mp3` | Car engine idle 2 | Iridiuss | https://freesound.org/people/Iridiuss/sounds/349171 |
+| `cutlery-fs497068.mp3` | Cutlery.wav | 16GVopalenskaA | https://freesound.org/people/16GVopalenskaA/sounds/497068 |
+| `drill-fs595069.mp3` | Electric drill,OWI.wav | JaredPaulOW | https://freesound.org/people/JaredPaulOW/sounds/595069 |
+| `drill-screw-fs244242.mp3` | drilling a screw into wood.wav | chewiesmissus | https://freesound.org/people/chewiesmissus/sounds/244242 |
+| `elevator-ding-fs119448.mp3` | Elevator Ding.wav | lmbubec | https://freesound.org/people/lmbubec/sounds/119448 |
+| `glass-shatter-fall-fs336425.mp3` | Glass Shattering and Falling | 221Beimesche | https://freesound.org/people/221Beimesche/sounds/336425 |
+| `glass-shatter-window-fs452666.mp3` | window break glass shatter ext perspective trailer.wav | kyles | https://freesound.org/people/kyles/sounds/452666 |
+| `night-street-crowd-fs76377.mp3` | Streets_-_Amsterdam_at_night_1.mp3 (120 dtk pertama) | Gniffelbaf | https://freesound.org/people/Gniffelbaf/sounds/76377 |
+| `teacup-taps-fs764773.mp3` | teacup three taps | nikerk | https://freesound.org/people/nikerk/sounds/764773 |

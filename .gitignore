@@ -40,3 +40,6 @@ channels/*/videos/*/renders/qa-teks*/
 channels/*/videos/*/uji-3d/suara/*/narasi-*-lengkap.mp3
 # acuan gaya untuk Codex (cuplikan render, dibuat ulang dari latar.mp4)
 channels/*/*/brand/artifacts/codex-*/ref*.jpg
+# draf ilustrasi Codex untuk thumbnail (PNG 4–8 MB per varian); yang dipakai = final/<kanal>/thumbnail*.jpg, prompt tetap di-commit
+channels/*/videos/*/final/*/codex-thumb*/**/*.png
+channels/*/videos/*/final/*/codex-thumb*/ref*.jpg

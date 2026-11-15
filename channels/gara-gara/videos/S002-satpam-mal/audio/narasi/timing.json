@@ -1,0 +1,955 @@
+{
+  "suara": "Finn",
+  "model": "eleven_v4",
+  "jeda_dtk": {
+    "paragraf": 0.3,
+    "adegan": 0.4,
+    "bagian": 0.4
+  },
+  "durasi": 74.95,
+  "adegan": [
+    {
+      "bagian": "1",
+      "adegan": 1,
+      "visual": "Pintu mal siang hari; tongkat detektor menyapu tas, resleting dibuka. Kata kunci jingga: *cuma mau belanja?*",
+      "teks": "Kenapa satpam mal memeriksa tasmu, padahal kamu cuma mau belanja?",
+      "mulai": 0.149,
+      "selesai": 3.84,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 2,
+      "visual": "Potong keras: kilat putih memenuhi layar. Kata kunci jingga: *gara-gara bom*",
+      "teks": "Gara-gara bom. Tiap lapis pemeriksaan itu lahir dari bom yang berhasil lolos.",
+      "mulai": 4.08,
+      "selesai": 9.6,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 3,
+      "visual": "Malam Jalan Legian, lampu klub; ledakan: gelombang kejut, kaca dan papan nama beterbangan, api oranye, orang berlari menjauh (siluet jauh). Tag **KUTA · 12 OKT 2002**. Sesudah kalimat korban: api di kejauhan, sirene. [hening satu detik]",
+      "teks": "Bali, Oktober 2002. Malam itu, bom meledak di jalan Kuta yang penuh turis. Dua ratus lebih orang tewas.",
+      "mulai": 10.08,
+      "selesai": 18.0,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 4,
+      "visual": "Gerbang detektor dipasang di pintu hotel, satpam baru berjaga. Kata kunci jingga: *metal detector*",
+      "teks": "Sejak itu, hotel-hotel mewah memasang metal detector.",
+      "mulai": 18.73,
+      "selesai": 22.17,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 5,
+      "visual": "Lobi hotel siang; tamu melewati gerbang detektor; satpam memeriksa mobil di gerbang. Tag **JAKARTA · 5 AGU 2003**. Mobil melaju di jalur taksi, kamera mengejar dari belakang, detak jam makin cepat; kilat → kaca lobi pecah ke luar, asap, puing, alarm mobil bersahutan. [hening satu detik] Kata kunci jingga: *mobil pun diperiksa*, *depan lobi*",
+      "teks": "Salah satunya JW Marriott Jakarta, hotel yang dijaga paling ketat di kota. Setiap pintunya ada metal detector. Mobil pun diperiksa. Tapi mobil masih boleh melaju sampai depan lobi. Agustus 2003, siang hari, sebuah mobil masuk lewat jalur taksi… dan meledak di depan lobi.",
+      "mulai": 22.25,
+      "selesai": 41.05,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 6,
+      "visual": "Palang dan pot beton di depan lobi; tamu turun di tepi jalan, berjalan ke gerbang detektor; satpam mal menyorot kolong mobil dengan cermin, membuka bagasi. Kata kunci jingga: *tidak boleh berhenti*, *setiap mobil*",
+      "teks": "Karena itu, mobil tidak boleh lagi berhenti di depan lobi. Tamu turun di jalan, lalu berjalan lewat detektor. Mal dan kantor ikut memeriksa setiap mobil.",
+      "mulai": 41.71,
+      "selesai": 51.07,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 7,
+      "visual": "Koper beroda di meja resepsionis (pelaku tanpa wajah, dari belakang); lorong pintu belakang, kardus diturunkan. Tag **JAKARTA · 17 JUL 2009** → pagi, kilat di restoran hotel, kursi terlempar, jendela pecah, asap. Kata kunci jingga: *sebagai tamu*, *pintu karyawan*",
+      "teks": "Tapi Juli 2009, pelakunya mengganti cara. Mereka datang sebagai tamu, menginap, dan bahan bomnya diselundupkan lewat pintu karyawan.",
+      "mulai": 51.203,
+      "selesai": 60.03,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 8,
+      "visual": "Tas masuk mesin X-ray di lobi; tangan bersarung membuka tas di pintu mal. Kata kunci jingga: *tasmu ikut diperiksa*, *X-ray*",
+      "teks": "Makanya sejak itu, tasmu ikut diperiksa. Masuk X-ray seperti di bandara, atau dibuka satu per satu.",
+      "mulai": 60.07,
+      "selesai": 67.07,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 9,
+      "visual": "Kembali ke pintu mal shot 1; satpam tersenyum, mengembalikan tas, pengunjung masuk. Kata kunci jingga: *tidak sedang mencurigaimu*, *tidak lolos lagi*",
+      "teks": "Jadi satpam itu tidak sedang mencurigaimu. Setiap kali tasmu dibuka di pintu mal, dia memastikan bom tidak lolos lagi lewat pintu itu.",
+      "mulai": 67.15,
+      "selesai": 75.03,
+      "jeda_sesudah": "bagian"
+    }
+  ],
+  "kata": [
+    {
+      "kata": "Kenapa",
+      "mulai": 0.149,
+      "selesai": 0.4
+    },
+    {
+      "kata": "satpam",
+      "mulai": 0.52,
+      "selesai": 0.72
+    },
+    {
+      "kata": "mal",
+      "mulai": 0.8,
+      "selesai": 0.96
+    },
+    {
+      "kata": "memeriksa",
+      "mulai": 1.04,
+      "selesai": 1.44
+    },
+    {
+      "kata": "tasmu,",
+      "mulai": 1.48,
+      "selesai": 2.16
+    },
+    {
+      "kata": "padahal",
+      "mulai": 2.24,
+      "selesai": 2.48
+    },
+    {
+      "kata": "kamu",
+      "mulai": 2.52,
+      "selesai": 2.64
+    },
+    {
+      "kata": "cuma",
+      "mulai": 2.72,
+      "selesai": 2.88
+    },
+    {
+      "kata": "mau",
+      "mulai": 2.92,
+      "selesai": 3.04
+    },
+    {
+      "kata": "belanja?",
+      "mulai": 3.12,
+      "selesai": 3.84
+    },
+    {
+      "kata": "Gara-gara",
+      "mulai": 4.08,
+      "selesai": 4.56
+    },
+    {
+      "kata": "bom.",
+      "mulai": 4.64,
+      "selesai": 5.04
+    },
+    {
+      "kata": "Tiap",
+      "mulai": 5.52,
+      "selesai": 5.76
+    },
+    {
+      "kata": "lapis",
+      "mulai": 5.84,
+      "selesai": 6.0
+    },
+    {
+      "kata": "pemeriksaan",
+      "mulai": 6.04,
+      "selesai": 6.48
+    },
+    {
+      "kata": "itu",
+      "mulai": 6.56,
+      "selesai": 6.88
+    },
+    {
+      "kata": "lahir",
+      "mulai": 7.04,
+      "selesai": 7.44
+    },
+    {
+      "kata": "dari",
+      "mulai": 7.48,
+      "selesai": 7.68
+    },
+    {
+      "kata": "bom",
+      "mulai": 7.84,
+      "selesai": 8.0
+    },
+    {
+      "kata": "yang",
+      "mulai": 8.08,
+      "selesai": 8.16
+    },
+    {
+      "kata": "berhasil",
+      "mulai": 8.24,
+      "selesai": 8.64
+    },
+    {
+      "kata": "lolos.",
+      "mulai": 8.76,
+      "selesai": 9.6
+    },
+    {
+      "kata": "Bali,",
+      "mulai": 10.08,
+      "selesai": 10.64
+    },
+    {
+      "kata": "Oktober",
+      "mulai": 10.72,
+      "selesai": 11.12
+    },
+    {
+      "kata": "2002.",
+      "mulai": 11.2,
+      "selesai": 12.32
+    },
+    {
+      "kata": "Malam",
+      "mulai": 12.4,
+      "selesai": 12.56
+    },
+    {
+      "kata": "itu,",
+      "mulai": 12.64,
+      "selesai": 13.12
+    },
+    {
+      "kata": "bom",
+      "mulai": 13.2,
+      "selesai": 13.36
+    },
+    {
+      "kata": "meledak",
+      "mulai": 13.44,
+      "selesai": 13.92
+    },
+    {
+      "kata": "di",
+      "mulai": 13.96,
+      "selesai": 14.0
+    },
+    {
+      "kata": "jalan",
+      "mulai": 14.04,
+      "selesai": 14.24
+    },
+    {
+      "kata": "Kuta",
+      "mulai": 14.32,
+      "selesai": 14.56
+    },
+    {
+      "kata": "yang",
+      "mulai": 14.64,
+      "selesai": 14.72
+    },
+    {
+      "kata": "penuh",
+      "mulai": 14.8,
+      "selesai": 15.04
+    },
+    {
+      "kata": "turis.",
+      "mulai": 15.12,
+      "selesai": 15.72
+    },
+    {
+      "kata": "Dua",
+      "mulai": 15.92,
+      "selesai": 16.08
+    },
+    {
+      "kata": "ratus",
+      "mulai": 16.16,
+      "selesai": 16.32
+    },
+    {
+      "kata": "lebih",
+      "mulai": 16.4,
+      "selesai": 16.64
+    },
+    {
+      "kata": "orang",
+      "mulai": 16.8,
+      "selesai": 17.04
+    },
+    {
+      "kata": "tewas.",
+      "mulai": 17.2,
+      "selesai": 18.0
+    },
+    {
+      "kata": "Sejak",
+      "mulai": 18.73,
+      "selesai": 19.05
+    },
+    {
+      "kata": "itu,",
+      "mulai": 19.21,
+      "selesai": 19.53
+    },
+    {
+      "kata": "hotel-hotel",
+      "mulai": 19.69,
+      "selesai": 20.09
+    },
+    {
+      "kata": "mewah",
+      "mulai": 20.17,
+      "selesai": 20.49
+    },
+    {
+      "kata": "memasang",
+      "mulai": 20.61,
+      "selesai": 20.97
+    },
+    {
+      "kata": "metal",
+      "mulai": 21.05,
+      "selesai": 21.29
+    },
+    {
+      "kata": "detektor.",
+      "mulai": 21.37,
+      "selesai": 22.17
+    },
+    {
+      "kata": "Salah",
+      "mulai": 22.25,
+      "selesai": 22.41
+    },
+    {
+      "kata": "satunya",
+      "mulai": 22.49,
+      "selesai": 22.89
+    },
+    {
+      "kata": "Jei",
+      "mulai": 23.05,
+      "selesai": 23.21
+    },
+    {
+      "kata": "Dabelyu",
+      "mulai": 23.29,
+      "selesai": 23.61
+    },
+    {
+      "kata": "Meriot",
+      "mulai": 23.69,
+      "selesai": 24.01
+    },
+    {
+      "kata": "Jakarta,",
+      "mulai": 24.09,
+      "selesai": 24.89
+    },
+    {
+      "kata": "hotel",
+      "mulai": 25.09,
+      "selesai": 25.29
+    },
+    {
+      "kata": "yang",
+      "mulai": 25.33,
+      "selesai": 25.37
+    },
+    {
+      "kata": "dijaga",
+      "mulai": 25.45,
+      "selesai": 25.85
+    },
+    {
+      "kata": "paling",
+      "mulai": 25.93,
+      "selesai": 26.25
+    },
+    {
+      "kata": "ketat",
+      "mulai": 26.37,
+      "selesai": 26.57
+    },
+    {
+      "kata": "di",
+      "mulai": 26.65,
+      "selesai": 26.73
+    },
+    {
+      "kata": "kota.",
+      "mulai": 26.77,
+      "selesai": 27.45
+    },
+    {
+      "kata": "Setiap",
+      "mulai": 27.57,
+      "selesai": 27.85
+    },
+    {
+      "kata": "pintunya",
+      "mulai": 27.903,
+      "selesai": 28.41
+    },
+    {
+      "kata": "ada",
+      "mulai": 28.57,
+      "selesai": 28.73
+    },
+    {
+      "kata": "metal",
+      "mulai": 28.85,
+      "selesai": 28.97
+    },
+    {
+      "kata": "detektor.",
+      "mulai": 29.05,
+      "selesai": 29.85
+    },
+    {
+      "kata": "Mobil",
+      "mulai": 29.89,
+      "selesai": 30.25
+    },
+    {
+      "kata": "pun",
+      "mulai": 30.33,
+      "selesai": 30.41
+    },
+    {
+      "kata": "diperiksa.",
+      "mulai": 30.49,
+      "selesai": 31.29
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 31.423,
+      "selesai": 31.69
+    },
+    {
+      "kata": "mobil",
+      "mulai": 31.85,
+      "selesai": 32.17
+    },
+    {
+      "kata": "masih",
+      "mulai": 32.25,
+      "selesai": 32.49
+    },
+    {
+      "kata": "boleh",
+      "mulai": 32.61,
+      "selesai": 32.77
+    },
+    {
+      "kata": "melaju",
+      "mulai": 32.81,
+      "selesai": 33.21
+    },
+    {
+      "kata": "sampai",
+      "mulai": 33.33,
+      "selesai": 33.53
+    },
+    {
+      "kata": "depan",
+      "mulai": 33.61,
+      "selesai": 33.77
+    },
+    {
+      "kata": "lobi.",
+      "mulai": 33.85,
+      "selesai": 34.65
+    },
+    {
+      "kata": "Agustus",
+      "mulai": 34.73,
+      "selesai": 35.13
+    },
+    {
+      "kata": "2003,",
+      "mulai": 35.17,
+      "selesai": 36.09
+    },
+    {
+      "kata": "siang",
+      "mulai": 36.13,
+      "selesai": 36.33
+    },
+    {
+      "kata": "hari,",
+      "mulai": 36.49,
+      "selesai": 36.97
+    },
+    {
+      "kata": "sebuah",
+      "mulai": 37.05,
+      "selesai": 37.29
+    },
+    {
+      "kata": "mobil",
+      "mulai": 37.37,
+      "selesai": 37.69
+    },
+    {
+      "kata": "masuk",
+      "mulai": 37.77,
+      "selesai": 38.09
+    },
+    {
+      "kata": "lewat",
+      "mulai": 38.17,
+      "selesai": 38.33
+    },
+    {
+      "kata": "jalur",
+      "mulai": 38.41,
+      "selesai": 38.57
+    },
+    {
+      "kata": "taksi…",
+      "mulai": 38.65,
+      "selesai": 39.29
+    },
+    {
+      "kata": "dan",
+      "mulai": 39.37,
+      "selesai": 39.45
+    },
+    {
+      "kata": "meledak",
+      "mulai": 39.49,
+      "selesai": 40.01
+    },
+    {
+      "kata": "di",
+      "mulai": 40.05,
+      "selesai": 40.09
+    },
+    {
+      "kata": "depan",
+      "mulai": 40.17,
+      "selesai": 40.33
+    },
+    {
+      "kata": "lobi.",
+      "mulai": 40.45,
+      "selesai": 41.05
+    },
+    {
+      "kata": "Karena",
+      "mulai": 41.71,
+      "selesai": 41.87
+    },
+    {
+      "kata": "itu,",
+      "mulai": 42.03,
+      "selesai": 42.43
+    },
+    {
+      "kata": "mobil",
+      "mulai": 42.537,
+      "selesai": 42.75
+    },
+    {
+      "kata": "tidak",
+      "mulai": 42.83,
+      "selesai": 43.07
+    },
+    {
+      "kata": "boleh",
+      "mulai": 43.15,
+      "selesai": 43.39
+    },
+    {
+      "kata": "lagi",
+      "mulai": 43.47,
+      "selesai": 43.63
+    },
+    {
+      "kata": "berhenti",
+      "mulai": 43.71,
+      "selesai": 44.03
+    },
+    {
+      "kata": "di",
+      "mulai": 44.07,
+      "selesai": 44.11
+    },
+    {
+      "kata": "depan",
+      "mulai": 44.19,
+      "selesai": 44.35
+    },
+    {
+      "kata": "lobi.",
+      "mulai": 44.43,
+      "selesai": 45.07
+    },
+    {
+      "kata": "Tamu",
+      "mulai": 45.15,
+      "selesai": 45.31
+    },
+    {
+      "kata": "turun",
+      "mulai": 45.39,
+      "selesai": 45.55
+    },
+    {
+      "kata": "di",
+      "mulai": 45.63,
+      "selesai": 45.71
+    },
+    {
+      "kata": "jalan,",
+      "mulai": 45.79,
+      "selesai": 46.27
+    },
+    {
+      "kata": "lalu",
+      "mulai": 46.31,
+      "selesai": 46.51
+    },
+    {
+      "kata": "berjalan",
+      "mulai": 46.63,
+      "selesai": 46.99
+    },
+    {
+      "kata": "lewat",
+      "mulai": 47.07,
+      "selesai": 47.23
+    },
+    {
+      "kata": "detektor.",
+      "mulai": 47.31,
+      "selesai": 48.11
+    },
+    {
+      "kata": "Mal",
+      "mulai": 48.23,
+      "selesai": 48.35
+    },
+    {
+      "kata": "dan",
+      "mulai": 48.43,
+      "selesai": 48.51
+    },
+    {
+      "kata": "kantor",
+      "mulai": 48.59,
+      "selesai": 48.99
+    },
+    {
+      "kata": "ikut",
+      "mulai": 49.07,
+      "selesai": 49.39
+    },
+    {
+      "kata": "memeriksa",
+      "mulai": 49.47,
+      "selesai": 49.79
+    },
+    {
+      "kata": "setiap",
+      "mulai": 49.87,
+      "selesai": 50.27
+    },
+    {
+      "kata": "mobil.",
+      "mulai": 50.31,
+      "selesai": 51.07
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 51.203,
+      "selesai": 51.47
+    },
+    {
+      "kata": "Juli",
+      "mulai": 51.71,
+      "selesai": 51.95
+    },
+    {
+      "kata": "2009,",
+      "mulai": 51.99,
+      "selesai": 52.91
+    },
+    {
+      "kata": "pelakunya",
+      "mulai": 52.95,
+      "selesai": 53.39
+    },
+    {
+      "kata": "mengganti",
+      "mulai": 53.47,
+      "selesai": 53.87
+    },
+    {
+      "kata": "cara.",
+      "mulai": 53.95,
+      "selesai": 54.59
+    },
+    {
+      "kata": "Mereka",
+      "mulai": 54.63,
+      "selesai": 54.91
+    },
+    {
+      "kata": "datang",
+      "mulai": 54.99,
+      "selesai": 55.31
+    },
+    {
+      "kata": "sebagai",
+      "mulai": 55.39,
+      "selesai": 55.71
+    },
+    {
+      "kata": "tamu,",
+      "mulai": 55.817,
+      "selesai": 56.35
+    },
+    {
+      "kata": "menginap,",
+      "mulai": 56.403,
+      "selesai": 57.07
+    },
+    {
+      "kata": "dan",
+      "mulai": 57.15,
+      "selesai": 57.23
+    },
+    {
+      "kata": "bahan",
+      "mulai": 57.27,
+      "selesai": 57.47
+    },
+    {
+      "kata": "bomnya",
+      "mulai": 57.55,
+      "selesai": 57.87
+    },
+    {
+      "kata": "diselundupkan",
+      "mulai": 57.95,
+      "selesai": 58.59
+    },
+    {
+      "kata": "lewat",
+      "mulai": 58.63,
+      "selesai": 58.83
+    },
+    {
+      "kata": "pintu",
+      "mulai": 58.91,
+      "selesai": 59.15
+    },
+    {
+      "kata": "karyawan.",
+      "mulai": 59.19,
+      "selesai": 60.03
+    },
+    {
+      "kata": "Makanya",
+      "mulai": 60.07,
+      "selesai": 60.59
+    },
+    {
+      "kata": "sejak",
+      "mulai": 60.67,
+      "selesai": 60.91
+    },
+    {
+      "kata": "itu,",
+      "mulai": 60.99,
+      "selesai": 61.39
+    },
+    {
+      "kata": "tasmu",
+      "mulai": 61.43,
+      "selesai": 61.87
+    },
+    {
+      "kata": "ikut",
+      "mulai": 61.95,
+      "selesai": 62.19
+    },
+    {
+      "kata": "diperiksa.",
+      "mulai": 62.23,
+      "selesai": 63.07
+    },
+    {
+      "kata": "Masuk",
+      "mulai": 63.19,
+      "selesai": 63.39
+    },
+    {
+      "kata": "eks-rei",
+      "mulai": 63.47,
+      "selesai": 63.87
+    },
+    {
+      "kata": "seperti",
+      "mulai": 63.95,
+      "selesai": 64.19
+    },
+    {
+      "kata": "di",
+      "mulai": 64.23,
+      "selesai": 64.27
+    },
+    {
+      "kata": "bandara,",
+      "mulai": 64.35,
+      "selesai": 65.07
+    },
+    {
+      "kata": "atau",
+      "mulai": 65.19,
+      "selesai": 65.39
+    },
+    {
+      "kata": "dibuka",
+      "mulai": 65.443,
+      "selesai": 65.87
+    },
+    {
+      "kata": "satu",
+      "mulai": 65.95,
+      "selesai": 66.19
+    },
+    {
+      "kata": "per",
+      "mulai": 66.27,
+      "selesai": 66.35
+    },
+    {
+      "kata": "satu.",
+      "mulai": 66.43,
+      "selesai": 67.07
+    },
+    {
+      "kata": "Jadi",
+      "mulai": 67.15,
+      "selesai": 67.35
+    },
+    {
+      "kata": "satpam",
+      "mulai": 67.47,
+      "selesai": 67.67
+    },
+    {
+      "kata": "itu",
+      "mulai": 67.75,
+      "selesai": 67.99
+    },
+    {
+      "kata": "tidak",
+      "mulai": 68.07,
+      "selesai": 68.23
+    },
+    {
+      "kata": "sedang",
+      "mulai": 68.35,
+      "selesai": 68.55
+    },
+    {
+      "kata": "mencurigaimu.",
+      "mulai": 68.59,
+      "selesai": 69.75
+    },
+    {
+      "kata": "Setiap",
+      "mulai": 69.83,
+      "selesai": 70.07
+    },
+    {
+      "kata": "kali",
+      "mulai": 70.15,
+      "selesai": 70.31
+    },
+    {
+      "kata": "tasmu",
+      "mulai": 70.35,
+      "selesai": 70.63
+    },
+    {
+      "kata": "dibuka",
+      "mulai": 70.683,
+      "selesai": 71.03
+    },
+    {
+      "kata": "di",
+      "mulai": 71.07,
+      "selesai": 71.11
+    },
+    {
+      "kata": "pintu",
+      "mulai": 71.19,
+      "selesai": 71.39
+    },
+    {
+      "kata": "mal,",
+      "mulai": 71.43,
+      "selesai": 71.91
+    },
+    {
+      "kata": "dia",
+      "mulai": 71.99,
+      "selesai": 72.07
+    },
+    {
+      "kata": "memastikan",
+      "mulai": 72.15,
+      "selesai": 72.79
+    },
+    {
+      "kata": "bom",
+      "mulai": 72.87,
+      "selesai": 73.03
+    },
+    {
+      "kata": "tidak",
+      "mulai": 73.11,
+      "selesai": 73.35
+    },
+    {
+      "kata": "lolos",
+      "mulai": 73.43,
+      "selesai": 73.67
+    },
+    {
+      "kata": "lagi",
+      "mulai": 73.75,
+      "selesai": 73.99
+    },
+    {
+      "kata": "lewat",
+      "mulai": 74.03,
+      "selesai": 74.23
+    },
+    {
+      "kata": "pintu",
+      "mulai": 74.27,
+      "selesai": 74.47
+    },
+    {
+      "kata": "itu.",
+      "mulai": 74.63,
+      "selesai": 75.03
+    }
+  ]
+}

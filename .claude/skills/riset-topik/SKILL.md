@@ -19,10 +19,10 @@ python3 tools/cek_topik.py "<kueri ID>" "<kueri EN>" -n 12       # bila belum ad
 
 ## 2. Folder video + kerangka
 ```bash
-python3 tools/new_video.py gara-gara panjang <slug> --title "<pertanyaan sekarang>"
-python3 tools/riset_topik.py --kerangka channels/gara-gara/videos/<NNN-slug> --pertanyaan "<…>" --kejadian "<…>" --kode GGxx
+python3 tools/new_video.py gara-gara <panjang|short> <slug> --title "<pertanyaan sekarang>"   # folder otomatis L00N- (panjang) / S00N- (Short), nomor per seri
+python3 tools/riset_topik.py --kerangka channels/gara-gara/videos/<L00N-slug|S00N-slug> --pertanyaan "<…>" --kejadian "<…>" --kode GGxx
 ```
-Tandai baris antrean `✓ videos/<NNN-slug>`.
+Tandai baris antrean `✓ videos/<L00N-slug|S00N-slug>`.
 
 ## 3. Kumpulkan klaim (nomor global)
 **Video panjang** (pemilik 2026-11-13: murni cerita sejarah kejadiannya; "mengubah dunia" hanya syarat memilih topik): kerangka A Latar & tanda-tanda · B Kejadian · C Mekanisme · D Puncak · E Sesudahnya · F Pembanding & bantahan (`riset-fakta.md`).
@@ -44,7 +44,7 @@ Jangan cari dampak ke dunia, sejarah berita, lahirnya ilmu/aturan. Cari 1–2 to
 
 ## 5. Tutup
 ```bash
-python3 tools/riset_topik.py --cek channels/gara-gara/videos/<NNN-slug>     # juga menjalankan cek_sumber.py
+python3 tools/riset_topik.py --cek channels/gara-gara/videos/<L00N-slug|S00N-slug>     # juga menjalankan cek_sumber.py
 ```
 Perbaiki GAGAL. `meta.json`: `status` → `naskah`, isi `topik` (pertanyaan sekarang) dan `kode_topik`. Tandai antrean "riset ✓ <tanggal>".
 Laporan ke pemilik: jumlah klaim (kuat/sedang/lemah), bukti sebab-akibat (klaim nomor berapa), mitos yang dibuang, pertanyaan terbuka yang memblokir, hook, siap ke naskah atau tidak.

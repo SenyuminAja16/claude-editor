@@ -1,0 +1,8 @@
+Selesai: empat PNG **3840 × 2160 (16:9)**. Ejaan sudah diperiksa, ilustrasi asli tetap terjaga.
+
+- [B1.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/B1.png)
+- [B2.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/B2.png)
+- [C1.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/C1.png)
+- [C2.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/C2.png)
+
+Prompt imagegen dan catatan ekspor tersimpan di [teks-prompts.md](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-teks2/teks-prompts.md).

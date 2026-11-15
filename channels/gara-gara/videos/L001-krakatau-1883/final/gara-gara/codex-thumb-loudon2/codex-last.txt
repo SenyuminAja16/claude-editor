@@ -1,0 +1,3 @@
+Selesai. `L1.png`, `L2.png`, dan `L3.png` tersimpan di folder ini sebagai PNG 3840 × 2160 (16:9, diperbesar dengan Lanczos).
+
+Ejaan kedua baris sudah diperiksa dan terbaca pada ukuran thumbnail kecil. Ilustrasi di luar area tulisan dipertahankan dari sumber asli. Prompt imagegen tersimpan di `teks-prompts.md`.

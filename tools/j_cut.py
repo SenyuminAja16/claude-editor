@@ -8,7 +8,7 @@ Suasana tempat baru mulai `lebih_awal` detik SEBELUM gambarnya (fade-in = 0,5 + 
 Jenis transisi sama dengan tools/sambung_latar.py: larut, gelap, putih.
 
 Short (potong keras ganti tempat, tanpa larut/gelap): j_cut(None, potong_keras=POTONG_KERAS) → suasana tempat baru
-masuk 0,3 dtk sebelum potongan, jadi potongannya terasa disengaja (contoh: videos/001-cairan-100-ml/composition/rakit.py).
+masuk 0,3 dtk sebelum potongan, jadi potongannya terasa disengaja (contoh: videos/S001-cairan-100-ml/composition/rakit.py).
 """
 
 POTONG_KERAS = 0.3

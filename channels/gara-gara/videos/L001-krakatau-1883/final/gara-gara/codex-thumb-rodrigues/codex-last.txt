@@ -1,0 +1,5 @@
+Selesai: [thumb-3b.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/002-krakatau-1883/final/gara-gara/codex-thumb-rodrigues/thumb-3b.png), PNG 3840×2160, diperbesar dari keluaran generator.
+
+Kilatan letusan dihapus, tokoh dan pakaian diperbaiki, serta ruang kanan tetap tenang tanpa teks.
+
+Diedit memakai imagegen; [prompt tersimpan](thumb-3b.prompt.txt).

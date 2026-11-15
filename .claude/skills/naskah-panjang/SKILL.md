@@ -5,7 +5,7 @@ description: Tulis atau revisi naskah video panjang channel Gara-Gara (script.id
 
 # Naskah video panjang (Gara-Gara)
 
-Argumen: folder video (mis. `channels/gara-gara/videos/002-krakatau-1883`). Pesan ke pemilik dalam Bahasa Indonesia.
+Argumen: folder video (mis. `channels/gara-gara/videos/L001-krakatau-1883`). Pesan ke pemilik dalam Bahasa Indonesia.
 Pelajaran utama (Krakatau v1, pemilik 2026-11-13): narator terlalu cepat, terlalu sering pindah waktu/tempat, pindah kapal tanpa kalimat penanda,
 lompatan ke masa kini terasa dipotong. Menit 7 v1 (118 kata/mnt, ±18 dtk jeda/mnt, shot ±6 dtk) = acuan "pas".
 

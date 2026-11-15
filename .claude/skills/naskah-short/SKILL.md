@@ -5,7 +5,7 @@ description: Tulis atau revisi naskah Short channel Gara-Gara (script.id.md, tab
 
 # Naskah Short (Gara-Gara)
 
-Argumen: folder video Short (mis. `channels/gara-gara/videos/001-cairan-100-ml`). Pesan ke pemilik dalam Bahasa Indonesia.
+Argumen: folder video Short (mis. `channels/gara-gara/videos/S001-cairan-100-ml`). Pesan ke pemilik dalam Bahasa Indonesia.
 Short = jalur sendiri, rapat, potong keras. **Patokan video panjang (tempo 112–122, profil `Tempo:`, `[Pindah: …]`, kalimat jembatan panjang,
 pertanyaan besar ditahan sampai puncak) TIDAK berlaku di sini.**
 
@@ -25,7 +25,9 @@ Uji: di antara dua mata rantai harus cocok kata "karena itu" / "tapi" / "makanya
 - Tabel beat `| # | Detik | Beat | Narasi | Teks layar / visual | Klaim |`: hook → jawaban → kejadian → pembalik → aturan → jejak → penutup.
   Hanya kolom Narasi yang dibacakan (`tools/narasi.py`). Tabel `## Ucapan TTS` untuk istilah asing/singkatan.
 - **Hook** ≤12 kata, "Kenapa [aturan/kebiasaan], padahal [anggapan penonton]?". **"gara-gara …" ≤10 dtk** (biasanya beat 2).
-- ≤3 angka di luar tahun. 110–150 kata (40–55 dtk). Tanpa sapaan, tanpa CTA, tanpa "part 2".
+- ≤3 angka di luar tahun. 110–190 kata, narasi 40–78 dtk, video **±1 menit 15 detik, lebih sedikit boleh** (pemilik 2026-11-14: batas lunak, "jangan terlalu ketat soal durasi"; lebih dari 1 menit boleh
+  supaya jelas; yang dijaga tempo stabil ±145 kata/mnt seperti Short 001). Jangan memadatkan penjelasan demi durasi. Tanpa sapaan, tanpa CTA, tanpa "part 2".
+- **Suasana:** sesudah momen berat (korban, ledakan) boleh `[hening satu detik]` di kolom visual beat itu; nada TTS sesuai suasana topik.
 - Setiap ganti tempat/waktu terbaca dalam satu detik: tempat disebut di narasi **atau** label tag tanggal · lokasi di shot pertamanya.
 - **Penutup** menjawab hook langsung, bahasa sehari-hari, tanpa kiasan yang harus ditebak (pelajaran Short 001 v5).
   Istilah teknis selalu diberi pembanding akrab ("pemindai 3D, mirip CT scan di rumah sakit").
@@ -36,7 +38,7 @@ Uji: di antara dua mata rantai harus cocok kata "karena itu" / "tapi" / "makanya
 ```bash
 python3 -I tools/narasi.py <folder-video> --cek
 ```
-Harus tanpa ⚠: hook (≤12 kata, pola), "gara-gara" ≤10 dtk, ≤3 angka, 110–150 kata, beat "Lalu/Kemudian", sapaan/CTA, tempo Short
+Harus tanpa ⚠: hook (≤12 kata, pola), "gara-gara" ≤10 dtk, ≤3 angka, 110–190 kata, beat "Lalu/Kemudian", sapaan/CTA, tempo Short
 (`suara.json` → `short.patokan`). Butir yang tidak bisa dicek mesin, periksa sendiri: penutup langsung dimengerti, pembanding istilah,
 satu pembalik, klaim hook tidak ditarik kembali. Revisi → tunjukkan baris lama/baru ke pemilik sebelum TTS (kuota ElevenLabs).
 

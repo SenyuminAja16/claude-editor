@@ -1,9 +1,0 @@
-{
- "name": "002-krakatau-1883",
- "private": true,
- "type": "module",
- "scripts": {
-  "dev": "npx --yes hyperframes@0.9.19 preview",
-  "check": "npx --yes hyperframes@0.9.19 check"
- }
-}

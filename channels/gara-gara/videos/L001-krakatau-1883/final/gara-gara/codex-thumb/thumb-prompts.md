@@ -1,0 +1,72 @@
+# Prompt thumbnail Krakatau 1883
+
+Metode: built-in image_gen. Acuan ref1.jpg–ref4.jpg dipakai untuk gaya dan desain karakter, bukan komposisi. Setiap varian dibuat melalui panggilan terpisah. Target: landscape 16:9, resolusi native tertinggi yang tersedia, tanpa teks.
+
+## Penyempurnaan akhir thumb-2.png
+
+Satu edit lokal memakai built-in image_gen untuk menghapus tanda mirip tulisan pada dinding kabin kapal.
+
+```text
+Use case: precise-object-edit. Edit only the provided finished cartoon 3D eruption thumbnail. On the tiny steamship at lower-right, remove the little dark marks on the orange cabin wall, to the LEFT of the four illuminated square windows. These marks resemble numbers/letters and are forbidden. Make that small cabin wall completely plain, uninterrupted solid orange, retaining the four square windows on its right. No letters, no numbers, no markings, no logos anywhere on the ship or image. Preserve absolutely everything else: all composition, rounded Blender 3D style, immense left eruption, color, lighting, navy upper-right negative space, tiny ship position and scale, and dark quiet bottom-right timestamp safe area. Do not add or move any elements. Output a single full-bleed landscape 16:9 image, highest available native resolution, preferably 3840x2160 PNG.
+```
+
+## Ekspor final
+
+Generator mengembalikan gambar native 1672 × 941 px. Ekspor final dipangkas sangat tipis di tepi menjadi 1664 × 936 px agar rasio tepat 16:9, tanpa pembesaran buatan. Prompt meminta resolusi native tertinggi; ukuran hasil generator adalah batas yang diperoleh pada sesi ini. Seluruh varian diperiksa untuk area teks, area durasi, dan larangan tulisan. Keterbacaan juga ditinjau pada ukuran 160 × 90 px.
+
+
+## thumb-1.png
+
+```text
+Use case: stylized-concept.
+Asset type: final text-free YouTube thumbnail for an Indonesian history video about Krakatau's enormous 1883 eruption.
+Output: one single standalone landscape image, exact 16:9 aspect ratio, request highest available native resolution, preferably 3840x2160 PNG. Full bleed.
+STYLE REFERENCES: The four supplied images ref1.jpg, ref2.jpg, ref3.jpg, ref4.jpg are STYLE AND CHARACTER DESIGN REFERENCES ONLY. Match their Blender-rendered cartoon 3D visual language closely: simple rounded geometry, oversized spherical heads, enormous expressive white eyes with dark pupils, small rounded nose, simple stylized hands, matte surfaces, soft 3D lighting, subtle thin dark contours. Ref4 defines the captain's identity: very large round head, fair warm tan skin, white two-lobed mustache, white/gray sideburns, navy blue peaked captain cap with a single gold band, navy uniform with cream collar. Ref3 defines the simple islanders and period setting; ref1 defines the simplified volcanic landscape. Do not copy any reference composition or reproduce their set dressing. Maintain this simple animation-frame style, not a realistic disaster movie, not a painterly illustration, not a glossy modern animation redesign.
+THUMBNAIL DESIGN: extremely legible at 160x90 pixels, strong silhouette, one primary visual focus, at most 2-3 important scene elements, uncluttered background, clear hierarchy. Rich deep navy night contrasted with vivid eruption orange #FF8A2A and yellow #FFD43B; brighter and more saturated than the reference frames. Any acoustic rings must be subtle translucent volumetric atmospheric refraction/pressure ripples physically within the scene, with soft edges and depth, never drawn graphic circles or diagram overlays.
+ABSOLUTE EXCLUSIONS: no text of any kind, no letters, no numbers, no lettering on the ship or clothing, no logos, no watermarks, no symbols, no captions, no inset images, no split screen, no panel borders, no arrows, no annotation circles, no graphical border. Do not render the video title or any distance as text.
+DURATION SAFE AREA: bottom-right rectangle covering approximately x=80-100% and y=85-100% must remain dark, low-detail, and quiet, with no essential face, hand, boat, or other important feature there.
+
+VARIANT 1 — CAPTAIN CLOSE-UP, EMOTION.
+Scene: nighttime sea at Lampung Bay, 27 August 1883, a very distant erupting Krakatau on the left horizon.
+Composition: the captain is the single overwhelmingly dominant subject, chest-up on the RIGHT third; his oversized round head and cap occupy much of the right half, eyes remain entirely inside the frame. A three-quarter view of his face turning LEFT toward the eruption, not a rear view and not a full side profile; both expressive eyes are visible. One hand is pressed against his visible ear, elbow cropped low. Eyes widened with restrained amazement and dread, eyebrows lifted, mouth just slightly open below his white mustache; no grotesque scream. His cheek, eyes, and hand are bright and readable, with strong orange light from the LEFT and an orange rim along the face and cap, plus gentle fill so the face is never a dark silhouette. Dark navy uniform.
+Secondary element: a SMALL, distant erupting volcanic island on the left horizon around x=25-35%, y=65-72%, bright orange-yellow vertical fire column and compact dark rounded smoke, with two very faint atmospheric shockwave arcs spreading near the horizon. Keep this eruption distinctly smaller than the captain's head. A restrained orange reflection on dark ocean.
+TEXT RESERVATION: upper-left third, approximately x=5-45%, y=5-38%, remains smooth dark navy empty sky, no smoke, arcs, stars, or other details intruding into it. Keep the bottom-right duration area as quiet dark uniform/shadow without important features. Two important elements only: captain and distant eruption. No extra ship rail, lantern, crates, or foreground props.
+```
+
+## thumb-2.png
+
+```text
+Use case: stylized-concept.
+Asset type: final text-free YouTube thumbnail for an Indonesian history video about Krakatau's enormous 1883 eruption.
+Output: one single standalone landscape image, exact 16:9 aspect ratio, request highest available native resolution, preferably 3840x2160 PNG. Full bleed.
+STYLE REFERENCES: The four supplied images ref1.jpg, ref2.jpg, ref3.jpg, ref4.jpg are STYLE AND CHARACTER DESIGN REFERENCES ONLY. Match their Blender-rendered cartoon 3D visual language closely: simple rounded geometry, oversized spherical heads, enormous expressive white eyes with dark pupils, small rounded nose, simple stylized hands, matte surfaces, soft 3D lighting, subtle thin dark contours. Ref4 defines the captain's identity: very large round head, fair warm tan skin, white two-lobed mustache, white/gray sideburns, navy blue peaked captain cap with a single gold band, navy uniform with cream collar. Ref3 defines the simple islanders and period setting; ref1 defines the simplified volcanic landscape. Do not copy any reference composition or reproduce their set dressing. Maintain this simple animation-frame style, not a realistic disaster movie, not a painterly illustration, not a glossy modern animation redesign.
+THUMBNAIL DESIGN: extremely legible at 160x90 pixels, strong silhouette, one primary visual focus, at most 2-3 important scene elements, uncluttered background, clear hierarchy. Rich deep navy night contrasted with vivid eruption orange #FF8A2A and yellow #FFD43B; brighter and more saturated than the reference frames. Any acoustic rings must be subtle translucent volumetric atmospheric refraction/pressure ripples physically within the scene, with soft edges and depth, never drawn graphic circles or diagram overlays.
+ABSOLUTE EXCLUSIONS: no text of any kind, no letters, no numbers, no lettering on the ship or clothing, no logos, no watermarks, no symbols, no captions, no inset images, no split screen, no panel borders, no arrows, no annotation circles, no graphical border. Do not render the video title or any distance as text.
+DURATION SAFE AREA: bottom-right rectangle covering approximately x=80-100% and y=85-100% must remain dark, low-detail, and quiet, with no essential face, hand, boat, or other important feature there.
+
+VARIANT 2 — ENORMOUS SCALE, ERUPTION HERO.
+Scene: wide nighttime ocean view, one GIGANTIC erupting Krakatau at LEFT-CENTER, one tiny nineteenth-century black-hulled steamship at LOWER-RIGHT.
+Composition: eruption is the single dominant subject, centered around x=32%, with an immense simplified column of dark rounded volumetric smoke stretching from the low volcanic island around y=72% almost to the top edge, broad at the top and a blazing orange-yellow core down its center. It must feel towering and overwhelmingly larger than the ship. A couple of branching volcanic lightning flashes contained near the column. Strong clean, graphic silhouette made of simple rounded 3D masses, matching ref1's low-complexity Blender geometry, rather than photorealistic turbulent ash texture.
+Steamship: tiny recognizable period steamship, solid black hull, one smokestack, small plain cabin and minimal masts, bow pointing LEFT toward the eruption, no sails, no modern ship features, no writing. About 12-15% of frame width, positioned around x=76%, y=74%, clearly ABOVE the bottom-right timestamp-safe rectangle. Rim-lit with orange at the edge for readability; it functions only as a size cue. No close-up person.
+One enormous faint pressure-wave front expands outward through the atmosphere around the eruption and a low rounded surface disturbance spreads across the sea; these are natural semitransparent atmospheric refractions, never graphic drawn circles. Dark ocean with a broad vivid orange reflected path under the eruption, calm dark water elsewhere. Minimal supporting detail.
+TEXT RESERVATION: upper-right third approximately x=65-96%, y=5-37% is smooth blank deep navy sky. No cloud, lightning, or pressure arc crossing that blank area. Bottom-right duration-safe rectangle stays empty dark ocean. The visual statement is tiny ship versus colossal eruption.
+```
+
+## thumb-3.png
+
+```text
+Use case: stylized-concept.
+Asset type: final text-free YouTube thumbnail for an Indonesian history video about Krakatau's enormous 1883 eruption.
+Output: one single standalone landscape image, exact 16:9 aspect ratio, request highest available native resolution, preferably 3840x2160 PNG. Full bleed.
+STYLE REFERENCES: The four supplied images ref1.jpg, ref2.jpg, ref3.jpg, ref4.jpg are STYLE AND CHARACTER DESIGN REFERENCES ONLY. Match their Blender-rendered cartoon 3D visual language closely: simple rounded geometry, oversized spherical heads, enormous expressive white eyes with dark pupils, small rounded nose, simple stylized hands, matte surfaces, soft 3D lighting, subtle thin dark contours. Ref4 defines the captain's identity: very large round head, fair warm tan skin, white two-lobed mustache, white/gray sideburns, navy blue peaked captain cap with a single gold band, navy uniform with cream collar. Ref3 defines the simple islanders and period setting; ref1 defines the simplified volcanic landscape. Do not copy any reference composition or reproduce their set dressing. Maintain this simple animation-frame style, not a realistic disaster movie, not a painterly illustration, not a glossy modern animation redesign.
+THUMBNAIL DESIGN: extremely legible at 160x90 pixels, strong silhouette, one primary visual focus, at most 2-3 important scene elements, uncluttered background, clear hierarchy. Rich deep navy night contrasted with vivid eruption orange #FF8A2A and yellow #FFD43B; brighter and more saturated than the reference frames. Any acoustic rings must be subtle translucent volumetric atmospheric refraction/pressure ripples physically within the scene, with soft edges and depth, never drawn graphic circles or diagram overlays.
+ABSOLUTE EXCLUSIONS: no text of any kind, no letters, no numbers, no lettering on the ship or clothing, no logos, no watermarks, no symbols, no captions, no inset images, no split screen, no panel borders, no arrows, no annotation circles, no graphical border. Do not render the video title or any distance as text.
+DURATION SAFE AREA: bottom-right rectangle covering approximately x=80-100% and y=85-100% must remain dark, low-detail, and quiet, with no essential face, hand, boat, or other important feature there.
+
+VARIANT 3 — SOUND ARRIVES AT A DISTANT ISLAND.
+Scene: quiet small tropical island beach at night just before dawn, deep navy sky and calm dark blue sea. A very remote eruption is only a TINY orange flicker on the far RIGHT horizon, never a large nearby volcano.
+Composition: two simple adult islanders form ONE tight grouped foreground focal silhouette in the LEFT third, close together and large enough for their expressions to read on a phone. Waist-up or thigh-up, one slightly behind the other, both oversized round-headed cartoon characters matching ref3 and ref4's shape language, warm tan/brown skin, enormous white eyes. Simple late-nineteenth-century island clothing, cream plain shirts and dark plain sarong/wrap, no ornaments or lettering. They are island residents, NOT captains; no captain hats, no white mustaches required. Both turn their heads toward the RIGHT horizon, but show three-quarter faces with clearly visible startled eyes. Each presses their hands over their ears; believable simple hand poses, clearly startled but no huge scream. Their visible faces remain light and readable against the dark sky, lit softly by cool predawn light with a restrained warm edge. One character slightly larger and in front to create clear hierarchy.
+Distance storytelling: the orange flash at far right around x=89%, y=65% is extremely small, around 1-2% of frame width, with no visible detailed volcanic mountain. Two or three very broad, faint curved pressure-wave fronts travel low across sea and air from that distant right horizon toward the islanders on the left. Soft translucent atmospheric distortions with gentle pale-blue highlights and slight warm edges, integrated in depth, NOT solid neon rings or overlaid graphic circles. Keep their arcs concentrated in the lower-middle portion of the image beneath y=47%, so they do not invade the text zone. Quiet sand edge only at the bottom-left; uncomplicated ocean backdrop, no palm tree, no huts, no ships, no additional props.
+TEXT RESERVATION: upper-right third approximately x=61-96%, y=5-38% stays completely smooth dark navy empty sky. Bottom-right duration-safe rectangle stays empty low-detail dark ocean. Main focus is the two islanders' grouped shocked reaction; the tiny flash and low faint wavefronts communicate immense distance.
+```
+

@@ -1,0 +1,107 @@
+{
+ "video": "renders/satpam-mal-v1.mp4",
+ "result": "PASS",
+ "checks": [
+  {
+   "status": "OK",
+   "check": "resolution",
+   "detail": "1080x1920"
+  },
+  {
+   "status": "OK",
+   "check": "video codec",
+   "detail": "h264"
+  },
+  {
+   "status": "OK",
+   "check": "pixel format",
+   "detail": "yuv420p"
+  },
+  {
+   "status": "OK",
+   "check": "fps",
+   "detail": "24"
+  },
+  {
+   "status": "OK",
+   "check": "constant fps",
+   "detail": "r=24 avg=24.000"
+  },
+  {
+   "status": "WARN",
+   "check": "keyframe gap",
+   "detail": "max 5.38s (23 keyframes)"
+  },
+  {
+   "status": "OK",
+   "check": "audio codec",
+   "detail": "aac"
+  },
+  {
+   "status": "OK",
+   "check": "sample rate",
+   "detail": "48000"
+  },
+  {
+   "status": "OK",
+   "check": "channels",
+   "detail": "2"
+  },
+  {
+   "status": "OK",
+   "check": "duration",
+   "detail": "77.60s (limit 3-120s; >90 s may not post as a Facebook Reel via API)"
+  },
+  {
+   "status": "WARN",
+   "check": "shorts length",
+   "detail": "77.6s (target 45-60 s, hard 60 s; channels/gara-gara/series/shorts.md)"
+  },
+  {
+   "status": "OK",
+   "check": "visual tempo",
+   "detail": "4.3 changes/10 s (target >= 2; high performers 2.0-3.2, 001 Finlandia 0.1)"
+  },
+  {
+   "status": "WARN",
+   "check": "longest still",
+   "detail": "7.8s from 69.8s (max 5 s)"
+  },
+  {
+   "status": "OK",
+   "check": "faststart",
+   "detail": "moov before mdat"
+  },
+  {
+   "status": "OK",
+   "check": "loudness",
+   "detail": "-14.0 LUFS (target -14)"
+  },
+  {
+   "status": "OK",
+   "check": "true peak",
+   "detail": "-1.5 dBTP (max -1)"
+  },
+  {
+   "status": "OK",
+   "check": "loudness range",
+   "detail": "3.6 LU"
+  },
+  {
+   "status": "OK",
+   "check": "silence",
+   "detail": "none"
+  },
+  {
+   "status": "OK",
+   "check": "loud spikes",
+   "detail": "none"
+  },
+  {
+   "status": "OK",
+   "check": "black frames",
+   "detail": "none"
+  }
+ ],
+ "sheet": "renders/satpam-mal-v1.qa.png"
+}

@@ -1,0 +1,7 @@
+Tersimpan di folder ini, dibuat dengan imagegen tanpa teks atau logo:
+
+- [short-1.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/short-1.png) — penumpang terkejut.
+- [short-2.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/short-2.png) — botol sinar-X.
+- [thumb-prompts.md](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/001-cairan-100-ml/final/gara-gara/codex-thumb/thumb-prompts.md) — seluruh prompt akhir.
+
+Resolusi native keduanya **941 × 1672**, mendekati 9:16; generator tidak menghasilkan ukuran 4K yang diminta.

@@ -1,0 +1,2 @@
+{"mulai": "2026-11-15T09:10:12", "selesai": "2026-11-15T09:36:01", "label": "S002 produksi set A–D (s64 1080x1920)", "sesi": "gg", "gpu": "G4", "durasi_dtk": 1549, "saldo_awal": 418.34, "saldo_akhir": 414.73, "cu_saldo": 3.61, "cu_perkiraan": 3.99, "laju_maks": 10.05, "sampel": 7}
+{"mulai": "2026-11-15T10:29:03", "selesai": "2026-11-15T10:50:03", "label": "S002 v2: perbaikan tabrakan, set A–D (s64 1080x1920)", "sesi": "gg", "gpu": "G4", "durasi_dtk": 1259, "saldo_awal": 411.93, "saldo_akhir": 407.71, "cu_saldo": 4.22, "cu_perkiraan": 3.9, "laju_maks": 20.1, "sampel": 5}
