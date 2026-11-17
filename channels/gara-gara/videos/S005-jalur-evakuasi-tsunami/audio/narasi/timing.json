@@ -1,0 +1,1014 @@
+{
+  "suara": "Finn",
+  "model": "eleven_v4",
+  "jeda_dtk": {
+    "paragraf": 0.3,
+    "adegan": 0.4,
+    "bagian": 0.4,
+    "kalimat": 0.6,
+    "catatan_kalimat": "2026-11-16 (pemilik, S004 \"kok jadi makin cepat\"): jeda minimal antar-kalimat 0,6 dtk di dalam beat (sebelumnya tanpa; Finn kadang menyambung kalimat terlalu rapat). Dipasang sesudah TTS dari raw, tanpa kuota."
+  },
+  "durasi": 79.59,
+  "adegan": [
+    {
+      "bagian": "1",
+      "adegan": 1,
+      "visual": "Pantai Indonesia siang cerah, laut tenang, pohon kelapa. Close-up rambu hijau bergambar orang berlari menjauhi ombak dengan panah; Kamu (tokoh Short 001–004) menoleh ke rambu itu sambil memegang es kelapa. Teks besar jingga di atas: *kok ada rambu ini?*",
+      "teks": "Kenapa di pantai ada rambu jalur evakuasi tsunami, padahal lautnya tenang-tenang saja?",
+      "mulai": 0.081,
+      "selesai": 5.241,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 2,
+      "visual": "Tag **ACEH · 26 DES 2004**. Pesisir Aceh pagi hari dari jauh: perahu nelayan di pasir, rumah-rumah, menara masjid; tenang. Tanpa gelombang. Kata kunci jingga: *tanpa satu pun peringatan*",
+      "teks": "Gara-gara satu pagi di Desember 2004. Tsunami datang ke Aceh… tanpa satu pun peringatan.",
+      "mulai": 5.601,
+      "selesai": 12.481,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 3,
+      "visual": "Meja diorama: peta Samudra Hindia dari kertas; titik gempa di barat Sumatra berdenyut, lingkaran gelombang merambat pelan di atas peta, menyentuh Aceh lebih dulu, lalu Thailand, Sri Lanka, India (jam kecil di sudut berputar). **Tanpa gambar gelombang menghantam orang.** Lalu pantai kosong sesudahnya: sandal dan perahu terbalik di pasir, laut sudah tenang. [hening satu detik] Kata kunci jingga: *dua puluh menit*, *dua ratus ribu orang*",
+      "teks": "Gempa besar mengguncang dasar laut di barat Sumatra. Sekitar dua puluh menit kemudian, gelombang pertama sampai di pesisir Aceh. Berjam-jam sesudahnya, gelombang yang sama sampai di Thailand, Sri Lanka, dan India. Lebih dari dua ratus ribu orang meninggal.",
+      "mulai": 12.561,
+      "selesai": 28.508,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 4,
+      "visual": "Tag **HAWAII · 26 DES 2004**. Ruang pemantau malam hari: layar seismograf dengan garis melonjak, petugas dari belakang memegang gagang telepon, buku telepon terbuka dengan halaman kosong. Di diorama: garis dari Hawaii ke Samudra Hindia putus di tengah. Lalu TV kecil di sudut ruangan menyala (layar berita tanpa gambar korban, hanya peta). Kata kunci jingga: *bukan tidak ketahuan*, *tidak punya jalur*, *dari berita*",
+      "teks": "Tapi gempanya bukan tidak ketahuan. Di Hawaii, pusat peringatan tsunami Pasifik mencatat gempa itu. Masalahnya, Samudra Hindia tidak punya sistem peringatan. Mereka tidak punya jalur resmi untuk memberi tahu siapa pun. Mereka baru tahu dahsyatnya gelombang itu… dari berita.",
+      "mulai": 28.854,
+      "selesai": 45.248,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 5,
+      "visual": "Tag **2005**. Diorama yang sama: pelampung dan stasiun kecil muncul satu per satu di peta Samudra Hindia, garis-garis menyambung ke semua pantai. Tag **JAKARTA · 2008**: ruang pemantau BMKG (tanpa logo asli), layar peta Indonesia dengan titik-titik sensor; jam hitung mundur pendek. Kata kunci jingga: *sistem peringatan bersama*, *kurang dari tiga menit*",
+      "teks": "Karena itu, tahun berikutnya, negara-negara di Samudra Hindia membangun sistem peringatan bersama, lewat UNESCO. Indonesia membangun sistemnya sendiri, diresmikan tahun 2008. Sekarang, peringatan tsunami bisa keluar kurang dari tiga menit sesudah gempa.",
+      "mulai": 45.274,
+      "selesai": 60.531,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 6,
+      "visual": "Kembali ke pantai shot 1: menara sirine di tepi pantai berbunyi saat uji (kalender dinding warung menunjukkan tanggal 26), warga di warung tetap tenang; rambu hijau di depan. Kata kunci jingga: *jawaban untuk pagi itu*",
+      "teks": "Makanya, setiap kali kamu melihat rambu hijau itu di pantai, atau mendengar sirine diuji, itu jawaban untuk pagi itu.",
+      "mulai": 60.571,
+      "selesai": 67.651,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 7,
+      "visual": "Kamu mengikuti arah panah rambu dengan matanya: jalan menanjak ke bukit dengan rambu \"titik kumpul\" di atas. Lalu tahan: rambu hijau dan bukit. Kata kunci jingga: *harus lari ke mana*, *jangan tunggu sirine*",
+      "teks": "Jadi rambu itu bukan karena lautnya berbahaya setiap hari. Rambu itu ada supaya kamu sudah tahu harus lari ke mana. Dan kalau gempanya kuat dan lama, jangan tunggu sirine. Langsung ke tempat tinggi.",
+      "mulai": 67.691,
+      "selesai": 79.671,
+      "jeda_sesudah": "bagian"
+    }
+  ],
+  "kata": [
+    {
+      "kata": "Kenapa",
+      "mulai": 0.081,
+      "selesai": 0.401
+    },
+    {
+      "kata": "di",
+      "mulai": 0.481,
+      "selesai": 0.561
+    },
+    {
+      "kata": "pantai",
+      "mulai": 0.601,
+      "selesai": 1.041
+    },
+    {
+      "kata": "ada",
+      "mulai": 1.121,
+      "selesai": 1.201
+    },
+    {
+      "kata": "rambu",
+      "mulai": 1.281,
+      "selesai": 1.521
+    },
+    {
+      "kata": "jalur",
+      "mulai": 1.601,
+      "selesai": 1.841
+    },
+    {
+      "kata": "evakuasi",
+      "mulai": 1.921,
+      "selesai": 2.401
+    },
+    {
+      "kata": "tsunami,",
+      "mulai": 2.441,
+      "selesai": 3.161
+    },
+    {
+      "kata": "padahal",
+      "mulai": 3.361,
+      "selesai": 3.681
+    },
+    {
+      "kata": "lautnya",
+      "mulai": 3.721,
+      "selesai": 4.001
+    },
+    {
+      "kata": "tenang-tenang",
+      "mulai": 4.081,
+      "selesai": 4.481
+    },
+    {
+      "kata": "saja?",
+      "mulai": 4.561,
+      "selesai": 5.241
+    },
+    {
+      "kata": "Gara-gara",
+      "mulai": 5.601,
+      "selesai": 6.081
+    },
+    {
+      "kata": "satu",
+      "mulai": 6.121,
+      "selesai": 6.401
+    },
+    {
+      "kata": "pagi",
+      "mulai": 6.561,
+      "selesai": 6.881
+    },
+    {
+      "kata": "di",
+      "mulai": 6.961,
+      "selesai": 7.041
+    },
+    {
+      "kata": "Desember",
+      "mulai": 7.161,
+      "selesai": 7.521
+    },
+    {
+      "kata": "2004.",
+      "mulai": 7.601,
+      "selesai": 8.841
+    },
+    {
+      "kata": "Tsunami",
+      "mulai": 8.881,
+      "selesai": 9.201
+    },
+    {
+      "kata": "datang",
+      "mulai": 9.361,
+      "selesai": 9.681
+    },
+    {
+      "kata": "ke",
+      "mulai": 9.761,
+      "selesai": 9.801
+    },
+    {
+      "kata": "Aceh…",
+      "mulai": 9.841,
+      "selesai": 10.588
+    },
+    {
+      "kata": "tanpa",
+      "mulai": 10.694,
+      "selesai": 10.961
+    },
+    {
+      "kata": "satu",
+      "mulai": 11.001,
+      "selesai": 11.281
+    },
+    {
+      "kata": "pun",
+      "mulai": 11.361,
+      "selesai": 11.441
+    },
+    {
+      "kata": "peringatan.",
+      "mulai": 11.561,
+      "selesai": 12.481
+    },
+    {
+      "kata": "Gempa",
+      "mulai": 12.561,
+      "selesai": 12.761
+    },
+    {
+      "kata": "besar",
+      "mulai": 12.801,
+      "selesai": 13.121
+    },
+    {
+      "kata": "mengguncang",
+      "mulai": 13.161,
+      "selesai": 13.681
+    },
+    {
+      "kata": "dasar",
+      "mulai": 13.761,
+      "selesai": 14.001
+    },
+    {
+      "kata": "laut",
+      "mulai": 14.081,
+      "selesai": 14.241
+    },
+    {
+      "kata": "di",
+      "mulai": 14.321,
+      "selesai": 14.401
+    },
+    {
+      "kata": "barat",
+      "mulai": 14.481,
+      "selesai": 14.721
+    },
+    {
+      "kata": "Sumatra.",
+      "mulai": 14.841,
+      "selesai": 15.601
+    },
+    {
+      "kata": "Sekitar",
+      "mulai": 15.801,
+      "selesai": 16.161
+    },
+    {
+      "kata": "dua",
+      "mulai": 16.241,
+      "selesai": 16.401
+    },
+    {
+      "kata": "puluh",
+      "mulai": 16.481,
+      "selesai": 16.561
+    },
+    {
+      "kata": "menit",
+      "mulai": 16.641,
+      "selesai": 16.801
+    },
+    {
+      "kata": "kemudian,",
+      "mulai": 16.841,
+      "selesai": 17.654
+    },
+    {
+      "kata": "gelombang",
+      "mulai": 17.708,
+      "selesai": 18.001
+    },
+    {
+      "kata": "pertama",
+      "mulai": 18.121,
+      "selesai": 18.481
+    },
+    {
+      "kata": "sampai",
+      "mulai": 18.641,
+      "selesai": 18.881
+    },
+    {
+      "kata": "di",
+      "mulai": 18.921,
+      "selesai": 18.961
+    },
+    {
+      "kata": "pesisir",
+      "mulai": 19.001,
+      "selesai": 19.361
+    },
+    {
+      "kata": "Aceh.",
+      "mulai": 19.481,
+      "selesai": 20.121
+    },
+    {
+      "kata": "Berjam-jam",
+      "mulai": 20.261,
+      "selesai": 20.981
+    },
+    {
+      "kata": "sesudahnya,",
+      "mulai": 21.061,
+      "selesai": 21.821
+    },
+    {
+      "kata": "gelombang",
+      "mulai": 21.861,
+      "selesai": 22.181
+    },
+    {
+      "kata": "yang",
+      "mulai": 22.301,
+      "selesai": 22.421
+    },
+    {
+      "kata": "sama",
+      "mulai": 22.461,
+      "selesai": 22.821
+    },
+    {
+      "kata": "sampai",
+      "mulai": 22.941,
+      "selesai": 23.141
+    },
+    {
+      "kata": "di",
+      "mulai": 23.221,
+      "selesai": 23.301
+    },
+    {
+      "kata": "Thailand,",
+      "mulai": 23.341,
+      "selesai": 23.981
+    },
+    {
+      "kata": "Sri",
+      "mulai": 24.021,
+      "selesai": 24.101
+    },
+    {
+      "kata": "Lanka,",
+      "mulai": 24.181,
+      "selesai": 24.741
+    },
+    {
+      "kata": "dan",
+      "mulai": 24.821,
+      "selesai": 24.901
+    },
+    {
+      "kata": "India.",
+      "mulai": 25.341,
+      "selesai": 25.821
+    },
+    {
+      "kata": "Lebih",
+      "mulai": 25.921,
+      "selesai": 26.241
+    },
+    {
+      "kata": "dari",
+      "mulai": 26.281,
+      "selesai": 26.481
+    },
+    {
+      "kata": "dua",
+      "mulai": 26.561,
+      "selesai": 26.681
+    },
+    {
+      "kata": "ratus",
+      "mulai": 26.721,
+      "selesai": 26.961
+    },
+    {
+      "kata": "ribu",
+      "mulai": 27.041,
+      "selesai": 27.241
+    },
+    {
+      "kata": "orang",
+      "mulai": 27.281,
+      "selesai": 27.441
+    },
+    {
+      "kata": "meninggal.",
+      "mulai": 27.521,
+      "selesai": 28.508
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 28.854,
+      "selesai": 29.041
+    },
+    {
+      "kata": "gempanya",
+      "mulai": 29.121,
+      "selesai": 29.521
+    },
+    {
+      "kata": "bukan",
+      "mulai": 29.601,
+      "selesai": 29.761
+    },
+    {
+      "kata": "tidak",
+      "mulai": 29.801,
+      "selesai": 29.921
+    },
+    {
+      "kata": "ketahuan.",
+      "mulai": 30.001,
+      "selesai": 30.934
+    },
+    {
+      "kata": "Di",
+      "mulai": 31.168,
+      "selesai": 31.221
+    },
+    {
+      "kata": "Hawai,",
+      "mulai": 31.261,
+      "selesai": 31.914
+    },
+    {
+      "kata": "pusat",
+      "mulai": 31.968,
+      "selesai": 32.101
+    },
+    {
+      "kata": "peringatan",
+      "mulai": 32.181,
+      "selesai": 32.501
+    },
+    {
+      "kata": "tsunami",
+      "mulai": 32.541,
+      "selesai": 32.821
+    },
+    {
+      "kata": "Pasifik",
+      "mulai": 32.901,
+      "selesai": 33.301
+    },
+    {
+      "kata": "mencatat",
+      "mulai": 33.408,
+      "selesai": 33.861
+    },
+    {
+      "kata": "gempa",
+      "mulai": 33.901,
+      "selesai": 34.141
+    },
+    {
+      "kata": "itu.",
+      "mulai": 34.181,
+      "selesai": 34.861
+    },
+    {
+      "kata": "Masalahnya,",
+      "mulai": 35.001,
+      "selesai": 35.934
+    },
+    {
+      "kata": "Samudra",
+      "mulai": 35.988,
+      "selesai": 36.281
+    },
+    {
+      "kata": "Hindia",
+      "mulai": 36.321,
+      "selesai": 36.681
+    },
+    {
+      "kata": "tidak",
+      "mulai": 36.761,
+      "selesai": 37.001
+    },
+    {
+      "kata": "punya",
+      "mulai": 37.081,
+      "selesai": 37.241
+    },
+    {
+      "kata": "sistem",
+      "mulai": 37.321,
+      "selesai": 37.561
+    },
+    {
+      "kata": "peringatan.",
+      "mulai": 37.681,
+      "selesai": 38.561
+    },
+    {
+      "kata": "Mereka",
+      "mulai": 38.721,
+      "selesai": 38.881
+    },
+    {
+      "kata": "tidak",
+      "mulai": 38.961,
+      "selesai": 39.121
+    },
+    {
+      "kata": "punya",
+      "mulai": 39.161,
+      "selesai": 39.281
+    },
+    {
+      "kata": "jalur",
+      "mulai": 39.361,
+      "selesai": 39.561
+    },
+    {
+      "kata": "resmi",
+      "mulai": 39.601,
+      "selesai": 39.921
+    },
+    {
+      "kata": "untuk",
+      "mulai": 40.001,
+      "selesai": 40.161
+    },
+    {
+      "kata": "memberi",
+      "mulai": 40.241,
+      "selesai": 40.481
+    },
+    {
+      "kata": "tahu",
+      "mulai": 40.521,
+      "selesai": 40.721
+    },
+    {
+      "kata": "siapa",
+      "mulai": 40.801,
+      "selesai": 41.041
+    },
+    {
+      "kata": "pun.",
+      "mulai": 41.121,
+      "selesai": 41.708
+    },
+    {
+      "kata": "Mereka",
+      "mulai": 41.834,
+      "selesai": 42.101
+    },
+    {
+      "kata": "baru",
+      "mulai": 42.221,
+      "selesai": 42.341
+    },
+    {
+      "kata": "tahu",
+      "mulai": 42.421,
+      "selesai": 42.661
+    },
+    {
+      "kata": "dahsyatnya",
+      "mulai": 42.714,
+      "selesai": 43.061
+    },
+    {
+      "kata": "gelombang",
+      "mulai": 43.101,
+      "selesai": 43.381
+    },
+    {
+      "kata": "itu…",
+      "mulai": 43.461,
+      "selesai": 44.048
+    },
+    {
+      "kata": "dari",
+      "mulai": 44.074,
+      "selesai": 44.181
+    },
+    {
+      "kata": "berita.",
+      "mulai": 44.261,
+      "selesai": 45.248
+    },
+    {
+      "kata": "Karena",
+      "mulai": 45.274,
+      "selesai": 45.541
+    },
+    {
+      "kata": "itu,",
+      "mulai": 45.821,
+      "selesai": 46.181
+    },
+    {
+      "kata": "tahun",
+      "mulai": 46.261,
+      "selesai": 46.341
+    },
+    {
+      "kata": "berikutnya,",
+      "mulai": 46.421,
+      "selesai": 47.101
+    },
+    {
+      "kata": "negara-negara",
+      "mulai": 47.141,
+      "selesai": 47.701
+    },
+    {
+      "kata": "di",
+      "mulai": 47.781,
+      "selesai": 47.861
+    },
+    {
+      "kata": "Samudra",
+      "mulai": 47.941,
+      "selesai": 48.261
+    },
+    {
+      "kata": "Hindia",
+      "mulai": 48.341,
+      "selesai": 48.581
+    },
+    {
+      "kata": "membangun",
+      "mulai": 48.661,
+      "selesai": 49.141
+    },
+    {
+      "kata": "sistem",
+      "mulai": 49.221,
+      "selesai": 49.461
+    },
+    {
+      "kata": "peringatan",
+      "mulai": 49.581,
+      "selesai": 49.861
+    },
+    {
+      "kata": "bersama,",
+      "mulai": 50.021,
+      "selesai": 50.621
+    },
+    {
+      "kata": "lewat",
+      "mulai": 50.661,
+      "selesai": 50.901
+    },
+    {
+      "kata": "Unesko.",
+      "mulai": 50.981,
+      "selesai": 51.914
+    },
+    {
+      "kata": "Indonesia",
+      "mulai": 52.058,
+      "selesai": 52.431
+    },
+    {
+      "kata": "membangun",
+      "mulai": 52.511,
+      "selesai": 52.911
+    },
+    {
+      "kata": "sistemnya",
+      "mulai": 52.951,
+      "selesai": 53.311
+    },
+    {
+      "kata": "sendiri,",
+      "mulai": 53.431,
+      "selesai": 53.978
+    },
+    {
+      "kata": "diresmikan",
+      "mulai": 54.004,
+      "selesai": 54.591
+    },
+    {
+      "kata": "tahun",
+      "mulai": 54.711,
+      "selesai": 54.831
+    },
+    {
+      "kata": "2008.",
+      "mulai": 54.911,
+      "selesai": 56.071
+    },
+    {
+      "kata": "Sekarang,",
+      "mulai": 56.251,
+      "selesai": 56.944
+    },
+    {
+      "kata": "peringatan",
+      "mulai": 56.998,
+      "selesai": 57.291
+    },
+    {
+      "kata": "tsunami",
+      "mulai": 57.331,
+      "selesai": 57.691
+    },
+    {
+      "kata": "bisa",
+      "mulai": 57.771,
+      "selesai": 57.931
+    },
+    {
+      "kata": "keluar",
+      "mulai": 58.011,
+      "selesai": 58.331
+    },
+    {
+      "kata": "kurang",
+      "mulai": 58.411,
+      "selesai": 58.651
+    },
+    {
+      "kata": "dari",
+      "mulai": 58.731,
+      "selesai": 58.891
+    },
+    {
+      "kata": "tiga",
+      "mulai": 58.944,
+      "selesai": 59.051
+    },
+    {
+      "kata": "menit",
+      "mulai": 59.131,
+      "selesai": 59.371
+    },
+    {
+      "kata": "sesudah",
+      "mulai": 59.491,
+      "selesai": 59.771
+    },
+    {
+      "kata": "gempa.",
+      "mulai": 59.851,
+      "selesai": 60.531
+    },
+    {
+      "kata": "Makanya,",
+      "mulai": 60.571,
+      "selesai": 61.371
+    },
+    {
+      "kata": "setiap",
+      "mulai": 61.451,
+      "selesai": 61.691
+    },
+    {
+      "kata": "kali",
+      "mulai": 61.731,
+      "selesai": 61.931
+    },
+    {
+      "kata": "kamu",
+      "mulai": 61.984,
+      "selesai": 62.091
+    },
+    {
+      "kata": "melihat",
+      "mulai": 62.171,
+      "selesai": 62.411
+    },
+    {
+      "kata": "rambu",
+      "mulai": 62.491,
+      "selesai": 62.651
+    },
+    {
+      "kata": "hijau",
+      "mulai": 62.704,
+      "selesai": 62.891
+    },
+    {
+      "kata": "itu",
+      "mulai": 62.971,
+      "selesai": 63.051
+    },
+    {
+      "kata": "di",
+      "mulai": 63.131,
+      "selesai": 63.211
+    },
+    {
+      "kata": "pantai,",
+      "mulai": 63.251,
+      "selesai": 63.891
+    },
+    {
+      "kata": "atau",
+      "mulai": 63.931,
+      "selesai": 64.118
+    },
+    {
+      "kata": "mendengar",
+      "mulai": 64.144,
+      "selesai": 64.491
+    },
+    {
+      "kata": "sirine",
+      "mulai": 64.544,
+      "selesai": 64.811
+    },
+    {
+      "kata": "diuji,",
+      "mulai": 64.931,
+      "selesai": 65.571
+    },
+    {
+      "kata": "itu",
+      "mulai": 65.611,
+      "selesai": 65.931
+    },
+    {
+      "kata": "jawaban",
+      "mulai": 66.051,
+      "selesai": 66.491
+    },
+    {
+      "kata": "untuk",
+      "mulai": 66.531,
+      "selesai": 66.731
+    },
+    {
+      "kata": "pagi",
+      "mulai": 66.811,
+      "selesai": 66.971
+    },
+    {
+      "kata": "itu.",
+      "mulai": 67.291,
+      "selesai": 67.651
+    },
+    {
+      "kata": "Jadi",
+      "mulai": 67.691,
+      "selesai": 67.851
+    },
+    {
+      "kata": "rambu",
+      "mulai": 67.931,
+      "selesai": 68.091
+    },
+    {
+      "kata": "itu",
+      "mulai": 68.171,
+      "selesai": 68.411
+    },
+    {
+      "kata": "bukan",
+      "mulai": 68.518,
+      "selesai": 68.731
+    },
+    {
+      "kata": "karena",
+      "mulai": 68.811,
+      "selesai": 68.971
+    },
+    {
+      "kata": "lautnya",
+      "mulai": 69.011,
+      "selesai": 69.291
+    },
+    {
+      "kata": "berbahaya",
+      "mulai": 69.371,
+      "selesai": 69.771
+    },
+    {
+      "kata": "setiap",
+      "mulai": 69.811,
+      "selesai": 70.011
+    },
+    {
+      "kata": "hari.",
+      "mulai": 70.091,
+      "selesai": 70.771
+    },
+    {
+      "kata": "Rambu",
+      "mulai": 71.011,
+      "selesai": 71.211
+    },
+    {
+      "kata": "itu",
+      "mulai": 71.251,
+      "selesai": 71.491
+    },
+    {
+      "kata": "ada",
+      "mulai": 71.571,
+      "selesai": 71.971
+    },
+    {
+      "kata": "supaya",
+      "mulai": 72.051,
+      "selesai": 72.291
+    },
+    {
+      "kata": "kamu",
+      "mulai": 72.331,
+      "selesai": 72.531
+    },
+    {
+      "kata": "sudah",
+      "mulai": 72.571,
+      "selesai": 72.851
+    },
+    {
+      "kata": "tahu",
+      "mulai": 72.891,
+      "selesai": 73.091
+    },
+    {
+      "kata": "harus",
+      "mulai": 73.171,
+      "selesai": 73.331
+    },
+    {
+      "kata": "lari",
+      "mulai": 73.371,
+      "selesai": 73.571
+    },
+    {
+      "kata": "ke",
+      "mulai": 73.611,
+      "selesai": 73.651
+    },
+    {
+      "kata": "mana.",
+      "mulai": 73.971,
+      "selesai": 74.331
+    },
+    {
+      "kata": "Dan",
+      "mulai": 74.581,
+      "selesai": 74.741
+    },
+    {
+      "kata": "kalau",
+      "mulai": 74.821,
+      "selesai": 74.981
+    },
+    {
+      "kata": "gempanya",
+      "mulai": 75.061,
+      "selesai": 75.541
+    },
+    {
+      "kata": "kuat",
+      "mulai": 75.621,
+      "selesai": 75.781
+    },
+    {
+      "kata": "dan",
+      "mulai": 75.861,
+      "selesai": 75.941
+    },
+    {
+      "kata": "lama,",
+      "mulai": 76.021,
+      "selesai": 76.621
+    },
+    {
+      "kata": "jangan",
+      "mulai": 76.661,
+      "selesai": 76.981
+    },
+    {
+      "kata": "tunggu",
+      "mulai": 77.008,
+      "selesai": 77.221
+    },
+    {
+      "kata": "sirine.",
+      "mulai": 77.274,
+      "selesai": 77.901
+    },
+    {
+      "kata": "Langsung",
+      "mulai": 78.231,
+      "selesai": 78.631
+    },
+    {
+      "kata": "ke",
+      "mulai": 78.671,
+      "selesai": 78.711
+    },
+    {
+      "kata": "tempat",
+      "mulai": 78.791,
+      "selesai": 78.951
+    },
+    {
+      "kata": "tinggi.",
+      "mulai": 79.031,
+      "selesai": 79.671
+    }
+  ]
+}

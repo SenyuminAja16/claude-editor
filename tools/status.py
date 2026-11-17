@@ -23,7 +23,7 @@ def queue(pilar):
             continue
         if line.startswith("### "):
             cur = line[4:].strip(); continue
-        m = re.match(r"\|\s*(\d{3})\s*\|(.*)", line)
+        m = re.match(r"\|\s*S?(\d{3})\s*\|(.*)", line)
         if m and "✓" not in line:
             out.setdefault(cur, []).append((m.group(1), [c.strip() for c in m.group(2).strip("|").split("|")]))
     return out

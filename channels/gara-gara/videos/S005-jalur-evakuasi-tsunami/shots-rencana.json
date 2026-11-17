@@ -1,0 +1,129 @@
+{
+  "fps": 24,
+  "durasi": 81.7,
+  "shots": [
+    {
+      "id": "1a",
+      "set": "A",
+      "mulai": 0.0,
+      "selesai": 2.9
+    },
+    {
+      "id": "1b",
+      "set": "A",
+      "mulai": 2.9,
+      "selesai": 5.4
+    },
+    {
+      "id": "2a",
+      "set": "B",
+      "mulai": 5.4,
+      "selesai": 12.4
+    },
+    {
+      "id": "3a",
+      "set": "C",
+      "mulai": 12.4,
+      "selesai": 15.6
+    },
+    {
+      "id": "3b",
+      "set": "C",
+      "mulai": 15.6,
+      "selesai": 20.1
+    },
+    {
+      "id": "3c",
+      "set": "C",
+      "mulai": 20.1,
+      "selesai": 25.8
+    },
+    {
+      "id": "3d",
+      "set": "B",
+      "mulai": 25.8,
+      "selesai": 28.8,
+      "tempat": "B-sesudah"
+    },
+    {
+      "id": "4a",
+      "set": "D",
+      "mulai": 28.8,
+      "selesai": 34.8
+    },
+    {
+      "id": "4b",
+      "set": "C",
+      "mulai": 34.8,
+      "selesai": 38.5,
+      "tempat": "C-dua-samudra"
+    },
+    {
+      "id": "4c",
+      "set": "D",
+      "mulai": 38.5,
+      "selesai": 41.7
+    },
+    {
+      "id": "4d",
+      "set": "D",
+      "mulai": 41.7,
+      "selesai": 45.2
+    },
+    {
+      "id": "5a",
+      "set": "C",
+      "mulai": 45.2,
+      "selesai": 51.9,
+      "tempat": "C-2005"
+    },
+    {
+      "id": "5b",
+      "set": "E",
+      "mulai": 51.9,
+      "selesai": 56.1
+    },
+    {
+      "id": "5c",
+      "set": "E",
+      "mulai": 56.1,
+      "selesai": 60.5
+    },
+    {
+      "id": "6a",
+      "set": "A",
+      "mulai": 60.5,
+      "selesai": 63.8
+    },
+    {
+      "id": "6b",
+      "set": "A",
+      "mulai": 63.8,
+      "selesai": 67.6
+    },
+    {
+      "id": "7a",
+      "set": "A",
+      "mulai": 67.6,
+      "selesai": 70.9
+    },
+    {
+      "id": "7b",
+      "set": "A",
+      "mulai": 70.9,
+      "selesai": 74.5
+    },
+    {
+      "id": "7c",
+      "set": "A",
+      "mulai": 74.5,
+      "selesai": 79.7
+    },
+    {
+      "id": "akhir",
+      "set": "A",
+      "mulai": 79.7,
+      "selesai": 81.7
+    }
+  ]
+}

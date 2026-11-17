@@ -1,0 +1,3 @@
+Sudah disimpan: [short-1.png](short-1.png) dan [thumb-prompts.md](thumb-prompts.md).
+
+Dibuat dengan imagegen bawaan. Resolusi asli hasil tool **941 × 1672 px**, mendekati 9:16; area atas kosong untuk teks Anda.

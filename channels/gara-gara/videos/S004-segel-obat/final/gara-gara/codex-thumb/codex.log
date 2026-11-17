@@ -1,0 +1,448 @@
+Reading additional input from stdin...
+OpenAI Codex v0.163.0
+--------
+workdir: /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S004-segel-obat/final/gara-gara/codex-thumb
+model: gpt-6.1-sol
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, /home/ahmad-mafaza-afnani/.codex/generated_images]
+reasoning effort: high
+reasoning summaries: none
+session id: 01a1e7f9-04ad-7b40-804d-9103965bbc73
+--------
+user
+Buat ilustrasi SAMPUL YouTube Shorts VERTIKAL (9:16, tanpa teks) untuk video "Kok Disegel? Kenapa botol obat ada segel yang harus dirobek".
+Isi video: botol obat sakit kepala biasa punya segel foil perak di mulutnya yang harus dirobek dulu. Asalnya: kejadian di Amerika
+tahun 1982 yang membuat kemasan obat wajib memperlihatkan bekas dibuka. Teks "KOK DISEGEL?" akan saya tempel sendiri di bagian atas.
+
+GAYA (WAJIB): lihat gambar acuan di folder ini (ref1.jpg … ref4.jpg) — frame dari video kami sendiri. Ikuti persis gayanya:
+render 3D kartun halus ala Blender, tokoh berkepala bulat besar, mata putih besar ekspresif, kulit cokelat (orang Indonesia),
+garis tepi gelap tipis. Tokoh: pemuda, rambut hitam pendek, hoodie hijau sage (seperti ref3/ref4). Jangan menyalin komposisi acuan.
+
+PRINSIP (hasil riset): satu subjek besar, emosi jelas, kontras tinggi, terbaca di ukuran kecil HP; latar sederhana. Taruh semua
+yang penting di TENGAH (60–70% tengah bingkai); 30% bawah dan kolom kanan tertutup tombol aplikasi — biarkan tenang. Area atas
+(±25% tinggi) polos dan gelap untuk teks; kepala tokoh harus di bawah area itu.
+
+Buat 1 gambar, potret 9:16, resolusi setinggi mungkin:
+
+short-1.png — WAJAH PENONTON DAN BOTOL BERSEGEL: malam, dapur rumah sederhana (buram, gelap kebiruan). Close-up pemuda di tengah
+memegang botol obat plastik putih polos berpita biru (tanpa tulisan) dengan satu tangan, tutup birunya sudah dilepas. Di mulut
+botol terlihat JELAS dan BESAR segel FOIL PERAK mengilap yang masih utuh, dengan kelopak kecil untuk ditarik. Jari telunjuk
+tangan satunya berhenti tepat di atas foil itu. Wajahnya heran: mata membelalak menatap foil, satu alis naik, "lho, kok disegel?".
+Botol dimiringkan ke kamera supaya foil perak menjadi titik paling terang. Kontras navy gelap vs oranye hangat dari lampu dapur.
+
+LARANGAN MUTLAK: TANPA TEKS, HURUF, ANGKA, LOGO, merek obat, tanda air. TANPA pil/kapsul berserakan, tanpa tengkorak, racun,
+jarum suntik, atau hal menyeramkan. Bukan foto realistis, bukan 2D.
+Simpan sebagai short-1.png di folder ini, dan catat prompt akhir di thumb-prompts.md.
+codex
+Saya akan memakai skill imagegen, melihat gambar acuan, lalu membuat sampul dengan foil perak sebagai pusat perhatian dan area atas gelap untuk teks Anda.
+exec
+/bin/bash -lc "pwd && rg --files -g 'AGENTS.md' -g 'ref*.jpg' -g 'thumb-prompts.md' -g 'short-1.png' -g 'SKILL.md' . /home/ahmad-mafaza-afnani/.codex/skills/.system/imagegen 2>/dev/null" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S004-segel-obat/final/gara-gara/codex-thumb
+ succeeded in 0ms:
+/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S004-segel-obat/final/gara-gara/codex-thumb
+/home/ahmad-mafaza-afnani/.codex/skills/.system/imagegen/SKILL.md
+./ref2.jpg
+./ref3.jpg
+./ref4.jpg
+./ref1.jpg
+
+exec
+/bin/bash -lc 'cat /home/ahmad-mafaza-afnani/.codex/skills/.system/imagegen/SKILL.md' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S004-segel-obat/final/gara-gara/codex-thumb
+ succeeded in 0ms:
+---
+name: "imagegen"
+description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
+---
+
+# Image Generation Skill
+
+Generates or edits images for the current project (for example website assets, game assets, UI mockups, product mockups, wireframes, logo design, photorealistic images, or infographics).
+
+## Top-level modes and rules
+
+This skill has exactly two top-level modes:
+
+- **Default built-in tool mode (preferred):** built-in `image_gen` tool for image generation, editing, and transparent-image requests. Does not require `OPENAI_API_KEY`.
+- **Fallback CLI mode:** `scripts/image_gen.py` CLI. Use when the user explicitly asks for or confirms the CLI/API/model path. Requires `OPENAI_API_KEY`.
+
+Within CLI fallback, the CLI exposes three subcommands:
+
+- `generate`
+- `edit`
+- `generate-batch`
+
+Rules:
+- Use the built-in `image_gen` tool by default for normal image generation and editing requests.
+- Do not switch to CLI fallback for ordinary quality, size, or file-path control.
+- For transparent images, ask built-in `image_gen` for a transparent background and preserve the generated alpha.
+- Never silently switch from built-in `image_gen` or CLI `gpt-image-2` to CLI `gpt-image-1.5`; ask the user first unless they explicitly requested `gpt-image-1.5`.
+- The word `batch` by itself does not mean CLI fallback. If the user asks for many assets or says to batch-generate assets without explicitly asking for CLI/API/model controls, stay on the built-in path and issue one built-in call per requested asset or variant.
+- If the built-in tool fails or is unavailable, tell the user the CLI fallback exists and that it requires `OPENAI_API_KEY`. Proceed only if the user explicitly asks for that fallback.
+- If the user explicitly asks for CLI mode, use the bundled `scripts/image_gen.py` workflow. Do not create one-off SDK runners.
+- Never modify `scripts/image_gen.py`. If something is missing, ask the user before doing anything else.
+
+Built-in save-path policy:
+- In built-in tool mode, Codex saves generated images under `$CODEX_HOME/*` by default.
+- Do not describe or rely on OS temp as the default built-in destination.
+- Do not describe or rely on a destination-path argument (if any) on the built-in `image_gen` tool. If a specific location is needed, generate first and then move or copy the selected output from `$CODEX_HOME/generated_images/...`.
+- Save-path precedence in built-in mode:
+  1. If the user names a destination, move or copy the selected output there.
+  2. If the image is meant for the current project, move or copy the final selected image into the workspace before finishing.
+  3. If the image is only for preview or brainstorming, render it inline; the underlying file can remain at the default `$CODEX_HOME/*` path.
+- Never leave a project-referenced asset only at the default `$CODEX_HOME/*` path.
+- Do not overwrite an existing asset unless the user explicitly asked for replacement; otherwise create a sibling versioned filename such as `hero-v2.png` or `item-icon-edited.png`.
+
+Shared prompt guidance for both modes lives in `references/prompting.md` and `references/sample-prompts.md`.
+
+Fallback-only docs/resources for CLI mode:
+- `references/cli.md`
+- `references/image-api.md`
+- `references/codex-network.md`
+- `scripts/image_gen.py`
+
+## When to use
+- Generate a new image (concept art, product shot, cover, website hero)
+- Generate a new image using one or more reference images for style, composition, or mood
+- Edit an existing image (inpainting, lighting or weather transformations, background replacement, object removal, compositing, transparent background)
+- Produce many assets or variants for one task
+
+## When not to use
+- Extending or matching an existing SVG/vector icon set, logo system, or illustration library inside the repo
+- Creating simple shapes, diagrams, wireframes, or icons that are better produced directly in SVG, HTML/CSS, or canvas
+- Making a small project-local asset edit when the source file already exists in an editable native format
+- Any task where the user clearly wants deterministic code-native output instead of a generated bitmap
+
+## Decision tree
+
+Think about two separate questions:
+
+1. **Intent:** is this a new image or an edit of an existing image?
+2. **Execution strategy:** is this one asset or many assets/variants?
+
+Intent:
+- If the user wants to modify an existing image while preserving parts of it, treat the request as **edit**.
+- If the user provides images only as references for style, composition, mood, or subject guidance, treat the request as **generate**.
+- If the user provides no images, treat the request as **generate**.
+
+Built-in edit semantics:
+- Built-in edit mode is for images already visible in the conversation context, such as attached images or images generated earlier in the thread.
+- If the user wants to edit a local image file with the built-in tool, first load it with built-in `view_image` tool so the image is visible in the conversation context, then proceed with the built-in edit flow.
+- Do not promise arbitrary filesystem-path editing through the built-in tool.
+- If a local file still needs direct file-path control, masks, or other explicit CLI-only parameters, use the explicit CLI fallback only when the user asks for it.
+- For edits, preserve invariants aggressively and save non-destructively by default.
+
+Execution strategy:
+- In the built-in default path, produce many assets or variants by issuing one `image_gen` call per requested asset or variant.
+- In the CLI fallback path, use the CLI `generate-batch` subcommand only when the user explicitly chose CLI mode and needs many prompts/assets.
+- For many distinct assets, do not use `n` as a substitute for separate prompts. `n` is for variants of one prompt; distinct assets need distinct built-in calls or distinct CLI `generate-batch` jobs.
+
+Assume the user wants a new image unless they clearly ask to change an existing one.
+
+## Workflow
+1. Decide the top-level mode: built-in by default, including transparent-output requests; fallback CLI only if explicitly requested or confirmed.
+2. Decide the intent: `generate` or `edit`.
+3. Decide whether the output is preview-only or meant to be consumed by the current project.
+4. Decide the execution strategy: single asset vs repeated built-in calls vs CLI `generate-batch`.
+5. Collect inputs up front: prompt(s), exact text (verbatim), constraints/avoid list, and any input images.
+6. For every input image, label its role explicitly:
+   - reference image
+   - edit target
+   - supporting insert/style/compositing input
+7. If the edit target is only on the local filesystem and you are staying on the built-in path, inspect it with `view_image` first so the image is available in conversation context.
+8. If the user asked for a photo, illustration, sprite, product image, banner, or other explicitly raster-style asset, use `image_gen` rather than substituting SVG/HTML/CSS placeholders. If the request is for an icon, logo, or UI graphic that should match existing repo-native SVG/vector/code assets, prefer editing those directly instead.
+9. Augment the prompt based on specificity:
+   - If the user's prompt is already specific and detailed, normalize it into a clear spec without adding creative requirements.
+   - If the user's prompt is generic, add tasteful augmentation only when it materially improves output quality.
+10. Use the built-in `image_gen` tool by default.
+11. For transparent-output requests, ask built-in `image_gen` for a transparent background and preserve the generated alpha channel.
+12. Inspect outputs and validate: subject, style, composition, text accuracy, and invariants/avoid items.
+13. Iterate with a single targeted change, then re-check.
+14. For preview-only work, render the image inline; the underlying file may remain at the default `$CODEX_HOME/generated_images/...` path.
+15. For project-bound work, move or copy the selected artifact into the workspace and update any consuming code or references. Never leave a project-referenced asset only at the default `$CODEX_HOME/generated_images/...` path.
+16. For batches or multi-asset requests, persist every requested deliverable final in the workspace unless the user explicitly asked to keep outputs preview-only. Discarded variants do not need to be kept unless requested.
+17. If the user explicitly chooses or confirms the CLI fallback, then use the fallback-only docs for model, quality, size, `input_fidelity`, masks, output format, output paths, and network setup.
+18. Always report the final saved path(s) for any workspace-bound asset(s), plus the final prompt or prompt set and whether the built-in tool or fallback CLI mode was used.
+
+## Transparent image requests
+
+Ask built-in `image_gen` for a genuinely transparent background and preserve its alpha.
+
+## Prompt augmentation
+
+Reformat user prompts into a structured, production-oriented spec. Make the user's goal clearer and more actionable, but do not blindly add detail.
+
+Treat this as prompt-shaping guidance, not a closed schema. Use only the lines that help, and add a short extra labeled line when it materially improves clarity.
+
+### Specificity policy
+
+Use the user's prompt specificity to decide how much augmentation is appropriate:
+
+- If the prompt is already specific and detailed, preserve that specificity and only normalize/structure it.
+- If the prompt is generic, you may add tasteful augmentation when it will materially improve the result.
+
+Allowed augmentations:
+- composition or framing hints
+- polish level or intended-use hints
+- practical layout guidance
+- reasonable scene concreteness that supports the stated request
+
+Not allowed augmentations:
+- extra characters or objects that are not implied by the request
+- brand names, slogans, palettes, or narrative beats that are not implied
+- arbitrary side-specific placement unless the surrounding layout supports it
+
+## Use-case taxonomy (exact slugs)
+
+Classify each request into one of these buckets and keep the slug consistent across prompts and references.
+
+Generate:
+- photorealistic-natural — candid/editorial lifestyle scenes with real texture and natural lighting.
+- product-mockup — product/packaging shots, catalog imagery, merch concepts.
+- ui-mockup — app/web interface mockups and wireframes; specify the desired fidelity.
+- infographic-diagram — diagrams/infographics with structured layout and text.
+- scientific-educational — classroom explainers, scientific diagrams, and learning visuals with required labels and accuracy constraints.
+- ads-marketing — campaign concepts and ad creatives with audience, brand position, scene, and exact tagline/copy.
+- productivity-visual — slide, chart, workflow, and data-heavy business visuals.
+- logo-brand — logo/mark exploration, vector-friendly.
+- illustration-story — comics, children’s book art, narrative scenes.
+- stylized-concept — style-driven concept art, 3D/stylized renders.
+- historical-scene — period-accurate/world-knowledge scenes.
+
+Edit:
+- text-localization — translate/replace in-image text, preserve layout.
+- identity-preserve — try-on, person-in-scene; lock face/body/pose.
+- precise-object-edit — remove/replace a specific element (including interior swaps).
+- lighting-weather — time-of-day/season/atmosphere changes only.
+- background-extraction — transparent background / clean cutout. Ask built-in `image_gen` for actual transparency.
+- style-transfer — apply reference style while changing subject/scene.
+- compositing — multi-image insert/merge with matched lighting/perspective.
+- sketch-to-render — drawing/line art to photoreal render.
+
+## Shared prompt schema
+
+Use the following labeled spec as shared prompt scaffolding for both top-level modes:
+
+```text
+Use case: <taxonomy slug>
+Asset type: <where the asset will be used>
+Primary request: <user's main prompt>
+Input images: <Image 1: role; Image 2: role> (optional)
+Scene/backdrop: <environment>
+Subject: <main subject>
+Style/medium: <photo/illustration/3D/etc>
+Composition/framing: <wide/close/top-down; placement>
+Lighting/mood: <lighting + mood>
+Color palette: <palette notes>
+Materials/textures: <surface details>
+Text (verbatim): "<exact text>"
+Constraints: <must keep/must avoid>
+Avoid: <negative constraints>
+```
+
+Notes:
+- `Asset type` and `Input images` are prompt scaffolding, not dedicated CLI flags.
+- `Scene/backdrop` refers to the visual setting. It is not the same as the fallback CLI `background` parameter, which controls output transparency behavior.
+- Fallback-only execution notes such as `Quality:`, `Input fidelity:`, masks, output format, and output paths belong in the CLI path only. Do not treat them as built-in `image_gen` tool arguments.
+
+Augmentation rules:
+- Keep it short.
+- Add only the details needed to improve the prompt materially.
+- For edits, explicitly list invariants (`change only X; keep Y unchanged`).
+- If any critical detail is missing and blocks success, ask a question; otherwise proceed.
+
+## Examples
+
+### Generation example (hero image)
+```text
+Use case: product-mockup
+Asset type: landing page hero
+Primary request: a minimal hero image of a ceramic coffee mug
+Style/medium: clean product photography
+Composition/framing: wide composition with usable negative space for page copy if needed
+Lighting/mood: soft studio lighting
+Constraints: no logos, no text, no watermark
+```
+
+### Edit example (invariants)
+```text
+Use case: precise-object-edit
+Asset type: product photo background replacement
+Primary request: replace only the background with a warm sunset gradient
+Constraints: change only the background; keep the product and its edges unchanged; no text; no watermark
+```
+
+## Prompting best practices
+- Structure prompt as scene/backdrop -> subject -> details -> constraints.
+- Include intended use (ad, UI mock, infographic) to set the mode and polish level.
+- Use camera/composition language for photorealism.
+- Only use SVG/vector stand-ins when the user explicitly asked for vector output or a non-image placeholder.
+- Quote exact text and specify typography + placement.
+- For tricky words, spell them letter-by-letter and require verbatim rendering.
+- For multi-image inputs, reference images by index and describe how they should be used.
+- For edits, repeat invariants every iteration to reduce drift.
+- Iterate with single-change follow-ups.
+- If the prompt is generic, add only the extra detail that will materially help.
+- If the prompt is already detailed, normalize it instead of expanding it.
+- For CLI fallback only, see `references/cli.md` and `references/image-api.md` for model, `quality`, `input_fidelity`, masks, output format, and output-path guidance.
+- For transparent images, ask built-in `image_gen` for actual transparency and preserve its alpha.
+
+More principles shared by both modes: `references/prompting.md`.
+Copy/paste specs shared by both modes: `references/sample-prompts.md`.
+
+## Guidance by asset type
+Asset-type templates (website assets, game assets, wireframes, logo) are consolidated in `references/sample-prompts.md`.
+
+## gpt-image-2 guidance for CLI fallback
+
+The fallback CLI defaults to `gpt-image-2`.
+
+- Use `gpt-image-2` for new CLI/API workflows unless the user confirms a different model.
+- CLI `gpt-image-2` does not support `background=transparent`; ask before using `gpt-image-1.5` unless the user explicitly requested that model.
+- `gpt-image-2` always uses high fidelity for image inputs; do not set `input_fidelity` with this model.
+- `gpt-image-2` supports `quality` values `low`, `medium`, `high`, and `auto`.
+- Use `quality low` for fast drafts, thumbnails, and quick iterations. Use `medium`, `high`, or `auto` for final assets, dense text, diagrams, identity-sensitive edits, or high-resolution outputs.
+- Square images are typically fastest to generate. Use `1024x1024` for fast square drafts.
+- If the user asks for 4K-style output, use `3840x2160` for landscape or `2160x3840` for portrait.
+- `gpt-image-2` size may be `auto` or `WIDTHxHEIGHT` if all constraints hold: max edge `<= 3840px`, both edges multiples of `16px`, long-to-short ratio `<= 3:1`, total pixels between `655,360` and `8,294,400`.
+
+Popular `gpt-image-2` sizes:
+- `1024x1024` square
+- `1536x1024` landscape
+- `1024x1536` portrait
+- `2048x2048` 2K square
+- `2048x1152` 2K landscape
+- `3840x2160` 4K landscape
+- `2160x3840` 4K portrait
+- `auto`
+
+## Fallback CLI mode only
+
+### Temp and output conventions
+These conventions apply only to the CLI fallback. They do not describe built-in `image_gen` output behavior.
+- Use `tmp/imagegen/` for intermediate files (for example JSONL batches); delete them when done.
+- Write final artifacts under `output/imagegen/`.
+- Use `--out` or `--out-dir` to control output paths; keep filenames stable and descriptive.
+
+### Dependencies
+Prefer `uv` for dependency management in this repo.
+
+Required Python package:
+```bash
+uv pip install openai
+```
+
+Optional for image inspection and downscaling:
+```bash
+uv pip install pillow
+```
+
+Portability note:
+- If you are using the installed skill outside this repo, install dependencies into that environment with its package manager.
+- In uv-managed environments, `uv pip install ...` remains the preferred path.
+
+### Environment
+- `OPENAI_API_KEY` must be set for live API calls.
+- Do not ask the user for `OPENAI_API_KEY` when using the built-in `image_gen` tool.
+- Never ask the user to paste the full key in chat. Ask them to set it locally and confirm when ready.
+
+If the key is missing, give the user these steps:
+1. Create an API key in the OpenAI platform UI: https://platform.openai.com/api-keys
+2. Set `OPENAI_API_KEY` as an environment variable in their system.
+3. Offer to guide them through setting the environment variable for their OS/shell if needed.
+
+If installation is not possible in this environment, tell the user which dependency is missing and how to install it into their active environment.
+
+### Script-mode notes
+- CLI commands + examples: `references/cli.md`
+- API parameter quick reference: `references/image-api.md`
+- Network approvals / sandbox settings for CLI mode: `references/codex-network.md`
+
+## Reference map
+- `references/prompting.md`: shared prompting principles for both modes.
+- `references/sample-prompts.md`: shared copy/paste prompt recipes for both modes.
+- `references/cli.md`: fallback-only CLI usage via `scripts/image_gen.py`.
+- `references/image-api.md`: fallback-only API/CLI parameter reference.
+- `references/codex-network.md`: fallback-only network/sandbox troubleshooting for CLI mode.
+- `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
+
+exec
+/bin/bash -lc 'for d in / /home /home/ahmad-mafaza-afnani /home/ahmad-mafaza-afnani/Documents /home/ahmad-mafaza-afnani/Documents/claude-editor /home/ahmad-mafaza-afnani/Documents/claude-editor/channels /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S004-segel-obat /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S004-segel-obat/final /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S004-segel-obat/final/gara-gara /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S004-segel-obat/final/gara-gara/codex-thumb; do if [ -f "$d/AGENTS.md" ]; then printf '"'\\n%s\\n' \""'$d/AGENTS.md"; cat "$d/AGENTS.md"; fi; done' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S004-segel-obat/final/gara-gara/codex-thumb
+ succeeded in 0ms:
+codex
+Acuannya memakai kepala sangat bulat, mata putih besar, kulit cokelat, dan garis tepi gelap. Saya akan mempertahankan ciri itu, dengan wajah serta botol di tengah dan segel menghadap kamera agar langsung terbaca di layar kecil.
+exec
+/bin/bash -lc 'file /home/ahmad-mafaza-afnani/.codex/generated_images/01a1e7f9-04ad-7b40-804d-9103965bbc73/exec-d6658d43-d195-49aa-9bcc-e68142357fe9.png' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S004-segel-obat/final/gara-gara/codex-thumb
+ succeeded in 0ms:
+/home/ahmad-mafaza-afnani/.codex/generated_images/01a1e7f9-04ad-7b40-804d-9103965bbc73/exec-d6658d43-d195-49aa-9bcc-e68142357fe9.png: PNG image data, 941 x 1672, 8-bit/color RGB, non-interlaced
+
+codex
+Foil dan ekspresi herannya sudah jelas. Botol masih terlalu rendah, jadi saya akan menaikkannya agar segel tidak tertutup antarmuka Shorts, sekaligus menghapus tanda kecil yang muncul di kelopak foil.
+apply patch
+patch: completed
+/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S004-segel-obat/final/gara-gara/codex-thumb/thumb-prompts.md
+diff --git a/channels/gara-gara/videos/S004-segel-obat/final/gara-gara/codex-thumb/thumb-prompts.md b/channels/gara-gara/videos/S004-segel-obat/final/gara-gara/codex-thumb/thumb-prompts.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..6b48469bce06e2fd6631f2fc1fd8355e6ea1b5a1
+--- /dev/null
++++ b/channels/gara-gara/videos/S004-segel-obat/final/gara-gara/codex-thumb/thumb-prompts.md
+@@ -0,0 +1,39 @@
++# Prompt sampul short-1
++
++- File: `short-1.png`
++- Metode: tool image_gen bawaan, dengan empat acuan lokal.
++- Resolusi asli yang dikembalikan tool: 941 × 1672 piksel (potret, mendekati 9:16). Prompt meminta resolusi native tertinggi, idealnya 2160 × 3840; tool mengembalikan ukuran di atas.
++- Tanpa pembesaran buatan setelah generasi.
++- Acuan: `ref1.jpg` dan `ref2.jpg` untuk material botol/tangan; `ref3.jpg` dan `ref4.jpg` untuk karakter dan gaya render.
++
++## Prompt dasar
++
++Use case: stylized-concept.
++Create exactly ONE finished vertical YouTube Shorts cover illustration, portrait 9:16, highest available native resolution, ideally 2160 x 3840. This must be a completely new composition.
++
++REFERENCE IMAGES: ref1.jpg and ref2.jpg are style/material references for the cartoon hands, medicine bottle, blue plastic and silver foil; ref3.jpg and ref4.jpg are the REQUIRED character-design and rendering-style references. Match the same simple smooth Blender-style 3D cartoon world: oversized almost spherical head, medium-brown Indonesian skin, very large protruding white expressive eyes with black pupils, thick curved black eyebrows, small rounded bulb nose, simple small mouth, short black side-swept hair, sage-green hoodie, thin dark contour outlines and soft modeled shading. Preserve the recognizable young Indonesian male character from ref3/ref4. No photorealism, no flat 2D illustration. Do not copy the reference compositions, shop setting, typography, labels or brands.
++
++SCENE: nighttime in a modest home kitchen, extremely simple blurred dark navy-blue background with a subtle warm orange kitchen-light glow from camera left. Strong navy versus warm orange contrast. Keep the TOP 25% of the entire frame entirely plain, dark navy, low detail and empty for later added headline. No part of the head or hair enters that top quarter.
++
++COMPOSITION: one dominant close-up young man, centered, with oversized round head occupying approximately x=24–75%, y=28–51%. He holds a large plain white plastic medicine bottle with a single solid blue band and NO writing or symbols in one hand, in the lower center foreground, approximately x=35–64%, y=51–69%. Its blue screw cap has already been removed and is outside the picture. Tilt the bottle toward the camera so its broad round mouth is seen as a large clearly visible ellipse. The opening is completely covered by an INTACT shiny SILVER ALUMINUM FOIL SEAL, not an open mouth. The foil is stretched across the entire bottle rim, with subtly crinkled metallic texture, a clean silvery highlight and a small easy-to-grip pull tab sticking out. Make this silver foil ellipse especially LARGE, crisp and unmistakable at mobile thumbnail scale; it must be the BRIGHTEST focal point in the picture. The index finger of his OTHER hand hovers just above the foil, stopping short of touching it, with a visible air gap; the other fingers curl naturally. Anatomically coherent two hands, no extra fingers. No foil peeling or tearing yet.
++
++EXPRESSION: clear puzzled surprise, eyes wide, pupils looking DOWN AT THE SILVER FOIL, one eyebrow distinctly raised, the other lowered slightly, small parted mouth as if wondering why the bottle is sealed. Friendly curiosity, no fear or horror. Face, foil, fingertip, and bottle form a compact central visual group. All essential information stays within the central 60–70% width and above y=70%. Keep the rightmost 18% of the frame calm and low-detail for app buttons. The bottom 30% is quiet dark sage torso fading into the subdued kitchen, no key objects or details. Maintain large simple silhouettes, bold readable emotion, controlled soft warm light on the face and fingertips, cool navy shadows. Match the references' restrained smooth 3D material look and thin dark outlines.
++
++ABSOLUTELY NO TEXT, letters, numbers, labels, logos, trademarks, watermarks, captions or graphic symbols anywhere. No scattered pills or capsules, no skulls, poison, syringes, sinister imagery, or extra people. Do not add a headline. Deliver a single polished image, not a grid, storyboard, mockup, or sheet.
++
++## Revisi komposisi
++
++Edit this illustration into the FINAL single vertical 9:16 cover. Preserve the character's exact face design, skin, hair, sage hoodie, smooth outlined 3D Blender cartoon style, warm orange/navy lighting, foil material, surprised expression, and simple blurred nighttime kitchen.
++
++CRITICAL COMPOSITION CORRECTION: zoom OUT on the entire character-and-bottle group and move the bottle and both hands UP toward his chin. Leave the TOP 26% absolutely empty plain dark navy. Place the top of his hair at y=27% and his chin at y=52%: the whole head must be smaller and fit in this upper-middle band. Put the complete bottle and both hands inside y=49%–69%, with the giant bright intact silver foil centered at x=50%, y=56%, immediately beneath his face. Tilt the bottle mouth toward the viewer. Finger hovers above it with visible gap. Preserve very large readable foil and wide eyes looking down at foil. The bottle bottom MUST end ABOVE y=70%, so the bottom 30% is only quiet dark sage torso and subdued navy background, with no important objects. Keep all critical objects between x=18% and x=78%. Rightmost 18% is calm dark space.
++
++REMOVE the embossed icon on the foil pull tab: the pull tab must be completely PLAIN silver metal, no marks, no symbols, no text. Intact unbroken reflective foil covers the entire mouth; no punctures or peeled areas. Bottle is plain white with one solid blue band, no writing. Cap removed and outside picture.
++
++ABSOLUTELY NO text, letters, numbers, icons, symbols, logos or watermarks anywhere. Two hands only, naturally coherent fingers. No pills, capsules, horror imagery. Deliver one finished portrait 9:16 PNG at the highest available native resolution; ideally 2160x3840 pixels.
++
++## Prompt koreksi terakhir
++
++Make one precise final correction to this 9:16 illustration. The foil pull tab at the top-right of the silver seal currently has a faint embossed rectangular icon. ERASE that embossing completely. Make the entire pull tab a smooth plain unmarked silver metal surface. No letters, numbers, icons, stamped marks, outlines of icons, or logo-like details on the pull tab or anywhere else.
++
++Also shorten only the white bottle body below its blue band so its bottom and gripping hand end at about 69% of the frame height, leaving the bottom 30% as quiet hoodie. Keep the foil large, round, intact and shiny at its current position. Preserve the head position and size, face and expression, pointing index finger, character design, dark blank top quarter, lighting, background, smooth 3D cartoon style, and 9:16 framing exactly. One image only. Highest possible native resolution, preferably 2160 by 3840. No text anywhere.
++
+
+exec
+/bin/bash -lc 'cp /home/ahmad-mafaza-afnani/.codex/generated_images/01a1e7f9-04ad-7b40-804d-9103965bbc73/exec-60c22c32-4c46-4ae0-9eec-0987e5ca4a27.png short-1.png' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S004-segel-obat/final/gara-gara/codex-thumb
+ succeeded in 0ms:
+exec
+/bin/bash -lc 'file short-1.png && ls -lh short-1.png thumb-prompts.md' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S004-segel-obat/final/gara-gara/codex-thumb
+ succeeded in 0ms:
+short-1.png: PNG image data, 941 x 1672, 8-bit/color RGB, non-interlaced
+-rw-rw-r-- 1 ahmad-mafaza-afnani ahmad-mafaza-afnani 1.5M Nov 17 12:30 short-1.png
+-rw-rw-r-- 1 ahmad-mafaza-afnani ahmad-mafaza-afnani 6.7K Nov 17 12:30 thumb-prompts.md
+
+codex
+Sudah disimpan: [short-1.png](short-1.png) dan [thumb-prompts.md](thumb-prompts.md).
+
+Dibuat dengan imagegen bawaan. Resolusi asli hasil tool **941 × 1672 px**, mendekati 9:16; area atas kosong untuk teks Anda.
+tokens used
+56,822
+Sudah disimpan: [short-1.png](short-1.png) dan [thumb-prompts.md](thumb-prompts.md).
+
+Dibuat dengan imagegen bawaan. Resolusi asli hasil tool **941 × 1672 px**, mendekati 9:16; area atas kosong untuk teks Anda.
+exit 0

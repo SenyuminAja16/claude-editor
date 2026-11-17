@@ -1,0 +1,60 @@
+{
+  "video": "renders/peringatan-kejang-v1.mp4",
+  "fps": 24.0,
+  "frame": 1908,
+  "ambang": 0.1,
+  "luas": 0.25,
+  "maks": 3,
+  "lulus": true,
+  "transisi": [
+    {
+      "t": 1.583,
+      "arah": 1
+    },
+    {
+      "t": 3.0,
+      "arah": -1
+    },
+    {
+      "t": 4.583,
+      "arah": -1
+    },
+    {
+      "t": 10.625,
+      "arah": -1
+    },
+    {
+      "t": 22.292,
+      "arah": 1
+    },
+    {
+      "t": 28.792,
+      "arah": -1
+    },
+    {
+      "t": 40.708,
+      "arah": 1
+    },
+    {
+      "t": 46.083,
+      "arah": 1
+    },
+    {
+      "t": 52.0,
+      "arah": -1
+    },
+    {
+      "t": 56.292,
+      "arah": -1
+    },
+    {
+      "t": 74.208,
+      "arah": 1
+    }
+  ],
+  "kedip_terbanyak": 0,
+  "transisi_merah": [],
+  "kedip_merah_terbanyak": 0,
+  "gagal": [],
+  "gagal_merah": []
+}

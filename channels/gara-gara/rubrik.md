@@ -17,6 +17,7 @@ Topik harus memenuhi **minimal satu**, idealnya dua:
 - **F (familiar)**: peristiwa penyebabnya sudah banyak diketahui orang Indonesia (Titanic, 9/11, Tsunami Aceh, Bom Bali, Chernobyl, COVID).
 - **R (relate)**: dampaknya sering dirasakan/dialami penonton sendiri (botol dibuang di bandara, diperiksa satpam mal, segel obat, pintu darurat).
 - **O ("ohh gitu")**: menonton membuat penonton tersadar sesuatu yang selama ini tidak dia sadari.
+**Uji "memang kenapa?" (pemilik 2026-11-15, GG26 halal):** bila penonton Indonesia merasa jawabannya sudah jelas dari norma agama/budaya/akal sehat ("ya wajar, kan mayoritas Muslim"), pertanyaannya tidak memancing rasa penasaran → O dan K gugur, buang walau sebab-akibatnya terbukti.
 Tulis tanda F / R / O di kolom "Cocok" bank-topik. Hanya O tanpa F dan R = lemah (butuh sudut kuat). F + R = prioritas tertinggi.
 
 ## Gerbang (gagal satu → buang, tulis di "Dibuang" dengan alasannya)

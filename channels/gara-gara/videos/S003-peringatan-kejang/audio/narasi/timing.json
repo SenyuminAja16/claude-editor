@@ -1,0 +1,942 @@
+{
+  "suara": "Finn",
+  "model": "eleven_v4",
+  "jeda_dtk": {
+    "paragraf": 0.3,
+    "adegan": 0.4,
+    "bagian": 0.4
+  },
+  "durasi": 77.54,
+  "adegan": [
+    {
+      "bagian": "1",
+      "adegan": 1,
+      "visual": "**Contoh tampilan (arah pemilik), ±1 dtk masing-masing, potong keras tanpa kilat.** Pengikat visual (pemilik 2026-11-15: \"ikon ⚠ + tata letak mirip\"): **ikon yang sama di ketiga contoh = segitiga kuning ⚠ besar dengan simbol kilat di tengah**, selalu di posisi yang sama (tengah-atas) supaya mata penonton langsung mengenali \"oh, yang ini\". Tata letak meniru tampilan aslinya, **tanpa logo/merek**: (a) **gaya aplikasi film**: layar hitam penuh, ikon ⚠, teks putih \"Beberapa adegan mengandung efek cahaya berkedip yang dapat memengaruhi penonton yang peka cahaya\", batang putar & tombol \"Lanjutkan\" di bawah, jempol menekan cepat; (b) **bioskop**: kertas A4 ditempel selotip di kaca loket, ikon ⚠ dicetak di atas, teks \"PERINGATAN: film ini menggunakan efek lampu flash dan strobo\", tangan pengunjung lewat membawa popcorn; (c) **awal anime di TV Jepang**: TV tabung, ikon ⚠ kecil + tulisan di pojok \"Tonton di ruangan terang, jauh dari TV\". Teks besar jingga di atas: *pernah baca ini?*",
+      "teks": "Kenapa ada peringatan kejang sebelum tontonanmu, padahal tak pernah kamu baca?",
+      "mulai": 0.149,
+      "selesai": 4.56,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 2,
+      "visual": "Potong ke ruang tamu Jepang malam hari, anak duduk dekat sekali dengan TV tabung; wajahnya disinari warna TV (pelan, tanpa kedip). Kata kunci jingga: *gara-gara satu episode kartun*",
+      "teks": "Gara-gara satu episode kartun Jepang, yang membuat ratusan anak masuk rumah sakit dalam satu malam.",
+      "mulai": 4.6,
+      "selesai": 10.56,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 3,
+      "visual": "Tag **JEPANG · 16 DES 1997**. Deretan jendela apartemen bercahaya biru TV; di dalam, keluarga makan malam di depan TV. Ledakan di layar TV digambarkan **dari belakang TV**: dinding & wajah anak bergantian semburat merah-biru **lambat** (≤ 2 perubahan/dtk, kontras rendah). Anak memegang kepala, ibu memeluk. Jalan malam: ambulans lewat, lampu ambulans redup. [hening satu detik] Kata kunci jingga: *merah dan biru*, *ratusan anak*",
+      "teks": "Jepang, Desember 1997. Petang itu, jutaan rumah sedang menonton Pokémon. Menjelang akhir episode, ada ledakan besar. Layar berkedip merah dan biru, cepat sekali. Malam itu juga, ratusan anak dibawa ambulans. Pusing, mual, sebagian kejang.",
+      "mulai": 10.6,
+      "selesai": 28.24,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 4,
+      "visual": "Diagram sederhana: layar TV, deret kotak merah–biru bergeser **perlahan** sebagai garis waktu (bukan berkedip), angka \"± 12× / detik\" sebagai teks. Lalu kerumunan siluet abu-abu; beberapa siluet perlahan menyala jingga. Kata kunci jingga: *bukan kartunnya*, *tidak tahu*",
+      "teks": "Tapi masalahnya bukan kartunnya. Masalahnya cahaya merah yang berkedip belasan kali per detik. Sebagian kecil orang peka terhadap kedipan seperti itu… dan kebanyakan tidak tahu, sampai malam itu.",
+      "mulai": 28.86,
+      "selesai": 40.74,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 5,
+      "visual": "Ruang rapat stasiun TV: orang berjas & dokter berjas putih di meja panjang, dokumen bertajuk \"Pedoman\" diketuk palu/dicap. Tag **TOKYO · APR 1998**. Lalu ruang tamu yang sama: lampu kamar dinyalakan, anak mundur duduk jauh dari TV; tulisan \"Tonton di ruangan terang, jauh dari TV\" muncul di pojok layar TV. Kata kunci jingga: *tiga kali per detik*, *ruangan terang*",
+      "teks": "Karena itu, televisi Jepang menulis aturan baru, April 1998. Cahaya tidak boleh berkedip lebih dari tiga kali per detik. Warna merah harus sangat hati-hati. Dan penonton diingatkan, tonton di ruangan terang, jauh dari layar.",
+      "mulai": 40.78,
+      "selesai": 56.26,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 6,
+      "visual": "Layar HP vertikal memutar anime laga (gaya generik, tokoh karangan sendiri): ledakan besar → gambar meredup jadi abu-abu gelap, lalu terang kembali; tangan penonton mengetuk layar heran. Lalu layar awal konsol game generik (hitam, ikon ⚠ yang sama, \"PERINGATAN KESEHATAN: kejang karena cahaya\") dengan tag **1993**, digeser ke samping oleh TV tabung bertag **1997**. Kata kunci jingga: *sengaja diredupkan*, *televisi Jepang punya aturan*",
+      "teks": "Makanya, kalau ledakan di anime tiba-tiba jadi redup, itu bukan rusak. Memang sengaja diredupkan. Peringatan di game sebenarnya sudah ada sejak 1993. Tapi malam itu yang membuat televisi Jepang punya aturan.",
+      "mulai": 56.373,
+      "selesai": 70.08,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 7,
+      "visual": "Kembali ke contoh (a) shot 1 dengan ikon ⚠ yang sama: kali ini jempol berhenti sebelum menekan \"Lanjutkan\", mata membaca; kamera mundur, ruangan terang. Kata kunci jingga: *baca sebentar*, *belum tahu*",
+      "teks": "Jadi lain kali tulisan itu muncul, baca sebentar. Tulisan itu dibuat untuk orang yang belum tahu, kalau dirinya peka cahaya.",
+      "mulai": 70.22,
+      "selesai": 77.62,
+      "jeda_sesudah": "bagian"
+    }
+  ],
+  "kata": [
+    {
+      "kata": "Kenapa",
+      "mulai": 0.149,
+      "selesai": 0.32
+    },
+    {
+      "kata": "ada",
+      "mulai": 0.4,
+      "selesai": 0.48
+    },
+    {
+      "kata": "peringatan",
+      "mulai": 0.56,
+      "selesai": 0.96
+    },
+    {
+      "kata": "kejang",
+      "mulai": 1.08,
+      "selesai": 1.36
+    },
+    {
+      "kata": "sebelum",
+      "mulai": 1.44,
+      "selesai": 1.68
+    },
+    {
+      "kata": "tontonanmu,",
+      "mulai": 1.76,
+      "selesai": 2.64
+    },
+    {
+      "kata": "padahal",
+      "mulai": 2.72,
+      "selesai": 2.96
+    },
+    {
+      "kata": "tak",
+      "mulai": 3.04,
+      "selesai": 3.2
+    },
+    {
+      "kata": "pernah",
+      "mulai": 3.28,
+      "selesai": 3.52
+    },
+    {
+      "kata": "kamu",
+      "mulai": 3.56,
+      "selesai": 3.76
+    },
+    {
+      "kata": "baca?",
+      "mulai": 3.867,
+      "selesai": 4.56
+    },
+    {
+      "kata": "Gara-gara",
+      "mulai": 4.6,
+      "selesai": 5.04
+    },
+    {
+      "kata": "satu",
+      "mulai": 5.12,
+      "selesai": 5.28
+    },
+    {
+      "kata": "episode",
+      "mulai": 5.48,
+      "selesai": 5.68
+    },
+    {
+      "kata": "kartun",
+      "mulai": 5.76,
+      "selesai": 5.92
+    },
+    {
+      "kata": "Jepang,",
+      "mulai": 6.0,
+      "selesai": 6.64
+    },
+    {
+      "kata": "yang",
+      "mulai": 6.72,
+      "selesai": 6.8
+    },
+    {
+      "kata": "membuat",
+      "mulai": 6.853,
+      "selesai": 7.12
+    },
+    {
+      "kata": "ratusan",
+      "mulai": 7.2,
+      "selesai": 7.68
+    },
+    {
+      "kata": "anak",
+      "mulai": 7.76,
+      "selesai": 8.0
+    },
+    {
+      "kata": "masuk",
+      "mulai": 8.08,
+      "selesai": 8.32
+    },
+    {
+      "kata": "rumah",
+      "mulai": 8.4,
+      "selesai": 8.56
+    },
+    {
+      "kata": "sakit",
+      "mulai": 8.64,
+      "selesai": 8.96
+    },
+    {
+      "kata": "dalam",
+      "mulai": 9.067,
+      "selesai": 9.28
+    },
+    {
+      "kata": "satu",
+      "mulai": 9.36,
+      "selesai": 9.6
+    },
+    {
+      "kata": "malam.",
+      "mulai": 9.68,
+      "selesai": 10.56
+    },
+    {
+      "kata": "Jepang,",
+      "mulai": 10.6,
+      "selesai": 11.2
+    },
+    {
+      "kata": "Desember",
+      "mulai": 11.32,
+      "selesai": 11.68
+    },
+    {
+      "kata": "1997.",
+      "mulai": 11.76,
+      "selesai": 14.0
+    },
+    {
+      "kata": "Petang",
+      "mulai": 14.08,
+      "selesai": 14.24
+    },
+    {
+      "kata": "itu,",
+      "mulai": 14.32,
+      "selesai": 14.8
+    },
+    {
+      "kata": "jutaan",
+      "mulai": 14.88,
+      "selesai": 15.2
+    },
+    {
+      "kata": "rumah",
+      "mulai": 15.28,
+      "selesai": 15.52
+    },
+    {
+      "kata": "sedang",
+      "mulai": 15.6,
+      "selesai": 15.84
+    },
+    {
+      "kata": "menonton",
+      "mulai": 15.92,
+      "selesai": 16.24
+    },
+    {
+      "kata": "Pokemon.",
+      "mulai": 16.32,
+      "selesai": 17.12
+    },
+    {
+      "kata": "Menjelang",
+      "mulai": 17.2,
+      "selesai": 17.44
+    },
+    {
+      "kata": "akhir",
+      "mulai": 17.52,
+      "selesai": 17.68
+    },
+    {
+      "kata": "episode,",
+      "mulai": 17.76,
+      "selesai": 18.32
+    },
+    {
+      "kata": "ada",
+      "mulai": 18.44,
+      "selesai": 18.56
+    },
+    {
+      "kata": "ledakan",
+      "mulai": 18.64,
+      "selesai": 18.88
+    },
+    {
+      "kata": "besar.",
+      "mulai": 18.96,
+      "selesai": 19.6
+    },
+    {
+      "kata": "Layar",
+      "mulai": 19.64,
+      "selesai": 19.92
+    },
+    {
+      "kata": "berkedip",
+      "mulai": 20.0,
+      "selesai": 20.32
+    },
+    {
+      "kata": "merah",
+      "mulai": 20.4,
+      "selesai": 20.64
+    },
+    {
+      "kata": "dan",
+      "mulai": 20.72,
+      "selesai": 20.8
+    },
+    {
+      "kata": "biru,",
+      "mulai": 20.88,
+      "selesai": 21.28
+    },
+    {
+      "kata": "cepat",
+      "mulai": 21.36,
+      "selesai": 21.6
+    },
+    {
+      "kata": "sekali.",
+      "mulai": 21.68,
+      "selesai": 22.32
+    },
+    {
+      "kata": "Malam",
+      "mulai": 22.36,
+      "selesai": 22.56
+    },
+    {
+      "kata": "itu",
+      "mulai": 22.64,
+      "selesai": 22.8
+    },
+    {
+      "kata": "juga,",
+      "mulai": 22.84,
+      "selesai": 23.36
+    },
+    {
+      "kata": "ratusan",
+      "mulai": 23.4,
+      "selesai": 23.76
+    },
+    {
+      "kata": "anak",
+      "mulai": 23.84,
+      "selesai": 24.08
+    },
+    {
+      "kata": "dibawa",
+      "mulai": 24.16,
+      "selesai": 24.56
+    },
+    {
+      "kata": "ambulans.",
+      "mulai": 24.68,
+      "selesai": 25.44
+    },
+    {
+      "kata": "Pusing,",
+      "mulai": 25.48,
+      "selesai": 26.24
+    },
+    {
+      "kata": "mual,",
+      "mulai": 26.28,
+      "selesai": 26.96
+    },
+    {
+      "kata": "sebagian",
+      "mulai": 27.04,
+      "selesai": 27.44
+    },
+    {
+      "kata": "kejang.",
+      "mulai": 27.52,
+      "selesai": 28.24
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 28.86,
+      "selesai": 29.06
+    },
+    {
+      "kata": "masalahnya",
+      "mulai": 29.14,
+      "selesai": 29.62
+    },
+    {
+      "kata": "bukan",
+      "mulai": 29.7,
+      "selesai": 29.86
+    },
+    {
+      "kata": "kartunnya.",
+      "mulai": 30.02,
+      "selesai": 30.82
+    },
+    {
+      "kata": "Masalahnya",
+      "mulai": 30.9,
+      "selesai": 31.54
+    },
+    {
+      "kata": "cahaya",
+      "mulai": 31.7,
+      "selesai": 32.02
+    },
+    {
+      "kata": "merah",
+      "mulai": 32.1,
+      "selesai": 32.34
+    },
+    {
+      "kata": "yang",
+      "mulai": 32.42,
+      "selesai": 32.5
+    },
+    {
+      "kata": "berkedip",
+      "mulai": 32.58,
+      "selesai": 32.98
+    },
+    {
+      "kata": "belasan",
+      "mulai": 33.06,
+      "selesai": 33.46
+    },
+    {
+      "kata": "kali",
+      "mulai": 33.54,
+      "selesai": 33.7
+    },
+    {
+      "kata": "per",
+      "mulai": 33.78,
+      "selesai": 33.86
+    },
+    {
+      "kata": "detik.",
+      "mulai": 33.94,
+      "selesai": 34.5
+    },
+    {
+      "kata": "Sebagian",
+      "mulai": 34.54,
+      "selesai": 34.9
+    },
+    {
+      "kata": "kecil",
+      "mulai": 34.98,
+      "selesai": 35.22
+    },
+    {
+      "kata": "orang",
+      "mulai": 35.3,
+      "selesai": 35.46
+    },
+    {
+      "kata": "peka",
+      "mulai": 35.54,
+      "selesai": 35.78
+    },
+    {
+      "kata": "terhadap",
+      "mulai": 35.86,
+      "selesai": 36.18
+    },
+    {
+      "kata": "kedipan",
+      "mulai": 36.26,
+      "selesai": 36.58
+    },
+    {
+      "kata": "seperti",
+      "mulai": 36.66,
+      "selesai": 36.9
+    },
+    {
+      "kata": "itu…",
+      "mulai": 37.06,
+      "selesai": 37.46
+    },
+    {
+      "kata": "dan",
+      "mulai": 37.54,
+      "selesai": 37.62
+    },
+    {
+      "kata": "kebanyakan",
+      "mulai": 37.7,
+      "selesai": 38.34
+    },
+    {
+      "kata": "tidak",
+      "mulai": 38.42,
+      "selesai": 38.74
+    },
+    {
+      "kata": "tahu,",
+      "mulai": 38.847,
+      "selesai": 39.3
+    },
+    {
+      "kata": "sampai",
+      "mulai": 39.38,
+      "selesai": 39.78
+    },
+    {
+      "kata": "malam",
+      "mulai": 39.86,
+      "selesai": 40.02
+    },
+    {
+      "kata": "itu.",
+      "mulai": 40.1,
+      "selesai": 40.74
+    },
+    {
+      "kata": "Karena",
+      "mulai": 40.78,
+      "selesai": 41.06
+    },
+    {
+      "kata": "itu,",
+      "mulai": 41.22,
+      "selesai": 41.54
+    },
+    {
+      "kata": "televisi",
+      "mulai": 41.66,
+      "selesai": 41.94
+    },
+    {
+      "kata": "Jepang",
+      "mulai": 42.02,
+      "selesai": 42.26
+    },
+    {
+      "kata": "menulis",
+      "mulai": 42.38,
+      "selesai": 42.74
+    },
+    {
+      "kata": "aturan",
+      "mulai": 42.86,
+      "selesai": 43.06
+    },
+    {
+      "kata": "baru,",
+      "mulai": 43.14,
+      "selesai": 43.54
+    },
+    {
+      "kata": "April",
+      "mulai": 43.62,
+      "selesai": 43.94
+    },
+    {
+      "kata": "1998.",
+      "mulai": 44.02,
+      "selesai": 45.98
+    },
+    {
+      "kata": "Cahaya",
+      "mulai": 46.18,
+      "selesai": 46.66
+    },
+    {
+      "kata": "tidak",
+      "mulai": 46.82,
+      "selesai": 47.06
+    },
+    {
+      "kata": "boleh",
+      "mulai": 47.14,
+      "selesai": 47.38
+    },
+    {
+      "kata": "berkedip",
+      "mulai": 47.46,
+      "selesai": 47.86
+    },
+    {
+      "kata": "lebih",
+      "mulai": 47.94,
+      "selesai": 48.18
+    },
+    {
+      "kata": "dari",
+      "mulai": 48.26,
+      "selesai": 48.42
+    },
+    {
+      "kata": "tiga",
+      "mulai": 48.58,
+      "selesai": 48.74
+    },
+    {
+      "kata": "kali",
+      "mulai": 48.82,
+      "selesai": 48.98
+    },
+    {
+      "kata": "per",
+      "mulai": 49.06,
+      "selesai": 49.14
+    },
+    {
+      "kata": "detik.",
+      "mulai": 49.26,
+      "selesai": 49.7
+    },
+    {
+      "kata": "Warna",
+      "mulai": 49.82,
+      "selesai": 49.98
+    },
+    {
+      "kata": "merah",
+      "mulai": 50.02,
+      "selesai": 50.5
+    },
+    {
+      "kata": "harus",
+      "mulai": 50.62,
+      "selesai": 50.9
+    },
+    {
+      "kata": "sangat",
+      "mulai": 50.94,
+      "selesai": 51.3
+    },
+    {
+      "kata": "hati-hati.",
+      "mulai": 51.38,
+      "selesai": 52.1
+    },
+    {
+      "kata": "Dan",
+      "mulai": 52.18,
+      "selesai": 52.26
+    },
+    {
+      "kata": "penonton",
+      "mulai": 52.34,
+      "selesai": 52.74
+    },
+    {
+      "kata": "diingatkan,",
+      "mulai": 52.82,
+      "selesai": 53.54
+    },
+    {
+      "kata": "tonton",
+      "mulai": 53.62,
+      "selesai": 54.02
+    },
+    {
+      "kata": "di",
+      "mulai": 54.06,
+      "selesai": 54.1
+    },
+    {
+      "kata": "ruangan",
+      "mulai": 54.18,
+      "selesai": 54.42
+    },
+    {
+      "kata": "terang,",
+      "mulai": 54.5,
+      "selesai": 54.98
+    },
+    {
+      "kata": "jauh",
+      "mulai": 55.06,
+      "selesai": 55.38
+    },
+    {
+      "kata": "dari",
+      "mulai": 55.42,
+      "selesai": 55.54
+    },
+    {
+      "kata": "layar.",
+      "mulai": 55.62,
+      "selesai": 56.26
+    },
+    {
+      "kata": "Makanya,",
+      "mulai": 56.373,
+      "selesai": 57.04
+    },
+    {
+      "kata": "kalau",
+      "mulai": 57.12,
+      "selesai": 57.24
+    },
+    {
+      "kata": "ledakan",
+      "mulai": 57.28,
+      "selesai": 57.68
+    },
+    {
+      "kata": "di",
+      "mulai": 57.72,
+      "selesai": 57.76
+    },
+    {
+      "kata": "anime",
+      "mulai": 57.84,
+      "selesai": 58.08
+    },
+    {
+      "kata": "tiba-tiba",
+      "mulai": 58.16,
+      "selesai": 58.56
+    },
+    {
+      "kata": "jadi",
+      "mulai": 58.68,
+      "selesai": 58.8
+    },
+    {
+      "kata": "redup,",
+      "mulai": 58.92,
+      "selesai": 59.36
+    },
+    {
+      "kata": "itu",
+      "mulai": 59.48,
+      "selesai": 59.6
+    },
+    {
+      "kata": "bukan",
+      "mulai": 59.68,
+      "selesai": 59.84
+    },
+    {
+      "kata": "rusak.",
+      "mulai": 59.92,
+      "selesai": 60.56
+    },
+    {
+      "kata": "Memang",
+      "mulai": 60.64,
+      "selesai": 60.8
+    },
+    {
+      "kata": "sengaja",
+      "mulai": 60.84,
+      "selesai": 61.28
+    },
+    {
+      "kata": "diredupkan.",
+      "mulai": 61.32,
+      "selesai": 62.24
+    },
+    {
+      "kata": "Peringatan",
+      "mulai": 62.32,
+      "selesai": 62.72
+    },
+    {
+      "kata": "di",
+      "mulai": 62.8,
+      "selesai": 62.88
+    },
+    {
+      "kata": "game",
+      "mulai": 62.96,
+      "selesai": 63.2
+    },
+    {
+      "kata": "sebenarnya",
+      "mulai": 63.28,
+      "selesai": 63.68
+    },
+    {
+      "kata": "sudah",
+      "mulai": 63.72,
+      "selesai": 64.0
+    },
+    {
+      "kata": "ada",
+      "mulai": 64.08,
+      "selesai": 64.32
+    },
+    {
+      "kata": "sejak",
+      "mulai": 64.4,
+      "selesai": 64.64
+    },
+    {
+      "kata": "1993.",
+      "mulai": 64.72,
+      "selesai": 66.64
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 66.693,
+      "selesai": 66.8
+    },
+    {
+      "kata": "malam",
+      "mulai": 66.88,
+      "selesai": 67.12
+    },
+    {
+      "kata": "itu",
+      "mulai": 67.2,
+      "selesai": 67.52
+    },
+    {
+      "kata": "yang",
+      "mulai": 67.68,
+      "selesai": 67.76
+    },
+    {
+      "kata": "membuat",
+      "mulai": 67.84,
+      "selesai": 68.16
+    },
+    {
+      "kata": "televisi",
+      "mulai": 68.24,
+      "selesai": 68.56
+    },
+    {
+      "kata": "Jepang",
+      "mulai": 68.64,
+      "selesai": 68.96
+    },
+    {
+      "kata": "punya",
+      "mulai": 69.04,
+      "selesai": 69.28
+    },
+    {
+      "kata": "aturan.",
+      "mulai": 69.36,
+      "selesai": 70.08
+    },
+    {
+      "kata": "Jadi",
+      "mulai": 70.22,
+      "selesai": 70.34
+    },
+    {
+      "kata": "lain",
+      "mulai": 70.42,
+      "selesai": 70.58
+    },
+    {
+      "kata": "kali",
+      "mulai": 70.66,
+      "selesai": 70.82
+    },
+    {
+      "kata": "tulisan",
+      "mulai": 70.86,
+      "selesai": 71.14
+    },
+    {
+      "kata": "itu",
+      "mulai": 71.26,
+      "selesai": 71.38
+    },
+    {
+      "kata": "muncul,",
+      "mulai": 71.46,
+      "selesai": 72.1
+    },
+    {
+      "kata": "baca",
+      "mulai": 72.14,
+      "selesai": 72.42
+    },
+    {
+      "kata": "sebentar.",
+      "mulai": 72.46,
+      "selesai": 73.14
+    },
+    {
+      "kata": "Tulisan",
+      "mulai": 73.167,
+      "selesai": 73.46
+    },
+    {
+      "kata": "itu",
+      "mulai": 73.54,
+      "selesai": 73.62
+    },
+    {
+      "kata": "dibuat",
+      "mulai": 73.7,
+      "selesai": 74.1
+    },
+    {
+      "kata": "untuk",
+      "mulai": 74.18,
+      "selesai": 74.42
+    },
+    {
+      "kata": "orang",
+      "mulai": 74.54,
+      "selesai": 74.66
+    },
+    {
+      "kata": "yang",
+      "mulai": 74.74,
+      "selesai": 74.9
+    },
+    {
+      "kata": "belum",
+      "mulai": 75.02,
+      "selesai": 75.14
+    },
+    {
+      "kata": "tahu,",
+      "mulai": 75.22,
+      "selesai": 75.7
+    },
+    {
+      "kata": "kalau",
+      "mulai": 75.82,
+      "selesai": 76.02
+    },
+    {
+      "kata": "dirinya",
+      "mulai": 76.1,
+      "selesai": 76.5
+    },
+    {
+      "kata": "peka",
+      "mulai": 76.58,
+      "selesai": 76.82
+    },
+    {
+      "kata": "cahaya.",
+      "mulai": 76.9,
+      "selesai": 77.62
+    }
+  ]
+}

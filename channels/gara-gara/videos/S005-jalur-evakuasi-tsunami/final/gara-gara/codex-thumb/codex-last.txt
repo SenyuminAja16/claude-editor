@@ -1,0 +1,6 @@
+Tersimpan di folder ini:
+
+- [short-1.png](short-1.png) — tanpa teks, area atas kosong.
+- [thumb-prompts.md](thumb-prompts.md) — prompt akhir dan catatan generasi.
+
+Dibuat dengan imagegen. Resolusi native yang dikembalikan: **941 × 1672 piksel**, mendekati 9:16.

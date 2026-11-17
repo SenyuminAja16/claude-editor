@@ -1,0 +1,1019 @@
+{
+  "suara": "Finn",
+  "model": "eleven_v4",
+  "jeda_dtk": {
+    "paragraf": 0.3,
+    "adegan": 0.4,
+    "bagian": 0.4,
+    "kalimat": 0.6,
+    "catatan_kalimat": "2026-11-16 (pemilik, S004 \"kok jadi makin cepat\"): jeda minimal antar-kalimat 0,6 dtk di dalam beat (sebelumnya tanpa; Finn kadang menyambung kalimat terlalu rapat). Dipasang sesudah TTS dari raw, tanpa kuota."
+  },
+  "durasi": 80.71,
+  "adegan": [
+    {
+      "bagian": "1",
+      "adegan": 1,
+      "visual": "Dapur rumah Indonesia malam hari, lampu hangat. Close-up tangan membuka tutup botol obat generik (tanpa merek), lalu ujung jari menusuk foil perak di mulut botol, **kres**. Teks besar jingga di atas: *kok disegel?*",
+      "teks": "Kenapa botol obatmu disegel, padahal isinya cuma obat sakit kepala?",
+      "mulai": 0.081,
+      "selesai": 4.321,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 2,
+      "visual": "Potong keras ke rak apotek Amerika era 80-an, deretan botol merah-putih tanpa logo; satu botol di tengah sedikit lebih maju dari yang lain (tak ada yang aneh terlihat). Kata kunci jingga: *gara-gara tujuh orang*, *sudah diberi racun*",
+      "teks": "Gara-gara tujuh orang di Chicago, tahun 1982. Mereka minum obat pereda sakit, yang dibeli dari rak toko… dan sudah diberi racun.",
+      "mulai": 4.641,
+      "selesai": 14.388,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 3,
+      "visual": "Tag **CHICAGO · SEP 1982**. Rumah pinggiran kota pagi hari, dapur berjendela; gelas air dan botol di meja, anak bersweter dari belakang (wajah tak terlihat). Tanpa adegan sakit/ambulans dekat: cukup kursi kosong & gelas yang ditinggal. Lalu kotak surat bertuliskan \"U.S. MAIL\" di depan rumah lain; botol yang sama di meja dapur, dua cangkir. [hening satu detik] Kata kunci jingga: *dua belas tahun*, *botol yang sama*",
+      "teks": "Korban pertamanya anak dua belas tahun, Mary Kellerman. Dia cuma sakit tenggorokan. Hari yang sama, seorang pegawai pos meninggal. Lalu saudara dan iparnya ikut meninggal, dari botol yang sama. Semuanya minum Tylenol.",
+      "mulai": 14.414,
+      "selesai": 28.511,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 4,
+      "visual": "Peta sederhana Amerika: dua titik pabrik berjauhan (timur & selatan), garis ke satu kota, lalu beberapa titik toko di Chicago yang menyala satu per satu (= toko tempat korban membeli, klaim 19; tanpa nama/wajah). Lalu rak toko dari sudut lorong: siluet abu-abu buram dari belakang menaruh satu botol ke rak, **tanpa memperlihatkan isi atau cara** (tangan & botol tertutup badan). Close-up botol lama: tutup putar polos, tanpa segel; kamera berputar pelan. Kata kunci jingga: *bukan dari pabrik*, *tak ada yang bisa melihat bedanya*",
+      "teks": "Tapi racunnya bukan dari pabrik. Kapsulnya dari pabrik yang berjauhan, botolnya dibeli di toko yang berbeda-beda. Polisi menduga, botolnya dibuka di luar, lalu ditaruh lagi di rak. Dan tak ada yang bisa melihat bedanya. Karena botol obat waktu itu, tak punya tanda apa pun kalau pernah dibuka.",
+      "mulai": 29.281,
+      "selesai": 46.718,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 5,
+      "visual": "Tag **WASHINGTON · NOV 1982**. Dokumen aturan dicap di meja kantor pemerintah (tanpa logo lembaga asli). Lalu botol berputar di latar polos, tiga lapis dipasang satu per satu dengan **klik** tiap lapis: kotak dilem → plastik ketat di leher → foil di mulut. Tag kecil **1983**: palu sidang diketuk. Kata kunci jingga: *bekas dibuka*, *tiga lapis*",
+      "teks": "Karena itu, November 1982, pemerintah Amerika mewajibkan kemasan obat bebas yang memperlihatkan bekas dibuka. Pabrik Tylenol memakai tiga lapis. Kotak yang dilem, plastik di leher botol, dan foil di mulutnya. Tahun berikutnya, merusak produk di toko jadi kejahatan berat.",
+      "mulai": 46.824,
+      "selesai": 64.908,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 6,
+      "visual": "Kembali ke dapur Indonesia shot 1: kali ini jari berhenti sebentar, memperhatikan foil yang masih utuh mengilap, baru menusuknya. Kata kunci jingga: *ada yang membukanya duluan?*",
+      "teks": "Makanya, setiap kali kamu merobek foil itu, kamu sedang memeriksa, ada yang membukanya duluan atau tidak.",
+      "mulai": 65.064,
+      "selesai": 70.891,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 7,
+      "visual": "Rak apotek Indonesia: tangan pembeli mengambil kotak obat, melihat segelnya sobek, lalu menaruhnya kembali dan mengambil yang utuh. Kata kunci jingga: *bukan untuk mengunci*, *jangan dibawa pulang*",
+      "teks": "Jadi segel itu bukan untuk mengunci obatmu. Segel itu memberitahumu, botolnya pernah dibuka atau belum. Kalau sudah robek di toko, jangan dibawa pulang.",
+      "mulai": 71.051,
+      "selesai": 80.791,
+      "jeda_sesudah": "bagian"
+    }
+  ],
+  "kata": [
+    {
+      "kata": "Kenapa",
+      "mulai": 0.081,
+      "selesai": 0.401
+    },
+    {
+      "kata": "botol",
+      "mulai": 0.481,
+      "selesai": 0.721
+    },
+    {
+      "kata": "obatmu",
+      "mulai": 0.801,
+      "selesai": 1.121
+    },
+    {
+      "kata": "disegel,",
+      "mulai": 1.241,
+      "selesai": 1.921
+    },
+    {
+      "kata": "padahal",
+      "mulai": 2.081,
+      "selesai": 2.481
+    },
+    {
+      "kata": "isinya",
+      "mulai": 2.561,
+      "selesai": 2.801
+    },
+    {
+      "kata": "cuma",
+      "mulai": 2.881,
+      "selesai": 3.041
+    },
+    {
+      "kata": "obat",
+      "mulai": 3.121,
+      "selesai": 3.281
+    },
+    {
+      "kata": "sakit",
+      "mulai": 3.361,
+      "selesai": 3.521
+    },
+    {
+      "kata": "kepala?",
+      "mulai": 3.601,
+      "selesai": 4.321
+    },
+    {
+      "kata": "Gara-gara",
+      "mulai": 4.641,
+      "selesai": 5.121
+    },
+    {
+      "kata": "tujuh",
+      "mulai": 5.201,
+      "selesai": 5.361
+    },
+    {
+      "kata": "orang",
+      "mulai": 5.441,
+      "selesai": 5.601
+    },
+    {
+      "kata": "di",
+      "mulai": 5.681,
+      "selesai": 5.761
+    },
+    {
+      "kata": "Syikago,",
+      "mulai": 5.801,
+      "selesai": 6.361
+    },
+    {
+      "kata": "tahun",
+      "mulai": 6.481,
+      "selesai": 6.721
+    },
+    {
+      "kata": "1982.",
+      "mulai": 6.801,
+      "selesai": 9.041
+    },
+    {
+      "kata": "Mereka",
+      "mulai": 9.214,
+      "selesai": 9.481
+    },
+    {
+      "kata": "minum",
+      "mulai": 9.561,
+      "selesai": 9.721
+    },
+    {
+      "kata": "obat",
+      "mulai": 9.801,
+      "selesai": 9.961
+    },
+    {
+      "kata": "pereda",
+      "mulai": 10.001,
+      "selesai": 10.281
+    },
+    {
+      "kata": "sakit,",
+      "mulai": 10.321,
+      "selesai": 10.801
+    },
+    {
+      "kata": "yang",
+      "mulai": 10.841,
+      "selesai": 11.001
+    },
+    {
+      "kata": "dibeli",
+      "mulai": 11.054,
+      "selesai": 11.401
+    },
+    {
+      "kata": "dari",
+      "mulai": 11.481,
+      "selesai": 11.641
+    },
+    {
+      "kata": "rak",
+      "mulai": 11.681,
+      "selesai": 11.881
+    },
+    {
+      "kata": "toko…",
+      "mulai": 12.094,
+      "selesai": 12.561
+    },
+    {
+      "kata": "dan",
+      "mulai": 12.601,
+      "selesai": 12.841
+    },
+    {
+      "kata": "sudah",
+      "mulai": 12.881,
+      "selesai": 13.161
+    },
+    {
+      "kata": "diberi",
+      "mulai": 13.241,
+      "selesai": 13.481
+    },
+    {
+      "kata": "racun.",
+      "mulai": 13.641,
+      "selesai": 14.388
+    },
+    {
+      "kata": "Korban",
+      "mulai": 14.414,
+      "selesai": 14.681
+    },
+    {
+      "kata": "pertamanya",
+      "mulai": 14.801,
+      "selesai": 15.321
+    },
+    {
+      "kata": "anak",
+      "mulai": 15.401,
+      "selesai": 15.561
+    },
+    {
+      "kata": "dua",
+      "mulai": 15.601,
+      "selesai": 15.681
+    },
+    {
+      "kata": "belas",
+      "mulai": 15.721,
+      "selesai": 15.881
+    },
+    {
+      "kata": "tahun,",
+      "mulai": 15.961,
+      "selesai": 16.481
+    },
+    {
+      "kata": "Meri",
+      "mulai": 16.521,
+      "selesai": 16.761
+    },
+    {
+      "kata": "Kelerman.",
+      "mulai": 16.841,
+      "selesai": 17.601
+    },
+    {
+      "kata": "Dia",
+      "mulai": 17.901,
+      "selesai": 18.061
+    },
+    {
+      "kata": "cuma",
+      "mulai": 18.141,
+      "selesai": 18.301
+    },
+    {
+      "kata": "sakit",
+      "mulai": 18.341,
+      "selesai": 18.541
+    },
+    {
+      "kata": "tenggorokan.",
+      "mulai": 18.594,
+      "selesai": 19.608
+    },
+    {
+      "kata": "Hari",
+      "mulai": 19.834,
+      "selesai": 19.941
+    },
+    {
+      "kata": "yang",
+      "mulai": 20.021,
+      "selesai": 20.181
+    },
+    {
+      "kata": "sama,",
+      "mulai": 20.221,
+      "selesai": 20.768
+    },
+    {
+      "kata": "seorang",
+      "mulai": 20.794,
+      "selesai": 21.061
+    },
+    {
+      "kata": "pegawai",
+      "mulai": 21.261,
+      "selesai": 21.461
+    },
+    {
+      "kata": "pos",
+      "mulai": 21.541,
+      "selesai": 21.621
+    },
+    {
+      "kata": "meninggal.",
+      "mulai": 21.701,
+      "selesai": 22.461
+    },
+    {
+      "kata": "Lalu",
+      "mulai": 22.801,
+      "selesai": 23.041
+    },
+    {
+      "kata": "saudara",
+      "mulai": 23.121,
+      "selesai": 23.441
+    },
+    {
+      "kata": "dan",
+      "mulai": 23.521,
+      "selesai": 23.601
+    },
+    {
+      "kata": "iparnya",
+      "mulai": 23.681,
+      "selesai": 24.081
+    },
+    {
+      "kata": "ikut",
+      "mulai": 24.241,
+      "selesai": 24.401
+    },
+    {
+      "kata": "meninggal,",
+      "mulai": 24.481,
+      "selesai": 25.068
+    },
+    {
+      "kata": "dari",
+      "mulai": 25.094,
+      "selesai": 25.361
+    },
+    {
+      "kata": "botol",
+      "mulai": 25.441,
+      "selesai": 25.681
+    },
+    {
+      "kata": "yang",
+      "mulai": 25.761,
+      "selesai": 25.841
+    },
+    {
+      "kata": "sama.",
+      "mulai": 25.881,
+      "selesai": 26.481
+    },
+    {
+      "kata": "Semuanya",
+      "mulai": 26.891,
+      "selesai": 27.331
+    },
+    {
+      "kata": "minum",
+      "mulai": 27.411,
+      "selesai": 27.571
+    },
+    {
+      "kata": "Tailenol.",
+      "mulai": 27.651,
+      "selesai": 28.511
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 29.281,
+      "selesai": 29.401
+    },
+    {
+      "kata": "racunnya",
+      "mulai": 29.521,
+      "selesai": 29.801
+    },
+    {
+      "kata": "bukan",
+      "mulai": 29.881,
+      "selesai": 30.041
+    },
+    {
+      "kata": "dari",
+      "mulai": 30.121,
+      "selesai": 30.281
+    },
+    {
+      "kata": "pabrik.",
+      "mulai": 30.361,
+      "selesai": 30.981
+    },
+    {
+      "kata": "Kapsulnya",
+      "mulai": 31.341,
+      "selesai": 31.701
+    },
+    {
+      "kata": "dari",
+      "mulai": 31.781,
+      "selesai": 31.941
+    },
+    {
+      "kata": "pabrik",
+      "mulai": 31.981,
+      "selesai": 32.261
+    },
+    {
+      "kata": "yang",
+      "mulai": 32.301,
+      "selesai": 32.341
+    },
+    {
+      "kata": "berjauhan,",
+      "mulai": 32.421,
+      "selesai": 33.181
+    },
+    {
+      "kata": "botolnya",
+      "mulai": 33.221,
+      "selesai": 33.861
+    },
+    {
+      "kata": "dibeli",
+      "mulai": 33.914,
+      "selesai": 34.261
+    },
+    {
+      "kata": "di",
+      "mulai": 34.341,
+      "selesai": 34.421
+    },
+    {
+      "kata": "toko",
+      "mulai": 34.461,
+      "selesai": 34.661
+    },
+    {
+      "kata": "yang",
+      "mulai": 34.741,
+      "selesai": 34.821
+    },
+    {
+      "kata": "berbeda-beda.",
+      "mulai": 34.901,
+      "selesai": 35.834
+    },
+    {
+      "kata": "Polisi",
+      "mulai": 36.188,
+      "selesai": 36.401
+    },
+    {
+      "kata": "menduga,",
+      "mulai": 36.441,
+      "selesai": 37.201
+    },
+    {
+      "kata": "botolnya",
+      "mulai": 37.281,
+      "selesai": 37.521
+    },
+    {
+      "kata": "dibuka",
+      "mulai": 37.601,
+      "selesai": 37.921
+    },
+    {
+      "kata": "di",
+      "mulai": 37.961,
+      "selesai": 38.001
+    },
+    {
+      "kata": "luar,",
+      "mulai": 38.081,
+      "selesai": 38.521
+    },
+    {
+      "kata": "lalu",
+      "mulai": 38.561,
+      "selesai": 38.801
+    },
+    {
+      "kata": "ditaruh",
+      "mulai": 38.881,
+      "selesai": 39.201
+    },
+    {
+      "kata": "lagi",
+      "mulai": 39.321,
+      "selesai": 39.481
+    },
+    {
+      "kata": "di",
+      "mulai": 39.521,
+      "selesai": 39.601
+    },
+    {
+      "kata": "rak.",
+      "mulai": 39.641,
+      "selesai": 40.054
+    },
+    {
+      "kata": "Dan",
+      "mulai": 40.478,
+      "selesai": 40.531
+    },
+    {
+      "kata": "tak",
+      "mulai": 40.584,
+      "selesai": 40.691
+    },
+    {
+      "kata": "ada",
+      "mulai": 40.771,
+      "selesai": 40.931
+    },
+    {
+      "kata": "yang",
+      "mulai": 41.011,
+      "selesai": 41.091
+    },
+    {
+      "kata": "bisa",
+      "mulai": 41.144,
+      "selesai": 41.251
+    },
+    {
+      "kata": "melihat",
+      "mulai": 41.331,
+      "selesai": 41.571
+    },
+    {
+      "kata": "bedanya.",
+      "mulai": 41.691,
+      "selesai": 42.318
+    },
+    {
+      "kata": "Karena",
+      "mulai": 42.664,
+      "selesai": 42.851
+    },
+    {
+      "kata": "botol",
+      "mulai": 42.931,
+      "selesai": 43.171
+    },
+    {
+      "kata": "obat",
+      "mulai": 43.251,
+      "selesai": 43.411
+    },
+    {
+      "kata": "waktu",
+      "mulai": 43.451,
+      "selesai": 43.651
+    },
+    {
+      "kata": "itu,",
+      "mulai": 43.731,
+      "selesai": 44.171
+    },
+    {
+      "kata": "tak",
+      "mulai": 44.211,
+      "selesai": 44.291
+    },
+    {
+      "kata": "punya",
+      "mulai": 44.371,
+      "selesai": 44.611
+    },
+    {
+      "kata": "tanda",
+      "mulai": 44.651,
+      "selesai": 44.931
+    },
+    {
+      "kata": "apa",
+      "mulai": 45.051,
+      "selesai": 45.171
+    },
+    {
+      "kata": "pun",
+      "mulai": 45.251,
+      "selesai": 45.411
+    },
+    {
+      "kata": "kalau",
+      "mulai": 45.451,
+      "selesai": 45.651
+    },
+    {
+      "kata": "pernah",
+      "mulai": 45.731,
+      "selesai": 45.971
+    },
+    {
+      "kata": "dibuka.",
+      "mulai": 46.024,
+      "selesai": 46.718
+    },
+    {
+      "kata": "Karena",
+      "mulai": 46.824,
+      "selesai": 47.011
+    },
+    {
+      "kata": "itu,",
+      "mulai": 47.091,
+      "selesai": 47.651
+    },
+    {
+      "kata": "November",
+      "mulai": 47.811,
+      "selesai": 47.971
+    },
+    {
+      "kata": "1982,",
+      "mulai": 48.051,
+      "selesai": 49.951
+    },
+    {
+      "kata": "pemerintah",
+      "mulai": 50.011,
+      "selesai": 50.371
+    },
+    {
+      "kata": "Amerika",
+      "mulai": 50.411,
+      "selesai": 50.771
+    },
+    {
+      "kata": "mewajibkan",
+      "mulai": 50.851,
+      "selesai": 51.491
+    },
+    {
+      "kata": "kemasan",
+      "mulai": 51.571,
+      "selesai": 51.891
+    },
+    {
+      "kata": "obat",
+      "mulai": 51.971,
+      "selesai": 52.131
+    },
+    {
+      "kata": "bebas",
+      "mulai": 52.211,
+      "selesai": 52.611
+    },
+    {
+      "kata": "yang",
+      "mulai": 52.691,
+      "selesai": 52.771
+    },
+    {
+      "kata": "memperlihatkan",
+      "mulai": 52.851,
+      "selesai": 53.491
+    },
+    {
+      "kata": "bekas",
+      "mulai": 53.571,
+      "selesai": 53.731
+    },
+    {
+      "kata": "dibuka.",
+      "mulai": 53.811,
+      "selesai": 54.478
+    },
+    {
+      "kata": "Pabrik",
+      "mulai": 54.824,
+      "selesai": 55.091
+    },
+    {
+      "kata": "Tailenol",
+      "mulai": 55.211,
+      "selesai": 55.571
+    },
+    {
+      "kata": "memakai",
+      "mulai": 55.651,
+      "selesai": 55.971
+    },
+    {
+      "kata": "tiga",
+      "mulai": 56.051,
+      "selesai": 56.291
+    },
+    {
+      "kata": "lapis.",
+      "mulai": 56.331,
+      "selesai": 57.051
+    },
+    {
+      "kata": "Kotak",
+      "mulai": 57.451,
+      "selesai": 57.611
+    },
+    {
+      "kata": "yang",
+      "mulai": 57.691,
+      "selesai": 57.771
+    },
+    {
+      "kata": "dilem,",
+      "mulai": 57.878,
+      "selesai": 58.384
+    },
+    {
+      "kata": "plastik",
+      "mulai": 58.438,
+      "selesai": 58.731
+    },
+    {
+      "kata": "di",
+      "mulai": 58.811,
+      "selesai": 58.851
+    },
+    {
+      "kata": "leher",
+      "mulai": 58.891,
+      "selesai": 59.131
+    },
+    {
+      "kata": "botol,",
+      "mulai": 59.251,
+      "selesai": 59.771
+    },
+    {
+      "kata": "dan",
+      "mulai": 59.851,
+      "selesai": 59.931
+    },
+    {
+      "kata": "foil",
+      "mulai": 60.091,
+      "selesai": 60.251
+    },
+    {
+      "kata": "di",
+      "mulai": 60.291,
+      "selesai": 60.331
+    },
+    {
+      "kata": "mulutnya.",
+      "mulai": 60.411,
+      "selesai": 61.111
+    },
+    {
+      "kata": "Tahun",
+      "mulai": 61.481,
+      "selesai": 61.601
+    },
+    {
+      "kata": "berikutnya,",
+      "mulai": 61.641,
+      "selesai": 62.374
+    },
+    {
+      "kata": "merusak",
+      "mulai": 62.428,
+      "selesai": 62.721
+    },
+    {
+      "kata": "produk",
+      "mulai": 62.801,
+      "selesai": 63.041
+    },
+    {
+      "kata": "di",
+      "mulai": 63.121,
+      "selesai": 63.201
+    },
+    {
+      "kata": "toko",
+      "mulai": 63.241,
+      "selesai": 63.521
+    },
+    {
+      "kata": "jadi",
+      "mulai": 63.601,
+      "selesai": 63.761
+    },
+    {
+      "kata": "kejahatan",
+      "mulai": 63.841,
+      "selesai": 64.321
+    },
+    {
+      "kata": "berat.",
+      "mulai": 64.401,
+      "selesai": 64.908
+    },
+    {
+      "kata": "Makanya,",
+      "mulai": 65.064,
+      "selesai": 65.731
+    },
+    {
+      "kata": "setiap",
+      "mulai": 65.811,
+      "selesai": 66.051
+    },
+    {
+      "kata": "kali",
+      "mulai": 66.131,
+      "selesai": 66.291
+    },
+    {
+      "kata": "kamu",
+      "mulai": 66.331,
+      "selesai": 66.451
+    },
+    {
+      "kata": "merobek",
+      "mulai": 66.531,
+      "selesai": 66.851
+    },
+    {
+      "kata": "foil",
+      "mulai": 66.971,
+      "selesai": 67.091
+    },
+    {
+      "kata": "itu,",
+      "mulai": 67.171,
+      "selesai": 67.598
+    },
+    {
+      "kata": "kamu",
+      "mulai": 67.624,
+      "selesai": 67.811
+    },
+    {
+      "kata": "sedang",
+      "mulai": 67.891,
+      "selesai": 68.051
+    },
+    {
+      "kata": "memeriksa,",
+      "mulai": 68.131,
+      "selesai": 68.811
+    },
+    {
+      "kata": "ada",
+      "mulai": 68.851,
+      "selesai": 69.011
+    },
+    {
+      "kata": "yang",
+      "mulai": 69.051,
+      "selesai": 69.091
+    },
+    {
+      "kata": "membukanya",
+      "mulai": 69.171,
+      "selesai": 69.571
+    },
+    {
+      "kata": "duluan",
+      "mulai": 69.651,
+      "selesai": 70.051
+    },
+    {
+      "kata": "atau",
+      "mulai": 70.131,
+      "selesai": 70.291
+    },
+    {
+      "kata": "tidak.",
+      "mulai": 70.411,
+      "selesai": 70.891
+    },
+    {
+      "kata": "Jadi",
+      "mulai": 71.051,
+      "selesai": 71.211
+    },
+    {
+      "kata": "segel",
+      "mulai": 71.291,
+      "selesai": 71.531
+    },
+    {
+      "kata": "itu",
+      "mulai": 71.651,
+      "selesai": 71.771
+    },
+    {
+      "kata": "bukan",
+      "mulai": 71.851,
+      "selesai": 72.011
+    },
+    {
+      "kata": "untuk",
+      "mulai": 72.091,
+      "selesai": 72.251
+    },
+    {
+      "kata": "mengunci",
+      "mulai": 72.304,
+      "selesai": 72.651
+    },
+    {
+      "kata": "obatmu.",
+      "mulai": 72.731,
+      "selesai": 73.504
+    },
+    {
+      "kata": "Segel",
+      "mulai": 73.938,
+      "selesai": 74.151
+    },
+    {
+      "kata": "itu",
+      "mulai": 74.271,
+      "selesai": 74.391
+    },
+    {
+      "kata": "memberitahumu,",
+      "mulai": 74.511,
+      "selesai": 75.431
+    },
+    {
+      "kata": "botolnya",
+      "mulai": 75.511,
+      "selesai": 75.911
+    },
+    {
+      "kata": "pernah",
+      "mulai": 75.991,
+      "selesai": 76.151
+    },
+    {
+      "kata": "dibuka",
+      "mulai": 76.231,
+      "selesai": 76.711
+    },
+    {
+      "kata": "atau",
+      "mulai": 76.791,
+      "selesai": 76.991
+    },
+    {
+      "kata": "belum.",
+      "mulai": 77.031,
+      "selesai": 77.644
+    },
+    {
+      "kata": "Kalau",
+      "mulai": 78.018,
+      "selesai": 78.151
+    },
+    {
+      "kata": "sudah",
+      "mulai": 78.231,
+      "selesai": 78.431
+    },
+    {
+      "kata": "robek",
+      "mulai": 78.471,
+      "selesai": 78.631
+    },
+    {
+      "kata": "di",
+      "mulai": 78.711,
+      "selesai": 78.791
+    },
+    {
+      "kata": "toko,",
+      "mulai": 78.831,
+      "selesai": 79.391
+    },
+    {
+      "kata": "jangan",
+      "mulai": 79.431,
+      "selesai": 79.751
+    },
+    {
+      "kata": "dibawa",
+      "mulai": 79.804,
+      "selesai": 80.071
+    },
+    {
+      "kata": "pulang.",
+      "mulai": 80.111,
+      "selesai": 80.791
+    }
+  ]
+}

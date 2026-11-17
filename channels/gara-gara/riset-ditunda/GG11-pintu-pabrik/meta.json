@@ -1,0 +1,42 @@
+{
+  "id": "S004-pintu-pabrik",
+  "pillar": "gara-gara",
+  "series": "shorts",
+  "status": "riset",
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "004"
+  },
+  "title": {
+    "id": "Kenapa pintu pabrik dilarang dikunci saat jam kerja?"
+  },
+  "created": "2026-11-16",
+  "channels": {
+    "gara-gara": {
+      "language": "id",
+      "uploads": {
+        "youtube": {
+          "url": null,
+          "date": null
+        },
+        "facebook": {
+          "url": null,
+          "date": null
+        }
+      },
+      "metrics": {
+        "48h": {},
+        "7d": {}
+      }
+    }
+  },
+  "history": [
+    {
+      "date": "2026-11-16",
+      "status": "riset",
+      "note": "dibuat"
+    }
+  ]
+}

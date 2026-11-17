@@ -1,0 +1,124 @@
+{
+  "fps": 24,
+  "durasi": 79.5,
+  "shots": [
+    {
+      "id": "1a",
+      "set": "A",
+      "mulai": 0.0,
+      "selesai": 1.6
+    },
+    {
+      "id": "1b",
+      "set": "B",
+      "mulai": 1.6,
+      "selesai": 3.0
+    },
+    {
+      "id": "1c",
+      "set": "C",
+      "mulai": 3.0,
+      "selesai": 4.6,
+      "tempat": "C98"
+    },
+    {
+      "id": "2a",
+      "set": "C",
+      "mulai": 4.6,
+      "selesai": 10.6,
+      "tempat": "C2"
+    },
+    {
+      "id": "3a",
+      "set": "C",
+      "mulai": 10.6,
+      "selesai": 17.0
+    },
+    {
+      "id": "3b",
+      "set": "C",
+      "mulai": 17.0,
+      "selesai": 22.3
+    },
+    {
+      "id": "3c",
+      "set": "C",
+      "mulai": 22.3,
+      "selesai": 28.8,
+      "tempat": "C2"
+    },
+    {
+      "id": "4a",
+      "set": "E",
+      "mulai": 28.8,
+      "selesai": 30.7
+    },
+    {
+      "id": "4b",
+      "set": "E",
+      "mulai": 30.7,
+      "selesai": 34.4
+    },
+    {
+      "id": "4c",
+      "set": "E",
+      "mulai": 34.4,
+      "selesai": 40.7
+    },
+    {
+      "id": "5a",
+      "set": "D",
+      "mulai": 40.7,
+      "selesai": 46.1
+    },
+    {
+      "id": "5b",
+      "set": "D",
+      "mulai": 46.1,
+      "selesai": 52.0
+    },
+    {
+      "id": "5c",
+      "set": "C",
+      "mulai": 52.0,
+      "selesai": 56.3,
+      "tempat": "C98"
+    },
+    {
+      "id": "6a",
+      "set": "A",
+      "mulai": 56.3,
+      "selesai": 62.3
+    },
+    {
+      "id": "6b",
+      "set": "E",
+      "mulai": 62.3,
+      "selesai": 66.6
+    },
+    {
+      "id": "6c",
+      "set": "E",
+      "mulai": 66.6,
+      "selesai": 70.1
+    },
+    {
+      "id": "7a",
+      "set": "A",
+      "mulai": 70.1,
+      "selesai": 73.1
+    },
+    {
+      "id": "7b",
+      "set": "A",
+      "mulai": 73.1,
+      "selesai": 77.6
+    },
+    {
+      "id": "akhir",
+      "set": "A",
+      "mulai": 77.6,
+      "selesai": 79.5
+    }
+  ]
+}

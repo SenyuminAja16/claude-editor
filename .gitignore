@@ -32,7 +32,7 @@ arsip/**/composition/compositions/
 arsip/**/composition/build-*.json
 
 # narasi WAV hasil narasi.py (besar; dibuat ulang tanpa kuota dari cache audio/narasi/raw/*.json yang tetap di-commit)
-channels/*/videos/*/audio/narasi/*.wav
+channels/*/videos/*/audio/narasi*/*.wav
 channels/*/videos/*/composition/assets/audio/*.wav
 
 # lembar QA teks (gambar per kejadian, dibuat ulang oleh tools/qa_teks.py) & narasi lengkap uji dengar (dibuat ulang dari cache raw)

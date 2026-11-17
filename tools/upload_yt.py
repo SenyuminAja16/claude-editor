@@ -169,6 +169,15 @@ def cmd_upload(a):
     print("video id:", vid_id, "· privacy:", got.get("privacyStatus"), "· publishAt:", got.get("publishAt"),
           "· uploadStatus:", got.get("uploadStatus"))
     notes = []
+    # Thumbnail dipasang SESUDAH YouTube selesai memproses video. Bila dipasang langsung setelah insert, Short hanya
+    # mendapat versi 16:9 (sardefault/shortsAspectRatio tidak dibuat) → feed Shorts memakai frame video (S002–S005, 2026-11-17).
+    import time
+    for _ in range(60):   # maks ±15 menit
+        pd = yt.videos().list(part="processingDetails", id=vid_id).execute()["items"]
+        if pd and pd[0].get("processingDetails", {}).get("processingStatus") in ("succeeded", "failed", "terminated"):
+            break
+        print("  menunggu YouTube selesai memproses video …")
+        time.sleep(15)
     try:
         th = fin / "thumbnail-1280.jpg" if (fin / "thumbnail-1280.jpg").exists() else fin / "thumbnail.jpg"   # video panjang: tools/hf/thumb.py
         yt.thumbnails().set(videoId=vid_id, media_body=MediaFileUpload(str(th))).execute()
@@ -238,6 +247,10 @@ def cmd_thumbnail(a):
     yt, name = client(a.channel)
     r = yt.thumbnails().set(videoId=vid_id, media_body=MediaFileUpload(str(th))).execute()
     print(f"thumbnail {th.name} → {vid_id} ('{name}'):", r.get("items", [{}])[0].get("maxres", r.get("items", [{}])[0].get("high", {})).get("url"))
+    sn = yt.videos().list(part="snippet", id=vid_id).execute()["items"][0]["snippet"]["thumbnails"]
+    if "/shorts/" in (meta["channels"][a.channel]["uploads"]["youtube"].get("url") or ""):
+        print("versi tegak Shorts (shortsAspectRatio):", "ADA" if "shortsAspectRatio" in sn else
+              "BELUM ADA — video mungkin belum selesai diproses; ulangi beberapa menit lagi")
 
 
 def cmd_setup(a):

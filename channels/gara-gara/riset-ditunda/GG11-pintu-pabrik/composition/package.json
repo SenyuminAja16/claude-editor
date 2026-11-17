@@ -1,0 +1,9 @@
+{
+ "name": "S004-pintu-pabrik",
+ "private": true,
+ "type": "module",
+ "scripts": {
+  "dev": "npx --yes hyperframes@0.9.19 preview",
+  "check": "npx --yes hyperframes@0.9.19 check"
+ }
+}

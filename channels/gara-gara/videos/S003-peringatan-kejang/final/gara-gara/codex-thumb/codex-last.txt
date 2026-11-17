@@ -1,0 +1,6 @@
+Sudah disimpan:
+
+- [short-1.png](short-1.png) — 9:16, 2160 × 3840 px, tanpa teks.
+- [thumb-prompts.md](thumb-prompts.md) — prompt generasi dan revisi akhir menggunakan imagegen.
+
+Resolusi ekspor diperbesar dari hasil asli generator 941 × 1672 px.

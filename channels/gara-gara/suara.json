@@ -25,7 +25,9 @@
     "jeda_dtk": {
       "paragraf": 0.3,
       "adegan": 0.4,
-      "bagian": 0.4
+      "bagian": 0.4,
+      "kalimat": 0.6,
+      "catatan_kalimat": "2026-11-16 (pemilik, S004 \"kok jadi makin cepat\"): jeda minimal antar-kalimat 0,6 dtk di dalam beat (sebelumnya tanpa; Finn kadang menyambung kalimat terlalu rapat). Dipasang sesudah TTS dari raw, tanpa kuota."
     },
     "wpm_efektif": {
       "nilai": 152,
@@ -33,20 +35,20 @@
       "catatan": "kalibrasi Short 001 v4: 130 kata, 53,6 dtk dengan 6 jeda 0,4 → ±152 kata/mnt termasuk jeda alami"
     },
     "patokan": {
-      "catatan": "Pemilik 2026-11-14 (Short 002): durasi boleh lebih dari 1 menit agar penjelasan jelas, sekitar 1 menit 15 detik; 'tidak papa lebih dikit asal bagus, jangan terlalu ketat soal durasi' → batas ini LUNAK (narasi ≤78 dtk, video ≤80 dtk sebelum diperingatkan). Yang dijaga: tempo stabil seperti Short 001 (±140–145 kata/mnt) dan sesuai suasana (hening singkat sesudah momen berat lewat '[hening N detik]' di kolom visual). Titik awal; evaluasi ulang setelah 6–10 Short bersama data retensi.",
+      "catatan": "Pemilik 2026-11-14 (Short 002): durasi boleh lebih dari 1 menit agar penjelasan jelas, sekitar 1 menit 15 detik; 'tidak papa lebih dikit asal bagus, jangan terlalu ketat soal durasi' → batas ini LUNAK (narasi ≤78 dtk, video ≤80 dtk sebelum diperingatkan). Yang dijaga: tempo stabil seperti Short 001 (±140–145 kata/mnt) dan sesuai suasana (hening singkat sesudah momen berat lewat '[hening N detik]' di kolom visual). Titik awal; evaluasi ulang setelah 6–10 Short bersama data retensi. · Pemilik 2026-11-17 (Short 005): 'soal durasi jangan terlalu dipermasalahin, utamakan kualitas naskah dan penjelasan' → batas dilonggarkan jauh (narasi ≤110 dtk, 260 kata); durasi bukan alasan memangkas penjelasan. Tempo tetap ±135–145 kata/mnt.",
       "kata_per_menit": [
         125,
         165
       ],
       "durasi_narasi_dtk": [
         40,
-        78
+        110
       ],
-      "batas_video_dtk": 80,
+      "batas_video_dtk": 115,
       "jeda_terpanjang_dtk": 1.2,
       "kata": [
         110,
-        190
+        260
       ]
     }
   },

@@ -1,6 +1,6 @@
 # Efek suara bersama (CC0 1.0, boleh komersial tanpa atribusi)
 
-Sumber: Freesound, dicari lewat Openverse (filter `license=cc0`), diunduh 2026-11-11, 2026-11-12, 2026-11-13 (set Krakatau), dan 2026-11-15 (set Short 002: mobil, kota, kaca, lobi) (preview HQ mp3). Suasana panjang dinormalisasi ke −18 LUFS; efek sekali bunyi (botol, paku payung, zip, langkah, dll.) ke puncak −3 dB. Simpan halaman sumber sebagai bukti bila ada klaim.
+Sumber: Freesound, dicari lewat Openverse (filter `license=cc0`), diunduh 2026-11-11, 2026-11-12, 2026-11-13 (set Krakatau), 2026-11-15 (set Short 002: mobil, kota, kaca, lobi), dan 2026-11-15 (set Short 003: kipas, TV tabung, saklar, bioskop, rapat, papan tulis) (preview HQ mp3). Suasana panjang dinormalisasi ke −18 LUFS; efek sekali bunyi (botol, paku payung, zip, langkah, dll.) ke puncak −3 dB. Simpan halaman sumber sebagai bukti bila ada klaim.
 Pakai di video: salin ke `composition/assets/sfx/` lalu daftarkan di `composition/sfx.json` (`scene`, `at`/`atD`, `dur`, `from`, `vol`, `fade`).
 Efek antarmuka (whoosh, pop, chime, impact…) ada di `library/hf-base/assets/sfx/` dan skill `media-use`.
 
@@ -96,3 +96,44 @@ Efek antarmuka (whoosh, pop, chime, impact…) ada di `library/hf-base/assets/sf
 | `glass-shatter-window-fs452666.mp3` | window break glass shatter ext perspective trailer.wav | kyles | https://freesound.org/people/kyles/sounds/452666 |
 | `night-street-crowd-fs76377.mp3` | Streets_-_Amsterdam_at_night_1.mp3 (120 dtk pertama) | Gniffelbaf | https://freesound.org/people/Gniffelbaf/sounds/76377 |
 | `teacup-taps-fs764773.mp3` | teacup three taps | nikerk | https://freesound.org/people/nikerk/sounds/764773 |
+| `electric-fan-fs170870.mp3` | Electric Fan 01 | unfa | https://freesound.org/people/unfa/sounds/170870 |
+| `tablet-tap-fs496456.mp3` | Tap_Tablet.wav | Harrisando | https://freesound.org/people/Harrisando/sounds/496456 |
+| `popcorn-popper-fs414215.mp3` | popcornpopper.wav | jimmyfisher | https://freesound.org/people/jimmyfisher/sounds/414215 |
+| `vending-hum-fs261136.mp3` | Vending Machines - Hum 1.wav | portwain | https://freesound.org/people/portwain/sounds/261136 |
+| `train-distant-fs380671.mp3` | Distant Train Passing | simgo | https://freesound.org/people/simgo/sounds/380671 |
+| `car-door-close-fs500194.mp3` | Car door closing | chlund | https://freesound.org/people/chlund/sounds/500194 |
+| `light-switch-fs390327.mp3` | Light switch | Lightnessko | https://freesound.org/people/Lightnessko/sounds/390327 |
+| `cord-switch-fs456029.mp3` | Cord switch | TiesWijnen | https://freesound.org/people/TiesWijnen/sounds/456029 |
+| `desk-lamp-switch-fs395125.mp3` | Desk lamp switch | jsbarrett | https://freesound.org/people/jsbarrett/sounds/395125 |
+| `film-projector-fs569167.mp3` | Small Film Projector | gravity_proof | https://freesound.org/people/gravity_proof/sounds/569167 |
+| `room-tone-office-fs135097.mp3` | Room Tone Office Quiet Distant Traffic.wav | mzui | https://freesound.org/people/mzui/sounds/135097 |
+| `room-tone-apartment-night-fs635732.mp3` | room tone quiet apartment kitchen night nice with distant city traffic and ambient hum and hiss.flac | kyles | https://freesound.org/people/kyles/sounds/635732 |
+| `rubber-stamp-fs448474.mp3` | es-stamp.wav | eddies2000 | https://freesound.org/people/eddies2000/sounds/448474 |
+| `marker-squeak-fs335956.mp3` | marker-whiteboard-squeak01 | newagesoup | https://freesound.org/people/newagesoup/sounds/335956 |
+| `marker-writing-fs153143.mp3` | Writing_whiteboard.wav | Albaaa3 | https://freesound.org/people/Albaaa3/sounds/153143 |
+| `radio-beep-fs369867.mp3` | Radio beep. | SamsterBirdies | https://freesound.org/people/SamsterBirdies/sounds/369867 |
+| `room-tone-office2-fs203305.mp3` | Room Tone Office 11 | mzui | https://freesound.org/people/mzui/sounds/203305 |
+| `crt-tv-buzz-fs637870.mp3` | television tv on off CRT buzz close.flac | kyles | https://freesound.org/people/kyles/sounds/637870 |
+| `crt-tv-hum-fs824864.mp3` | Cathode ray tube television | SoundLuvr2005 | https://freesound.org/people/SoundLuvr2005/sounds/824864 |
+| `metronome-click-fs243748.mp3` | Metronome 2kHz (strong pulse) | unfa | https://freesound.org/people/unfa/sounds/243748 |
+| `metronome-12hz-studio.mp3` | Detak metronom 12× per detik (klik sinus 2 kHz 8 ms, 8 dtk) | dibuat studio dengan ffmpeg (2026-11-15), milik sendiri | — (tanpa lisensi pihak ketiga) |
+| `crickets-night-fs451946.mp3` | crickets night urban park or residential backyard suburbs (Short 004, 2026-11-17) | kyles | https://freesound.org/people/kyles/sounds/451946 |
+| `fridge-hum-fs426885.mp3` | Refrigerator Hum | katfolker | https://freesound.org/people/katfolker/sounds/426885 |
+| `cash-register-fs584168.mp3` | old cash register open and close with a bing | clubmydia+ | https://freesound.org/people/clubmydia+/sounds/584168 |
+| `shop-door-bell-fs494565.mp3` | Shop door bell.wav | 775noise | https://freesound.org/people/775noise/sounds/494565 |
+| `gavel-fs618138.mp3` | Gavel on wooden desk | Aerny | https://freesound.org/people/Aerny/sounds/618138 |
+| `typewriter-fs164807.mp3` | Typewriter | exterminat | https://freesound.org/people/exterminat/sounds/164807 |
+| `tinfoil-fs337524.mp3` | tinfoil 05.wav | Anthousai | https://freesound.org/people/Anthousai/sounds/337524 |
+| `bottle-open-fs334020.mp3` | Opening a bottle .wav | GregoryC | https://freesound.org/people/GregoryC/sounds/334020 |
+| `dog-bark-far-fs440865.mp3` | Angry big dog barking - Far [d15].wav | v23 | https://freesound.org/people/v23/sounds/440865 |
+| `phone-ring-old-fs275163.mp3` | Phone Old Landline Ringing | robotjay | https://freesound.org/people/robotjay/sounds/275163 |
+| `cardboard-rustle-fs334211.mp3` | Cardboard Box Rustle 3 | Sethroph | https://freesound.org/people/Sethroph/sounds/334211 |
+| `rooster-village-fs627335.mp3` | rooster crows in the village | Garuda1982 | https://freesound.org/people/Garuda1982/sounds/627335 |
+| `civil-defence-siren-fs22370.mp3` | Civil Defence Siren.wav | druidus | https://freesound.org/people/druidus/sounds/22370 |
+| `keyboard-typing-fs361639.mp3` | Computer keyboard typing snippet mono [loop] | cabled_mess | https://freesound.org/people/cabled_mess/sounds/361639 |
+| `dial-tone-fs158427.mp3` | Dial Tone | ramicio | https://freesound.org/people/ramicio/sounds/158427 |
+| `beach-children-fs182800.mp3` | Beach summer in Ilhabela Brazil (children playing).wav | Eikmeier | https://freesound.org/people/Eikmeier/sounds/182800 |
+| `footsteps-sand-fs383490.mp3` | Footsteps on sand.wav | Daphne_in_Wonderland | https://freesound.org/people/Daphne_in_Wonderland/sounds/383490 |
+| `chicken-cluck-fs155145.mp3` | chicken-clucking-shortened.mp3 | sampa.sp.br | https://freesound.org/people/sampa.sp.br/sounds/155145 |
+| `beep-warning-fs467882.mp3` | Beep warning | SamsterBirdies | https://freesound.org/people/SamsterBirdies/sounds/467882 |
+| `server-room-fs536529.mp3` | Server Room ATMOS.wav | Smice_6 | https://freesound.org/people/Smice_6/sounds/536529 |
