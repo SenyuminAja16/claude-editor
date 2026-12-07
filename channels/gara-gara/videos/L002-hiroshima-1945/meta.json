@@ -1,0 +1,44 @@
+{
+  "id": "L002-hiroshima-1945",
+  "pillar": "gara-gara",
+  "series": "panjang",
+  "status": "naskah",
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "002"
+  },
+  "title": {
+    "id": "Hiroshima, 6 Agustus 1945, pukul 08.15"
+  },
+  "created": "2026-11-23",
+  "channels": {
+    "gara-gara": {
+      "language": "id",
+      "uploads": {
+        "youtube": {
+          "url": null,
+          "date": null
+        },
+        "facebook": {
+          "url": null,
+          "date": null
+        }
+      },
+      "metrics": {
+        "48h": {},
+        "7d": {}
+      }
+    }
+  },
+  "history": [
+    {
+      "date": "2026-11-23",
+      "status": "riset",
+      "note": "dibuat"
+    }
+  ],
+  "topik": "Hiroshima, 6 Agustus 1945, pukul 08.15 — lewat Tsutomu Yamaguchi dan Dr. Terufumi Sasaki",
+  "kode_topik": "P02"
+}

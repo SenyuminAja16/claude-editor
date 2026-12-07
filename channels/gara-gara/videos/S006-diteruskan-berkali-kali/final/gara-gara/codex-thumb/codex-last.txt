@@ -1,0 +1,4 @@
+Tersimpan:
+
+- [short-1.png](short-1.png) — 9:16, 2160 × 3840 piksel, diperbesar dari hasil native generator.
+- [thumb-prompts.md](thumb-prompts.md) — prompt generasi dan revisi akhir menggunakan imagegen.

@@ -1,0 +1,1378 @@
+{
+  "suara": "Finn",
+  "model": "eleven_v4",
+  "jeda_dtk": {
+    "paragraf": 0.3,
+    "adegan": 0.4,
+    "bagian": 0.4,
+    "kalimat": 0.6,
+    "catatan_kalimat": "2026-11-16 (pemilik, S004 \"kok jadi makin cepat\"): jeda minimal antar-kalimat 0,6 dtk di dalam beat (sebelumnya tanpa; Finn kadang menyambung kalimat terlalu rapat). Dipasang sesudah TTS dari raw, tanpa kuota."
+  },
+  "durasi": 108.7,
+  "adegan": [
+    {
+      "bagian": "1",
+      "adegan": 1,
+      "visual": "Malam di ruang tamu rumah Indonesia. Close-up HP di tangan Kamu (tokoh Short 001–005): grup chat keluarga (antarmuka generik, tanpa logo asli), satu gelembung pesan dengan ikon panah dobel dan tulisan *Diteruskan berkali-kali*. Kamu mengernyit. Teks besar jingga di atas: *kok diteruskan berkali-kali?*",
+      "teks": "Kenapa pesan di grup WA-mu ditandai \"Diteruskan berkali-kali\", padahal cuma pesan biasa?",
+      "mulai": 0.149,
+      "selesai": 5.76,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 2,
+      "visual": "Tag **INDIA · 2018**. Globe kecil berputar dari Indonesia ke India, lalu lusinan HP di peta India menyala satu per satu seperti titik api kecil. Kata kunci jingga: *pesan palsu*, *penculik anak*",
+      "teks": "Gara-gara tahun 2018 di India. Ketika satu pesan palsu soal penculik anak menyebar lewat WhatsApp.",
+      "mulai": 5.8,
+      "selesai": 12.42,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 3,
+      "visual": "Tag **MAHARASHTRA, INDIA · 1 JUL 2018**. Pasar mingguan desa yang ramai, siang (bukan karikatur: warga biasa, kios sayur, motor). Beberapa warga menunduk ke HP; gelembung pesan yang sama muncul di banyak layar. Kamera menjauh ke lima pendatang membawa tas di ujung jalan, warga menoleh. **Potong sebelum ada kekerasan.** Lalu pasar yang sama kosong: kios tutup, satu tas tergeletak di tanah. [hening satu detik] Kata kunci jingga: *bukan penculik*, *puluhan orang*",
+      "teks": "Isinya kira-kira begini. Awas, ada penculik anak di daerah ini. Pesan itu pindah dari grup ke grup. Dan warga mulai curiga pada setiap orang asing yang lewat. Satu Juli 2018, di sebuah desa di Maharashtra, lima laki-laki pendatang dipukuli massa sampai tewas. Mereka bukan penculik. Dalam beberapa bulan, puluhan orang di India jadi korban pesan yang sama.",
+      "mulai": 12.54,
+      "selesai": 35.89,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 4,
+      "visual": "Diagram di meja diorama: satu HP di tengah, garis bercabang ke dua puluh HP, masing-masing bercabang lagi; dalam dua detik peta penuh garis. Close-up satu gelembung tanpa tanda apa pun: tak terlihat dari mana asalnya. Kata kunci jingga: *dua puluh chat sekaligus*, *entah siapa*",
+      "teks": "Masalahnya, waktu itu satu pesan bisa diteruskan ke dua puluh chat sekaligus. Dan yang menerima tidak tahu. Pesan itu tulisan temannya sendiri, atau kiriman orang yang entah siapa.",
+      "mulai": 36.57,
+      "selesai": 47.58,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 5,
+      "visual": "Diorama yang sama: tag **JUL 2018** — cabang dua puluh menyusut jadi lima. Tag **JAN 2019** — globe, batas lima menyala di banyak negara, Indonesia ikut. Tag **2019** — di gelembung pesan, panah tunggal berubah jadi panah dobel. Tag **APR 2020** — cabang dari gelembung berpanah dobel tinggal satu. Kata kunci jingga: *lima chat*, *panah dobel*, *satu chat*",
+      "teks": "Karena itu, Juli 2018, WhatsApp membatasinya. Di India, satu pesan cuma bisa diteruskan ke lima chat sekaligus. Awal 2019, batas itu berlaku untuk semua orang, termasuk di Indonesia. Tahun itu juga, muncul tanda panah dobel untuk pesan yang sudah lewat banyak tangan. Dan waktu hoaks COVID menyebar tahun 2020, pesan bertanda itu cuma bisa diteruskan ke satu chat sekaligus.",
+      "mulai": 47.66,
+      "selesai": 72.08,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 6,
+      "visual": "Kembali ke ruang tamu: jempol Kamu memilih chat satu per satu; centang keenam tak bisa dipilih bersamaan (antarmuka generik). Ikon rem sederhana muncul di samping tombol teruskan. Kata kunci jingga: *bukan tembok*, *rem*",
+      "teks": "Tapi kamu masih bisa meneruskannya lagi, satu per satu. Makanya batas ini jarang terasa. Batasnya bukan tembok. Tapi rem.",
+      "mulai": 72.29,
+      "selesai": 81.92,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 7,
+      "visual": "Gelembung berpanah dobel diperbesar; di belakangnya bayangan antrean HP yang meneruskannya mundur jauh. Tag **KENDAL, JAWA TENGAH · NOV 2018**: jalan kampung sore, warga berkumpul dari jauh, potong sebelum ada kekerasan. Kata kunci jingga: *banyak tangan*, *pernah sampai ke sini*",
+      "teks": "Setiap kali kamu melihat panah dobel itu, pesan itu sudah berpindah lewat banyak tangan sebelum sampai ke kamu. Dan hoaks penculik anak yang sama pernah sampai ke sini. Akhir 2018, di Kendal, seorang pria dikeroyok warga karena dikira penculik.",
+      "mulai": 82.06,
+      "selesai": 97.02,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 8,
+      "visual": "Kembali ke ruang tamu: Kamu menahan jempol di atas tombol teruskan, lalu menurunkan HP. Tahan pada gelembung berpanah dobel. Kata kunci jingga: *bukan berarti penting*, *cek dulu*",
+      "teks": "Jadi tanda itu bukan berarti pesannya penting. Artinya, pesan itu sudah lewat banyak tangan, dan tidak ada yang tahu siapa yang pertama menulisnya. Cek dulu, sebelum kamu ikut meneruskan.",
+      "mulai": 97.14,
+      "selesai": 108.78,
+      "jeda_sesudah": "bagian"
+    }
+  ],
+  "kata": [
+    {
+      "kata": "Kenapa",
+      "mulai": 0.149,
+      "selesai": 0.32
+    },
+    {
+      "kata": "pesan",
+      "mulai": 0.4,
+      "selesai": 0.64
+    },
+    {
+      "kata": "di",
+      "mulai": 0.68,
+      "selesai": 0.72
+    },
+    {
+      "kata": "grup",
+      "mulai": 0.8,
+      "selesai": 0.96
+    },
+    {
+      "kata": "We-A-mu",
+      "mulai": 1.0,
+      "selesai": 1.4
+    },
+    {
+      "kata": "ditandai",
+      "mulai": 1.44,
+      "selesai": 2.0
+    },
+    {
+      "kata": "\"Diteruskan",
+      "mulai": 2.16,
+      "selesai": 2.88
+    },
+    {
+      "kata": "berkali-kali\",",
+      "mulai": 2.96,
+      "selesai": 3.92
+    },
+    {
+      "kata": "padahal",
+      "mulai": 3.96,
+      "selesai": 4.32
+    },
+    {
+      "kata": "cuma",
+      "mulai": 4.48,
+      "selesai": 4.64
+    },
+    {
+      "kata": "pesan",
+      "mulai": 4.76,
+      "selesai": 4.88
+    },
+    {
+      "kata": "biasa?",
+      "mulai": 4.96,
+      "selesai": 5.76
+    },
+    {
+      "kata": "Gara-gara",
+      "mulai": 5.8,
+      "selesai": 6.32
+    },
+    {
+      "kata": "tahun",
+      "mulai": 6.44,
+      "selesai": 6.56
+    },
+    {
+      "kata": "2018",
+      "mulai": 6.64,
+      "selesai": 6.92
+    },
+    {
+      "kata": "di",
+      "mulai": 6.96,
+      "selesai": 7.84
+    },
+    {
+      "kata": "India.",
+      "mulai": 8.24,
+      "selesai": 8.667
+    },
+    {
+      "kata": "Ketika",
+      "mulai": 8.873,
+      "selesai": 9.14
+    },
+    {
+      "kata": "satu",
+      "mulai": 9.18,
+      "selesai": 9.38
+    },
+    {
+      "kata": "pesan",
+      "mulai": 9.54,
+      "selesai": 9.7
+    },
+    {
+      "kata": "palsu",
+      "mulai": 9.78,
+      "selesai": 10.02
+    },
+    {
+      "kata": "soal",
+      "mulai": 10.1,
+      "selesai": 10.34
+    },
+    {
+      "kata": "penculik",
+      "mulai": 10.393,
+      "selesai": 10.74
+    },
+    {
+      "kata": "anak",
+      "mulai": 10.82,
+      "selesai": 11.06
+    },
+    {
+      "kata": "menyebar",
+      "mulai": 11.14,
+      "selesai": 11.54
+    },
+    {
+      "kata": "lewat",
+      "mulai": 11.58,
+      "selesai": 11.78
+    },
+    {
+      "kata": "Wotsap.",
+      "mulai": 11.82,
+      "selesai": 12.42
+    },
+    {
+      "kata": "Isinya",
+      "mulai": 12.54,
+      "selesai": 12.9
+    },
+    {
+      "kata": "kira-kira",
+      "mulai": 12.98,
+      "selesai": 13.3
+    },
+    {
+      "kata": "begini.",
+      "mulai": 13.46,
+      "selesai": 14.02
+    },
+    {
+      "kata": "Awas,",
+      "mulai": 14.21,
+      "selesai": 14.77
+    },
+    {
+      "kata": "ada",
+      "mulai": 14.85,
+      "selesai": 14.93
+    },
+    {
+      "kata": "penculik",
+      "mulai": 14.97,
+      "selesai": 15.33
+    },
+    {
+      "kata": "anak",
+      "mulai": 15.41,
+      "selesai": 15.65
+    },
+    {
+      "kata": "di",
+      "mulai": 15.69,
+      "selesai": 15.73
+    },
+    {
+      "kata": "daerah",
+      "mulai": 15.81,
+      "selesai": 16.05
+    },
+    {
+      "kata": "ini.",
+      "mulai": 16.17,
+      "selesai": 16.69
+    },
+    {
+      "kata": "Pesan",
+      "mulai": 16.88,
+      "selesai": 17.16
+    },
+    {
+      "kata": "itu",
+      "mulai": 17.32,
+      "selesai": 17.48
+    },
+    {
+      "kata": "pindah",
+      "mulai": 17.56,
+      "selesai": 17.96
+    },
+    {
+      "kata": "dari",
+      "mulai": 18.013,
+      "selesai": 18.12
+    },
+    {
+      "kata": "grup",
+      "mulai": 18.28,
+      "selesai": 18.52
+    },
+    {
+      "kata": "ke",
+      "mulai": 18.56,
+      "selesai": 18.6
+    },
+    {
+      "kata": "grup.",
+      "mulai": 18.68,
+      "selesai": 19.213
+    },
+    {
+      "kata": "Dan",
+      "mulai": 19.527,
+      "selesai": 19.58
+    },
+    {
+      "kata": "warga",
+      "mulai": 19.62,
+      "selesai": 20.06
+    },
+    {
+      "kata": "mulai",
+      "mulai": 20.14,
+      "selesai": 20.38
+    },
+    {
+      "kata": "curiga",
+      "mulai": 20.46,
+      "selesai": 20.78
+    },
+    {
+      "kata": "pada",
+      "mulai": 20.86,
+      "selesai": 21.02
+    },
+    {
+      "kata": "setiap",
+      "mulai": 21.1,
+      "selesai": 21.34
+    },
+    {
+      "kata": "orang",
+      "mulai": 21.46,
+      "selesai": 21.58
+    },
+    {
+      "kata": "asing",
+      "mulai": 21.66,
+      "selesai": 21.9
+    },
+    {
+      "kata": "yang",
+      "mulai": 21.98,
+      "selesai": 22.06
+    },
+    {
+      "kata": "lewat.",
+      "mulai": 22.14,
+      "selesai": 22.78
+    },
+    {
+      "kata": "Satu",
+      "mulai": 23.01,
+      "selesai": 23.17
+    },
+    {
+      "kata": "Juli",
+      "mulai": 23.25,
+      "selesai": 23.41
+    },
+    {
+      "kata": "2018,",
+      "mulai": 23.49,
+      "selesai": 24.45
+    },
+    {
+      "kata": "di",
+      "mulai": 24.61,
+      "selesai": 24.69
+    },
+    {
+      "kata": "sebuah",
+      "mulai": 24.77,
+      "selesai": 25.01
+    },
+    {
+      "kata": "desa",
+      "mulai": 25.09,
+      "selesai": 25.33
+    },
+    {
+      "kata": "di",
+      "mulai": 25.41,
+      "selesai": 25.49
+    },
+    {
+      "kata": "Maharastra,",
+      "mulai": 25.57,
+      "selesai": 26.37
+    },
+    {
+      "kata": "lima",
+      "mulai": 26.45,
+      "selesai": 26.61
+    },
+    {
+      "kata": "laki-laki",
+      "mulai": 26.69,
+      "selesai": 27.01
+    },
+    {
+      "kata": "pendatang",
+      "mulai": 27.09,
+      "selesai": 27.57
+    },
+    {
+      "kata": "dipukuli",
+      "mulai": 27.623,
+      "selesai": 28.13
+    },
+    {
+      "kata": "massa",
+      "mulai": 28.21,
+      "selesai": 28.53
+    },
+    {
+      "kata": "sampai",
+      "mulai": 28.65,
+      "selesai": 28.85
+    },
+    {
+      "kata": "tewas.",
+      "mulai": 28.93,
+      "selesai": 29.73
+    },
+    {
+      "kata": "Mereka",
+      "mulai": 30.07,
+      "selesai": 30.55
+    },
+    {
+      "kata": "bukan",
+      "mulai": 30.63,
+      "selesai": 30.79
+    },
+    {
+      "kata": "penculik.",
+      "mulai": 30.87,
+      "selesai": 31.59
+    },
+    {
+      "kata": "Dalam",
+      "mulai": 31.89,
+      "selesai": 32.05
+    },
+    {
+      "kata": "beberapa",
+      "mulai": 32.09,
+      "selesai": 32.45
+    },
+    {
+      "kata": "bulan,",
+      "mulai": 32.65,
+      "selesai": 33.01
+    },
+    {
+      "kata": "puluhan",
+      "mulai": 33.09,
+      "selesai": 33.41
+    },
+    {
+      "kata": "orang",
+      "mulai": 33.49,
+      "selesai": 33.65
+    },
+    {
+      "kata": "di",
+      "mulai": 33.73,
+      "selesai": 33.81
+    },
+    {
+      "kata": "India",
+      "mulai": 33.97,
+      "selesai": 34.13
+    },
+    {
+      "kata": "jadi",
+      "mulai": 34.21,
+      "selesai": 34.37
+    },
+    {
+      "kata": "korban",
+      "mulai": 34.45,
+      "selesai": 34.77
+    },
+    {
+      "kata": "pesan",
+      "mulai": 34.85,
+      "selesai": 35.09
+    },
+    {
+      "kata": "yang",
+      "mulai": 35.17,
+      "selesai": 35.25
+    },
+    {
+      "kata": "sama.",
+      "mulai": 35.357,
+      "selesai": 35.89
+    },
+    {
+      "kata": "Masalahnya,",
+      "mulai": 36.57,
+      "selesai": 37.29
+    },
+    {
+      "kata": "waktu",
+      "mulai": 37.37,
+      "selesai": 37.53
+    },
+    {
+      "kata": "itu",
+      "mulai": 37.65,
+      "selesai": 37.77
+    },
+    {
+      "kata": "satu",
+      "mulai": 37.81,
+      "selesai": 38.01
+    },
+    {
+      "kata": "pesan",
+      "mulai": 38.21,
+      "selesai": 38.41
+    },
+    {
+      "kata": "bisa",
+      "mulai": 38.45,
+      "selesai": 38.65
+    },
+    {
+      "kata": "diteruskan",
+      "mulai": 38.73,
+      "selesai": 39.13
+    },
+    {
+      "kata": "ke",
+      "mulai": 39.21,
+      "selesai": 39.37
+    },
+    {
+      "kata": "dua",
+      "mulai": 39.45,
+      "selesai": 39.61
+    },
+    {
+      "kata": "puluh",
+      "mulai": 39.69,
+      "selesai": 39.85
+    },
+    {
+      "kata": "chat",
+      "mulai": 40.01,
+      "selesai": 40.17
+    },
+    {
+      "kata": "sekaligus.",
+      "mulai": 40.25,
+      "selesai": 41.05
+    },
+    {
+      "kata": "Dan",
+      "mulai": 41.48,
+      "selesai": 41.56
+    },
+    {
+      "kata": "yang",
+      "mulai": 41.6,
+      "selesai": 41.64
+    },
+    {
+      "kata": "menerima",
+      "mulai": 41.68,
+      "selesai": 42.2
+    },
+    {
+      "kata": "tidak",
+      "mulai": 42.36,
+      "selesai": 42.6
+    },
+    {
+      "kata": "tahu.",
+      "mulai": 42.64,
+      "selesai": 43.16
+    },
+    {
+      "kata": "Pesan",
+      "mulai": 43.58,
+      "selesai": 43.74
+    },
+    {
+      "kata": "itu",
+      "mulai": 43.82,
+      "selesai": 43.9
+    },
+    {
+      "kata": "tulisan",
+      "mulai": 43.98,
+      "selesai": 44.22
+    },
+    {
+      "kata": "temannya",
+      "mulai": 44.3,
+      "selesai": 44.62
+    },
+    {
+      "kata": "sendiri,",
+      "mulai": 44.74,
+      "selesai": 45.26
+    },
+    {
+      "kata": "atau",
+      "mulai": 45.42,
+      "selesai": 45.62
+    },
+    {
+      "kata": "kiriman",
+      "mulai": 45.66,
+      "selesai": 46.06
+    },
+    {
+      "kata": "orang",
+      "mulai": 46.18,
+      "selesai": 46.3
+    },
+    {
+      "kata": "yang",
+      "mulai": 46.38,
+      "selesai": 46.46
+    },
+    {
+      "kata": "entah",
+      "mulai": 46.58,
+      "selesai": 46.78
+    },
+    {
+      "kata": "siapa.",
+      "mulai": 46.86,
+      "selesai": 47.58
+    },
+    {
+      "kata": "Karena",
+      "mulai": 47.66,
+      "selesai": 47.82
+    },
+    {
+      "kata": "itu,",
+      "mulai": 47.9,
+      "selesai": 48.38
+    },
+    {
+      "kata": "Juli",
+      "mulai": 48.46,
+      "selesai": 48.62
+    },
+    {
+      "kata": "2018,",
+      "mulai": 48.7,
+      "selesai": 49.66
+    },
+    {
+      "kata": "Wotsap",
+      "mulai": 49.82,
+      "selesai": 50.22
+    },
+    {
+      "kata": "membatasinya.",
+      "mulai": 50.3,
+      "selesai": 51.26
+    },
+    {
+      "kata": "Di",
+      "mulai": 51.56,
+      "selesai": 51.6
+    },
+    {
+      "kata": "India,",
+      "mulai": 51.68,
+      "selesai": 52.24
+    },
+    {
+      "kata": "satu",
+      "mulai": 52.293,
+      "selesai": 52.4
+    },
+    {
+      "kata": "pesan",
+      "mulai": 52.48,
+      "selesai": 52.8
+    },
+    {
+      "kata": "cuma",
+      "mulai": 52.84,
+      "selesai": 53.04
+    },
+    {
+      "kata": "bisa",
+      "mulai": 53.093,
+      "selesai": 53.2
+    },
+    {
+      "kata": "diteruskan",
+      "mulai": 53.24,
+      "selesai": 53.76
+    },
+    {
+      "kata": "ke",
+      "mulai": 53.84,
+      "selesai": 53.92
+    },
+    {
+      "kata": "lima",
+      "mulai": 54.0,
+      "selesai": 54.24
+    },
+    {
+      "kata": "chat",
+      "mulai": 54.4,
+      "selesai": 54.56
+    },
+    {
+      "kata": "sekaligus.",
+      "mulai": 54.64,
+      "selesai": 55.52
+    },
+    {
+      "kata": "Awal",
+      "mulai": 55.82,
+      "selesai": 55.98
+    },
+    {
+      "kata": "2019,",
+      "mulai": 56.06,
+      "selesai": 57.02
+    },
+    {
+      "kata": "batas",
+      "mulai": 57.18,
+      "selesai": 57.42
+    },
+    {
+      "kata": "itu",
+      "mulai": 57.5,
+      "selesai": 57.66
+    },
+    {
+      "kata": "berlaku",
+      "mulai": 57.74,
+      "selesai": 58.06
+    },
+    {
+      "kata": "untuk",
+      "mulai": 58.14,
+      "selesai": 58.3
+    },
+    {
+      "kata": "semua",
+      "mulai": 58.38,
+      "selesai": 58.7
+    },
+    {
+      "kata": "orang,",
+      "mulai": 58.78,
+      "selesai": 59.18
+    },
+    {
+      "kata": "termasuk",
+      "mulai": 59.26,
+      "selesai": 59.66
+    },
+    {
+      "kata": "di",
+      "mulai": 59.74,
+      "selesai": 59.78
+    },
+    {
+      "kata": "Indonesia.",
+      "mulai": 59.82,
+      "selesai": 60.62
+    },
+    {
+      "kata": "Tahun",
+      "mulai": 60.86,
+      "selesai": 61.06
+    },
+    {
+      "kata": "itu",
+      "mulai": 61.14,
+      "selesai": 61.3
+    },
+    {
+      "kata": "juga,",
+      "mulai": 61.34,
+      "selesai": 61.78
+    },
+    {
+      "kata": "muncul",
+      "mulai": 61.82,
+      "selesai": 62.18
+    },
+    {
+      "kata": "tanda",
+      "mulai": 62.26,
+      "selesai": 62.42
+    },
+    {
+      "kata": "panah",
+      "mulai": 62.5,
+      "selesai": 62.74
+    },
+    {
+      "kata": "dobel",
+      "mulai": 62.86,
+      "selesai": 63.14
+    },
+    {
+      "kata": "untuk",
+      "mulai": 63.22,
+      "selesai": 63.38
+    },
+    {
+      "kata": "pesan",
+      "mulai": 63.54,
+      "selesai": 63.7
+    },
+    {
+      "kata": "yang",
+      "mulai": 63.78,
+      "selesai": 63.86
+    },
+    {
+      "kata": "sudah",
+      "mulai": 63.94,
+      "selesai": 64.26
+    },
+    {
+      "kata": "lewat",
+      "mulai": 64.3,
+      "selesai": 64.5
+    },
+    {
+      "kata": "banyak",
+      "mulai": 64.58,
+      "selesai": 64.74
+    },
+    {
+      "kata": "tangan.",
+      "mulai": 64.82,
+      "selesai": 65.38
+    },
+    {
+      "kata": "Dan",
+      "mulai": 65.72,
+      "selesai": 65.8
+    },
+    {
+      "kata": "waktu",
+      "mulai": 65.88,
+      "selesai": 66.12
+    },
+    {
+      "kata": "hoaks",
+      "mulai": 66.2,
+      "selesai": 66.44
+    },
+    {
+      "kata": "Kovid",
+      "mulai": 66.52,
+      "selesai": 66.76
+    },
+    {
+      "kata": "menyebar",
+      "mulai": 66.84,
+      "selesai": 67.24
+    },
+    {
+      "kata": "tahun",
+      "mulai": 67.36,
+      "selesai": 67.48
+    },
+    {
+      "kata": "2020,",
+      "mulai": 67.56,
+      "selesai": 68.52
+    },
+    {
+      "kata": "pesan",
+      "mulai": 68.64,
+      "selesai": 68.76
+    },
+    {
+      "kata": "bertanda",
+      "mulai": 68.84,
+      "selesai": 69.16
+    },
+    {
+      "kata": "itu",
+      "mulai": 69.24,
+      "selesai": 69.48
+    },
+    {
+      "kata": "cuma",
+      "mulai": 69.56,
+      "selesai": 69.72
+    },
+    {
+      "kata": "bisa",
+      "mulai": 69.76,
+      "selesai": 69.96
+    },
+    {
+      "kata": "diteruskan",
+      "mulai": 70.0,
+      "selesai": 70.52
+    },
+    {
+      "kata": "ke",
+      "mulai": 70.6,
+      "selesai": 70.68
+    },
+    {
+      "kata": "satu",
+      "mulai": 70.72,
+      "selesai": 71.0
+    },
+    {
+      "kata": "chat",
+      "mulai": 71.16,
+      "selesai": 71.32
+    },
+    {
+      "kata": "sekaligus.",
+      "mulai": 71.36,
+      "selesai": 72.08
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 72.29,
+      "selesai": 72.69
+    },
+    {
+      "kata": "kamu",
+      "mulai": 72.85,
+      "selesai": 73.09
+    },
+    {
+      "kata": "masih",
+      "mulai": 73.17,
+      "selesai": 73.41
+    },
+    {
+      "kata": "bisa",
+      "mulai": 73.45,
+      "selesai": 73.65
+    },
+    {
+      "kata": "meneruskannya",
+      "mulai": 73.73,
+      "selesai": 74.29
+    },
+    {
+      "kata": "lagi,",
+      "mulai": 74.41,
+      "selesai": 74.85
+    },
+    {
+      "kata": "satu",
+      "mulai": 74.89,
+      "selesai": 75.25
+    },
+    {
+      "kata": "per",
+      "mulai": 75.33,
+      "selesai": 75.41
+    },
+    {
+      "kata": "satu.",
+      "mulai": 75.49,
+      "selesai": 76.05
+    },
+    {
+      "kata": "Makanya",
+      "mulai": 76.4,
+      "selesai": 76.92
+    },
+    {
+      "kata": "batas",
+      "mulai": 77.08,
+      "selesai": 77.32
+    },
+    {
+      "kata": "ini",
+      "mulai": 77.4,
+      "selesai": 77.64
+    },
+    {
+      "kata": "jarang",
+      "mulai": 77.72,
+      "selesai": 78.04
+    },
+    {
+      "kata": "terasa.",
+      "mulai": 78.12,
+      "selesai": 78.84
+    },
+    {
+      "kata": "Batasnya",
+      "mulai": 79.193,
+      "selesai": 79.78
+    },
+    {
+      "kata": "bukan",
+      "mulai": 79.86,
+      "selesai": 80.02
+    },
+    {
+      "kata": "tembok.",
+      "mulai": 80.1,
+      "selesai": 80.74
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 81.04,
+      "selesai": 81.2
+    },
+    {
+      "kata": "rem.",
+      "mulai": 81.28,
+      "selesai": 81.92
+    },
+    {
+      "kata": "Setiap",
+      "mulai": 82.06,
+      "selesai": 82.3
+    },
+    {
+      "kata": "kali",
+      "mulai": 82.38,
+      "selesai": 82.54
+    },
+    {
+      "kata": "kamu",
+      "mulai": 82.58,
+      "selesai": 82.7
+    },
+    {
+      "kata": "melihat",
+      "mulai": 82.78,
+      "selesai": 83.1
+    },
+    {
+      "kata": "panah",
+      "mulai": 83.18,
+      "selesai": 83.34
+    },
+    {
+      "kata": "dobel",
+      "mulai": 83.42,
+      "selesai": 83.66
+    },
+    {
+      "kata": "itu,",
+      "mulai": 83.82,
+      "selesai": 84.14
+    },
+    {
+      "kata": "pesan",
+      "mulai": 84.3,
+      "selesai": 84.46
+    },
+    {
+      "kata": "itu",
+      "mulai": 84.54,
+      "selesai": 84.62
+    },
+    {
+      "kata": "sudah",
+      "mulai": 84.7,
+      "selesai": 84.86
+    },
+    {
+      "kata": "berpindah",
+      "mulai": 84.94,
+      "selesai": 85.42
+    },
+    {
+      "kata": "lewat",
+      "mulai": 85.5,
+      "selesai": 85.74
+    },
+    {
+      "kata": "banyak",
+      "mulai": 85.82,
+      "selesai": 86.14
+    },
+    {
+      "kata": "tangan",
+      "mulai": 86.247,
+      "selesai": 86.46
+    },
+    {
+      "kata": "sebelum",
+      "mulai": 86.54,
+      "selesai": 87.02
+    },
+    {
+      "kata": "sampai",
+      "mulai": 87.1,
+      "selesai": 87.26
+    },
+    {
+      "kata": "ke",
+      "mulai": 87.34,
+      "selesai": 87.42
+    },
+    {
+      "kata": "kamu.",
+      "mulai": 87.46,
+      "selesai": 87.98
+    },
+    {
+      "kata": "Dan",
+      "mulai": 88.36,
+      "selesai": 88.44
+    },
+    {
+      "kata": "hoaks",
+      "mulai": 88.52,
+      "selesai": 88.76
+    },
+    {
+      "kata": "penculik",
+      "mulai": 88.84,
+      "selesai": 89.16
+    },
+    {
+      "kata": "anak",
+      "mulai": 89.24,
+      "selesai": 89.4
+    },
+    {
+      "kata": "yang",
+      "mulai": 89.52,
+      "selesai": 89.64
+    },
+    {
+      "kata": "sama",
+      "mulai": 89.773,
+      "selesai": 90.04
+    },
+    {
+      "kata": "pernah",
+      "mulai": 90.2,
+      "selesai": 90.6
+    },
+    {
+      "kata": "sampai",
+      "mulai": 90.68,
+      "selesai": 90.84
+    },
+    {
+      "kata": "ke",
+      "mulai": 90.92,
+      "selesai": 90.96
+    },
+    {
+      "kata": "sini.",
+      "mulai": 91.0,
+      "selesai": 91.56
+    },
+    {
+      "kata": "Akhir",
+      "mulai": 91.9,
+      "selesai": 92.06
+    },
+    {
+      "kata": "2018,",
+      "mulai": 92.14,
+      "selesai": 93.153
+    },
+    {
+      "kata": "di",
+      "mulai": 93.26,
+      "selesai": 93.34
+    },
+    {
+      "kata": "Kendal,",
+      "mulai": 93.42,
+      "selesai": 93.9
+    },
+    {
+      "kata": "seorang",
+      "mulai": 93.98,
+      "selesai": 94.3
+    },
+    {
+      "kata": "pria",
+      "mulai": 94.34,
+      "selesai": 94.54
+    },
+    {
+      "kata": "dikeroyok",
+      "mulai": 94.62,
+      "selesai": 95.18
+    },
+    {
+      "kata": "warga",
+      "mulai": 95.22,
+      "selesai": 95.58
+    },
+    {
+      "kata": "karena",
+      "mulai": 95.66,
+      "selesai": 95.82
+    },
+    {
+      "kata": "dikira",
+      "mulai": 95.9,
+      "selesai": 96.3
+    },
+    {
+      "kata": "penculik.",
+      "mulai": 96.34,
+      "selesai": 97.02
+    },
+    {
+      "kata": "Jadi",
+      "mulai": 97.14,
+      "selesai": 97.58
+    },
+    {
+      "kata": "tanda",
+      "mulai": 97.66,
+      "selesai": 97.82
+    },
+    {
+      "kata": "itu",
+      "mulai": 97.9,
+      "selesai": 98.06
+    },
+    {
+      "kata": "bukan",
+      "mulai": 98.1,
+      "selesai": 98.3
+    },
+    {
+      "kata": "berarti",
+      "mulai": 98.38,
+      "selesai": 98.7
+    },
+    {
+      "kata": "pesannya",
+      "mulai": 98.78,
+      "selesai": 99.1
+    },
+    {
+      "kata": "penting.",
+      "mulai": 99.26,
+      "selesai": 99.9
+    },
+    {
+      "kata": "Artinya,",
+      "mulai": 100.29,
+      "selesai": 100.85
+    },
+    {
+      "kata": "pesan",
+      "mulai": 100.97,
+      "selesai": 101.09
+    },
+    {
+      "kata": "itu",
+      "mulai": 101.17,
+      "selesai": 101.33
+    },
+    {
+      "kata": "sudah",
+      "mulai": 101.37,
+      "selesai": 101.57
+    },
+    {
+      "kata": "lewat",
+      "mulai": 101.65,
+      "selesai": 101.97
+    },
+    {
+      "kata": "banyak",
+      "mulai": 102.01,
+      "selesai": 102.29
+    },
+    {
+      "kata": "tangan,",
+      "mulai": 102.397,
+      "selesai": 102.77
+    },
+    {
+      "kata": "dan",
+      "mulai": 102.85,
+      "selesai": 102.93
+    },
+    {
+      "kata": "tidak",
+      "mulai": 103.01,
+      "selesai": 103.25
+    },
+    {
+      "kata": "ada",
+      "mulai": 103.33,
+      "selesai": 103.41
+    },
+    {
+      "kata": "yang",
+      "mulai": 103.49,
+      "selesai": 103.57
+    },
+    {
+      "kata": "tahu",
+      "mulai": 103.65,
+      "selesai": 103.97
+    },
+    {
+      "kata": "siapa",
+      "mulai": 104.05,
+      "selesai": 104.45
+    },
+    {
+      "kata": "yang",
+      "mulai": 104.53,
+      "selesai": 104.61
+    },
+    {
+      "kata": "pertama",
+      "mulai": 104.73,
+      "selesai": 104.93
+    },
+    {
+      "kata": "menulisnya.",
+      "mulai": 105.01,
+      "selesai": 105.81
+    },
+    {
+      "kata": "Cek",
+      "mulai": 106.113,
+      "selesai": 106.22
+    },
+    {
+      "kata": "dulu,",
+      "mulai": 106.3,
+      "selesai": 106.78
+    },
+    {
+      "kata": "sebelum",
+      "mulai": 106.86,
+      "selesai": 107.26
+    },
+    {
+      "kata": "kamu",
+      "mulai": 107.34,
+      "selesai": 107.5
+    },
+    {
+      "kata": "ikut",
+      "mulai": 107.66,
+      "selesai": 107.9
+    },
+    {
+      "kata": "meneruskan.",
+      "mulai": 107.98,
+      "selesai": 108.78
+    }
+  ]
+}

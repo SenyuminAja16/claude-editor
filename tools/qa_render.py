@@ -19,9 +19,10 @@ from PIL import Image, ImageDraw, ImageFont
 W, H = 1080, 1920
 # Conservative union of TikTok / Reels / Shorts overlays (no platform publishes one for organic posts):
 # top bar, bottom caption + username + music strip, right action-button rail (lower half only), thin left margin.
-SAFE = dict(top=130, bottom=480, right=150, right_from=700, left=40)
+SAFE = dict(top=130, bottom=480, right=150, right_from=700, left=40,
+            sisi=100)   # sisi: kiri-kanan terpotong saat Short diperbesar penuh layar di HP 19,5:9/20:9 (iPhone 14 Pro ±97 px)
 # 16:9 (YouTube watch page): bottom progress bar/controls + end-screen-free margins; set by use_landscape()
-SAFE_WIDE = dict(top=60, bottom=150, right=60, right_from=60, left=60)
+SAFE_WIDE = dict(top=60, bottom=150, right=60, right_from=60, left=60, sisi=0)
 
 
 def use_landscape():
@@ -120,6 +121,10 @@ def sheet(path, times, out):
         d.rectangle([0, H - SAFE["bottom"], W, H], fill=red)
         d.rectangle([W - SAFE["right"], SAFE["right_from"], W, H - SAFE["bottom"]], fill=red)
         d.rectangle([0, SAFE["top"], SAFE["left"], H - SAFE["bottom"]], fill=red)
+        if SAFE.get("sisi"):                                  # pinggir yang hilang di HP panjang: garis putus jingga
+            for x in (SAFE["sisi"], W - SAFE["sisi"]):
+                for y in range(0, H, 40):
+                    d.line([(x, y), (x, y + 22)], fill=(255, 160, 40, 255), width=3)
         d.line([(SAFE["left"], SAFE["top"]), (W, SAFE["top"]), (W, SAFE["right_from"]),
                 (W - SAFE["right"], SAFE["right_from"]), (W - SAFE["right"], H - SAFE["bottom"]),
                 (SAFE["left"], H - SAFE["bottom"]), (SAFE["left"], SAFE["top"])], fill=(255, 60, 60, 255), width=4)

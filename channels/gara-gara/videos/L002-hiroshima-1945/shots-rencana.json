@@ -1,0 +1,1722 @@
+{
+  "fps": 30,
+  "durasi": 1243.0,
+  "shots": [
+    {
+      "id": "1a",
+      "set": "B29D",
+      "mulai": 0.0,
+      "selesai": 5.3,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "1b",
+      "set": "B29L",
+      "mulai": 5.3,
+      "selesai": 7.3,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      },
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "1c",
+      "set": "B29D",
+      "mulai": 7.3,
+      "selesai": 12.6,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      },
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "1d",
+      "set": "B29D",
+      "mulai": 12.6,
+      "selesai": 18.1,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "1e",
+      "set": "B29L",
+      "mulai": 18.1,
+      "selesai": 22.7,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      },
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "1f",
+      "set": "B29D",
+      "mulai": 22.7,
+      "selesai": 29.2,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "1g",
+      "set": "B29D",
+      "mulai": 29.2,
+      "selesai": 33.4,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "1h",
+      "set": "B29D",
+      "mulai": 33.4,
+      "selesai": 43.4,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "2a",
+      "set": "MANC",
+      "mulai": 43.4,
+      "selesai": 52.6,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      }
+    },
+    {
+      "id": "2b",
+      "set": "NAGA",
+      "mulai": 52.6,
+      "selesai": 58.3,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "2c",
+      "set": "NAGA",
+      "mulai": 58.3,
+      "selesai": 65.6
+    },
+    {
+      "id": "2d",
+      "set": "NAGA",
+      "mulai": 65.6,
+      "selesai": 72.4
+    },
+    {
+      "id": "2e",
+      "set": "MARCO",
+      "mulai": 72.4,
+      "selesai": 80.2,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "2g",
+      "set": "MARCO",
+      "mulai": 80.2,
+      "selesai": 83.6
+    },
+    {
+      "id": "2h",
+      "set": "PETA",
+      "mulai": 83.6,
+      "selesai": 92.1,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "2j",
+      "set": "PETA",
+      "mulai": 92.1,
+      "selesai": 98.5
+    },
+    {
+      "id": "3a",
+      "set": "PELAB",
+      "mulai": 98.5,
+      "selesai": 103.6,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.0
+      }
+    },
+    {
+      "id": "3b",
+      "set": "PELAB",
+      "mulai": 103.6,
+      "selesai": 110.6
+    },
+    {
+      "id": "3c",
+      "set": "POM",
+      "mulai": 110.6,
+      "selesai": 116.7,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      }
+    },
+    {
+      "id": "3e",
+      "set": "OVAL",
+      "mulai": 116.7,
+      "selesai": 122.2,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "3f",
+      "set": "OVAL",
+      "mulai": 122.2,
+      "selesai": 127.3
+    },
+    {
+      "id": "3h",
+      "set": "POM",
+      "mulai": 127.3,
+      "selesai": 132.7,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      }
+    },
+    {
+      "id": "3j",
+      "set": "PETA",
+      "mulai": 132.7,
+      "selesai": 139.1,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "3k",
+      "set": "PETA",
+      "mulai": 139.1,
+      "selesai": 146.5
+    },
+    {
+      "id": "3l",
+      "set": "PETA",
+      "mulai": 146.5,
+      "selesai": 153.5
+    },
+    {
+      "id": "4a",
+      "set": "PEARL",
+      "mulai": 153.5,
+      "selesai": 159.4,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      }
+    },
+    {
+      "id": "4b",
+      "set": "PEARL",
+      "mulai": 159.4,
+      "selesai": 163.9
+    },
+    {
+      "id": "4c",
+      "set": "PEARL",
+      "mulai": 163.9,
+      "selesai": 170.6
+    },
+    {
+      "id": "4e",
+      "set": "PEARL",
+      "mulai": 170.6,
+      "selesai": 173.8
+    },
+    {
+      "id": "4f",
+      "set": "PEARL",
+      "mulai": 173.8,
+      "selesai": 179.0
+    },
+    {
+      "id": "4g",
+      "set": "KONGRES",
+      "mulai": 179.0,
+      "selesai": 186.3,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.0
+      }
+    },
+    {
+      "id": "4h",
+      "set": "KONGRES",
+      "mulai": 186.3,
+      "selesai": 193.4
+    },
+    {
+      "id": "4i",
+      "set": "KONGRES",
+      "mulai": 193.4,
+      "selesai": 196.4
+    },
+    {
+      "id": "4j",
+      "set": "KONGRES",
+      "mulai": 196.4,
+      "selesai": 202.0
+    },
+    {
+      "id": "5a",
+      "set": "JAWA",
+      "mulai": 202.0,
+      "selesai": 209.4,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      }
+    },
+    {
+      "id": "5b",
+      "set": "JAWA",
+      "mulai": 209.4,
+      "selesai": 214.2,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "5c",
+      "set": "JAWA",
+      "mulai": 214.2,
+      "selesai": 218.8
+    },
+    {
+      "id": "5d",
+      "set": "ROMUSHA",
+      "mulai": 218.8,
+      "selesai": 225.2,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      },
+      "tempat": "JAWA"
+    },
+    {
+      "id": "5e",
+      "set": "ROMUSHA",
+      "mulai": 225.2,
+      "selesai": 228.4,
+      "tempat": "JAWA"
+    },
+    {
+      "id": "5f",
+      "set": "ROMUSHA",
+      "mulai": 228.4,
+      "selesai": 232.2,
+      "tempat": "JAWA"
+    },
+    {
+      "id": "5g",
+      "set": "ROMUSHA",
+      "mulai": 232.2,
+      "selesai": 237.8,
+      "tempat": "JAWA"
+    },
+    {
+      "id": "6a",
+      "set": "MIDWAY",
+      "mulai": 237.8,
+      "selesai": 243.1,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      }
+    },
+    {
+      "id": "6b",
+      "set": "MIDWAY",
+      "mulai": 243.1,
+      "selesai": 247.0
+    },
+    {
+      "id": "6c",
+      "set": "MIDWAY",
+      "mulai": 247.0,
+      "selesai": 254.6
+    },
+    {
+      "id": "6d",
+      "set": "TOKYO",
+      "mulai": 254.6,
+      "selesai": 260.5,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.0
+      }
+    },
+    {
+      "id": "6e",
+      "set": "TOKYO",
+      "mulai": 260.5,
+      "selesai": 264.6
+    },
+    {
+      "id": "6f",
+      "set": "TOKYO",
+      "mulai": 264.6,
+      "selesai": 266.6
+    },
+    {
+      "id": "6g",
+      "set": "TOKYO",
+      "mulai": 266.6,
+      "selesai": 271.8
+    },
+    {
+      "id": "6h",
+      "set": "TOKYO",
+      "mulai": 271.8,
+      "selesai": 274.9
+    },
+    {
+      "id": "6i",
+      "set": "OKI",
+      "mulai": 274.9,
+      "selesai": 280.2,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.0
+      }
+    },
+    {
+      "id": "6j",
+      "set": "OKI",
+      "mulai": 280.2,
+      "selesai": 284.4
+    },
+    {
+      "id": "6k",
+      "set": "OKI",
+      "mulai": 284.4,
+      "selesai": 287.5
+    },
+    {
+      "id": "6l",
+      "set": "OKI",
+      "mulai": 287.5,
+      "selesai": 291.1
+    },
+    {
+      "id": "6m",
+      "set": "OKI",
+      "mulai": 291.1,
+      "selesai": 293.8
+    },
+    {
+      "id": "6n",
+      "set": "OKI",
+      "mulai": 293.8,
+      "selesai": 298.0
+    },
+    {
+      "id": "7a",
+      "set": "LAB39",
+      "mulai": 298.0,
+      "selesai": 304.4,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      }
+    },
+    {
+      "id": "7b",
+      "set": "LAB39",
+      "mulai": 304.4,
+      "selesai": 308.3
+    },
+    {
+      "id": "7c",
+      "set": "LAB39",
+      "mulai": 308.3,
+      "selesai": 314.3
+    },
+    {
+      "id": "7d",
+      "set": "LAB39",
+      "mulai": 314.3,
+      "selesai": 320.7
+    },
+    {
+      "id": "7e",
+      "set": "LAB39",
+      "mulai": 320.7,
+      "selesai": 323.6
+    },
+    {
+      "id": "7f",
+      "set": "LAB39",
+      "mulai": 323.6,
+      "selesai": 328.4
+    },
+    {
+      "id": "7g",
+      "set": "LAB39",
+      "mulai": 328.4,
+      "selesai": 331.6
+    },
+    {
+      "id": "7h",
+      "set": "OVAL",
+      "mulai": 331.6,
+      "selesai": 339.6,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "8a",
+      "set": "LA",
+      "mulai": 339.6,
+      "selesai": 346.3,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.0
+      }
+    },
+    {
+      "id": "8b",
+      "set": "LA",
+      "mulai": 346.3,
+      "selesai": 351.8
+    },
+    {
+      "id": "8c",
+      "set": "LA",
+      "mulai": 351.8,
+      "selesai": 359.0,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "8d",
+      "set": "LA",
+      "mulai": 359.0,
+      "selesai": 361.5
+    },
+    {
+      "id": "8e",
+      "set": "LA",
+      "mulai": 361.5,
+      "selesai": 364.2,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      }
+    },
+    {
+      "id": "8f",
+      "set": "LA",
+      "mulai": 364.2,
+      "selesai": 371.2
+    },
+    {
+      "id": "8g",
+      "set": "OVAL",
+      "mulai": 371.2,
+      "selesai": 377.0,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.0
+      },
+      "tempat": "WASHINGTON"
+    },
+    {
+      "id": "8h",
+      "set": "OVAL",
+      "mulai": 377.0,
+      "selesai": 383.3,
+      "tempat": "WASHINGTON"
+    },
+    {
+      "id": "8i",
+      "set": "OVAL",
+      "mulai": 383.3,
+      "selesai": 392.6,
+      "tempat": "WASHINGTON"
+    },
+    {
+      "id": "9a",
+      "set": "KOMITE",
+      "mulai": 392.6,
+      "selesai": 401.1,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      },
+      "tempat": "WASHINGTON"
+    },
+    {
+      "id": "9b",
+      "set": "KOMITE",
+      "mulai": 401.1,
+      "selesai": 408.0,
+      "tempat": "WASHINGTON"
+    },
+    {
+      "id": "9c",
+      "set": "KOMITE",
+      "mulai": 408.0,
+      "selesai": 415.0,
+      "tempat": "WASHINGTON"
+    },
+    {
+      "id": "9d",
+      "set": "KOMITE",
+      "mulai": 415.0,
+      "selesai": 421.5,
+      "tempat": "WASHINGTON"
+    },
+    {
+      "id": "9e",
+      "set": "KOMITE",
+      "mulai": 421.5,
+      "selesai": 423.2,
+      "tempat": "WASHINGTON"
+    },
+    {
+      "id": "9f",
+      "set": "KOMITE",
+      "mulai": 423.2,
+      "selesai": 427.3,
+      "tempat": "WASHINGTON"
+    },
+    {
+      "id": "9g",
+      "set": "KOMITE",
+      "mulai": 427.3,
+      "selesai": 429.7,
+      "tempat": "WASHINGTON"
+    },
+    {
+      "id": "9h",
+      "set": "HIRO",
+      "mulai": 429.7,
+      "selesai": 437.3,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "9i",
+      "set": "HIRO",
+      "mulai": 437.3,
+      "selesai": 443.4
+    },
+    {
+      "id": "10a",
+      "set": "TRIN",
+      "mulai": 443.4,
+      "selesai": 450.4,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      }
+    },
+    {
+      "id": "10b",
+      "set": "TRIN",
+      "mulai": 450.4,
+      "selesai": 452.4
+    },
+    {
+      "id": "10c",
+      "set": "TRIN",
+      "mulai": 452.4,
+      "selesai": 459.1
+    },
+    {
+      "id": "10d",
+      "set": "TRIN",
+      "mulai": 459.1,
+      "selesai": 461.8
+    },
+    {
+      "id": "10e",
+      "set": "TRIN",
+      "mulai": 461.8,
+      "selesai": 469.6,
+      "transisi": {
+        "jenis": "putih",
+        "dtk": 0.1
+      }
+    },
+    {
+      "id": "10f",
+      "set": "TRIN",
+      "mulai": 469.6,
+      "selesai": 473.4
+    },
+    {
+      "id": "10g",
+      "set": "TRIN",
+      "mulai": 473.4,
+      "selesai": 476.5
+    },
+    {
+      "id": "10h",
+      "set": "TRIN",
+      "mulai": 476.5,
+      "selesai": 488.3
+    },
+    {
+      "id": "10i",
+      "set": "POTS",
+      "mulai": 488.3,
+      "selesai": 497.2,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "10j",
+      "set": "POTS",
+      "mulai": 497.2,
+      "selesai": 501.6
+    },
+    {
+      "id": "10k",
+      "set": "POTS",
+      "mulai": 501.6,
+      "selesai": 506.6
+    },
+    {
+      "id": "10l",
+      "set": "POTS",
+      "mulai": 506.6,
+      "selesai": 509.6
+    },
+    {
+      "id": "11a",
+      "set": "INDY",
+      "mulai": 509.6,
+      "selesai": 517.9,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.0
+      }
+    },
+    {
+      "id": "11b",
+      "set": "INDY",
+      "mulai": 517.9,
+      "selesai": 524.8
+    },
+    {
+      "id": "11c",
+      "set": "INDY",
+      "mulai": 524.8,
+      "selesai": 530.2
+    },
+    {
+      "id": "11d",
+      "set": "INDY",
+      "mulai": 530.2,
+      "selesai": 533.2,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.0
+      }
+    },
+    {
+      "id": "11e",
+      "set": "INDY",
+      "mulai": 533.2,
+      "selesai": 538.2
+    },
+    {
+      "id": "11f",
+      "set": "INDY",
+      "mulai": 538.2,
+      "selesai": 542.3
+    },
+    {
+      "id": "11g",
+      "set": "INDY",
+      "mulai": 542.3,
+      "selesai": 548.4
+    },
+    {
+      "id": "11i",
+      "set": "INDY",
+      "mulai": 548.4,
+      "selesai": 555.5
+    },
+    {
+      "id": "11k",
+      "set": "INDY",
+      "mulai": 555.5,
+      "selesai": 560.4,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "12a",
+      "set": "POTS",
+      "mulai": 560.4,
+      "selesai": 568.7,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.0
+      }
+    },
+    {
+      "id": "12b",
+      "set": "POTS",
+      "mulai": 568.7,
+      "selesai": 578.8
+    },
+    {
+      "id": "12c",
+      "set": "POTS",
+      "mulai": 578.8,
+      "selesai": 584.4
+    },
+    {
+      "id": "12d",
+      "set": "PERS",
+      "mulai": 584.4,
+      "selesai": 589.3,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "12e",
+      "set": "PERS",
+      "mulai": 589.3,
+      "selesai": 595.2
+    },
+    {
+      "id": "12f",
+      "set": "KOMITE",
+      "mulai": 595.2,
+      "selesai": 598.3,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      },
+      "tempat": "WASHINGTON"
+    },
+    {
+      "id": "12g",
+      "set": "KOMITE",
+      "mulai": 598.3,
+      "selesai": 607.2,
+      "tempat": "WASHINGTON"
+    },
+    {
+      "id": "12h",
+      "set": "KOMITE",
+      "mulai": 607.2,
+      "selesai": 613.7,
+      "tempat": "WASHINGTON"
+    },
+    {
+      "id": "12i",
+      "set": "HIRO",
+      "mulai": 613.7,
+      "selesai": 624.8,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "12k",
+      "set": "TINIAN",
+      "mulai": 624.8,
+      "selesai": 633.4,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      }
+    },
+    {
+      "id": "13a",
+      "set": "TINIAN",
+      "mulai": 633.4,
+      "selesai": 646.2,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      }
+    },
+    {
+      "id": "13c",
+      "set": "TINIAN",
+      "mulai": 646.2,
+      "selesai": 652.1
+    },
+    {
+      "id": "13d",
+      "set": "TINIAN",
+      "mulai": 652.1,
+      "selesai": 657.3
+    },
+    {
+      "id": "13e",
+      "set": "TINIAN",
+      "mulai": 657.3,
+      "selesai": 662.9
+    },
+    {
+      "id": "13g",
+      "set": "TINIAN",
+      "mulai": 662.9,
+      "selesai": 666.6
+    },
+    {
+      "id": "13h",
+      "set": "TINIAN",
+      "mulai": 666.6,
+      "selesai": 674.3
+    },
+    {
+      "id": "13i",
+      "set": "B29D",
+      "mulai": 674.3,
+      "selesai": 679.4,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      },
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "13j",
+      "set": "B29D",
+      "mulai": 679.4,
+      "selesai": 685.4,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "13k",
+      "set": "B29L",
+      "mulai": 685.4,
+      "selesai": 689.0,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      },
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "14a",
+      "set": "HIRO",
+      "mulai": 689.0,
+      "selesai": 693.7,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      }
+    },
+    {
+      "id": "14b",
+      "set": "HIRO",
+      "mulai": 693.7,
+      "selesai": 696.8
+    },
+    {
+      "id": "14c",
+      "set": "HIRO",
+      "mulai": 696.8,
+      "selesai": 702.5
+    },
+    {
+      "id": "14e",
+      "set": "HIRO",
+      "mulai": 702.5,
+      "selesai": 709.3
+    },
+    {
+      "id": "14f",
+      "set": "HIRO",
+      "mulai": 709.3,
+      "selesai": 716.2
+    },
+    {
+      "id": "14g",
+      "set": "HIRO",
+      "mulai": 716.2,
+      "selesai": 719.4
+    },
+    {
+      "id": "14h",
+      "set": "HIRO",
+      "mulai": 719.4,
+      "selesai": 723.0
+    },
+    {
+      "id": "14i",
+      "set": "HIRO",
+      "mulai": 723.0,
+      "selesai": 728.5
+    },
+    {
+      "id": "14j",
+      "set": "HIRO",
+      "mulai": 728.5,
+      "selesai": 733.8
+    },
+    {
+      "id": "14k",
+      "set": "RS",
+      "mulai": 733.8,
+      "selesai": 738.7,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "14l",
+      "set": "RS",
+      "mulai": 738.7,
+      "selesai": 744.5
+    },
+    {
+      "id": "14m",
+      "set": "RS",
+      "mulai": 744.5,
+      "selesai": 749.0
+    },
+    {
+      "id": "15a",
+      "set": "B29D",
+      "mulai": 749.0,
+      "selesai": 753.7,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      },
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "15b",
+      "set": "B29D",
+      "mulai": 753.7,
+      "selesai": 761.3,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "15c",
+      "set": "B29L",
+      "mulai": 761.3,
+      "selesai": 764.8,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      },
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "15d",
+      "set": "B29D",
+      "mulai": 764.8,
+      "selesai": 768.4,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      },
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "15e",
+      "set": "B29D",
+      "mulai": 768.4,
+      "selesai": 773.0,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "15f",
+      "set": "B29L",
+      "mulai": 773.0,
+      "selesai": 777.8,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "15g",
+      "set": "B29L",
+      "mulai": 777.8,
+      "selesai": 781.2,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "15h",
+      "set": "B29D",
+      "mulai": 781.2,
+      "selesai": 782.8,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "15i",
+      "set": "B29L",
+      "mulai": 782.8,
+      "selesai": 790.2,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "15j",
+      "set": "B29L",
+      "mulai": 790.2,
+      "selesai": 794.4,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "16a",
+      "set": "RS",
+      "mulai": 794.4,
+      "selesai": 800.8,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "16b",
+      "set": "RS",
+      "mulai": 800.8,
+      "selesai": 805.6
+    },
+    {
+      "id": "16c",
+      "set": "RS",
+      "mulai": 805.6,
+      "selesai": 808.4
+    },
+    {
+      "id": "16d",
+      "set": "RS",
+      "mulai": 808.4,
+      "selesai": 817.1,
+      "transisi": {
+        "jenis": "putih",
+        "dtk": 0.1
+      }
+    },
+    {
+      "id": "16e",
+      "set": "RS",
+      "mulai": 817.1,
+      "selesai": 820.5
+    },
+    {
+      "id": "16f",
+      "set": "RS",
+      "mulai": 820.5,
+      "selesai": 823.2
+    },
+    {
+      "id": "16g",
+      "set": "RS",
+      "mulai": 823.2,
+      "selesai": 827.4
+    },
+    {
+      "id": "16h",
+      "set": "HIRO",
+      "mulai": 827.4,
+      "selesai": 831.0,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "16i",
+      "set": "HIRO",
+      "mulai": 831.0,
+      "selesai": 833.8
+    },
+    {
+      "id": "16j",
+      "set": "HIRO",
+      "mulai": 833.8,
+      "selesai": 841.6
+    },
+    {
+      "id": "16k",
+      "set": "HIRO",
+      "mulai": 841.6,
+      "selesai": 847.8
+    },
+    {
+      "id": "16l",
+      "set": "HIRO",
+      "mulai": 847.8,
+      "selesai": 852.6
+    },
+    {
+      "id": "17a",
+      "set": "B29D",
+      "mulai": 852.6,
+      "selesai": 859.7,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      },
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "17b",
+      "set": "B29D",
+      "mulai": 859.7,
+      "selesai": 862.5,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "17c",
+      "set": "B29D",
+      "mulai": 862.5,
+      "selesai": 868.4,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "17d",
+      "set": "B29L",
+      "mulai": 868.4,
+      "selesai": 872.6,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      },
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "17e",
+      "set": "B29L",
+      "mulai": 872.6,
+      "selesai": 875.6,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "17f",
+      "set": "B29D",
+      "mulai": 875.6,
+      "selesai": 880.7,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      },
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "17g",
+      "set": "B29D",
+      "mulai": 880.7,
+      "selesai": 885.6,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "17h",
+      "set": "B29D",
+      "mulai": 885.6,
+      "selesai": 888.9,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "17i",
+      "set": "B29D",
+      "mulai": 888.9,
+      "selesai": 896.0,
+      "tempat": "PESAWAT"
+    },
+    {
+      "id": "18a",
+      "set": "HIRO",
+      "mulai": 896.0,
+      "selesai": 904.0,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      }
+    },
+    {
+      "id": "18b",
+      "set": "HIRO",
+      "mulai": 904.0,
+      "selesai": 906.2
+    },
+    {
+      "id": "18c",
+      "set": "HIRO",
+      "mulai": 906.2,
+      "selesai": 911.1
+    },
+    {
+      "id": "18d",
+      "set": "HIRO",
+      "mulai": 911.1,
+      "selesai": 913.9
+    },
+    {
+      "id": "18e",
+      "set": "HIRO",
+      "mulai": 913.9,
+      "selesai": 916.0
+    },
+    {
+      "id": "18f",
+      "set": "HIRO",
+      "mulai": 916.0,
+      "selesai": 921.0
+    },
+    {
+      "id": "18g",
+      "set": "RS",
+      "mulai": 921.0,
+      "selesai": 927.5,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "18h",
+      "set": "RS",
+      "mulai": 927.5,
+      "selesai": 933.2
+    },
+    {
+      "id": "18i",
+      "set": "RS",
+      "mulai": 933.2,
+      "selesai": 943.3
+    },
+    {
+      "id": "18j",
+      "set": "RS",
+      "mulai": 943.3,
+      "selesai": 945.7
+    },
+    {
+      "id": "18k",
+      "set": "RS",
+      "mulai": 945.7,
+      "selesai": 951.5
+    },
+    {
+      "id": "18l",
+      "set": "RS",
+      "mulai": 951.5,
+      "selesai": 954.0
+    },
+    {
+      "id": "18m",
+      "set": "ISTANA",
+      "mulai": 954.0,
+      "selesai": 960.6,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "18n",
+      "set": "ISTANA",
+      "mulai": 960.6,
+      "selesai": 967.6
+    },
+    {
+      "id": "19a",
+      "set": "AMR45",
+      "mulai": 967.6,
+      "selesai": 974.1,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.0
+      }
+    },
+    {
+      "id": "19b",
+      "set": "AMR45",
+      "mulai": 974.1,
+      "selesai": 981.3
+    },
+    {
+      "id": "19c",
+      "set": "AMR45",
+      "mulai": 981.3,
+      "selesai": 985.5
+    },
+    {
+      "id": "19d",
+      "set": "MANC",
+      "mulai": 985.5,
+      "selesai": 995.1,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "19e",
+      "set": "MANC",
+      "mulai": 995.1,
+      "selesai": 999.6
+    },
+    {
+      "id": "20a",
+      "set": "KOKURA",
+      "mulai": 999.6,
+      "selesai": 1007.4,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.0
+      }
+    },
+    {
+      "id": "20b",
+      "set": "B29L",
+      "mulai": 1007.4,
+      "selesai": 1010.6,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      },
+      "tempat": "KOKURA"
+    },
+    {
+      "id": "20c",
+      "set": "KOKURA",
+      "mulai": 1010.6,
+      "selesai": 1016.5,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      }
+    },
+    {
+      "id": "20d",
+      "set": "B29D",
+      "mulai": 1016.5,
+      "selesai": 1018.7,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      },
+      "tempat": "KOKURA"
+    },
+    {
+      "id": "20e",
+      "set": "B29L",
+      "mulai": 1018.7,
+      "selesai": 1022.6,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      },
+      "tempat": "KOKURA"
+    },
+    {
+      "id": "20f",
+      "set": "NAGA",
+      "mulai": 1022.6,
+      "selesai": 1027.6,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "20g",
+      "set": "NAGA",
+      "mulai": 1027.6,
+      "selesai": 1030.6
+    },
+    {
+      "id": "20h",
+      "set": "NAGA",
+      "mulai": 1030.6,
+      "selesai": 1037.2
+    },
+    {
+      "id": "20i",
+      "set": "NAGA",
+      "mulai": 1037.2,
+      "selesai": 1043.6
+    },
+    {
+      "id": "20j",
+      "set": "NAGA",
+      "mulai": 1043.6,
+      "selesai": 1045.8,
+      "transisi": {
+        "jenis": "putih",
+        "dtk": 0.1
+      }
+    },
+    {
+      "id": "20k",
+      "set": "NAGA",
+      "mulai": 1045.8,
+      "selesai": 1048.5
+    },
+    {
+      "id": "20l",
+      "set": "NAGA",
+      "mulai": 1048.5,
+      "selesai": 1055.0
+    },
+    {
+      "id": "21a",
+      "set": "ISTANA",
+      "mulai": 1055.0,
+      "selesai": 1062.6,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.2
+      }
+    },
+    {
+      "id": "21b",
+      "set": "ISTANA",
+      "mulai": 1062.6,
+      "selesai": 1069.9
+    },
+    {
+      "id": "21c",
+      "set": "ISTANA",
+      "mulai": 1069.9,
+      "selesai": 1078.7
+    },
+    {
+      "id": "21d",
+      "set": "ISTANA",
+      "mulai": 1078.7,
+      "selesai": 1086.3
+    },
+    {
+      "id": "21e",
+      "set": "ISTANA",
+      "mulai": 1086.3,
+      "selesai": 1092.3,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.6
+      }
+    },
+    {
+      "id": "21f",
+      "set": "ISTANA",
+      "mulai": 1092.3,
+      "selesai": 1101.6
+    },
+    {
+      "id": "21g",
+      "set": "ISTANA",
+      "mulai": 1101.6,
+      "selesai": 1104.2
+    },
+    {
+      "id": "21h",
+      "set": "ISTANA",
+      "mulai": 1104.2,
+      "selesai": 1106.5
+    },
+    {
+      "id": "21i",
+      "set": "ISTANA",
+      "mulai": 1106.5,
+      "selesai": 1110.0
+    },
+    {
+      "id": "22a",
+      "set": "RADIO45",
+      "mulai": 1110.0,
+      "selesai": 1116.5,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.0
+      }
+    },
+    {
+      "id": "22b",
+      "set": "RADIO45",
+      "mulai": 1116.5,
+      "selesai": 1120.8
+    },
+    {
+      "id": "22c",
+      "set": "RADIO45",
+      "mulai": 1120.8,
+      "selesai": 1128.1
+    },
+    {
+      "id": "22d",
+      "set": "RADIO45",
+      "mulai": 1128.1,
+      "selesai": 1135.3
+    },
+    {
+      "id": "22e",
+      "set": "RADIO45",
+      "mulai": 1135.3,
+      "selesai": 1140.6
+    },
+    {
+      "id": "22f",
+      "set": "JKT",
+      "mulai": 1140.6,
+      "selesai": 1145.7,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "22g",
+      "set": "JKT",
+      "mulai": 1145.7,
+      "selesai": 1149.3
+    },
+    {
+      "id": "22h",
+      "set": "JKT",
+      "mulai": 1149.3,
+      "selesai": 1155.6
+    },
+    {
+      "id": "23a",
+      "set": "HIRO",
+      "mulai": 1155.6,
+      "selesai": 1162.8,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.5
+      }
+    },
+    {
+      "id": "23b",
+      "set": "HIRO",
+      "mulai": 1162.8,
+      "selesai": 1172.0
+    },
+    {
+      "id": "24a",
+      "set": "MISSOURI",
+      "mulai": 1172.0,
+      "selesai": 1182.7,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.0
+      }
+    },
+    {
+      "id": "24c",
+      "set": "MISSOURI",
+      "mulai": 1182.7,
+      "selesai": 1188.0
+    },
+    {
+      "id": "24d",
+      "set": "HIRO",
+      "mulai": 1188.0,
+      "selesai": 1194.3,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 1.5
+      }
+    },
+    {
+      "id": "24e",
+      "set": "HIRO",
+      "mulai": 1194.3,
+      "selesai": 1197.5
+    },
+    {
+      "id": "24f",
+      "set": "KLINIK",
+      "mulai": 1197.5,
+      "selesai": 1202.8,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "24g",
+      "set": "NAGA",
+      "mulai": 1202.8,
+      "selesai": 1209.1,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "24h",
+      "set": "NAGA",
+      "mulai": 1209.1,
+      "selesai": 1215.9
+    },
+    {
+      "id": "24i",
+      "set": "HIRO",
+      "mulai": 1215.9,
+      "selesai": 1222.7,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 1.0
+      },
+      "tempat": "LANGIT"
+    },
+    {
+      "id": "24j",
+      "set": "KOKURA",
+      "mulai": 1222.7,
+      "selesai": 1225.0,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      },
+      "tempat": "LANGIT"
+    },
+    {
+      "id": "24k",
+      "set": "HIRO",
+      "mulai": 1225.0,
+      "selesai": 1230.0,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.8
+      },
+      "tempat": "LANGIT"
+    },
+    {
+      "id": "24l",
+      "set": "HIRO",
+      "mulai": 1230.0,
+      "selesai": 1243.0,
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 1.0
+      },
+      "tempat": "LANGIT"
+    }
+  ]
+}

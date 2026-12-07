@@ -55,6 +55,20 @@ NV = "/usr/lib64-nvidia" if os.path.isdir("/usr/lib64-nvidia") else "/usr/lib/x8
 ENV = f"export STUDIO_ROOT={ST} LD_LIBRARY_PATH={NV}:$LD_LIBRARY_PATH\n"
 BL = f"{BLENDER} -b --gpu-backend vulkan -P {ST}/{SKRIP} --"
 
+def pasang():
+    if LOKAL:
+        return
+    if not os.path.exists(f"{D}/blender/blender"):
+        sh("cd /content && wget -q https://download.blender.org/release/Blender4.5/blender-4.5.16-linux-x64.tar.xz && "
+           "tar xf blender-4.5.16-linux-x64.tar.xz && mv blender-4.5.16-linux-x64 blender && rm blender-4.5.16-linux-x64.tar.xz")
+    sh("apt-get -qq update > /dev/null && apt-get -qq install -y libegl1 libgl1 libglvnd0 libvulkan1 libxi6 libxxf86vm1 libxfixes3 "
+       "libxrender1 libxkbcommon0 libsm6 libice6 ffmpeg zip fonts-dejavu-core > /dev/null")
+    os.makedirs("/usr/share/glvnd/egl_vendor.d", exist_ok=True); os.makedirs("/usr/share/vulkan/icd.d", exist_ok=True)
+    for p, isi in (("/usr/share/glvnd/egl_vendor.d/10_nvidia.json", '{"file_format_version":"1.0.0","ICD":{"library_path":"libEGL_nvidia.so.0"}}'),
+                   ("/usr/share/vulkan/icd.d/nvidia_icd.json", '{"file_format_version":"1.0.0","ICD":{"library_path":"libGLX_nvidia.so.0","api_version":"1.3.0"}}')):
+        if not os.path.exists(p): open(p, "w").write(isi)
+
+
 if TAHAP == "rakit":
     n = len([f for f in os.listdir(f"{H}/frames") if f.endswith(".png")])
     lepas(textwrap.dedent(f"""\
@@ -91,8 +105,11 @@ for s in d["shots"]:
 
 if TAHAP == "ulang":
     assert SHOT, "SHOT belum diisi"
+    pasang(); os.makedirs(H, exist_ok=True)     # VM baru (S010 2026-11-22): tanpa ini Blender tak ada & STATUS tak tertulis → skrip gagal diam-diam
     ekstrak()
-    k = len([f for f in os.listdir(H) if f.startswith("qa-ulang-") and f.endswith(".zip")]) + 1
+    # nomor unik per pemanggilan (S010 2026-11-22): dulu = jumlah zip qa-ulang + 1 → tiga `ulang` beruntun sebelum yang pertama selesai
+    # semuanya "ulang1" → skrip latar yang masih berjalan ditimpa (bash membaca skrip sambil jalan) → hanya shot terakhir yang dirender
+    k = time.strftime("%H%M%S")
     baris = [f'echo "ULANG {SHOT} $(date +%s)" >> {H}/STATUS']
     # set mana yang memuat shot itu: dari shots.json (kolom set); render per shot dengan --shot
     import json
@@ -111,20 +128,6 @@ if TAHAP == "ulang":
     lepas("#!/bin/bash\n" + ENV + QA + "\n".join(baris) + "\n", f"ulang{k}")
     print("render ulang berjalan:", SHOT, f"→ qa-ulang-{k}.zip")
     raise SystemExit
-
-def pasang():
-    if LOKAL:
-        return
-    if not os.path.exists(f"{D}/blender/blender"):
-        sh("cd /content && wget -q https://download.blender.org/release/Blender4.5/blender-4.5.16-linux-x64.tar.xz && "
-           "tar xf blender-4.5.16-linux-x64.tar.xz && mv blender-4.5.16-linux-x64 blender && rm blender-4.5.16-linux-x64.tar.xz")
-    sh("apt-get -qq update > /dev/null && apt-get -qq install -y libegl1 libgl1 libglvnd0 libvulkan1 libxi6 libxxf86vm1 libxfixes3 "
-       "libxrender1 libxkbcommon0 libsm6 libice6 ffmpeg zip fonts-dejavu-core > /dev/null")
-    os.makedirs("/usr/share/glvnd/egl_vendor.d", exist_ok=True); os.makedirs("/usr/share/vulkan/icd.d", exist_ok=True)
-    for p, isi in (("/usr/share/glvnd/egl_vendor.d/10_nvidia.json", '{"file_format_version":"1.0.0","ICD":{"library_path":"libEGL_nvidia.so.0"}}'),
-                   ("/usr/share/vulkan/icd.d/nvidia_icd.json", '{"file_format_version":"1.0.0","ICD":{"library_path":"libGLX_nvidia.so.0","api_version":"1.3.0"}}')):
-        if not os.path.exists(p): open(p, "w").write(isi)
-
 
 if TAHAP == "cek":
     if not os.path.exists(f"{D}/blender/blender") or not os.path.exists("/usr/share/vulkan/icd.d/nvidia_icd.json"):

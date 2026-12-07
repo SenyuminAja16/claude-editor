@@ -1,0 +1,244 @@
+1
+00:00:00,100 --> 00:00:02,260
+Kenapa nomor darurat cuma tiga angka,
+
+2
+00:00:02,260 --> 00:00:04,980
+padahal nomor HP-mu belasan angka?
+
+3
+00:00:04,980 --> 00:00:09,460
+Gara-gara satu pagi di London tahun 1935.
+
+4
+00:00:09,460 --> 00:00:11,380
+Ketika telepon minta tolong ke operator
+
+5
+00:00:11,380 --> 00:00:12,900
+tak kunjung dijawab.
+
+6
+00:00:12,900 --> 00:00:15,100
+Minggu pagi, 10 November.
+
+7
+00:00:15,100 --> 00:00:17,020
+Sebuah rumah dokter di Wimpole Street
+
+8
+00:00:17,020 --> 00:00:18,120
+terbakar.
+
+9
+00:00:18,120 --> 00:00:19,240
+Tetangga di seberang jalan
+
+10
+00:00:19,240 --> 00:00:21,140
+langsung menelepon minta tolong.
+
+11
+00:00:21,140 --> 00:00:23,460
+Tapi selama beberapa menit, tidak ada
+
+12
+00:00:23,460 --> 00:00:24,520
+yang menjawab.
+
+13
+00:00:24,520 --> 00:00:26,200
+Teleponnya belum juga dijawab,
+
+14
+00:00:26,200 --> 00:00:28,730
+saat mobil pemadam akhirnya datang.
+
+15
+00:00:28,730 --> 00:00:30,570
+Ternyata, ada yang sudah menekan
+
+16
+00:00:30,570 --> 00:00:32,680
+alarm kebakaran di pinggir jalan.
+
+17
+00:00:32,750 --> 00:00:35,450
+Lima perempuan terjebak di lantai atas.
+
+18
+00:00:35,450 --> 00:00:38,280
+Mereka tewas sebelum sempat diselamatkan.
+
+19
+00:00:38,700 --> 00:00:41,970
+Masalahnya, dulu belum ada nomor darurat.
+
+20
+00:00:41,970 --> 00:00:43,770
+Setiap telepon masuk ke meja operator
+
+21
+00:00:43,770 --> 00:00:44,930
+yang sama.
+
+22
+00:00:44,930 --> 00:00:47,330
+Telepon ngobrol, telepon urusan kantor,
+
+23
+00:00:47,330 --> 00:00:48,930
+telepon kebakaran.
+
+24
+00:00:48,930 --> 00:00:50,550
+Semuanya antre.
+
+25
+00:00:50,550 --> 00:00:52,230
+Dan operator tidak bisa tahu,
+
+26
+00:00:52,230 --> 00:00:53,790
+mana yang sedang minta tolong.
+
+27
+00:00:53,790 --> 00:00:55,750
+Karena itu, keluhan itu sampai
+
+28
+00:00:55,750 --> 00:00:57,290
+ke parlemen Inggris.
+
+29
+00:00:57,290 --> 00:00:58,530
+Menteri Pos memeriksa
+
+30
+00:00:58,530 --> 00:01:00,240
+semua panggilan darurat.
+
+31
+00:01:00,240 --> 00:01:04,450
+Dan pada 30 Juni 1937, London meluncurkan
+
+32
+00:01:04,450 --> 00:01:06,920
+nomor 999.
+
+33
+00:01:06,920 --> 00:01:09,300
+Nomor darurat pertama di dunia.
+
+34
+00:01:09,300 --> 00:01:11,210
+Begitu ada yang memutar nomor itu,
+
+35
+00:01:11,210 --> 00:01:13,590
+lampu merah menyala di meja operator.
+
+36
+00:01:13,590 --> 00:01:15,170
+Klakson berbunyi.
+
+37
+00:01:15,170 --> 00:01:17,440
+Panggilan itu langsung didahulukan.
+
+38
+00:01:17,440 --> 00:01:19,630
+Terus, kenapa harus tiga angka?
+
+39
+00:01:19,720 --> 00:01:21,800
+Karena sistem telepon London waktu itu
+
+40
+00:01:21,800 --> 00:01:24,300
+cuma bisa bekerja dengan tiga angka.
+
+41
+00:01:24,300 --> 00:01:26,700
+Kenapa bukan 111?
+
+42
+00:01:26,700 --> 00:01:29,140
+Di telepon zaman itu, angka 1 dikirim
+
+43
+00:01:29,140 --> 00:01:31,450
+sebagai satu bunyi klik di kabel.
+
+44
+00:01:31,450 --> 00:01:33,290
+Masalahnya, kabel yang bersenggolan
+
+45
+00:01:33,290 --> 00:01:35,050
+tertiup angin juga bisa bikin
+
+46
+00:01:35,050 --> 00:01:36,350
+klik yang sama.
+
+47
+00:01:36,350 --> 00:01:39,280
+Kalau nomornya 111, angin saja bisa
+
+48
+00:01:39,280 --> 00:01:40,850
+menelepon nomor darurat.
+
+49
+00:01:40,850 --> 00:01:42,930
+Dan kebetulan, angka 9 juga
+
+50
+00:01:42,930 --> 00:01:44,970
+paling gampang diraba dalam gelap.
+
+51
+00:01:44,970 --> 00:01:47,570
+Sekarang nomor pendek ada di mana-mana.
+
+52
+00:01:47,570 --> 00:01:51,400
+Malaysia dan Singapura masih memakai 999.
+
+53
+00:01:51,400 --> 00:01:54,020
+Eropa memilih 112.
+
+54
+00:01:54,020 --> 00:01:56,220
+Dan sejak 2016, Indonesia juga
+
+55
+00:01:56,220 --> 00:01:59,840
+memakai 112, gratis, tanpa pulsa.
+
+56
+00:01:59,840 --> 00:02:03,570
+Pesannya masih sama sejak 1937.
+
+57
+00:02:03,570 --> 00:02:06,250
+Pakai hanya kalau benar-benar darurat.
+
+58
+00:02:06,250 --> 00:02:08,280
+Jadi nomor darurat dibuat pendek
+
+59
+00:02:08,280 --> 00:02:10,350
+bukan cuma supaya gampang diingat.
+
+60
+00:02:10,350 --> 00:02:13,170
+Tapi supaya panggilanmu didahulukan.
+
+61
+00:02:13,170 --> 00:02:15,610
+Dan tidak pernah lagi ikut antre.
+

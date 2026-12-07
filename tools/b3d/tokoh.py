@@ -114,33 +114,34 @@ def _brow(name, parent, loc, m, w=0.075, arch=0.018, r=0.019):
 # ---------- tokoh ----------
 def tokoh(name, loc, rotz=0.0, kulit="#9c6a45", baju="#3d5f8a", celana="#2c2c34", sepatu="#2a1c14",
           rambut="#1b1b1b", gaya_rambut="short", jenggot=None, kumis=None, topi=None, warna_topi="#1e2a44",
-          sarung=None, tinggi=1.0, alis=None, pipi=None, garis=0.011, seed=1):
+          sarung=None, tinggi=1.0, alis=None, pipi=None, garis=0.011, seed=1, mulus=False, halus=False):
     M = lambda n, c, **k: mat(f"{n}_{c}", c, **k)
     SK = M("kulit", kulit, rough=0.55)
     root = empty(name, loc); root.rotation_euler = (0, 0, rotz); root.scale = (tinggi,) * 3
     body = empty(name + "_body", (0, 0, 0), root)
-    P = {"name": name, "root": root, "body": body, "rand": random.Random(seed), "_state": {}, "parts": []}
+    P = {"name": name, "root": root, "body": body, "rand": random.Random(seed), "_state": {}, "parts": [], "mulus": mulus, "halus": halus}
     add = lambda ob: (P["parts"].append(ob), ob)[1]
     # kaki
     for sx, k in ((-1, "L"), (1, "R")):
         hip = empty(f"{name}_hip{k}", (sx * 0.1, 0, 0.47), body)
-        add(cyl(f"{name}_paha{k}", 0.078, 0.24, (0, 0, -0.11), M("celana", celana), parent=hip, bevel=0))
+        if not mulus: add(cyl(f"{name}_paha{k}", 0.078, 0.24, (0, 0, -0.11), M("celana", celana), parent=hip, bevel=0))
         knee = empty(f"{name}_lutut{k}", (0, 0, -0.22), hip)
-        add(cyl(f"{name}_betis{k}", 0.07, 0.22, (0, 0, -0.1), M("celana", celana), r2=0.062, parent=knee, bevel=0))
+        if not mulus: add(cyl(f"{name}_betis{k}", 0.07, 0.22, (0, 0, -0.1), M("celana", celana), r2=0.062, parent=knee, bevel=0))
         add(sphere(f"{name}_sepatu{k}", 0.088, (0, -0.045, -0.215), M("sepatu", sepatu, rough=0.4), scale=(1, 1.45, 0.62), parent=knee))
         P["hip" + k] = hip; P["kn" + k] = knee
     if sarung:
         add(cyl(name + "_sarung", 0.23, 0.46, (0, 0, 0.29), mat_textured(f"sarung_{sarung}", sarung, "#3a1d12", "cloth", 9), r2=0.2, parent=body))
     spine = empty(name + "_spine", (0, 0, 0.5), body); P["spine"] = spine
-    add(sphere(name + "_torso", 1.0, (0, 0, 0.22), M("baju", baju), scale=(0.25, 0.195, 0.31), seg=32, parent=spine))
-    add(sphere(name + "_kerah", 1.0, (0, -0.02, 0.47), M("baju", baju), scale=(0.13, 0.11, 0.05), parent=spine))
+    if not mulus:
+        add(sphere(name + "_torso", 1.0, (0, 0, 0.22), M("baju", baju), scale=(0.25, 0.195, 0.31), seg=32, parent=spine))
+        add(sphere(name + "_kerah", 1.0, (0, -0.02, 0.47), M("baju", baju), scale=(0.13, 0.11, 0.05), parent=spine))
     # lengan: bahu → siku → tangan
     for sx, k in ((-1, "L"), (1, "R")):
         sh = empty(f"{name}_sh{k}", (sx * 0.265, 0, 0.43), spine)
-        add(sphere(f"{name}_bahu{k}", 0.066, (0, 0, -0.02), M("baju", baju), parent=sh))
-        add(cyl(f"{name}_lenganA{k}", 0.066, 0.21, (0, 0, -0.1), M("baju", baju), r2=0.06, parent=sh, bevel=0))
+        if not mulus: add(sphere(f"{name}_bahu{k}", 0.066, (0, 0, -0.02), M("baju", baju), parent=sh))
+        if not mulus: add(cyl(f"{name}_lenganA{k}", 0.066, 0.21, (0, 0, -0.1), M("baju", baju), r2=0.06, parent=sh, bevel=0))
         el = empty(f"{name}_siku{k}", (0, 0, -0.205), sh)
-        add(cyl(f"{name}_lenganB{k}", 0.058, 0.19, (0, 0, -0.095), M("baju", baju), r2=0.052, parent=el, bevel=0))
+        if not mulus: add(cyl(f"{name}_lenganB{k}", 0.058, 0.19, (0, 0, -0.095), M("baju", baju), r2=0.052, parent=el, bevel=0))
         hand = empty(f"{name}_tangan{k}", (0, 0, -0.2), el)
         add(sphere(f"{name}_telapak{k}", 0.07, (0, 0, -0.045), SK, scale=(0.85, 0.62, 1.0), parent=hand))
         add(sphere(f"{name}_jempol{k}", 0.03, (-sx * 0.05, -0.03, -0.02), SK, scale=(1, 1, 1.3), parent=hand))
@@ -199,11 +200,216 @@ def tokoh(name, loc, rotz=0.0, kulit="#9c6a45", baju="#3d5f8a", celana="#2c2c34"
         add(cyl(name + "_mahkota", 0.26, 0.16, (0, 0, 0.35), st, r2=0.22, parent=head))
     elif topi == "peci":
         add(cyl(name + "_peci", 0.3, 0.16, (0, 0.01, 0.27), M("topi", warna_topi, rough=0.8), parent=head))
+    if mulus:
+        add(_badan_mulus(P, M("baju", baju), M("celana", celana)))
+        sabuk = add(torus(name + "_sabuk", 0.198, 0.024, (0, 0, 0.452), mat("sabuk", "#2a1a10", rough=0.45), parent=body, seg=40))
+        sabuk.scale = (1, 0.8, 0.9)
     if garis: outline_objek(P["parts"], garis * tinggi)
     # nilai awal kontrol
     P["_state"] = dict(NETRAL_POSE)
     P["_expr"] = dict(EXPR["netral"])
     _apply_expr(P, EXPR["netral"])
+    return P
+
+
+# ---------- badan mulus (rig v3, 2026-11-21) ----------
+_K = 0.78   # metaball kekakuan 10, ambang 0,6: permukaan di 0,78 × jari-jari pengaruh (dikalibrasi di Blender 4.5)
+
+
+def _nol():
+    o = bpy.data.objects.get("_nol_dunia")
+    return o or empty("_nol_dunia", (0, 0, 0))
+
+
+def _seg_dist(p, a, b):
+    ab = b - a; t = max(0.0, min(1.0, (p - a).dot(ab) / max(1e-9, ab.length_squared)))
+    return (p - (a + ab * t)).length
+
+
+def _badan_mulus(P, m_baju, m_celana, res=0.008, halus=24):
+    """Badan + lengan + kaki sebagai SATU kulit (metaball → mesh) yang melentur di bahu/siku/pinggul/lutut.
+    Kulit dibangun dalam pose-A (lengan & kaki terbuka supaya tidak menyatu), lalu tiap tulang armatur mengikuti
+    empty v2 lewat Child Of → semua fungsi gerak lama (pose, jalan, lihat, kaget, hidup) tetap berlaku tanpa diubah.
+    Kulit & armatur jadi anak root (ikut sembunyi per shot & cek tabrakan) tapi dikunci ke titik nol dunia (Copy Transforms)."""
+    import numpy as np
+    name, s = P["name"], P["root"].scale.x
+    simpan = {k: tuple(P[k].rotation_euler) for k in ("shL", "shR", "hipL", "hipR")}
+    for sx, k in ((-1, "L"), (1, "R")):                       # pose-A
+        P["sh" + k].rotation_euler = (0, -sx * 0.8, 0)
+        P["hip" + k].rotation_euler = (0, -sx * 0.2, 0)
+    bpy.context.view_layer.update()
+    W = lambda ob, v=(0, 0, 0): ob.matrix_world @ Vector(v)
+    J = {}
+    for k in "LR":
+        J["hip" + k] = W(P["hip" + k]); J["kn" + k] = W(P["kn" + k]); J["ank" + k] = W(P["kn" + k], (0, 0, -0.2))
+        J["sh" + k] = W(P["sh" + k], (0, 0, -0.015)); J["el" + k] = W(P["el" + k]); J["wr" + k] = W(P["hand" + k], (0, 0, 0.015))
+    rot = P["spine"].matrix_world.to_quaternion()
+    # --- metaball
+    mb = bpy.data.metaballs.new(name + "_kulitMB"); mb.resolution = mb.render_resolution = res * s; mb.threshold = 0.6
+    mbo = link(bpy.data.objects.new(name + "_kulitMB", mb))
+    def ell(c, ext, q=rot):
+        e = mb.elements.new(type="ELLIPSOID"); e.co = c; e.radius = 0.3 * s; e.stiffness = 10
+        e.size_x, e.size_y, e.size_z = (x / (_K * 0.3) for x in ext); e.rotation = q
+    def cap(a, b, r):
+        d = b - a; e = mb.elements.new(type="CAPSULE"); e.co = (a + b) / 2; e.radius = r * s / _K; e.stiffness = 10
+        e.size_x = d.length / 2; e.rotation = Vector((1, 0, 0)).rotation_difference(d)
+    ell(W(P["spine"], (0, 0, 0.22)), (0.245, 0.19, 0.30))                 # dada-perut
+    ell(W(P["body"], (0, 0, 0.47)), (0.2, 0.16, 0.12), P["body"].matrix_world.to_quaternion())   # panggul
+    ell(W(P["spine"], (0, -0.01, 0.46)), (0.12, 0.1, 0.06))               # kerah
+    for k in "LR":
+        e = mb.elements.new(type="BALL"); e.co = W(P["sh" + k], (0, 0, -0.02)); e.radius = 0.07 * s / _K; e.stiffness = 10
+        cap(J["sh" + k], J["el" + k], 0.062); cap(J["el" + k], J["wr" + k], 0.055)
+        cap(J["hip" + k], J["kn" + k], 0.08); cap(J["kn" + k], J["ank" + k], 0.068)
+    bpy.context.view_layer.update()
+    me = bpy.data.meshes.new_from_object(mbo.evaluated_get(bpy.context.evaluated_depsgraph_get()))
+    me.name = name + "_kulit"; bpy.data.objects.remove(mbo); bpy.data.metaballs.remove(mb)
+    bm = bmesh.new(); bm.from_mesh(me)                        # buang riak kecil metaball (sumber bercak garis tepi)
+    for _ in range(4): bmesh.ops.smooth_vert(bm, verts=bm.verts, factor=0.5, use_axis_x=True, use_axis_y=True, use_axis_z=True)
+    bmesh.ops.recalc_face_normals(bm, faces=bm.faces); bm.to_mesh(me); bm.free()
+    ob = link(bpy.data.objects.new(name + "_kulit", me))
+    for pg in me.polygons: pg.use_smooth = True
+    ob.data.materials.append(m_baju); ob.data.materials.append(m_celana)
+    # --- tulang: (nama, empty, a, b, jari-jari)
+    seg = [("panggul", P["body"], W(P["body"], (-0.1, 0, 0.47)), W(P["body"], (0.1, 0, 0.47)), 0.14),
+           ("badan", P["spine"], W(P["spine"]), W(P["spine"], (0, 0, 0.42)), 0.22),
+           ("leher", P["neck"], W(P["neck"], (0, 0, -0.04)), W(P["neck"], (0, 0, 0.06)), 0.08)]
+    for k in "LR":
+        seg += [("paha" + k, P["hip" + k], J["hip" + k], J["kn" + k], 0.08), ("betis" + k, P["kn" + k], J["kn" + k], J["ank" + k], 0.068),
+                ("lenganA" + k, P["sh" + k], J["sh" + k], J["el" + k], 0.062), ("lenganB" + k, P["el" + k], J["el" + k], J["wr" + k], 0.055)]
+    nv, nb = len(me.vertices), len(seg)
+    Wt = np.zeros((nv, nb))
+    for i, v in enumerate(me.vertices):
+        Wt[i, min(range(nb), key=lambda j: _seg_dist(v.co, seg[j][2], seg[j][3]) - seg[j][4] * s)] = 1.0
+    ed = np.array([e.vertices[:] for e in me.edges]); deg = np.bincount(ed.ravel(), minlength=nv).astype(float)[:, None]
+    for _ in range(halus):                                    # haluskan bobot lewat sambungan mesh: sendi melentur lembut
+        acc = np.zeros_like(Wt); np.add.at(acc, ed[:, 0], Wt[ed[:, 1]]); np.add.at(acc, ed[:, 1], Wt[ed[:, 0]])
+        Wt = 0.5 * Wt + 0.5 * acc / np.maximum(deg, 1)
+    Wt[Wt < 0.01] = 0; Wt /= Wt.sum(1, keepdims=True)
+    for j, sg in enumerate(seg):
+        vg = ob.vertex_groups.new(name=sg[0])
+        for i in np.nonzero(Wt[:, j])[0]: vg.add([int(i)], float(Wt[i, j]), "REPLACE")
+    # bahan: kaki & bagian bawah panggul = celana
+    inv = P["body"].matrix_world.inverted(); dom = Wt.argmax(1)
+    for pg in me.polygons:
+        b = seg[np.bincount(dom[list(pg.vertices)]).argmax()][0]
+        pg.material_index = 1 if (b.startswith(("paha", "betis")) or (b in ("panggul", "badan") and (inv @ pg.center).z / 1 < 0.45 * 1)) else 0
+    # --- armatur
+    ad = bpy.data.armatures.new(name + "_rig3"); arm = link(bpy.data.objects.new(name + "_rig3", ad))
+    bpy.context.view_layer.objects.active = arm; bpy.ops.object.mode_set(mode="EDIT")
+    for sg in seg:
+        eb = ad.edit_bones.new(sg[0]); eb.head = sg[2]; eb.tail = sg[3] if (sg[3] - sg[2]).length > 1e-4 else sg[2] + Vector((0, 0, 0.05))
+    bpy.ops.object.mode_set(mode="OBJECT")
+    for sg in seg:
+        c = arm.pose.bones[sg[0]].constraints.new("CHILD_OF"); c.target = sg[1]
+        c.inverse_matrix = sg[1].matrix_world.inverted()
+    md = ob.modifiers.new("rig3", "ARMATURE"); md.object = arm; md.use_deform_preserve_volume = True
+    cs = ob.modifiers.new("rapikan", "CORRECTIVE_SMOOTH")      # kulit di sendi yang menekuk tidak kusut
+    cs.iterations = 10; cs.factor = 0.5; cs.rest_source = "ORCO"; cs.smooth_type = "LENGTH_WEIGHTED"
+    nol = _nol()
+    for o in (arm, ob):
+        o.parent = P["root"]; c = o.constraints.new("COPY_TRANSFORMS"); c.target = nol
+    for k, v in simpan.items(): P[k].rotation_euler = v
+    bpy.context.view_layer.update()
+    P["kulit"], P["rig3"] = ob, arm
+    return ob
+
+
+# ---------- tokoh dari model jadi (image-to-3D, 2026-11-21) ----------
+def tokoh_model(name, loc, model_blend, sendi, rotz=0.0, tinggi=1.0, seed=1, garis=0.0, halus=20, buka=0.2):
+    """Tokoh dari model mesh jadi (mis. desain Codex → TRELLIS.2 → uji/tokoh-codex/model/siapkan.py: objek "model", tinggi 1,66,
+    kaki z=0, menghadap −Y, pose-A). sendi = JSON (x,z) sisi kiri: leher, kepala_atas, bahu, siku, pergelangan, ujung_jari, pinggul,
+    lutut, mata_kaki. Dibangun dengan kerangka empty yang SAMA dengan tokoh() → pose/jalan/lihat/kaget/hidup berlaku apa adanya
+    (nilai 0 = lengan turun, terbuka `buka` rad agar tangan tidak menembus pinggul lebar). Bobot kulit otomatis (segmen terdekat + dihaluskan lewat sambungan mesh). Wajah belum bisa berekspresi."""
+    import json, numpy as np
+    from mathutils import Matrix
+    S = json.load(open(sendi)) if isinstance(sendi, str) else sendi
+    with bpy.data.libraries.load(model_blend, link=False) as (src, dst):
+        dst.objects = ["model"]
+    ob = link(dst.objects[0]); ob.name = name + "_kulit"; me = ob.data
+    V = np.array([v.co[:] for v in me.vertices])
+    def yt(x, z, r=0.035):
+        m = (np.abs(V[:, 0] - x) < r) & (np.abs(V[:, 2] - z) < r)
+        return float((V[m, 1].min() + V[m, 1].max()) / 2) if m.sum() > 3 else 0.0
+    J = {}
+    for sx, k in ((-1, "L"), (1, "R")):
+        for n in ("bahu", "siku", "pergelangan", "ujung_jari", "pinggul", "lutut", "mata_kaki"):
+            x = sx * abs(S[n][0]); z = S[n][1]; J[n + k] = Vector((x, yt(x, z), z))
+        a = J["mata_kaki" + k]; m = (np.abs(V[:, 0] - a.x) < 0.07) & (V[:, 2] < a.z + 0.02)
+        J["jari_kaki" + k] = Vector((a.x, float(V[m, 1].min()) + 0.03, 0.04)) if m.sum() else a + Vector((0, -0.12, -0.04))
+    J["leher"] = Vector((0, yt(0, S["leher"][1], 0.05), S["leher"][1])); J["kepala_atas"] = Vector((0, J["leher"].y, S["kepala_atas"][1]))
+    pz = J["pinggulL"].z + 0.03; J["panggul"] = Vector((0, yt(0, pz, 0.05), pz))
+    # --- kerangka empty (urutan & nama sama dengan tokoh())
+    root = empty(name, (0, 0, 0)); body = empty(name + "_body", (0, 0, 0), root)
+    P = {"name": name, "root": root, "body": body, "rand": random.Random(seed), "parts": [ob], "mulus": True,
+         "eyes": [], "eyeW": [], "pv": [], "lid": [], "brow": [], "mouth": None}
+    spine = empty(name + "_spine", J["panggul"], body); P["spine"] = spine
+    neck = empty(name + "_neck", J["leher"] - J["panggul"], spine); P["neck"] = neck
+    P["hidle"] = empty(name + "_headIdle", (0, 0, 0), neck)
+    sudut = {}
+    for sx, k in ((-1, "L"), (1, "R")):
+        hip = empty(f"{name}_hip{k}", J["pinggul" + k], body); P["hip" + k] = hip
+        P["kn" + k] = empty(f"{name}_lutut{k}", J["lutut" + k] - J["pinggul" + k], hip)
+        d = J["siku" + k] - J["bahu" + k]; sudut[k] = math.atan2(abs(d.x), -d.z) - buka   # pose-A → netral sedikit terbuka (`buka`)
+        sh = empty(f"{name}_sh{k}", J["bahu" + k] - J["panggul"], spine); sh.rotation_euler = (0, -sx * sudut[k], 0); P["sh" + k] = sh
+        bpy.context.view_layer.update()
+        el = empty(f"{name}_siku{k}", sh.matrix_world.inverted() @ J["siku" + k], sh); P["el" + k] = el
+        bpy.context.view_layer.update()
+        P["hand" + k] = empty(f"{name}_tangan{k}", el.matrix_world.inverted() @ J["pergelangan" + k], el)
+    bpy.context.view_layer.update()
+    # --- tulang & bobot
+    up = Vector((0, 0, 1))
+    seg = [("kepala", P["hidle"], J["leher"] + up * 0.06, J["kepala_atas"], 0.2),
+           ("leher", neck, J["leher"] - up * 0.04, J["leher"] + up * 0.04, 0.08),
+           ("badan", spine, J["panggul"] + up * 0.06, J["leher"] - up * 0.03, 0.2),
+           ("panggul", body, J["pinggulL"], J["pinggulR"], 0.13)]
+    for k in "LR":
+        seg += [("paha" + k, P["hip" + k], J["pinggul" + k], J["lutut" + k], 0.085),
+                ("betis" + k, P["kn" + k], J["lutut" + k], J["mata_kaki" + k], 0.07),
+                ("kaki" + k, P["kn" + k], J["mata_kaki" + k], J["jari_kaki" + k], 0.06),
+                ("lenganA" + k, P["sh" + k], J["bahu" + k], J["siku" + k], 0.065),
+                ("lenganB" + k, P["el" + k], J["siku" + k], J["pergelangan" + k], 0.055),
+                ("tangan" + k, P["hand" + k], J["pergelangan" + k], J["ujung_jari" + k], 0.05)]
+    nv, nb = len(me.vertices), len(seg)
+    A = np.array([sg[2][:] for sg in seg]); B = np.array([sg[3][:] for sg in seg]); R = np.array([sg[4] for sg in seg])
+    AB = B - A; L2 = np.maximum((AB ** 2).sum(1), 1e-9)
+    t = np.clip(np.einsum("vbk,bk->vb", V[:, None, :] - A[None], AB) / L2, 0, 1)
+    dist = np.linalg.norm(V[:, None, :] - (A[None] + t[..., None] * AB[None]), axis=2) - R[None]
+    Wt = np.zeros((nv, nb)); Wt[np.arange(nv), dist.argmin(1)] = 1.0
+    ed = np.array([e.vertices[:] for e in me.edges]); deg = np.bincount(ed.ravel(), minlength=nv).astype(float)[:, None]
+    for _ in range(halus):
+        acc = np.zeros_like(Wt); np.add.at(acc, ed[:, 0], Wt[ed[:, 1]]); np.add.at(acc, ed[:, 1], Wt[ed[:, 0]])
+        Wt = 0.5 * Wt + 0.5 * acc / np.maximum(deg, 1)
+    from mathutils import kdtree                       # titik berdekatan (jahitan UV yang tidak tersatukan) wajib berbobot sama → tidak retak
+    kd = kdtree.KDTree(nv)
+    for i, v in enumerate(me.vertices): kd.insert(v.co, i)
+    kd.balance()
+    W2 = Wt.copy()
+    for i, v in enumerate(me.vertices):
+        dekat = [j for _, j, _ in kd.find_range(v.co, 0.002)]
+        if len(dekat) > 1: W2[i] = Wt[dekat].mean(0)
+    Wt = W2
+    Wt[Wt < 0.01] = 0; Wt /= np.maximum(Wt.sum(1, keepdims=True), 1e-9)
+    for j, sg in enumerate(seg):
+        vg = ob.vertex_groups.new(name=sg[0]); idx = np.nonzero(Wt[:, j])[0]
+        for i in idx: vg.add([int(i)], float(Wt[i, j]), "REPLACE")
+    ad = bpy.data.armatures.new(name + "_rig3"); arm = link(bpy.data.objects.new(name + "_rig3", ad))
+    bpy.context.view_layer.objects.active = arm; bpy.ops.object.mode_set(mode="EDIT")
+    for sg in seg:
+        eb = ad.edit_bones.new(sg[0]); eb.head = sg[2]; eb.tail = sg[3] if (sg[3] - sg[2]).length > 1e-4 else sg[2] + up * 0.05
+    bpy.ops.object.mode_set(mode="OBJECT")
+    for sg in seg:
+        c = arm.pose.bones[sg[0]].constraints.new("CHILD_OF"); c.target = sg[1]; c.inverse_matrix = sg[1].matrix_world.inverted()
+    md = ob.modifiers.new("rig3", "ARMATURE"); md.object = arm; md.use_deform_preserve_volume = True
+    cs = ob.modifiers.new("rapikan", "CORRECTIVE_SMOOTH"); cs.iterations = 6; cs.factor = 0.5; cs.rest_source = "ORCO"
+    nol = _nol()
+    for o in (arm, ob):
+        o.parent = root; c = o.constraints.new("COPY_TRANSFORMS"); c.target = nol
+    for k in "LR": P["sh" + k].rotation_euler = (0, 0, 0)          # nilai 0 = lengan turun (pose netral API)
+    root.location = loc; root.rotation_euler = (0, 0, rotz); root.scale = (tinggi,) * 3
+    bpy.context.view_layer.update()
+    if garis: outline_objek([ob], garis * tinggi)
+    P["_state"] = dict(NETRAL_POSE); P["_expr"] = dict(EXPR["netral"])
+    P["kulit"], P["rig3"], P["sudut_A"] = ob, arm, sudut
     return P
 
 
@@ -233,6 +439,7 @@ def _apply_expr(P, e, frame=None):
     for W in P["eyeW"]:
         W.scale = (e["mt"],) * 3
         if frame is not None: W.keyframe_insert("scale", frame=frame)
+    if P.get("mouth") is None: return            # tokoh_model: wajah tercetak di tekstur (belum ada kontrol wajah)
     kb = P["mouth"].data.shape_keys.key_blocks
     for k in MOUTHS:
         if k == "netral": continue
@@ -282,9 +489,15 @@ def _set(P, k, v, f):
 def pose(P, f, dur=8, overshoot=0.12, tahan=True, **ctl):
     """Pose baru dari f ke f+dur dengan overshoot kecil lalu mengendap (follow-through)."""
     st = P["_state"]
+    if _lentur(P) and dur >= 6:
+        _seret_tangan(P, f, dur, ctl)
     for k, v in ctl.items():
         old = st.get(k, NETRAL_POSE[k])
         if tahan: _set(P, k, old, f)
+        if _lentur(P) and dur >= 6 and k not in ("tinggi", "handL", "handR"):    # antisipasi: tarik balik sedikit dulu
+            d = [n - o for n, o in zip(v, old)] if isinstance(v, tuple) else [v - old]
+            if max(abs(x) for x in d) > 0.3:
+                _set(P, k, tuple(o - 0.08 * (n - o) for n, o in zip(v, old)) if isinstance(v, tuple) else old - 0.08 * (v - old), f + max(2, dur // 4))
         if overshoot and dur >= 5:
             if isinstance(v, tuple): ov = tuple(n + (n - o) * overshoot for n, o in zip(v, old))
             else: ov = v + (v - old) * overshoot
@@ -293,6 +506,25 @@ def pose(P, f, dur=8, overshoot=0.12, tahan=True, **ctl):
         else:
             _set(P, k, v, f + dur)
         st[k] = v
+
+
+def _lentur(P):
+    """Gerak lentur (antisipasi, tangan terseret, siku & badan berputar saat jalan): rig v3 atau tokoh lama dengan halus=True."""
+    return bool(P.get("mulus") or P.get("halus"))
+
+
+def _seret_tangan(P, f, dur, ctl):
+    """v3: pergelangan tertinggal saat lengan diayun (drag), lalu menyusul & mengendap (follow-through)."""
+    st = P["_state"]
+    for k in "LR":
+        if "sh" + k not in ctl or "hand" + k in ctl: continue
+        d = ctl["sh" + k][0] - st.get("sh" + k, (0, 0, 0))[0]
+        if abs(d) < 0.25: continue
+        h = st.get("hand" + k, (0, 0, 0))
+        _set(P, "hand" + k, h, f + 1)
+        _set(P, "hand" + k, (h[0] - 0.35 * d, h[1], h[2]), f + int(dur * 0.55))
+        _set(P, "hand" + k, (h[0] + 0.08 * d, h[1], h[2]), f + dur + 2)
+        _set(P, "hand" + k, h, f + dur + int(dur * 0.8) + 2)
 
 
 def lihat(P, f, yaw=0.0, pitch=0.0, dur=10, mata_dulu=3):
@@ -339,11 +571,23 @@ def kaget(P, f, tutup_kepala=False, pulih=18):
     return old_expr
 
 
+def _rz_pada(r, f):
+    """Arah hadap (rotation_euler.z) root menurut kurva animasinya di frame f; tanpa kurva → nilai properti."""
+    ad = r.animation_data
+    if ad and ad.action:
+        for c in ad.action.fcurves:
+            if c.data_path == "rotation_euler" and c.array_index == 2 and len(c.keyframe_points):
+                return c.evaluate(f)
+    return r.rotation_euler.z
+
+
 def jalan(P, f0, f1, p0, p1, langkah=8, ayun=0.45, lengan=True, rotz=None):
     """Jalan dari p0 ke p1 (koordinat induk). Pinggul & lutut berayun, badan naik-turun, condong sedikit."""
     r = P["root"]
     if rotz is not None:  # tahan arah lama, lalu berbalik sebelum melangkah
-        r.keyframe_insert("rotation_euler", index=2, frame=f0 - 12)
+        # 2026-11-21 (S009 dtk 7): arah lama dibaca dari KURVA di f0-12, bukan dari properti (yang mungkin sudah ditimpa
+        # `putar`/`jalan` sesudahnya) → tanpa itu tokoh menyentak berbalik di tengah langkah sebelumnya.
+        r.rotation_euler.z = _rz_pada(r, f0 - 12); r.keyframe_insert("rotation_euler", index=2, frame=f0 - 12)
         r.rotation_euler.z = rotz; r.keyframe_insert("rotation_euler", index=2, frame=f0 - 2)
     r.location = p0; r.keyframe_insert("location", frame=f0)
     r.location = p1; r.keyframe_insert("location", frame=f1)
@@ -363,6 +607,16 @@ def jalan(P, f0, f1, p0, p1, langkah=8, ayun=0.45, lengan=True, rotz=None):
             for k, sg in (("shL", -1), ("shR", 1)):
                 sx = -1 if k == "shL" else 1
                 P[k].rotation_euler = (-s * sg * ayun * 0.7, -sx * 0.08, 0); P[k].keyframe_insert("rotation_euler", frame=f)
+                if _lentur(P):                    # v3/halus: siku menekuk saat lengan di depan, pergelangan tertinggal
+                    el = "el" + k[-1]; maju = -s * sg < 0
+                    P[el].rotation_euler = (-(0.5 if maju else 0.15), 0, 0); P[el].keyframe_insert("rotation_euler", frame=f + 1)
+                    hd = "hand" + k[-1]
+                    P[hd].rotation_euler = ((0.2 if maju else -0.15), 0, 0); P[hd].keyframe_insert("rotation_euler", frame=f + 2)
+        if _lentur(P):                            # badan atas berputar melawan pinggul
+            P["spine"].rotation_euler = (sp[0] + 0.08, sp[1], sp[2] + 0.07 * s); P["spine"].keyframe_insert("rotation_euler", frame=f)
+        if P.get("halus"):                        # pinggul bergoyang & berat badan pindah ke kaki tumpu
+            P["body"].rotation_euler = (0, 0.045 * s, -0.05 * s); P["body"].keyframe_insert("rotation_euler", frame=f + langkah // 2)
+            P["body"].location.x = 0.018 * s; P["body"].keyframe_insert("location", index=0, frame=f + langkah // 2)
         P["body"].location.z = 0.0; P["body"].keyframe_insert("location", index=2, frame=f)
         P["body"].location.z = 0.035; P["body"].keyframe_insert("location", index=2, frame=f + langkah // 2)
         f += langkah; s = -s
@@ -370,6 +624,15 @@ def jalan(P, f0, f1, p0, p1, langkah=8, ayun=0.45, lengan=True, rotz=None):
         P[k].rotation_euler = (0, 0, 0); P[k].keyframe_insert("rotation_euler", frame=f1 + 5)
     for k in ("knL", "knR"):
         P[k].rotation_euler = (0, 0, 0); P[k].keyframe_insert("rotation_euler", frame=f1 + 5)
+    if P.get("halus"):
+        P["body"].rotation_euler = (0, 0, 0); P["body"].keyframe_insert("rotation_euler", frame=f1 + 6)
+        P["body"].location.x = 0.0; P["body"].keyframe_insert("location", index=0, frame=f1 + 6)
+    if _lentur(P) and lengan:
+        for k in ("elL", "elR"):
+            P[k].rotation_euler = (-0.12, 0, 0); P[k].keyframe_insert("rotation_euler", frame=f1 + 6)
+        for k in ("handL", "handR"):
+            P[k].rotation_euler = (0, 0, 0); P[k].keyframe_insert("rotation_euler", frame=f1 + 7)
+        P["_state"].update(elL=0.12, elR=0.12, handL=(0, 0, 0), handR=(0, 0, 0))
     P["body"].location.z = 0.0; P["body"].keyframe_insert("location", index=2, frame=f1 + 5)
     P["_state"].update(hipL=(0, 0, 0), hipR=(0, 0, 0), knL=0.0, knR=0.0, tinggi=0.0)
     pose(P, f1, dur=6, overshoot=0.2, spine=sp)
@@ -380,7 +643,7 @@ def jalan(P, f0, f1, p0, p1, langkah=8, ayun=0.45, lengan=True, rotz=None):
 
 def putar(P, f, rotz, dur=10):
     """Putar badan (root) dengan ease + sedikit overshoot."""
-    r = P["root"]; old = r.rotation_euler.z
-    r.keyframe_insert("rotation_euler", index=2, frame=f)
+    r = P["root"]; old = _rz_pada(r, f)
+    r.rotation_euler.z = old; r.keyframe_insert("rotation_euler", index=2, frame=f)
     r.rotation_euler.z = rotz + (rotz - old) * 0.06; r.keyframe_insert("rotation_euler", index=2, frame=f + int(dur * 0.8))
     r.rotation_euler.z = rotz; r.keyframe_insert("rotation_euler", index=2, frame=f + dur + 4)

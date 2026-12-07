@@ -1,0 +1,4 @@
+Selesai, dibuat dengan imagegen tanpa teks:
+
+- [short-1.png](short-1.png) — resolusi native 941 × 1672 px.
+- [thumb-prompts.md](thumb-prompts.md) — prompt akhir yang digunakan.

@@ -1,0 +1,179 @@
+{
+  "fps": 30,
+  "durasi": 112.0,
+  "shots": [
+    {
+      "id": "1a",
+      "set": "A",
+      "mulai": 0.0,
+      "selesai": 2.8,
+      "tempat": "A-lorong"
+    },
+    {
+      "id": "1b",
+      "set": "A",
+      "mulai": 2.8,
+      "selesai": 5.28,
+      "tempat": "A-tombol"
+    },
+    {
+      "id": "2a",
+      "set": "B",
+      "mulai": 5.28,
+      "selesai": 9.97
+    },
+    {
+      "id": "2b",
+      "set": "C",
+      "mulai": 9.97,
+      "selesai": 13.37,
+      "tempat": "C-modern"
+    },
+    {
+      "id": "3a",
+      "set": "D",
+      "mulai": 13.37,
+      "selesai": 18.79
+    },
+    {
+      "id": "3b",
+      "set": "D",
+      "mulai": 18.79,
+      "selesai": 21.46
+    },
+    {
+      "id": "3c",
+      "set": "E",
+      "mulai": 21.46,
+      "selesai": 28.41
+    },
+    {
+      "id": "3d",
+      "set": "F",
+      "mulai": 28.41,
+      "selesai": 35.01
+    },
+    {
+      "id": "4a",
+      "set": "G",
+      "mulai": 35.01,
+      "selesai": 38.41
+    },
+    {
+      "id": "4b",
+      "set": "H",
+      "mulai": 38.41,
+      "selesai": 42.68
+    },
+    {
+      "id": "4c",
+      "set": "I",
+      "mulai": 42.68,
+      "selesai": 49.35
+    },
+    {
+      "id": "4d",
+      "set": "B",
+      "mulai": 49.35,
+      "selesai": 51.63
+    },
+    {
+      "id": "4e",
+      "set": "B",
+      "mulai": 51.63,
+      "selesai": 55.15
+    },
+    {
+      "id": "4f",
+      "set": "C",
+      "mulai": 55.15,
+      "selesai": 57.19,
+      "tempat": "C-modern"
+    },
+    {
+      "id": "5a",
+      "set": "B",
+      "mulai": 57.19,
+      "selesai": 61.07
+    },
+    {
+      "id": "5b",
+      "set": "J",
+      "mulai": 61.07,
+      "selesai": 66.6
+    },
+    {
+      "id": "5c",
+      "set": "A",
+      "mulai": 66.6,
+      "selesai": 68.35,
+      "tempat": "A-lorong"
+    },
+    {
+      "id": "5d",
+      "set": "C",
+      "mulai": 68.35,
+      "selesai": 73.32,
+      "tempat": "C-2015"
+    },
+    {
+      "id": "5e",
+      "set": "A",
+      "mulai": 73.32,
+      "selesai": 76.6,
+      "tempat": "A-tombol"
+    },
+    {
+      "id": "5f",
+      "set": "A",
+      "mulai": 76.6,
+      "selesai": 79.67,
+      "tempat": "A-lorong"
+    },
+    {
+      "id": "5g",
+      "set": "K",
+      "mulai": 79.67,
+      "selesai": 83.31
+    },
+    {
+      "id": "6a",
+      "set": "L",
+      "mulai": 83.31,
+      "selesai": 88.61
+    },
+    {
+      "id": "6b",
+      "set": "M",
+      "mulai": 88.61,
+      "selesai": 93.65
+    },
+    {
+      "id": "6c",
+      "set": "C",
+      "mulai": 93.65,
+      "selesai": 95.71,
+      "tempat": "C-modern"
+    },
+    {
+      "id": "6d",
+      "set": "M",
+      "mulai": 95.71,
+      "selesai": 101.43,
+      "tempat": "M-kalender"
+    },
+    {
+      "id": "7a",
+      "set": "B",
+      "mulai": 101.43,
+      "selesai": 106.06
+    },
+    {
+      "id": "7b",
+      "set": "B",
+      "mulai": 106.06,
+      "selesai": 112.0,
+      "tempat": "B-tombol"
+    }
+  ]
+}

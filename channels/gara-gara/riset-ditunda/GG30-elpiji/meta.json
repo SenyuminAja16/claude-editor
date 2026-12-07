@@ -1,0 +1,54 @@
+{
+  "id": "S008-regulator-elpiji-sni",
+  "pillar": "gara-gara",
+  "series": "shorts",
+  "status": "ditunda",
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "008"
+  },
+  "title": {
+    "id": "Kenapa regulator dan selang elpiji harus ber-SNI?"
+  },
+  "created": "2026-11-20",
+  "channels": {
+    "gara-gara": {
+      "language": "id",
+      "uploads": {
+        "youtube": {
+          "url": null,
+          "date": null
+        },
+        "facebook": {
+          "url": null,
+          "date": null
+        }
+      },
+      "metrics": {
+        "48h": {},
+        "7d": {}
+      }
+    }
+  },
+  "history": [
+    {
+      "date": "2026-11-20",
+      "status": "riset",
+      "note": "dibuat"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "naskah",
+      "note": "riset selesai (21 klaim); Tes A uji-hook"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "ditunda",
+      "note": "pemilik: sudut SNI terasa wajar; folder ke riset-ditunda/GG30-elpiji"
+    }
+  ],
+  "topik": "Kenapa regulator dan selang elpiji harus ber-SNI?",
+  "kode_topik": "GG30"
+}

@@ -1,0 +1,4 @@
+Selesai, dibuat dengan imagegen tanpa teks, angka, atau logo.
+
+- [short-1.png](short-1.png) — 9:16, 2160 × 3840, diperbesar dari keluaran native.
+- [thumb-prompts.md](thumb-prompts.md) — prompt awal dan penyempurnaan akhir.

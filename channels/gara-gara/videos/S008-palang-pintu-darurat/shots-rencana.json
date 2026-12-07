@@ -1,0 +1,179 @@
+{
+  "fps": 24,
+  "durasi": 132.0,
+  "shots": [
+    {
+      "id": "1a",
+      "set": "B",
+      "mulai": 0.0,
+      "selesai": 2.6,
+      "tempat": "B-api"
+    },
+    {
+      "id": "1b",
+      "set": "C",
+      "mulai": 2.6,
+      "selesai": 7.45
+    },
+    {
+      "id": "2",
+      "set": "A",
+      "mulai": 7.45,
+      "selesai": 12.5
+    },
+    {
+      "id": "3a",
+      "set": "D",
+      "mulai": 12.5,
+      "selesai": 17.1
+    },
+    {
+      "id": "3b",
+      "set": "B",
+      "mulai": 17.1,
+      "selesai": 21.4
+    },
+    {
+      "id": "3c",
+      "set": "B",
+      "mulai": 21.4,
+      "selesai": 28.4
+    },
+    {
+      "id": "3d",
+      "set": "N",
+      "mulai": 28.4,
+      "selesai": 32.0
+    },
+    {
+      "id": "3e",
+      "set": "N",
+      "mulai": 32.0,
+      "selesai": 38.2
+    },
+    {
+      "id": "4a",
+      "set": "C",
+      "mulai": 38.2,
+      "selesai": 44.85
+    },
+    {
+      "id": "4b",
+      "set": "E",
+      "mulai": 44.85,
+      "selesai": 49.2
+    },
+    {
+      "id": "4c",
+      "set": "C",
+      "mulai": 49.2,
+      "selesai": 52.7
+    },
+    {
+      "id": "4d",
+      "set": "C",
+      "mulai": 52.7,
+      "selesai": 56.2
+    },
+    {
+      "id": "4e",
+      "set": "C",
+      "mulai": 56.2,
+      "selesai": 62.9,
+      "tempat": "C-sesudah"
+    },
+    {
+      "id": "5a",
+      "set": "D",
+      "mulai": 62.9,
+      "selesai": 69.98,
+      "tempat": "D-1904"
+    },
+    {
+      "id": "5b",
+      "set": "G",
+      "mulai": 69.98,
+      "selesai": 76.0
+    },
+    {
+      "id": "5c",
+      "set": "F",
+      "mulai": 76.0,
+      "selesai": 79.05
+    },
+    {
+      "id": "5d",
+      "set": "H",
+      "mulai": 79.05,
+      "selesai": 81.3
+    },
+    {
+      "id": "5e",
+      "set": "G",
+      "mulai": 81.3,
+      "selesai": 85.7,
+      "tempat": "G-belakang"
+    },
+    {
+      "id": "5f",
+      "set": "E",
+      "mulai": 85.7,
+      "selesai": 90.25
+    },
+    {
+      "id": "5g",
+      "set": "J",
+      "mulai": 90.25,
+      "selesai": 97.05
+    },
+    {
+      "id": "6a",
+      "set": "K",
+      "mulai": 97.05,
+      "selesai": 99.3
+    },
+    {
+      "id": "6b",
+      "set": "M",
+      "mulai": 99.3,
+      "selesai": 103.5
+    },
+    {
+      "id": "6c",
+      "set": "L",
+      "mulai": 103.5,
+      "selesai": 107.6
+    },
+    {
+      "id": "6d",
+      "set": "A",
+      "mulai": 107.6,
+      "selesai": 110.3,
+      "tempat": "A-dekat"
+    },
+    {
+      "id": "6e",
+      "set": "M",
+      "mulai": 110.3,
+      "selesai": 113.25
+    },
+    {
+      "id": "6f",
+      "set": "A",
+      "mulai": 113.25,
+      "selesai": 118.7
+    },
+    {
+      "id": "7a",
+      "set": "A",
+      "mulai": 118.7,
+      "selesai": 124.8
+    },
+    {
+      "id": "7b",
+      "set": "A",
+      "mulai": 124.8,
+      "selesai": 132.0
+    }
+  ]
+}

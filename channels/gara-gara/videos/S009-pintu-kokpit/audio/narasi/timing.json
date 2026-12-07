@@ -1,0 +1,1359 @@
+{
+  "suara": "Finn",
+  "model": "eleven_v4",
+  "jeda_dtk": {
+    "paragraf": 0.3,
+    "adegan": 0.4,
+    "bagian": 0.4,
+    "kalimat": 0.6,
+    "catatan_kalimat": "2026-11-16 (pemilik, S004 \"kok jadi makin cepat\"): jeda minimal antar-kalimat 0,6 dtk di dalam beat (sebelumnya tanpa; Finn kadang menyambung kalimat terlalu rapat). Dipasang sesudah TTS dari raw, tanpa kuota."
+  },
+  "durasi": 109.9,
+  "adegan": [
+    {
+      "bagian": "1",
+      "adegan": 1,
+      "visual": "**Detik 0 sudah bergerak.** SFX gedoran pintu logam + dengung mesin jet di dtk 0. Lorong depan kabin, lampu redup: kapten berseragam (dari belakang/samping) menggedor pintu kokpit abu tebal; lampu merah di papan tombol samping pintu. Teks besar: **2015**. Kata kunci jingga: *pesawat jatuh*, *terkunci di luar*",
+      "teks": "Tahun 2015, sebuah pesawat jatuh saat kaptennya terkunci di luar kokpit.",
+      "mulai": 0.081,
+      "selesai": 5.201,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 2,
+      "visual": "Potong keras ke kabin pesawat masa kini (generik, tanpa logo), tag **SEKARANG**: pilot keluar dari kokpit menuju toilet depan, pramugari masuk dan pintu menutup di belakangnya — diintip dari lorong lewat sela kursi (lapisan depan: sandaran kursi buram). Kata kunci jingga: *satu orang*, *pramugari masuk*",
+      "teks": "Gara-gara itu, di banyak maskapai, kokpit tak boleh lagi berisi satu orang. Saat pilot ke toilet, seorang pramugari masuk menemani.",
+      "mulai": 5.281,
+      "selesai": 13.291,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 3,
+      "visual": "(a) Tag **AMERIKA · SEBELUM 2001**: kokpit era 1990-an, pintu kayu tipis terbuka sedikit, pramugari membawa kopi masuk, kunci kecil di gantungan kunci awak. (b) Ruang pelatihan awak: pengajar menunjuk papan bertulis *tenang · turuti · tunda*. (c) Tag **11 SEP 2001**: ruang tamu keluarga, TV tabung memperlihatkan langit kota dengan asap jauh (tanpa gedung ditabrak), cangkir kopi berhenti di tangan. (d) Close-up pintu kokpit tipis bergetar, gagangnya berderak (tanpa sosok pembajak). [hening satu detik] Kata kunci jingga: *tipis*, *menuruti pembajak*, *senjata*",
+      "teks": "Tapi kenapa pintunya bisa mengunci kapten? Ceritanya mulai dari 2001. Waktu itu, pintu kokpit masih tipis. Kuncinya dipegang banyak awak, dan awak dilatih menuruti pembajak, karena pembajak biasanya ingin mendarat dengan selamat. Sampai sebelas September, pembajak mengambil alih empat pesawat di Amerika, dan menjadikannya senjata.",
+      "mulai": 13.371,
+      "selesai": 34.331,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 4,
+      "visual": "(a) Tag **2002**: hanggar malam, teknisi memasang daun pintu tebal berlapis ke kusen kokpit, percikan las, lampu kerja. (b) Potongan sederhana pintu: lapisan tebal + tiga baut kunci listrik (diagram garis putih). (c) Tag **SELURUH DUNIA**: deretan pesawat di landasan saat senja, lampu navigasi berkedip. (d) Close-up tangan pramugari menekan papan tombol, lampu hijau berkedip; dari dalam kokpit, tangan pilot memutar sakelar ke *UNLOCK*. Kata kunci jingga: *hanya bisa dibuka dari dalam*, *yang kamu naiki*, *pilot di dalam*",
+      "teks": "Karena itu, Amerika mewajibkan pintu kokpit baru. Tahan dobrakan, tahan peluru, dan hanya bisa dibuka dari dalam. Lewat badan penerbangan dunia, aturan itu menyebar ke pesawat penumpang besar di mana-mana, termasuk yang kamu naiki. Pintunya terkunci sepanjang terbang. Awak di luar menekan kode, lalu pilot di dalam yang memutuskan: dibuka, atau tetap dikunci.",
+      "mulai": 35.011,
+      "selesai": 57.111,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 5,
+      "visual": "(a) Tag **BARCELONA · 24 MAR 2015**: bandara pagi cerah, pesawat lepas landas melewati bukit kering. (b) Kabin tenang: penumpang membaca, anak melihat jendela (dari belakang). (c) Kapten keluar dari kokpit ke lorong, pintu menutup di belakangnya — **dilihat lewat celah tirai dapur pesawat** (lapisan depan). (d) Close-up papan tombol: lampu merah, tombol ditekan berulang tanpa hasil. (e) Kapten menggedor, pramugari di belakangnya cemas. (f) Pegunungan Alpen bersalju dari jauh, awan rendah, pesawat kecil menghilang di balik punggung gunung (tanpa tabrakan, tanpa puing). [hening satu detik] Kata kunci jingga: *bahaya dari luar*, *sendirian*, *persis seperti rancangannya*, *150 orang*",
+      "teks": "Masalahnya, pintu itu dibuat untuk bahaya dari luar. Dua puluh empat Maret 2015, pesawat Germanwings terbang dari Barcelona ke Düsseldorf. Kapten keluar sebentar. Kopilot, yang tinggal sendirian, mengunci pintunya, lalu sengaja menjatuhkan pesawat. Kapten menekan kode, mengetuk, lalu menggedor. Pintu itu bekerja persis seperti rancangannya. Seratus lima puluh orang tewas di Pegunungan Alpen.",
+      "mulai": 57.191,
+      "selesai": 82.671,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 6,
+      "visual": "(a) Tag **PARIS · 2016**: meja penyelidik penuh kertas dan foto pintu, lampu meja hijau, kutipan disorot: *\"tak ada pintu yang bisa menahan bahaya dari dua sisi\"*. (b) Tag **27 MAR 2015**: kantor badan penerbangan, layar memperlihatkan dokumen baru, jendela kota hujan. (c) Kalender meja berganti 2016 → 2026, tag **MEI 2026**. Kata kunci jingga: *dua sisi*, *dua orang*, *menyarankannya lagi*",
+      "teks": "Penyelidik Prancis menulis: tak ada pintu yang bisa menahan bahaya dari dua sisi. Karena itu, tiga hari kemudian, Eropa menyarankan aturan yang sudah dipakai Amerika: selalu dua orang di kokpit. Aturan itu sempat dilonggarkan. Lalu Mei 2026, Eropa menyarankannya lagi.",
+      "mulai": 83.311,
+      "selesai": 101.291,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 7,
+      "visual": "Kembali ke kabin beat 2 (menyambung ke awal): pintu kokpit dari lorong, pramugari di dalam, pintu menutup; lampu kecil di papan tombol berganti hijau → merah. Tahan pada pintu yang tertutup. Kata kunci jingga: *bahaya di luar*, *orang kedua*, *di dalam*",
+      "teks": "Jadi pintu yang terkunci itu menjaga kamu dari bahaya di luar kokpit. Dan orang kedua di dalamnya, menjaga dari bahaya yang ada di dalam.",
+      "mulai": 101.431,
+      "selesai": 109.981,
+      "jeda_sesudah": "bagian"
+    }
+  ],
+  "kata": [
+    {
+      "kata": "Tahun",
+      "mulai": 0.081,
+      "selesai": 0.321
+    },
+    {
+      "kata": "dua",
+      "mulai": 0.401,
+      "selesai": 0.521
+    },
+    {
+      "kata": "ribu",
+      "mulai": 0.561,
+      "selesai": 0.681
+    },
+    {
+      "kata": "lima",
+      "mulai": 0.721,
+      "selesai": 0.881
+    },
+    {
+      "kata": "belas,",
+      "mulai": 0.961,
+      "selesai": 1.401
+    },
+    {
+      "kata": "sebuah",
+      "mulai": 1.601,
+      "selesai": 1.841
+    },
+    {
+      "kata": "pesawat",
+      "mulai": 1.921,
+      "selesai": 2.241
+    },
+    {
+      "kata": "jatuh",
+      "mulai": 2.321,
+      "selesai": 2.801
+    },
+    {
+      "kata": "saat",
+      "mulai": 2.881,
+      "selesai": 3.041
+    },
+    {
+      "kata": "kaptennya",
+      "mulai": 3.121,
+      "selesai": 3.521
+    },
+    {
+      "kata": "terkunci",
+      "mulai": 3.641,
+      "selesai": 4.081
+    },
+    {
+      "kata": "di",
+      "mulai": 4.121,
+      "selesai": 4.161
+    },
+    {
+      "kata": "luar",
+      "mulai": 4.201,
+      "selesai": 4.401
+    },
+    {
+      "kata": "kokpit.",
+      "mulai": 4.521,
+      "selesai": 5.201
+    },
+    {
+      "kata": "Gara-gara",
+      "mulai": 5.281,
+      "selesai": 5.681
+    },
+    {
+      "kata": "itu,",
+      "mulai": 5.841,
+      "selesai": 6.241
+    },
+    {
+      "kata": "di",
+      "mulai": 6.321,
+      "selesai": 6.401
+    },
+    {
+      "kata": "banyak",
+      "mulai": 6.441,
+      "selesai": 6.721
+    },
+    {
+      "kata": "maskapai,",
+      "mulai": 6.841,
+      "selesai": 7.441
+    },
+    {
+      "kata": "kokpit",
+      "mulai": 7.521,
+      "selesai": 7.921
+    },
+    {
+      "kata": "tak",
+      "mulai": 7.974,
+      "selesai": 8.081
+    },
+    {
+      "kata": "boleh",
+      "mulai": 8.161,
+      "selesai": 8.401
+    },
+    {
+      "kata": "lagi",
+      "mulai": 8.481,
+      "selesai": 8.641
+    },
+    {
+      "kata": "berisi",
+      "mulai": 8.681,
+      "selesai": 8.881
+    },
+    {
+      "kata": "satu",
+      "mulai": 8.921,
+      "selesai": 9.121
+    },
+    {
+      "kata": "orang.",
+      "mulai": 9.201,
+      "selesai": 9.921
+    },
+    {
+      "kata": "Saat",
+      "mulai": 9.971,
+      "selesai": 10.171
+    },
+    {
+      "kata": "pilot",
+      "mulai": 10.211,
+      "selesai": 10.411
+    },
+    {
+      "kata": "ke",
+      "mulai": 10.451,
+      "selesai": 10.491
+    },
+    {
+      "kata": "toilet,",
+      "mulai": 10.571,
+      "selesai": 11.131
+    },
+    {
+      "kata": "seorang",
+      "mulai": 11.171,
+      "selesai": 11.451
+    },
+    {
+      "kata": "pramugari",
+      "mulai": 11.491,
+      "selesai": 12.011
+    },
+    {
+      "kata": "masuk",
+      "mulai": 12.131,
+      "selesai": 12.331
+    },
+    {
+      "kata": "menemani.",
+      "mulai": 12.411,
+      "selesai": 13.291
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 13.371,
+      "selesai": 13.531
+    },
+    {
+      "kata": "kenapa",
+      "mulai": 13.771,
+      "selesai": 14.171
+    },
+    {
+      "kata": "pintunya",
+      "mulai": 14.211,
+      "selesai": 14.571
+    },
+    {
+      "kata": "bisa",
+      "mulai": 14.624,
+      "selesai": 14.731
+    },
+    {
+      "kata": "mengunci",
+      "mulai": 14.771,
+      "selesai": 15.051
+    },
+    {
+      "kata": "kapten?",
+      "mulai": 15.131,
+      "selesai": 16.011
+    },
+    {
+      "kata": "Ceritanya",
+      "mulai": 16.131,
+      "selesai": 16.811
+    },
+    {
+      "kata": "mulai",
+      "mulai": 16.891,
+      "selesai": 17.131
+    },
+    {
+      "kata": "dari",
+      "mulai": 17.211,
+      "selesai": 17.371
+    },
+    {
+      "kata": "2001.",
+      "mulai": 17.451,
+      "selesai": 18.571
+    },
+    {
+      "kata": "Waktu",
+      "mulai": 18.791,
+      "selesai": 18.951
+    },
+    {
+      "kata": "itu,",
+      "mulai": 19.031,
+      "selesai": 19.511
+    },
+    {
+      "kata": "pintu",
+      "mulai": 19.564,
+      "selesai": 19.711
+    },
+    {
+      "kata": "kokpit",
+      "mulai": 19.751,
+      "selesai": 20.151
+    },
+    {
+      "kata": "masih",
+      "mulai": 20.231,
+      "selesai": 20.391
+    },
+    {
+      "kata": "tipis.",
+      "mulai": 20.511,
+      "selesai": 21.111
+    },
+    {
+      "kata": "Kuncinya",
+      "mulai": 21.461,
+      "selesai": 21.981
+    },
+    {
+      "kata": "dipegang",
+      "mulai": 22.021,
+      "selesai": 22.381
+    },
+    {
+      "kata": "banyak",
+      "mulai": 22.421,
+      "selesai": 22.701
+    },
+    {
+      "kata": "awak,",
+      "mulai": 22.781,
+      "selesai": 23.181
+    },
+    {
+      "kata": "dan",
+      "mulai": 23.301,
+      "selesai": 23.421
+    },
+    {
+      "kata": "awak",
+      "mulai": 23.501,
+      "selesai": 23.741
+    },
+    {
+      "kata": "dilatih",
+      "mulai": 23.821,
+      "selesai": 24.301
+    },
+    {
+      "kata": "menuruti",
+      "mulai": 24.381,
+      "selesai": 24.701
+    },
+    {
+      "kata": "pembajak,",
+      "mulai": 24.754,
+      "selesai": 25.341
+    },
+    {
+      "kata": "karena",
+      "mulai": 25.421,
+      "selesai": 25.581
+    },
+    {
+      "kata": "pembajak",
+      "mulai": 25.634,
+      "selesai": 26.061
+    },
+    {
+      "kata": "biasanya",
+      "mulai": 26.141,
+      "selesai": 26.541
+    },
+    {
+      "kata": "ingin",
+      "mulai": 26.581,
+      "selesai": 26.701
+    },
+    {
+      "kata": "mendarat",
+      "mulai": 26.781,
+      "selesai": 27.181
+    },
+    {
+      "kata": "dengan",
+      "mulai": 27.221,
+      "selesai": 27.421
+    },
+    {
+      "kata": "selamat.",
+      "mulai": 27.501,
+      "selesai": 28.221
+    },
+    {
+      "kata": "Sampai",
+      "mulai": 28.411,
+      "selesai": 28.731
+    },
+    {
+      "kata": "sebelas",
+      "mulai": 28.811,
+      "selesai": 29.011
+    },
+    {
+      "kata": "September,",
+      "mulai": 29.051,
+      "selesai": 29.771
+    },
+    {
+      "kata": "pembajak",
+      "mulai": 29.851,
+      "selesai": 30.251
+    },
+    {
+      "kata": "mengambil",
+      "mulai": 30.331,
+      "selesai": 30.651
+    },
+    {
+      "kata": "alih",
+      "mulai": 30.731,
+      "selesai": 30.971
+    },
+    {
+      "kata": "empat",
+      "mulai": 31.051,
+      "selesai": 31.331
+    },
+    {
+      "kata": "pesawat",
+      "mulai": 31.371,
+      "selesai": 31.771
+    },
+    {
+      "kata": "di",
+      "mulai": 31.811,
+      "selesai": 31.851
+    },
+    {
+      "kata": "Amerika,",
+      "mulai": 31.931,
+      "selesai": 32.571
+    },
+    {
+      "kata": "dan",
+      "mulai": 32.611,
+      "selesai": 32.651
+    },
+    {
+      "kata": "menjadikannya",
+      "mulai": 32.771,
+      "selesai": 33.371
+    },
+    {
+      "kata": "senjata.",
+      "mulai": 33.451,
+      "selesai": 34.331
+    },
+    {
+      "kata": "Karena",
+      "mulai": 35.011,
+      "selesai": 35.171
+    },
+    {
+      "kata": "itu,",
+      "mulai": 35.331,
+      "selesai": 35.731
+    },
+    {
+      "kata": "Amerika",
+      "mulai": 35.771,
+      "selesai": 36.131
+    },
+    {
+      "kata": "mewajibkan",
+      "mulai": 36.211,
+      "selesai": 36.771
+    },
+    {
+      "kata": "pintu",
+      "mulai": 36.851,
+      "selesai": 37.131
+    },
+    {
+      "kata": "kokpit",
+      "mulai": 37.171,
+      "selesai": 37.491
+    },
+    {
+      "kata": "baru.",
+      "mulai": 37.571,
+      "selesai": 38.051
+    },
+    {
+      "kata": "Tahan",
+      "mulai": 38.411,
+      "selesai": 38.571
+    },
+    {
+      "kata": "dobrakan,",
+      "mulai": 38.651,
+      "selesai": 39.371
+    },
+    {
+      "kata": "tahan",
+      "mulai": 39.451,
+      "selesai": 39.611
+    },
+    {
+      "kata": "peluru,",
+      "mulai": 39.691,
+      "selesai": 40.251
+    },
+    {
+      "kata": "dan",
+      "mulai": 40.331,
+      "selesai": 40.411
+    },
+    {
+      "kata": "hanya",
+      "mulai": 40.491,
+      "selesai": 40.811
+    },
+    {
+      "kata": "bisa",
+      "mulai": 40.851,
+      "selesai": 41.051
+    },
+    {
+      "kata": "dibuka",
+      "mulai": 41.091,
+      "selesai": 41.451
+    },
+    {
+      "kata": "dari",
+      "mulai": 41.611,
+      "selesai": 41.771
+    },
+    {
+      "kata": "dalam.",
+      "mulai": 41.851,
+      "selesai": 42.491
+    },
+    {
+      "kata": "Lewat",
+      "mulai": 42.681,
+      "selesai": 42.961
+    },
+    {
+      "kata": "badan",
+      "mulai": 43.041,
+      "selesai": 43.201
+    },
+    {
+      "kata": "penerbangan",
+      "mulai": 43.241,
+      "selesai": 43.681
+    },
+    {
+      "kata": "dunia,",
+      "mulai": 43.721,
+      "selesai": 44.321
+    },
+    {
+      "kata": "aturan",
+      "mulai": 44.441,
+      "selesai": 44.641
+    },
+    {
+      "kata": "itu",
+      "mulai": 44.721,
+      "selesai": 44.881
+    },
+    {
+      "kata": "menyebar",
+      "mulai": 44.961,
+      "selesai": 45.361
+    },
+    {
+      "kata": "ke",
+      "mulai": 45.401,
+      "selesai": 45.441
+    },
+    {
+      "kata": "pesawat",
+      "mulai": 45.521,
+      "selesai": 45.761
+    },
+    {
+      "kata": "penumpang",
+      "mulai": 45.841,
+      "selesai": 46.161
+    },
+    {
+      "kata": "besar",
+      "mulai": 46.281,
+      "selesai": 46.481
+    },
+    {
+      "kata": "di",
+      "mulai": 46.561,
+      "selesai": 46.721
+    },
+    {
+      "kata": "mana-mana,",
+      "mulai": 46.801,
+      "selesai": 47.521
+    },
+    {
+      "kata": "termasuk",
+      "mulai": 47.601,
+      "selesai": 48.001
+    },
+    {
+      "kata": "yang",
+      "mulai": 48.081,
+      "selesai": 48.161
+    },
+    {
+      "kata": "kamu",
+      "mulai": 48.201,
+      "selesai": 48.321
+    },
+    {
+      "kata": "naiki.",
+      "mulai": 48.401,
+      "selesai": 49.121
+    },
+    {
+      "kata": "Pintunya",
+      "mulai": 49.351,
+      "selesai": 49.711
+    },
+    {
+      "kata": "terkunci",
+      "mulai": 49.831,
+      "selesai": 50.271
+    },
+    {
+      "kata": "sepanjang",
+      "mulai": 50.351,
+      "selesai": 50.671
+    },
+    {
+      "kata": "terbang.",
+      "mulai": 50.751,
+      "selesai": 51.391
+    },
+    {
+      "kata": "Awak",
+      "mulai": 51.631,
+      "selesai": 51.831
+    },
+    {
+      "kata": "di",
+      "mulai": 51.871,
+      "selesai": 51.911
+    },
+    {
+      "kata": "luar",
+      "mulai": 51.991,
+      "selesai": 52.231
+    },
+    {
+      "kata": "menekan",
+      "mulai": 52.311,
+      "selesai": 52.551
+    },
+    {
+      "kata": "kode,",
+      "mulai": 52.631,
+      "selesai": 53.191
+    },
+    {
+      "kata": "lalu",
+      "mulai": 53.231,
+      "selesai": 53.431
+    },
+    {
+      "kata": "pilot",
+      "mulai": 53.511,
+      "selesai": 53.751
+    },
+    {
+      "kata": "di",
+      "mulai": 53.791,
+      "selesai": 53.831
+    },
+    {
+      "kata": "dalam",
+      "mulai": 53.911,
+      "selesai": 54.151
+    },
+    {
+      "kata": "yang",
+      "mulai": 54.191,
+      "selesai": 54.231
+    },
+    {
+      "kata": "memutuskan:",
+      "mulai": 54.311,
+      "selesai": 55.111
+    },
+    {
+      "kata": "dibuka,",
+      "mulai": 55.151,
+      "selesai": 55.751
+    },
+    {
+      "kata": "atau",
+      "mulai": 55.871,
+      "selesai": 56.031
+    },
+    {
+      "kata": "tetap",
+      "mulai": 56.071,
+      "selesai": 56.271
+    },
+    {
+      "kata": "dikunci.",
+      "mulai": 56.311,
+      "selesai": 57.111
+    },
+    {
+      "kata": "Masalahnya,",
+      "mulai": 57.191,
+      "selesai": 57.991
+    },
+    {
+      "kata": "pintu",
+      "mulai": 58.044,
+      "selesai": 58.231
+    },
+    {
+      "kata": "itu",
+      "mulai": 58.311,
+      "selesai": 58.471
+    },
+    {
+      "kata": "dibuat",
+      "mulai": 58.551,
+      "selesai": 58.951
+    },
+    {
+      "kata": "untuk",
+      "mulai": 59.031,
+      "selesai": 59.191
+    },
+    {
+      "kata": "bahaya",
+      "mulai": 59.271,
+      "selesai": 59.751
+    },
+    {
+      "kata": "dari",
+      "mulai": 59.831,
+      "selesai": 59.991
+    },
+    {
+      "kata": "luar.",
+      "mulai": 60.071,
+      "selesai": 60.791
+    },
+    {
+      "kata": "Dua",
+      "mulai": 61.071,
+      "selesai": 61.191
+    },
+    {
+      "kata": "puluh",
+      "mulai": 61.271,
+      "selesai": 61.404
+    },
+    {
+      "kata": "empat",
+      "mulai": 61.431,
+      "selesai": 61.591
+    },
+    {
+      "kata": "Maret",
+      "mulai": 61.671,
+      "selesai": 61.911
+    },
+    {
+      "kata": "dua",
+      "mulai": 61.991,
+      "selesai": 62.151
+    },
+    {
+      "kata": "ribu",
+      "mulai": 62.231,
+      "selesai": 62.351
+    },
+    {
+      "kata": "lima",
+      "mulai": 62.391,
+      "selesai": 62.551
+    },
+    {
+      "kata": "belas,",
+      "mulai": 62.631,
+      "selesai": 62.951
+    },
+    {
+      "kata": "pesawat",
+      "mulai": 63.111,
+      "selesai": 63.431
+    },
+    {
+      "kata": "Jermenwings",
+      "mulai": 63.511,
+      "selesai": 64.071
+    },
+    {
+      "kata": "terbang",
+      "mulai": 64.151,
+      "selesai": 64.471
+    },
+    {
+      "kata": "dari",
+      "mulai": 64.551,
+      "selesai": 64.631
+    },
+    {
+      "kata": "Barcelona",
+      "mulai": 64.711,
+      "selesai": 65.271
+    },
+    {
+      "kata": "ke",
+      "mulai": 65.351,
+      "selesai": 65.391
+    },
+    {
+      "kata": "Duseldorf.",
+      "mulai": 65.431,
+      "selesai": 66.311
+    },
+    {
+      "kata": "Kapten",
+      "mulai": 66.604,
+      "selesai": 66.871
+    },
+    {
+      "kata": "keluar",
+      "mulai": 66.951,
+      "selesai": 67.271
+    },
+    {
+      "kata": "sebentar.",
+      "mulai": 67.351,
+      "selesai": 68.071
+    },
+    {
+      "kata": "Kopilot,",
+      "mulai": 68.351,
+      "selesai": 68.884
+    },
+    {
+      "kata": "yang",
+      "mulai": 68.938,
+      "selesai": 68.991
+    },
+    {
+      "kata": "tinggal",
+      "mulai": 69.071,
+      "selesai": 69.231
+    },
+    {
+      "kata": "sendirian,",
+      "mulai": 69.311,
+      "selesai": 69.951
+    },
+    {
+      "kata": "mengunci",
+      "mulai": 70.004,
+      "selesai": 70.351
+    },
+    {
+      "kata": "pintunya,",
+      "mulai": 70.431,
+      "selesai": 71.071
+    },
+    {
+      "kata": "lalu",
+      "mulai": 71.111,
+      "selesai": 71.311
+    },
+    {
+      "kata": "sengaja",
+      "mulai": 71.351,
+      "selesai": 71.791
+    },
+    {
+      "kata": "menjatuhkan",
+      "mulai": 71.871,
+      "selesai": 72.271
+    },
+    {
+      "kata": "pesawat.",
+      "mulai": 72.351,
+      "selesai": 73.071
+    },
+    {
+      "kata": "Kapten",
+      "mulai": 73.324,
+      "selesai": 73.591
+    },
+    {
+      "kata": "menekan",
+      "mulai": 73.671,
+      "selesai": 73.991
+    },
+    {
+      "kata": "kode,",
+      "mulai": 74.151,
+      "selesai": 74.551
+    },
+    {
+      "kata": "mengetuk,",
+      "mulai": 74.631,
+      "selesai": 75.271
+    },
+    {
+      "kata": "lalu",
+      "mulai": 75.351,
+      "selesai": 75.511
+    },
+    {
+      "kata": "menggedor.",
+      "mulai": 75.551,
+      "selesai": 76.311
+    },
+    {
+      "kata": "Pintu",
+      "mulai": 76.604,
+      "selesai": 76.791
+    },
+    {
+      "kata": "itu",
+      "mulai": 76.871,
+      "selesai": 77.111
+    },
+    {
+      "kata": "bekerja",
+      "mulai": 77.218,
+      "selesai": 77.591
+    },
+    {
+      "kata": "persis",
+      "mulai": 77.751,
+      "selesai": 77.991
+    },
+    {
+      "kata": "seperti",
+      "mulai": 78.071,
+      "selesai": 78.311
+    },
+    {
+      "kata": "rancangannya.",
+      "mulai": 78.391,
+      "selesai": 79.351
+    },
+    {
+      "kata": "Seratus",
+      "mulai": 79.671,
+      "selesai": 80.031
+    },
+    {
+      "kata": "lima",
+      "mulai": 80.111,
+      "selesai": 80.271
+    },
+    {
+      "kata": "puluh",
+      "mulai": 80.311,
+      "selesai": 80.511
+    },
+    {
+      "kata": "orang",
+      "mulai": 80.591,
+      "selesai": 80.831
+    },
+    {
+      "kata": "tewas",
+      "mulai": 80.991,
+      "selesai": 81.311
+    },
+    {
+      "kata": "di",
+      "mulai": 81.391,
+      "selesai": 81.471
+    },
+    {
+      "kata": "Pegunungan",
+      "mulai": 81.524,
+      "selesai": 81.871
+    },
+    {
+      "kata": "Alpen.",
+      "mulai": 81.951,
+      "selesai": 82.671
+    },
+    {
+      "kata": "Penyelidik",
+      "mulai": 83.311,
+      "selesai": 83.671
+    },
+    {
+      "kata": "Prancis",
+      "mulai": 83.711,
+      "selesai": 84.071
+    },
+    {
+      "kata": "menulis:",
+      "mulai": 84.151,
+      "selesai": 84.871
+    },
+    {
+      "kata": "tak",
+      "mulai": 84.924,
+      "selesai": 85.031
+    },
+    {
+      "kata": "ada",
+      "mulai": 85.111,
+      "selesai": 85.351
+    },
+    {
+      "kata": "pintu",
+      "mulai": 85.431,
+      "selesai": 85.751
+    },
+    {
+      "kata": "yang",
+      "mulai": 85.831,
+      "selesai": 85.911
+    },
+    {
+      "kata": "bisa",
+      "mulai": 85.991,
+      "selesai": 86.231
+    },
+    {
+      "kata": "menahan",
+      "mulai": 86.311,
+      "selesai": 86.631
+    },
+    {
+      "kata": "bahaya",
+      "mulai": 86.711,
+      "selesai": 87.111
+    },
+    {
+      "kata": "dari",
+      "mulai": 87.151,
+      "selesai": 87.431
+    },
+    {
+      "kata": "dua",
+      "mulai": 87.471,
+      "selesai": 87.591
+    },
+    {
+      "kata": "sisi.",
+      "mulai": 87.671,
+      "selesai": 88.391
+    },
+    {
+      "kata": "Karena",
+      "mulai": 88.611,
+      "selesai": 88.771
+    },
+    {
+      "kata": "itu,",
+      "mulai": 88.931,
+      "selesai": 89.331
+    },
+    {
+      "kata": "tiga",
+      "mulai": 89.371,
+      "selesai": 89.571
+    },
+    {
+      "kata": "hari",
+      "mulai": 89.691,
+      "selesai": 89.811
+    },
+    {
+      "kata": "kemudian,",
+      "mulai": 89.864,
+      "selesai": 90.451
+    },
+    {
+      "kata": "Eropa",
+      "mulai": 90.531,
+      "selesai": 90.851
+    },
+    {
+      "kata": "menyarankan",
+      "mulai": 90.931,
+      "selesai": 91.491
+    },
+    {
+      "kata": "aturan",
+      "mulai": 91.651,
+      "selesai": 91.891
+    },
+    {
+      "kata": "yang",
+      "mulai": 91.971,
+      "selesai": 92.131
+    },
+    {
+      "kata": "sudah",
+      "mulai": 92.184,
+      "selesai": 92.371
+    },
+    {
+      "kata": "dipakai",
+      "mulai": 92.451,
+      "selesai": 92.691
+    },
+    {
+      "kata": "Amerika:",
+      "mulai": 92.771,
+      "selesai": 93.571
+    },
+    {
+      "kata": "selalu",
+      "mulai": 93.651,
+      "selesai": 94.131
+    },
+    {
+      "kata": "dua",
+      "mulai": 94.211,
+      "selesai": 94.371
+    },
+    {
+      "kata": "orang",
+      "mulai": 94.451,
+      "selesai": 94.611
+    },
+    {
+      "kata": "di",
+      "mulai": 94.691,
+      "selesai": 94.771
+    },
+    {
+      "kata": "kokpit.",
+      "mulai": 94.891,
+      "selesai": 95.411
+    },
+    {
+      "kata": "Aturan",
+      "mulai": 95.711,
+      "selesai": 96.031
+    },
+    {
+      "kata": "itu",
+      "mulai": 96.151,
+      "selesai": 96.271
+    },
+    {
+      "kata": "sempat",
+      "mulai": 96.351,
+      "selesai": 96.591
+    },
+    {
+      "kata": "dilonggarkan.",
+      "mulai": 96.671,
+      "selesai": 97.551
+    },
+    {
+      "kata": "Lalu",
+      "mulai": 97.931,
+      "selesai": 98.091
+    },
+    {
+      "kata": "Mei",
+      "mulai": 98.171,
+      "selesai": 98.331
+    },
+    {
+      "kata": "dua",
+      "mulai": 98.411,
+      "selesai": 98.491
+    },
+    {
+      "kata": "ribu",
+      "mulai": 98.571,
+      "selesai": 98.691
+    },
+    {
+      "kata": "dua",
+      "mulai": 98.731,
+      "selesai": 98.811
+    },
+    {
+      "kata": "puluh",
+      "mulai": 98.891,
+      "selesai": 98.971
+    },
+    {
+      "kata": "enam,",
+      "mulai": 99.051,
+      "selesai": 99.371
+    },
+    {
+      "kata": "Eropa",
+      "mulai": 99.531,
+      "selesai": 99.851
+    },
+    {
+      "kata": "menyarankannya",
+      "mulai": 99.931,
+      "selesai": 100.571
+    },
+    {
+      "kata": "lagi.",
+      "mulai": 100.651,
+      "selesai": 101.291
+    },
+    {
+      "kata": "Jadi",
+      "mulai": 101.431,
+      "selesai": 101.751
+    },
+    {
+      "kata": "pintu",
+      "mulai": 101.791,
+      "selesai": 102.071
+    },
+    {
+      "kata": "yang",
+      "mulai": 102.111,
+      "selesai": 102.151
+    },
+    {
+      "kata": "terkunci",
+      "mulai": 102.231,
+      "selesai": 102.631
+    },
+    {
+      "kata": "itu",
+      "mulai": 102.791,
+      "selesai": 102.951
+    },
+    {
+      "kata": "menjaga",
+      "mulai": 103.111,
+      "selesai": 103.511
+    },
+    {
+      "kata": "kamu",
+      "mulai": 103.591,
+      "selesai": 103.831
+    },
+    {
+      "kata": "dari",
+      "mulai": 103.911,
+      "selesai": 104.071
+    },
+    {
+      "kata": "bahaya",
+      "mulai": 104.151,
+      "selesai": 104.551
+    },
+    {
+      "kata": "di",
+      "mulai": 104.591,
+      "selesai": 104.631
+    },
+    {
+      "kata": "luar",
+      "mulai": 104.711,
+      "selesai": 104.951
+    },
+    {
+      "kata": "kokpit.",
+      "mulai": 105.031,
+      "selesai": 105.671
+    },
+    {
+      "kata": "Dan",
+      "mulai": 106.061,
+      "selesai": 106.141
+    },
+    {
+      "kata": "orang",
+      "mulai": 106.221,
+      "selesai": 106.301
+    },
+    {
+      "kata": "kedua",
+      "mulai": 106.381,
+      "selesai": 106.621
+    },
+    {
+      "kata": "di",
+      "mulai": 106.701,
+      "selesai": 106.781
+    },
+    {
+      "kata": "dalamnya,",
+      "mulai": 106.888,
+      "selesai": 107.421
+    },
+    {
+      "kata": "menjaga",
+      "mulai": 107.541,
+      "selesai": 107.981
+    },
+    {
+      "kata": "dari",
+      "mulai": 108.061,
+      "selesai": 108.221
+    },
+    {
+      "kata": "bahaya",
+      "mulai": 108.301,
+      "selesai": 108.701
+    },
+    {
+      "kata": "yang",
+      "mulai": 108.821,
+      "selesai": 108.941
+    },
+    {
+      "kata": "ada",
+      "mulai": 109.021,
+      "selesai": 109.181
+    },
+    {
+      "kata": "di",
+      "mulai": 109.261,
+      "selesai": 109.341
+    },
+    {
+      "kata": "dalam.",
+      "mulai": 109.381,
+      "selesai": 109.981
+    }
+  ]
+}

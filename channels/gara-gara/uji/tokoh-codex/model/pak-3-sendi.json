@@ -1,0 +1,39 @@
+{
+  "leher": [
+    0.0,
+    1.2141
+  ],
+  "kepala_atas": [
+    0.0,
+    1.6459
+  ],
+  "bahu": [
+    -0.1865,
+    1.1191
+  ],
+  "siku": [
+    -0.3075,
+    0.9205
+  ],
+  "pergelangan": [
+    -0.4111,
+    0.7218
+  ],
+  "ujung_jari": [
+    -0.4491,
+    0.5318
+  ],
+  "pinggul": [
+    -0.0864,
+    0.7045
+  ],
+  "lutut": [
+    -0.095,
+    0.3764
+  ],
+  "mata_kaki": [
+    -0.1036,
+    0.0827
+  ],
+  "_catatan": "koordinat (x, z) sisi kiri layar (L, x<0) dalam meter; model tinggi 1,66, kaki z=0; dibaca dari render orto depan siapkan.py --lihat"
+}

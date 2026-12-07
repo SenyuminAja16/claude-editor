@@ -12,6 +12,7 @@ Bacakan keras-keras. Kalau terdengar seperti berita, laporan, atau Wikipedia, tu
 1. **Panjang kalimat berselang-seling.** Kebanyakan 4–12 kata, sesekali potongan 1–3 kata ("Lumpur.", "Sekali. Lalu lagi."), jarang lebih dari 15 kata.
    Jangan tiga kalimat berbentuk sama berturut-turut.
 2. **Satu kalimat, satu gagasan.** Fakta kedua masuk kalimat berikutnya.
+   Keterangan waktu ("sebelum…", "saat…") harus menempel ke kejadian yang diterangkannya; jangan disisipi kejadian lain di antaranya (pemilik 2026-11-19, Short 007: "pemadam datang karena alarm…, sebelum operatornya menjawab" ambigu → "Teleponnya belum juga dijawab, saat mobil pemadam akhirnya datang.").
 3. **Kata sambung lisan di awal kalimat**: Dan, Tapi, Padahal, Jadi, Sampai, Bedanya. Kira-kira sepertiga kalimat (Feedz 27 %).
    "Lalu" boleh, tapi jangan jadi penghubung antar-beat (aturan riset: transisi beat pakai sebab).
    Hindari "Selanjutnya", "Kemudian", "Adapun".
@@ -77,6 +78,15 @@ Butir 1–3, 6–8 berlaku untuk semua cerita. Butir 4–5 adalah **pilihan**: c
 8. **Ketegangan lalu pelepasan.** Bangun dengan kalimat & shot yang makin pendek (`Tempo: rapat`), lepaskan dengan napas panjang, shot lebar, hening
    (`Tempo: lega`). Jangan rapat terus (melelahkan) atau lega terus (datar).
    Sesudah TTS, `narasi.py` otomatis menjalankan `tools/cek_tempo.py` (kata/mnt dan jeda per menit dari audio sebenarnya).
+
+## Gaya ngobrol (pemilik 2026-11-23, riset `riset-gaya/2026-11-23-video-viral-storytelling.md`)
+Dipakai untuk video panjang (Short boleh ikut). Narator **bercerita ke teman**, bukan membacakan buku sejarah:
+- Sapa penonton sesekali: "kalian", "bayangin", "kebayang nggak" — ±1 per 30–45 detik, jangan tiap kalimat.
+- Ucapkan pertanyaan yang pasti muncul di kepala penonton, lalu jawab: "Kenapa Jepang nekat? Nah, ternyata…".
+- Tiap babak ditutup loop terbuka ("dan di sinilah semuanya mulai berubah…").
+- Jangkar akrab untuk orang awam: film/budaya pop yang benar-benar terkait (*Oppenheimer*), benda & ukuran sehari-hari, Indonesia.
+- Latar belakang diringkas cepat dan berirama; tanggal/angka hanya bila penting untuk cerita. Detail indra hanya di adegan puncak.
+- Tetap: semua fakta bersumber, tanpa ucapan/pikiran karangan, tanpa humor pada korban, tanpa ajakan like/subscribe panjang.
 
 ## Untuk TTS (Finn, Eleven v4)
 - Model `eleven_v4`, stability 0,5 (Natural), similarity 0,75, speed 1,1 (±160 kata/mnt saat bicara). Tempo keseluruhan diatur lewat jeda (lihat "Tempo & jembatan").

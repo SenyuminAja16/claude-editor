@@ -337,25 +337,40 @@ def cek_short_naskah(b, wpm, J, ps=None):
     k0, k1 = (ps or {}).get("kata", [110, 150])
     teks = [s["teks"] for s in b["adegan"]]; semua = " ".join(teks)
     kata = len(semua.split()); hook = re.split(r"(?<=[?!.…])\s+", teks[0])[0] if teks else ""
+    # Pola "peristiwa dulu" (channels/gara-gara/uji-hook.md, Tes A 2026-11-21): beat 1 = momen kejadian sebagai pernyataan
+    # ("2010. Hampir tiap minggu, tabung melon meledak di dapur."), lalu "gara-gara itu…" ≤6 dtk. Hook = beat 1 sampai "gara-gara".
+    # Tes C (uji-hook.md, 2026-11-24): "Pernah mikir nggak…", "Bayangin kamu…", "Kamu kira…" = pola pertanyaan/ajakan, batas jawaban 10 dtk.
+    POLA_C = r"(pernah mikir|bayangin|bayangkan|kamu kira)\b"
+    peristiwa = bool(teks) and not re.match(r"(kenapa|tahukah kamu)\b|" + POLA_C, hook, re.I)
+    if peristiwa: hook = re.split(r"\bgara-gara\b", teks[0], flags=re.I)[0].strip()
     per = []
     print(f"  NASKAH SHORT: {kata} kata · hook {len(hook.split())} kata: \"{hook}\"")
     if not k0 <= kata <= k1: per.append(f"{kata} kata di luar {k0}–{k1}")
     if len(hook.split()) > 12: per.append(f"hook {len(hook.split())} kata > 12")
-    if not (re.match(r"kenapa\b", hook, re.I) and re.search(r"\bpadahal\b", hook, re.I) and hook.endswith("?")):
+    if peristiwa:
+        print("  · hook \"peristiwa dulu\" (uji-hook.md): detik 0 = momen dramatis sudah bergerak + teks besar + SFX, tanpa pembuka tenang")
+        if hook.endswith("?"): per.append("hook peristiwa harus pernyataan kejadian, bukan pertanyaan")
+    elif not (re.match(r"kenapa\b", hook, re.I) and re.search(r"\bpadahal\b", hook, re.I) and hook.endswith("?")):
         if re.match(r"tahukah kamu\b", hook, re.I): print("  · hook \"Tahukah kamu\": klaim anehnya harus selesai di kalimat yang sama")
+        elif re.match(POLA_C, hook, re.I): print("  · hook Tes C (uji-hook.md): " + hook.split(",")[0])
         else: per.append("hook bukan pola \"Kenapa … padahal …?\" (atau \"Tahukah kamu, …\")")
+    batas = 6 if peristiwa else 10
     t = 0.0; jwb = None
     for s in b["adegan"]:
         m = re.search(r"\bgara-gara\b", s["teks"], re.I)
         if m: jwb = t + len(s["teks"][:m.start()].split()) / wpm * 60; break
         t += len(s["teks"].split()) / wpm * 60 + J["adegan"]
     if jwb is None: per.append("tidak ada \"gara-gara …\" (jawaban inti)")
-    elif jwb > 10: per.append(f"jawaban \"gara-gara\" baru di ±{jwb:.0f} dtk (> 10)")
+    elif jwb > batas: per.append(f"jawaban \"gara-gara\" baru di ±{jwb:.0f} dtk (> {batas})")
     else: print(f"  · jawaban \"gara-gara\" di ±{jwb:.0f} dtk")
     ang = [m.group(0) for m in ANGKA_KATA.finditer(semua)] + [m.group(0) for m in ANGKA_DIGIT.finditer(semua)]
     if len(ang) > 3: per.append(f"{len(ang)} angka di luar tahun (> 3): {', '.join(ang)}")
     else: print(f"  · angka di luar tahun: {len(ang)} ({', '.join(ang) or '-'})")
-    cta = sorted({m.group(0).lower() for m in CTA.finditer(semua)})
+    # Tes B (uji-hook.md): ajakan komentar boleh di kalimat terakhir beat terakhir (pemilik 2026-11-24, S011)
+    akhir = re.split(r"(?<=[?!.…])\s+", teks[-1].strip())[-1] if teks else ""
+    tanpa_akhir = semua[: len(semua) - len(akhir)] if akhir and semua.endswith(akhir) else semua
+    if akhir and tanpa_akhir is not semua and CTA.search(akhir): print(f"  · ajakan di kalimat terakhir (Tes B): \"{akhir}\"")
+    cta = sorted({m.group(0).lower() for m in CTA.finditer(tanpa_akhir)})
     if cta: per.append("sapaan/CTA: " + ", ".join(cta))
     for p_ in per: print("  ⚠", p_)
 

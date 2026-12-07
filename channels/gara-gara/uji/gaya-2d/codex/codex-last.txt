@@ -1,0 +1,3 @@
+Tersimpan: [dapur.png](./dapur.png), [tokoh.png](./tokoh.png), [botol.png](./botol.png), [chicago.png](./chicago.png), [chicago-depan.png](./chicago-depan.png), [rak.png](./rak.png), dan [prompts.md](./prompts.md).
+
+Dibuat dengan imagegen bawaan. **Syarat teknis belum sepenuhnya terpenuhi:** resolusi asli sekitar 941×1672 atau kebalikannya, rasio belum persis, dan hijau kroma masih bervariasi. Perapian lokal menunggu jawaban Anda.

@@ -8,9 +8,70 @@ Acuan: Feedz "Sepuluh tahun ditertawakan, satu malam menyelamatkan semuanya" (Yo
 - **Kamera bergerak di dalam set:** menyusuri, mendekat ke wajah, close-up tangan/benda, sudut rendah untuk momen besar. Aturan lengkap di bagian "Kamera" di bawah.
 - **Teks layar (revisi 2026-11-13, pemilik: kata kunci kapital terasa kaku):** frasa pendek 2–5 kata yang ikut waktu narasi, huruf biasa, Plus Jakarta Sans 800. **Beda per jalur (pemilik 2026-11-12):** **video panjang** = kata yang sedang diucapkan menyala kuning #FFD43B dan sedikit membesar (×1,1), teks putih bergaris gelap, kata kunci jingga (`GAYA_TEKS=frasa`). **Short** = teks putih bergaris navy #1D3557 (9 px), kata yang sedang diucapkan di **stabilo kuning #FFE66D** (kotak sudut tak rata, huruf jadi navy), kata kunci jingga #FF8A2A (pemilik pilih stabilo + Jakarta dari 3 contoh; kuning membesar tenggelam di latar terang). 72 px, baris bawah teks di y ±1370. Contoh: `videos/S001-cairan-100-ml/composition/rakit.py` (`GAYA_TEKS`). Frasa tidak boleh berakhir di kata depan, kata sambung, angka, atau awal nama. Angka ditulis digit ("27 kilometer").
 - **Label tanggal-lokasi milik sendiri (revisi 2026-11-13, pemilik: kotak waktu terlalu mirip Feedz):** label kertas tag barang dengan tali merah, tanggal huruf serif Fraunces, hari/jam dan lokasi huruf mesin tik Courier Prime, ikon pin merah. Label turun berayun di awal babak, tinggal ±5 dtk, lalu naik pergi; muncul lagi hanya bila waktu atau tempat berganti. Bukan kotak gelap yang menetap di pojok.
-- **Hormat pada korban:** tanpa jasad, tanpa darah. Bencana lewat benda, bayangan, dan wajah penyintas.
+- **Hormat pada korban (revisi pemilik 2026-11-22):** tanpa darah, luka, atau jasad terbuka. **Jasad yang ditutupi kain, terpal, atau jerami boleh** dan dianjurkan bila naskah menyebut korban, supaya penonton ikut masuk ke ceritanya (lihat "Adegan = isi naskah" di bawah).
 - **Peta = alat bantu, bukan konsep utama (disetujui pemilik 2026-11-13).** Cerita tetap lewat adegan dan tokoh. Peta dipakai hanya bila penonton perlu paham *di mana*, *seberapa jauh*, atau *bagaimana sesuatu menjalar*. Bentuknya diorama 3D di atas meja kayu (relief daratan, laut bertekstur, label kertas kecil, lampu hangat), bukan peta datar. Satu peta ±5–10 dtk, kira-kira paling banyak 1 menit per video panjang. Bila sesuatu bisa ditunjukkan lewat tempat, benda, atau tokoh (kampung yang lampunya padam, tangan kapten menulis), pakai adegan.
 - **Alat:** Blender 4.5 (EEVEE) untuk adegan 3D, render `blender -b --gpu-backend vulkan -P <adegan>.py` agar memakai NVIDIA. Pustaka bersama `tools/b3d/kit.py` (bahan kayu/papan/kain, peti, tong, tali, lentera, kamera, bloom) dan `tools/b3d/tokoh.py` (tokoh rig v2, lihat bagian "Tokoh"). Semua aset dibuat dari primitif lewat skrip (milik sendiri). Teks dan kotak waktu dirakit setelahnya. Contoh lengkap: `videos/L001-krakatau-1883/uji-3d/`. Frame render disimpan di `tools/.cache/b3d/<adegan>/` (diabaikan git), **bukan /tmp** (/tmp = RAM 7 GB, penuh di tengah render 1080p). Render ulang sebagian: `--anim --range 461,923`. **Render produksi di Colab G4** (pemilik 2026-11-12) lewat Colab CLI: ±1 dtk/frame, hasil identik dengan laptop (uji PSNR ±76 dB); laptop jadi cadangan tanpa pengaturan ulang. Bandingkan hasil dengan `tools/b3d/bandingkan.py`.
+
+## Upgrade visual 2026-11-21: lebih hidup, berlapis, cahaya bersumber, kamera aktif (Short **dan** video panjang)
+Keputusan pemilik 2026-11-21. Acuan cara kerja: Shorts **@kononkatanyaya** dan "Miesteri" **Adz & Nay** (Instagram DfzQIgkSHI6).
+**Ini prinsip gaya, bukan aturan baku dan bukan meniru** (pemilik 2026-11-21: "bukan berarti visualnya dimiripkan atau overfitting… meniru gaya
+visual mereka dan disesuaikan dengan niche dan channel kita"). Yang kita ambil adalah *cara* mereka membuat gambar terasa hidup: kedalaman, cahaya,
+suasana, dan kamera. Set, tokoh, warna, dan tema tetap milik kita: tokoh 3D kartun Jarum Sejarah, cerita sejarah sebab-akibat dari berbagai
+era dan negara (teater Chicago 1903, kokpit 2015, kampung Indonesia, kantor modern). Kusam dan ramai dipakai bila tempatnya memang begitu
+(pasar, gang, gudang, kapal tua). Tempat bersih (bandara, kabin pesawat, kantor, lab) tetap bersih, tapi diberi kedalaman, cahaya, dan
+detail kecil. Angka di bawah hanya patokan: pilih yang membuat adegan itu lebih jelas dan menarik, lewati yang tidak cocok.
+Tokoh 2D datar dan potongan sudah diuji dan ditolak. Uji acuan: `uji/upgrade-visual/` (gang pasar sore 12,5 dtk, malam lewat celah gedek).
+Alat: `tools/b3d/suasana.py` (dipakai sesudah `kit`/`tokoh`).
+
+1. **Tokoh lebih halus:** `tokoh(..., halus=True, garis=0.014–0.016)` untuk semua tokoh baru. Pinggul bergoyang dan berat badan pindah saat
+   jalan, badan atas berputar, siku dan tangan terseret, antisipasi sebelum pose besar. **30 fps + motion blur:** `mode_halus(30)` sesudah
+   `setup_render`. `FPS = 30` di umum.py, `data-fps="30"` di rakit, dan `fps` ikut ke `shots.json`/`shots-rencana.json`.
+   Video lama tetap 24 fps dan `halus=False`, jadi render ulang tetap sama.
+2. **Tekstur yang sesuai tempat, bukan warna polos:** dinding, lantai, atap, dan kayu memakai `mat_foto(nama, "<AssetId>", skala, kotor=…,
+   kotor_bawah=…, lumut=…, tint=…)` dari `library/tekstur/` (CC0 ambientCG). Seng memakai `mat_seng(nama, karat=…)`. Tempat tua atau umum diberi noda,
+   kotor di kaki tembok, karat, atau lumut. Tempat modern yang bersih cukup diberi pantulan, sambungan panel, dan sedikit aus.
+3. **Tiga lapis (usahakan di sebagian besar shot):**
+   - **depan:** tiang, dahan, kanopi, benda tergantung, kusen, atau celah dinding, menutupi 5–20 % tepi bingkai dan buram oleh DOF;
+   - **tengah:** tokoh dan benda inti;
+   - **belakang:** atap bertumpuk, siluet kota, pohon, dan langit, yang berkabut.
+   Bangun set lebih luas dari bingkai (zona aman HP). Kit properti: `lapak`, `rumah(emper=…)`, `atap_seng`, `terpal`,
+   `tiang_listrik`+`kabel`, `kelapa`, `pisang`, `jemuran`, `ember`, `karung`, `galon`, `keranjang`, `gedek`, `teplok`, `obor`.
+4. **Membingkai lewat sesuatu (sesekali, bila cocok dengan ceritanya):** mengintip lewat celah dinding, gedek, atau tirai, lewat pintu atau jendela yang
+   terbuka, dari balik rak, dahan, atau kerumunan, atau dengan benda tergantung di depan lensa. Ini lapisan depan paling efektif (acuan Adz & Nay).
+5. **Cahaya bersumber dan suasana ikut cerita:**
+   - Usahakan sumber cahaya terlihat: matahari rendah, bulan, obor, teplok, bohlam, layar, atau pintu terang.
+     Sisi lain dibiarkan gelap; jangan terang rata.
+   - Atmosfer: `langit(jam)`, `kabut()` berlapis (gang/ruang + jauh), `kabut_rendah()` di atas tanah, dan `debu()` atau `kunang()` di sorot cahaya.
+   - Grading per adegan dengan `grade(vinyet=0.3–0.5, hangat=…)`: malam biru, interior hangat, senja jingga, mendung pucat.
+6. **Kamera aktif:**
+   - Pembuka tempat dari udara atau tinggi.
+   - Sudut rendah untuk momen besar, sedikit miring (roll 0,04–0,08) saat tegang.
+   - Kamera tidak pernah diam: dorong, geser, atau getar tangan.
+   - **Pindah fokus** (DOF) dari benda ke tokoh.
+   - **Sisipan close-up tekstur/benda** (seng bergetar, tetes air, tangan) di antara shot sedang.
+   - Tetap ikut kaidah "Kamera" di atas (ukuran shot, garis 180°, potong ≥20 %/30°).
+7. **Figuran:** tempat umum (pasar, jalan, stasiun, kantor, kabin pesawat) biasanya ada orang lain dengan kegiatan kecil (menawar, jalan, duduk) yang
+   tidak serempak (`hidup`, `kedip_acak`, `pose` berkala). Mereka buram di latar dan tidak mencuri fokus.
+8. **Teks (lanjutan gaya Short/panjang yang sudah ada):** teks tetap ikut kata narasi. Bila narasi mengutip ucapan orang, boleh
+   **label penutur kecil** di atas teks ("— PILOT —"), huruf mesin tik kecil, sekali per kutipan.
+9. **Biaya:** set seberat ini ±2–4 dtk/frame di Colab G4 (ukur di video pertama dan catat di `render-colab.md`). Uji gambar diam di laptop
+   (540×960, 16–24 samples) sebelum render apa pun, plus cek `--tabrakan` seperti biasa.
+
+## Adegan = isi naskah & warna lebih hidup (pemilik 2026-11-22, Short dan video panjang)
+Masukan sesudah S009: detail visual sudah oke, tapi (1) **warnanya kurang hidup** dan (2) **adegan kadang tidak menunjukkan yang dibacakan**:
+saat narasi menceritakan pembajakan 11 September, storyboard malah memperlihatkan keluarga menonton berita, jadi kejadiannya kurang terbayang.
+- **Tunjukkan kejadian yang sedang dibacakan, secara langsung.** Narasi bilang mesin mati → tampilkan mesinnya padam (pendar hilang, jarum turun,
+  asap/abu masuk). Narasi bilang pesawat dibajak → tampilkan kabin/kokpit saat itu, bukan orang menonton TV. Narasi bilang orang terjebak → tampilkan
+  pintu dan kerumunan yang terjebak. Penonton, reporter, atau "orang yang mendengar kabar" hanya dipakai bila naskah memang sedang membicarakan mereka.
+- **Jangan sekadar tokoh berdiri/berekspresi.** Tiap shot memperlihatkan aksi atau benda yang disebut di kalimat itu (mesin, pintu, abu, air, api,
+  dokumen yang ditandatangani). Mekanisme teknis diperlihatkan pada bendanya (potongan mesin, abu meleleh di turbin), bukan hanya diagram.
+- **Korban:** bila naskah menyebut korban tewas, boleh memperlihatkan jasad yang **ditutupi kain/terpal/jerami** (deretan tubuh tertutup, kaki
+  bersepatu menyembul paling jauh), petugas & keluarga di sekitarnya. Tetap tanpa darah, luka, wajah jasad, atau rincian cara tewas.
+  Tetap tanpa wajah/glorifikasi pelaku dan tanpa rincian senjata/bom (memori visual ledakan).
+- **Berlaku sampai hasil render, bukan cuma di storyboard (pemilik 2026-11-22: "nanti visual videonya juga scenenya benar-benar menampilkan sesuai naskah").** Set 3D harus benar-benar membangun aksinya (mesin yang padam bergerak, asap yang merembes, abu yang meleleh), bukan tokoh berdiri di set dengan properti diam. **Cek wajib:** di uji gambar diam dan di `lembar_qa` sesudah render, tiap shot dibandingkan dengan kalimat narasinya ("apakah penonton yang mendengar kalimat ini melihat kejadian itu?"); shot yang hanya memperlihatkan tokoh/latar tanpa kejadiannya diperbaiki sebelum diserahkan.
+- **Warna lebih hidup:** `grade(..., hidup=0.25–0.3)` untuk semua video baru (saturasi naik, kontras naik; `hidup=0` = render lama tetap sama).
+  Malam tetap biru tapi tidak kelabu, api & lampu jingga menyala, langit siang biru jenuh. Pemisah warna depan–belakang jelas (hangat vs dingin).
+  Uji gambar diam dulu; bila kulit tokoh jadi terlalu jingga/merah, turunkan `hangat`, jangan `hidup`.
 
 ## Kamera (kaidah layout, 2026-11-13; pemilik: beberapa shot terlalu dekat)
 Sumber: kiat layout Arem Kim (Sony Pictures Imageworks) di CG Channel, kaidah layout animasi umum.
@@ -25,6 +86,7 @@ Sumber: kiat layout Arem Kim (Sony Pictures Imageworks) di CG Channel, kaidah la
 - **Gerak:** kamera bergerak sesudah tokoh bergerak (beberapa frame), dorongan kamera berakhir di mata. Getar tangan halus (noise) untuk kamera di geladak/darat.
 - **Lapisan:** latar depan (pagar, tali, peti) – tokoh – latar jauh. Cek setiap shot dengan gambar diam: tidak ada benda besar menutupi wajah, tidak ada bidang langit kosong tanpa tokoh atau benda.
 - **Shot sambaran/puncak:** sudut rendah lebar dengan tokoh di bagian bawah bingkai, bukan langit kosong.
+- **Variasi (pemilik 2026-11-18, S006 "monoton"):** makin panjang video, makin banyak latar; jangan menumpuk penjelasan di satu set. Patokan Short: `series/shorts.md` → "Variasi latar & sudut" (≥1 latar per ±15 dtk, satu latar ≤25% durasi, tiap shot ganti ≥2 dari ukuran/ketinggian/arah).
 
 ## Transisi & tempo gambar (pemilik 2026-11-13, Krakatau v1: "tidak ada transisi", "loh dah ganti waktu lagi")
 v1 punya 48 ganti set dalam 9,5 mnt (5/mnt; menit 2:22–3:32 bolak-balik tiap 3–6 dtk), semuanya potong langsung. Menit 7 (shot ±6 dtk, sedikit ganti set) dinilai pas.

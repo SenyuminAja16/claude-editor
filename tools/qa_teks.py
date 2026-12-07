@@ -95,6 +95,8 @@ def main():
                     total = mask.histogram()[255]
                     if total and isi / total > 0.03:
                         p.append(f"{isi / total:.0%} teks di zona UI")
+                    if s.get("sisi") and (x0 < s["sisi"] or x1 > tw - s["sisi"]):
+                        p.append("terpotong di HP panjang (≤100 px dari sisi)")
                     jalur = os.path.join(o.out, "frames", f"t_{n:05d}.jpg")       # ke disk, bukan RAM (video panjang)
                     ia.save(jalur, quality=88)
                     kejadian.append({"n": n, "t": (n - 1) / fps, "img": jalur, "bbox": bbox, "pesan": p})
@@ -124,6 +126,9 @@ def main():
             garis = [(s["left"], s["top"]), (tw, s["top"]), (tw, s["right_from"]), (tw - s["right"], s["right_from"]),
                      (tw - s["right"], th - s["bottom"]), (s["left"], th - s["bottom"]), (s["left"], s["top"])]
             dd.line(garis, fill="#ff4d4d", width=3)
+            if s.get("sisi"):
+                for gx in (s["sisi"], tw - s["sisi"]):
+                    dd.line([(gx, 0), (gx, th)], fill="#ffa028", width=2)
             dd.rectangle(k["bbox"], outline="#38e1ff", width=3)
             x = 12 + (j % kol) * (pw + 12); y = 50 + (j // kol) * (ph + 60)
             kan.paste(im.resize((pw, ph), Image.LANCZOS), (x, y))

@@ -1,0 +1,8 @@
+Tiga varian sudah dibuat dengan image_gen dan disimpan:
+
+- [pak-1.png](./pak-1.png) — chibi sedang, wajah bulat lembut.
+- [pak-2.png](./pak-2.png) — lebih tinggi, wajah lebih tegas.
+- [pak-3.png](./pak-3.png) — proporsi tengah, gaya film animasi keluarga.
+- [prompts.md](./prompts.md) — seluruh prompt akhir dan penyempurnaan.
+
+Semuanya PNG potret **3:4, 1086 × 1448 piksel**, sesuai resolusi native yang diberikan tool.

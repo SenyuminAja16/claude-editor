@@ -411,12 +411,19 @@ def bloom(strength=0.6, threshold=1.0, size=0.6):
 
 
 # ---------- kamera rig (dipindah dari adegan Loudon, 2026-11-12) ----------
+# Short 9:16 di HP panjang (iPhone 14 Pro 19,5:9 dsb.) diperbesar YouTube sampai penuh layar → kiri-kanan terpotong
+# ±50–100 px dari 1080. Kamera potret dibuat 10% lebih lebar supaya isi yang dibingkai tetap di tengah (2026-11-17).
+# Video yang sudah jadi mengunci 1.0 di umum.py-nya agar render ulang sebagian tetap cocok dengan shot lama.
+POTRET_LEBAR = 1.10
 def kamera(name, loc, target, lens, roll=0.0, parent=None, target_parent=None, dof=None, goyang=0.004):
     """Rig: badan kamera menjejak target, kamera anak untuk roll & getar tangan (noise). Kembalikan (cam, rig, target)."""
     rig = empty(name + "_rig", loc, parent)
     tg = empty(name + "_tgt", target, target_parent)
     c = rig.constraints.new("TRACK_TO"); c.target = tg; c.track_axis = "TRACK_NEGATIVE_Z"; c.up_axis = "UP_Y"
     cd = bpy.data.cameras.new(name); cd.lens = lens; cd.clip_end = 6000; cd.sensor_width = 36
+    r = bpy.context.scene.render
+    if r.resolution_y > r.resolution_x:
+        cd.sensor_width = 36 * POTRET_LEBAR
     cam = link(bpy.data.objects.new(name, cd)); cam.parent = rig; cam.rotation_euler = (0, 0, roll)
     if dof:
         cd.dof.use_dof = True; cd.dof.focus_object = dof[0]; cd.dof.aperture_fstop = dof[1]

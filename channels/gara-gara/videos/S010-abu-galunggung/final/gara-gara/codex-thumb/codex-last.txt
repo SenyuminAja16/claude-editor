@@ -1,0 +1,6 @@
+Selesai dibuat dengan imagegen bawaan:
+
+- [short-1.png](short-1.png) — tanpa teks, area atas kosong untuk judul.
+- [thumb-prompts.md](thumb-prompts.md) — prompt akhir lengkap.
+
+Resolusi keluaran tool: 941 × 1672 piksel, mendekati 9:16.

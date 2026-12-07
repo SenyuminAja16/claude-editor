@@ -15,6 +15,7 @@ sys.path.insert(0, os.path.join(_ROOT, "tools/b3d"))
 import bpy
 from mathutils import Vector, Euler, Matrix
 from kit import *
+import kit; kit.POTRET_LEBAR = 1.0   # dibingkai sebelum kamera potret dilebarkan (2026-11-17); hapus di video baru
 from tokoh import *
 
 HERE = os.path.dirname(os.path.abspath(__file__))

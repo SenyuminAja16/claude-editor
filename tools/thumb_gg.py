@@ -7,11 +7,16 @@
 Teks thumbnail ≠ judul (judul memuat pertanyaan/konteks; thumbnail = 1–3 kata pemancing + objek).
 Huruf: Plus Jakarta Sans 800 + Fraunces 900 dari library/hf-base (sama dengan subtitel & label di video).
 """
-import argparse, html, subprocess, tempfile
+import argparse, html, re, subprocess, tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FONT = ROOT / "library/hf-base/assets/fonts"
+
+
+def rapat_titik(t: str) -> str:
+    """Titik ribuan (4.800) di Plus Jakarta Sans terlalu renggang di ukuran besar → rapatkan."""
+    return re.sub(r"(?<=\d)\.(?=\d)", '<span style="margin:0 -.1em">.</span>', t)
 
 
 def main():
@@ -36,13 +41,13 @@ def main():
     kecil = (96 if not tegak else 130) * s * a.skala_teks
     sisi = "left" if a.sisi == "kiri" else "right"
     blok = (f"left:{60 * s}px; bottom:{70 * s}px; text-align:left;" if not tegak else
-            f"left:0; right:0; top:{h * 0.13}px; text-align:center;")
+            f"left:{110 * s}px; right:{110 * s}px; top:{h * 0.13}px; text-align:center;")
     if not tegak and a.sisi == "kanan":
         blok = f"right:{60 * s}px; bottom:{70 * s}px; text-align:right;"
     if a.atas and not tegak:
         blok = blok.replace(f"bottom:{70 * s}px", f"top:{55 * s}px")
     if a.atas and tegak:
-        blok = f"left:0; right:0; top:{h * 0.07}px; text-align:center;"
+        blok = f"left:{110 * s}px; right:{110 * s}px; top:{h * 0.07}px; text-align:center;"   # ≥100 px dari sisi: HP panjang memotong kiri-kanan
     sisip = ""
     if a.sisip:
         d = (330 if not tegak else 520) * s
@@ -70,7 +75,7 @@ html, body {{ margin: 0; width: {w}px; height: {h}px; overflow: hidden; backgrou
 .paku {{ width: {16 * s}px; height: {16 * s}px; border-radius: 50%; background: #c8322a; }}
 </style></head><body>
 <img class="bg" src="file://{Path(a.latar).resolve()}"><div class="gelap"></div>{sisip}
-<div class="teks">{chip}{f'<div class="k" style="margin:0 0 {6 * s}px">{html.escape(a.pra)}</div>' if a.pra else ''}<div class="b">{html.escape(a.besar)}</div>{f'<div class="k">{html.escape(a.kecil)}</div>' if a.kecil else ''}</div>
+<div class="teks">{chip}{f'<div class="k" style="margin:0 0 {6 * s}px">{html.escape(a.pra)}</div>' if a.pra else ''}<div class="b">{rapat_titik(html.escape(a.besar))}</div>{f'<div class="k">{html.escape(a.kecil)}</div>' if a.kecil else ''}</div>
 </body></html>"""
     out = Path(a.keluar).resolve()
     out.parent.mkdir(parents=True, exist_ok=True)

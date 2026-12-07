@@ -1,0 +1,22 @@
+[
+  {
+    "file": "A1.png",
+    "size": "3840x2160",
+    "aspect": "16:9",
+    "nativeComposite": "1664x936",
+    "export": "Lanczos upscale, no crop",
+    "changedPixels": 395906,
+    "protectedDifferences": 0,
+    "warmForegroundDifferences": 0
+  },
+  {
+    "file": "A2.png",
+    "size": "3840x2160",
+    "aspect": "16:9",
+    "nativeComposite": "1664x936",
+    "export": "Lanczos upscale, no crop",
+    "changedPixels": 396793,
+    "protectedDifferences": 0,
+    "warmForegroundDifferences": 0
+  }
+]

@@ -1,0 +1,6 @@
+Tersimpan di folder ini:
+
+- [short-1.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S008-palang-pintu-darurat/final/gara-gara/codex-thumb/short-1.png) — tanpa teks, area atas kosong.
+- [thumb-prompts.md](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S008-palang-pintu-darurat/final/gara-gara/codex-thumb/thumb-prompts.md) — prompt lengkap.
+
+Dibuat dengan imagegen. Resolusi asli generator **941 × 1672 px**, mendekati 9:16, tanpa pembesaran buatan.

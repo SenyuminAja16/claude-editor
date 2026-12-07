@@ -1,0 +1,9 @@
+Draf hasil imagegen sudah tersimpan:
+
+- [utuh.png](utuh.png) — 1086×1448
+- [potongan.png](potongan.png) — 1672×941
+- [prompts.md](prompts.md) — seluruh prompt
+
+**Belum memenuhi semua syarat teknis:** latar belum seragam #00ff00 dan ukuran bagian belum identik antargambar.
+
+Perapihan dengan skrip menunggu jawaban Anda pada pertanyaan tadi. Aturan tool imagegen mengharuskan edit melalui imagegen kecuali Anda meminta metode lain.

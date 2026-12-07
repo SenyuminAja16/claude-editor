@@ -1,0 +1,1503 @@
+{
+  "suara": "Finn",
+  "model": "eleven_v4",
+  "jeda_dtk": {
+    "paragraf": 0.3,
+    "adegan": 0.4,
+    "bagian": 0.4,
+    "kalimat": 0.6,
+    "catatan_kalimat": "2026-11-16 (pemilik, S004 \"kok jadi makin cepat\"): jeda minimal antar-kalimat 0,6 dtk di dalam beat (sebelumnya tanpa; Finn kadang menyambung kalimat terlalu rapat). Dipasang sesudah TTS dari raw, tanpa kuota."
+  },
+  "durasi": 135.47,
+  "adegan": [
+    {
+      "bagian": "1",
+      "adegan": 1,
+      "visual": "Malam di kamar rumah Indonesia. Close-up HP di tangan Kamu (tokoh Short 001–006): layar kunci dengan tombol *Panggilan darurat* (antarmuka generik, tanpa logo merek), papan angka terbuka, tiga angka besar **1 1 2**. Di sebelahnya kontak biasa dengan nomor panjang. Kamu mengernyit. Teks besar jingga di atas: *kok cuma tiga angka?*",
+      "teks": "Kenapa nomor darurat cuma tiga angka, padahal nomor HP-mu belasan angka?",
+      "mulai": 0.149,
+      "selesai": 4.76,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 2,
+      "visual": "Tag **LONDON · 1935**. Globe kecil berputar dari Indonesia ke Inggris, turun ke deretan rumah bata London saat subuh berkabut. Telepon tua di meja berdering tanpa diangkat. Kata kunci jingga: *tak kunjung dijawab*",
+      "teks": "Gara-gara satu pagi di London tahun 1935. Ketika telepon minta tolong ke operator tak kunjung dijawab.",
+      "mulai": 5.04,
+      "selesai": 12.56,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 3,
+      "visual": "Tag **WIMPOLE STREET, LONDON · 10 NOV 1935**. (a) Jalan sepi subuh, lampu gas, asap keluar dari jendela lantai bawah rumah bertingkat, cahaya jingga dari dalam. (b) Ruang tamu tetangga di seberang: pria berpiyama memegang telepon tiang (candlestick) dekat jendela, kobaran terlihat di luar kaca; ia menunggu, gagang di telinga. (c) Mobil pemadam tua berbelok ke jalan itu, lonceng berbunyi; di ruang tamu tetangga gagang telepon masih di telinga. (d) Tiang alarm kebakaran merah di trotoar, tangan menarik tuasnya (sorot balik singkat, warna sedikit pudar). (e) Rumah dari kejauhan, asap tipis, pagi kelabu. [hening satu detik] **Tanpa sosok di jendela, tanpa korban.** Kata kunci jingga: *beberapa menit*, *terjebak di lantai atas*",
+      "teks": "Minggu pagi, sepuluh November. Sebuah rumah dokter di Wimpole Street terbakar. Tetangga di seberang jalan langsung menelepon minta tolong. Tapi selama beberapa menit, tidak ada yang menjawab. Teleponnya belum juga dijawab, saat mobil pemadam akhirnya datang. Ternyata, ada yang sudah menekan alarm kebakaran di pinggir jalan. Lima perempuan terjebak di lantai atas. Mereka tewas sebelum sempat diselamatkan.",
+      "mulai": 12.96,
+      "selesai": 37.83,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 4,
+      "visual": "Tag **SENTRAL TELEPON WELBECK**. Ruang sentral telepon 1930-an dari atas: deretan operator berkepala-set di depan papan colokan penuh lampu kecil putih yang menyala bersamaan. Kamera mendekat ke satu lampu yang sama persis dengan lampu lain. Kata kunci jingga: *meja yang sama*, *semuanya antre*",
+      "teks": "Masalahnya, dulu belum ada nomor darurat. Setiap telepon masuk ke meja operator yang sama. Telepon ngobrol, telepon urusan kantor, telepon kebakaran. Semuanya antre. Dan operator tidak bisa tahu, mana yang sedang minta tolong.",
+      "mulai": 38.76,
+      "selesai": 53.81,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 5,
+      "visual": "(a) Tag **PARLEMEN INGGRIS · DES 1935**: ruang sidang berbangku hijau, anggota parlemen berdiri membaca pertanyaan, kertas di tangan. (b) Tag **LONDON · 30 JUN 1937**: kartu besar **999**. (c) Ruang operator yang sama dengan beat 4, tapi kini ada meja khusus: satu lampu merah besar menyala di atasnya, operator langsung menoleh. Kata kunci jingga: *parlemen*, *999*, *pertama di dunia*, *langsung didahulukan*",
+      "teks": "Karena itu, keluhan itu sampai ke parlemen Inggris. Menteri Pos memeriksa semua panggilan darurat. Dan pada tiga puluh Juni 1937, London meluncurkan nomor sembilan-sembilan-sembilan. Nomor darurat pertama di dunia. Begitu ada yang memutar nomor itu, lampu merah menyala di meja operator. Klakson berbunyi. Panggilan itu langsung didahulukan.",
+      "mulai": 53.85,
+      "selesai": 77.26,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 6,
+      "visual": "(a) Close-up piringan telepon putar hitam: jari memutar 9 sampai penahan logam, tiga kali. (b) Piringan diputar ke angka 1: satu denyut cahaya \"klik\" berjalan di sepanjang kabel. (c) Jalan London berangin di malam hari: dua kabel telepon di tiang bersenggolan, denyut \"klik\" yang sama berjalan di kabel, tiga kali; di sentral, lampu darurat menyala tanpa ada penelepon. (d) Kamar gelap berasap tipis: jari meraba piringan, berhenti satu lubang dari penahan, memutar. Kata kunci jingga: *tiga angka*, *klik*, *angin saja*, *diraba dalam gelap*",
+      "teks": "Terus, kenapa harus tiga angka? Karena sistem telepon London waktu itu cuma bisa bekerja dengan tiga angka. Kenapa bukan satu-satu-satu? Di telepon zaman itu, angka satu dikirim sebagai satu bunyi klik di kabel. Masalahnya, kabel yang bersenggolan tertiup angin juga bisa bikin klik yang sama. Kalau nomornya satu-satu-satu, angin saja bisa menelepon nomor darurat. Dan kebetulan, angka sembilan juga paling gampang diraba dalam gelap.",
+      "mulai": 77.5,
+      "selesai": 104.99,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 7,
+      "visual": "(a) Globe: titik **999** menyala di Inggris, Malaysia, Singapura; **112** menyala di Eropa. (b) Tag **INDONESIA · 2016**: ruang call center 112 di kantor pemda Indonesia, petugas berkepala-set menerima panggilan, layar peta kota (tanpa logo instansi asli). (c) Jalan kota Indonesia sore: warga di trotoar menekan tombol darurat di HP. Kata kunci jingga: *112*, *gratis*, *benar-benar darurat*",
+      "teks": "Sekarang nomor pendek ada di mana-mana. Malaysia dan Singapura masih memakai sembilan-sembilan-sembilan. Eropa memilih satu-satu-dua. Dan sejak 2016, Indonesia juga memakai satu-satu-dua, gratis, tanpa pulsa. Pesannya masih sama sejak 1937. Pakai hanya kalau benar-benar darurat.",
+      "mulai": 105.03,
+      "selesai": 126.23,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 8,
+      "visual": "Kembali ke kamar: jempol Kamu di atas tombol *Panggilan darurat*, lalu menutup layar; HP diletakkan, layar kunci menyala sebentar. Tahan pada tiga angka **112**. Kata kunci jingga: *didahulukan*, *tidak pernah lagi ikut antre*",
+      "teks": "Jadi nomor darurat dibuat pendek bukan cuma supaya gampang diingat. Tapi supaya panggilanmu didahulukan. Dan tidak pernah lagi ikut antre.",
+      "mulai": 126.31,
+      "selesai": 135.55,
+      "jeda_sesudah": "bagian"
+    }
+  ],
+  "kata": [
+    {
+      "kata": "Kenapa",
+      "mulai": 0.149,
+      "selesai": 0.4
+    },
+    {
+      "kata": "nomor",
+      "mulai": 0.48,
+      "selesai": 0.64
+    },
+    {
+      "kata": "darurat",
+      "mulai": 0.72,
+      "selesai": 1.04
+    },
+    {
+      "kata": "cuma",
+      "mulai": 1.08,
+      "selesai": 1.28
+    },
+    {
+      "kata": "tiga",
+      "mulai": 1.32,
+      "selesai": 1.52
+    },
+    {
+      "kata": "angka,",
+      "mulai": 1.6,
+      "selesai": 2.24
+    },
+    {
+      "kata": "padahal",
+      "mulai": 2.32,
+      "selesai": 2.72
+    },
+    {
+      "kata": "nomor",
+      "mulai": 2.88,
+      "selesai": 3.12
+    },
+    {
+      "kata": "HP-mu",
+      "mulai": 3.2,
+      "selesai": 3.64
+    },
+    {
+      "kata": "belasan",
+      "mulai": 3.68,
+      "selesai": 4.0
+    },
+    {
+      "kata": "angka?",
+      "mulai": 4.08,
+      "selesai": 4.76
+    },
+    {
+      "kata": "Gara-gara",
+      "mulai": 5.04,
+      "selesai": 5.6
+    },
+    {
+      "kata": "satu",
+      "mulai": 5.76,
+      "selesai": 6.0
+    },
+    {
+      "kata": "pagi",
+      "mulai": 6.08,
+      "selesai": 6.28
+    },
+    {
+      "kata": "di",
+      "mulai": 6.32,
+      "selesai": 6.4
+    },
+    {
+      "kata": "London",
+      "mulai": 6.6,
+      "selesai": 6.8
+    },
+    {
+      "kata": "tahun",
+      "mulai": 6.88,
+      "selesai": 7.12
+    },
+    {
+      "kata": "1935.",
+      "mulai": 7.2,
+      "selesai": 9.2
+    },
+    {
+      "kata": "Ketika",
+      "mulai": 9.52,
+      "selesai": 9.76
+    },
+    {
+      "kata": "telepon",
+      "mulai": 9.84,
+      "selesai": 10.16
+    },
+    {
+      "kata": "minta",
+      "mulai": 10.213,
+      "selesai": 10.32
+    },
+    {
+      "kata": "tolong",
+      "mulai": 10.4,
+      "selesai": 10.64
+    },
+    {
+      "kata": "ke",
+      "mulai": 10.68,
+      "selesai": 10.72
+    },
+    {
+      "kata": "operator",
+      "mulai": 11.0,
+      "selesai": 11.28
+    },
+    {
+      "kata": "tak",
+      "mulai": 11.44,
+      "selesai": 11.6
+    },
+    {
+      "kata": "kunjung",
+      "mulai": 11.68,
+      "selesai": 12.0
+    },
+    {
+      "kata": "dijawab.",
+      "mulai": 12.04,
+      "selesai": 12.56
+    },
+    {
+      "kata": "Minggu",
+      "mulai": 12.96,
+      "selesai": 13.2
+    },
+    {
+      "kata": "pagi,",
+      "mulai": 13.28,
+      "selesai": 13.76
+    },
+    {
+      "kata": "sepuluh",
+      "mulai": 13.88,
+      "selesai": 14.12
+    },
+    {
+      "kata": "November.",
+      "mulai": 14.16,
+      "selesai": 14.88
+    },
+    {
+      "kata": "Sebuah",
+      "mulai": 15.16,
+      "selesai": 15.48
+    },
+    {
+      "kata": "rumah",
+      "mulai": 15.56,
+      "selesai": 15.72
+    },
+    {
+      "kata": "dokter",
+      "mulai": 15.8,
+      "selesai": 16.04
+    },
+    {
+      "kata": "di",
+      "mulai": 16.12,
+      "selesai": 16.2
+    },
+    {
+      "kata": "Wimpol",
+      "mulai": 16.28,
+      "selesai": 16.6
+    },
+    {
+      "kata": "Strit",
+      "mulai": 16.68,
+      "selesai": 17.0
+    },
+    {
+      "kata": "terbakar.",
+      "mulai": 17.08,
+      "selesai": 17.72
+    },
+    {
+      "kata": "Tetangga",
+      "mulai": 18.18,
+      "selesai": 18.5
+    },
+    {
+      "kata": "di",
+      "mulai": 18.54,
+      "selesai": 18.58
+    },
+    {
+      "kata": "seberang",
+      "mulai": 18.66,
+      "selesai": 18.9
+    },
+    {
+      "kata": "jalan",
+      "mulai": 18.98,
+      "selesai": 19.22
+    },
+    {
+      "kata": "langsung",
+      "mulai": 19.3,
+      "selesai": 19.62
+    },
+    {
+      "kata": "menelepon",
+      "mulai": 19.673,
+      "selesai": 20.02
+    },
+    {
+      "kata": "minta",
+      "mulai": 20.06,
+      "selesai": 20.26
+    },
+    {
+      "kata": "tolong.",
+      "mulai": 20.34,
+      "selesai": 20.86
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 21.2,
+      "selesai": 21.52
+    },
+    {
+      "kata": "selama",
+      "mulai": 21.68,
+      "selesai": 21.92
+    },
+    {
+      "kata": "beberapa",
+      "mulai": 22.0,
+      "selesai": 22.32
+    },
+    {
+      "kata": "menit,",
+      "mulai": 22.4,
+      "selesai": 22.88
+    },
+    {
+      "kata": "tidak",
+      "mulai": 22.96,
+      "selesai": 23.2
+    },
+    {
+      "kata": "ada",
+      "mulai": 23.28,
+      "selesai": 23.44
+    },
+    {
+      "kata": "yang",
+      "mulai": 23.52,
+      "selesai": 23.6
+    },
+    {
+      "kata": "menjawab.",
+      "mulai": 23.68,
+      "selesai": 24.28
+    },
+    {
+      "kata": "Teleponnya",
+      "mulai": 24.58,
+      "selesai": 24.98
+    },
+    {
+      "kata": "belum",
+      "mulai": 25.06,
+      "selesai": 25.3
+    },
+    {
+      "kata": "juga",
+      "mulai": 25.38,
+      "selesai": 25.54
+    },
+    {
+      "kata": "dijawab,",
+      "mulai": 25.62,
+      "selesai": 26.18
+    },
+    {
+      "kata": "saat",
+      "mulai": 26.26,
+      "selesai": 26.5
+    },
+    {
+      "kata": "mobil",
+      "mulai": 26.58,
+      "selesai": 26.82
+    },
+    {
+      "kata": "pemadam",
+      "mulai": 26.9,
+      "selesai": 27.3
+    },
+    {
+      "kata": "akhirnya",
+      "mulai": 27.38,
+      "selesai": 27.86
+    },
+    {
+      "kata": "datang.",
+      "mulai": 27.98,
+      "selesai": 28.34
+    },
+    {
+      "kata": "Ternyata,",
+      "mulai": 28.79,
+      "selesai": 29.59
+    },
+    {
+      "kata": "ada",
+      "mulai": 29.71,
+      "selesai": 29.83
+    },
+    {
+      "kata": "yang",
+      "mulai": 29.91,
+      "selesai": 29.99
+    },
+    {
+      "kata": "sudah",
+      "mulai": 30.03,
+      "selesai": 30.23
+    },
+    {
+      "kata": "menekan",
+      "mulai": 30.27,
+      "selesai": 30.55
+    },
+    {
+      "kata": "alarm",
+      "mulai": 30.63,
+      "selesai": 30.87
+    },
+    {
+      "kata": "kebakaran",
+      "mulai": 30.95,
+      "selesai": 31.35
+    },
+    {
+      "kata": "di",
+      "mulai": 31.43,
+      "selesai": 31.51
+    },
+    {
+      "kata": "pinggir",
+      "mulai": 31.59,
+      "selesai": 31.75
+    },
+    {
+      "kata": "jalan.",
+      "mulai": 31.83,
+      "selesai": 32.23
+    },
+    {
+      "kata": "Lima",
+      "mulai": 32.81,
+      "selesai": 32.97
+    },
+    {
+      "kata": "perempuan",
+      "mulai": 33.05,
+      "selesai": 33.53
+    },
+    {
+      "kata": "terjebak",
+      "mulai": 33.61,
+      "selesai": 34.17
+    },
+    {
+      "kata": "di",
+      "mulai": 34.21,
+      "selesai": 34.25
+    },
+    {
+      "kata": "lantai",
+      "mulai": 34.29,
+      "selesai": 34.49
+    },
+    {
+      "kata": "atas.",
+      "mulai": 34.57,
+      "selesai": 35.13
+    },
+    {
+      "kata": "Mereka",
+      "mulai": 35.51,
+      "selesai": 35.83
+    },
+    {
+      "kata": "tewas",
+      "mulai": 35.91,
+      "selesai": 36.31
+    },
+    {
+      "kata": "sebelum",
+      "mulai": 36.43,
+      "selesai": 36.79
+    },
+    {
+      "kata": "sempat",
+      "mulai": 36.87,
+      "selesai": 37.11
+    },
+    {
+      "kata": "diselamatkan.",
+      "mulai": 37.19,
+      "selesai": 37.83
+    },
+    {
+      "kata": "Masalahnya,",
+      "mulai": 38.76,
+      "selesai": 39.64
+    },
+    {
+      "kata": "dulu",
+      "mulai": 39.68,
+      "selesai": 40.04
+    },
+    {
+      "kata": "belum",
+      "mulai": 40.12,
+      "selesai": 40.36
+    },
+    {
+      "kata": "ada",
+      "mulai": 40.44,
+      "selesai": 40.68
+    },
+    {
+      "kata": "nomor",
+      "mulai": 40.76,
+      "selesai": 40.92
+    },
+    {
+      "kata": "darurat.",
+      "mulai": 41.0,
+      "selesai": 41.72
+    },
+    {
+      "kata": "Setiap",
+      "mulai": 42.03,
+      "selesai": 42.23
+    },
+    {
+      "kata": "telepon",
+      "mulai": 42.31,
+      "selesai": 42.63
+    },
+    {
+      "kata": "masuk",
+      "mulai": 42.75,
+      "selesai": 42.95
+    },
+    {
+      "kata": "ke",
+      "mulai": 42.99,
+      "selesai": 43.03
+    },
+    {
+      "kata": "meja",
+      "mulai": 43.11,
+      "selesai": 43.35
+    },
+    {
+      "kata": "operator",
+      "mulai": 43.55,
+      "selesai": 43.75
+    },
+    {
+      "kata": "yang",
+      "mulai": 43.83,
+      "selesai": 43.91
+    },
+    {
+      "kata": "sama.",
+      "mulai": 43.99,
+      "selesai": 44.71
+    },
+    {
+      "kata": "Telepon",
+      "mulai": 44.99,
+      "selesai": 45.19
+    },
+    {
+      "kata": "ngobrol,",
+      "mulai": 45.27,
+      "selesai": 45.99
+    },
+    {
+      "kata": "telepon",
+      "mulai": 46.07,
+      "selesai": 46.23
+    },
+    {
+      "kata": "urusan",
+      "mulai": 46.31,
+      "selesai": 46.55
+    },
+    {
+      "kata": "kantor,",
+      "mulai": 46.63,
+      "selesai": 47.27
+    },
+    {
+      "kata": "telepon",
+      "mulai": 47.39,
+      "selesai": 47.59
+    },
+    {
+      "kata": "kebakaran.",
+      "mulai": 47.67,
+      "selesai": 48.55
+    },
+    {
+      "kata": "Semuanya",
+      "mulai": 48.99,
+      "selesai": 49.51
+    },
+    {
+      "kata": "antre.",
+      "mulai": 49.63,
+      "selesai": 50.31
+    },
+    {
+      "kata": "Dan",
+      "mulai": 50.61,
+      "selesai": 50.69
+    },
+    {
+      "kata": "operator",
+      "mulai": 50.77,
+      "selesai": 51.17
+    },
+    {
+      "kata": "tidak",
+      "mulai": 51.25,
+      "selesai": 51.41
+    },
+    {
+      "kata": "bisa",
+      "mulai": 51.49,
+      "selesai": 51.65
+    },
+    {
+      "kata": "tahu,",
+      "mulai": 51.757,
+      "selesai": 52.13
+    },
+    {
+      "kata": "mana",
+      "mulai": 52.29,
+      "selesai": 52.45
+    },
+    {
+      "kata": "yang",
+      "mulai": 52.49,
+      "selesai": 52.53
+    },
+    {
+      "kata": "sedang",
+      "mulai": 52.61,
+      "selesai": 52.77
+    },
+    {
+      "kata": "minta",
+      "mulai": 52.81,
+      "selesai": 53.01
+    },
+    {
+      "kata": "tolong.",
+      "mulai": 53.09,
+      "selesai": 53.81
+    },
+    {
+      "kata": "Karena",
+      "mulai": 53.85,
+      "selesai": 54.13
+    },
+    {
+      "kata": "itu,",
+      "mulai": 54.29,
+      "selesai": 54.61
+    },
+    {
+      "kata": "keluhan",
+      "mulai": 54.69,
+      "selesai": 55.01
+    },
+    {
+      "kata": "itu",
+      "mulai": 55.17,
+      "selesai": 55.33
+    },
+    {
+      "kata": "sampai",
+      "mulai": 55.49,
+      "selesai": 55.73
+    },
+    {
+      "kata": "ke",
+      "mulai": 55.81,
+      "selesai": 55.89
+    },
+    {
+      "kata": "parlemen",
+      "mulai": 55.93,
+      "selesai": 56.21
+    },
+    {
+      "kata": "Inggris.",
+      "mulai": 56.29,
+      "selesai": 57.01
+    },
+    {
+      "kata": "Menteri",
+      "mulai": 57.35,
+      "selesai": 57.63
+    },
+    {
+      "kata": "Pos",
+      "mulai": 57.67,
+      "selesai": 57.91
+    },
+    {
+      "kata": "memeriksa",
+      "mulai": 57.99,
+      "selesai": 58.47
+    },
+    {
+      "kata": "semua",
+      "mulai": 58.59,
+      "selesai": 58.87
+    },
+    {
+      "kata": "panggilan",
+      "mulai": 58.95,
+      "selesai": 59.27
+    },
+    {
+      "kata": "darurat.",
+      "mulai": 59.35,
+      "selesai": 60.043
+    },
+    {
+      "kata": "Dan",
+      "mulai": 60.297,
+      "selesai": 60.35
+    },
+    {
+      "kata": "pada",
+      "mulai": 60.43,
+      "selesai": 60.59
+    },
+    {
+      "kata": "tiga",
+      "mulai": 60.67,
+      "selesai": 60.83
+    },
+    {
+      "kata": "puluh",
+      "mulai": 60.91,
+      "selesai": 61.07
+    },
+    {
+      "kata": "Juni",
+      "mulai": 61.15,
+      "selesai": 61.39
+    },
+    {
+      "kata": "1937,",
+      "mulai": 61.47,
+      "selesai": 63.47
+    },
+    {
+      "kata": "London",
+      "mulai": 63.55,
+      "selesai": 63.87
+    },
+    {
+      "kata": "meluncurkan",
+      "mulai": 63.95,
+      "selesai": 64.43
+    },
+    {
+      "kata": "nomor",
+      "mulai": 64.51,
+      "selesai": 64.75
+    },
+    {
+      "kata": "sembilan-sembilan-sembilan.",
+      "mulai": 64.91,
+      "selesai": 66.75
+    },
+    {
+      "kata": "Nomor",
+      "mulai": 66.98,
+      "selesai": 67.22
+    },
+    {
+      "kata": "darurat",
+      "mulai": 67.3,
+      "selesai": 67.7
+    },
+    {
+      "kata": "pertama",
+      "mulai": 67.86,
+      "selesai": 68.26
+    },
+    {
+      "kata": "di",
+      "mulai": 68.3,
+      "selesai": 68.34
+    },
+    {
+      "kata": "dunia.",
+      "mulai": 68.42,
+      "selesai": 69.14
+    },
+    {
+      "kata": "Begitu",
+      "mulai": 69.363,
+      "selesai": 69.71
+    },
+    {
+      "kata": "ada",
+      "mulai": 69.79,
+      "selesai": 69.87
+    },
+    {
+      "kata": "yang",
+      "mulai": 69.91,
+      "selesai": 69.95
+    },
+    {
+      "kata": "memutar",
+      "mulai": 70.03,
+      "selesai": 70.35
+    },
+    {
+      "kata": "nomor",
+      "mulai": 70.39,
+      "selesai": 70.59
+    },
+    {
+      "kata": "itu,",
+      "mulai": 70.75,
+      "selesai": 71.15
+    },
+    {
+      "kata": "lampu",
+      "mulai": 71.27,
+      "selesai": 71.43
+    },
+    {
+      "kata": "merah",
+      "mulai": 71.47,
+      "selesai": 71.71
+    },
+    {
+      "kata": "menyala",
+      "mulai": 71.79,
+      "selesai": 72.19
+    },
+    {
+      "kata": "di",
+      "mulai": 72.23,
+      "selesai": 72.27
+    },
+    {
+      "kata": "meja",
+      "mulai": 72.35,
+      "selesai": 72.51
+    },
+    {
+      "kata": "operator.",
+      "mulai": 72.59,
+      "selesai": 73.31
+    },
+    {
+      "kata": "Klakson",
+      "mulai": 73.647,
+      "selesai": 74.02
+    },
+    {
+      "kata": "berbunyi.",
+      "mulai": 74.14,
+      "selesai": 74.9
+    },
+    {
+      "kata": "Panggilan",
+      "mulai": 75.233,
+      "selesai": 75.5
+    },
+    {
+      "kata": "itu",
+      "mulai": 75.58,
+      "selesai": 75.9
+    },
+    {
+      "kata": "langsung",
+      "mulai": 76.06,
+      "selesai": 76.3
+    },
+    {
+      "kata": "didahulukan.",
+      "mulai": 76.42,
+      "selesai": 77.26
+    },
+    {
+      "kata": "Terus,",
+      "mulai": 77.5,
+      "selesai": 77.98
+    },
+    {
+      "kata": "kenapa",
+      "mulai": 78.06,
+      "selesai": 78.3
+    },
+    {
+      "kata": "harus",
+      "mulai": 78.38,
+      "selesai": 78.54
+    },
+    {
+      "kata": "tiga",
+      "mulai": 78.58,
+      "selesai": 78.7
+    },
+    {
+      "kata": "angka?",
+      "mulai": 78.78,
+      "selesai": 79.18
+    },
+    {
+      "kata": "Karena",
+      "mulai": 79.78,
+      "selesai": 80.1
+    },
+    {
+      "kata": "sistem",
+      "mulai": 80.14,
+      "selesai": 80.42
+    },
+    {
+      "kata": "telepon",
+      "mulai": 80.5,
+      "selesai": 80.82
+    },
+    {
+      "kata": "London",
+      "mulai": 80.98,
+      "selesai": 81.14
+    },
+    {
+      "kata": "waktu",
+      "mulai": 81.22,
+      "selesai": 81.38
+    },
+    {
+      "kata": "itu",
+      "mulai": 81.46,
+      "selesai": 81.78
+    },
+    {
+      "kata": "cuma",
+      "mulai": 81.86,
+      "selesai": 82.1
+    },
+    {
+      "kata": "bisa",
+      "mulai": 82.18,
+      "selesai": 82.34
+    },
+    {
+      "kata": "bekerja",
+      "mulai": 82.38,
+      "selesai": 82.82
+    },
+    {
+      "kata": "dengan",
+      "mulai": 82.9,
+      "selesai": 83.06
+    },
+    {
+      "kata": "tiga",
+      "mulai": 83.14,
+      "selesai": 83.3
+    },
+    {
+      "kata": "angka.",
+      "mulai": 83.38,
+      "selesai": 83.98
+    },
+    {
+      "kata": "Kenapa",
+      "mulai": 84.36,
+      "selesai": 84.6
+    },
+    {
+      "kata": "bukan",
+      "mulai": 84.68,
+      "selesai": 85.0
+    },
+    {
+      "kata": "satu-satu-satu?",
+      "mulai": 85.16,
+      "selesai": 86.52
+    },
+    {
+      "kata": "Di",
+      "mulai": 86.76,
+      "selesai": 86.8
+    },
+    {
+      "kata": "telepon",
+      "mulai": 86.88,
+      "selesai": 87.12
+    },
+    {
+      "kata": "zaman",
+      "mulai": 87.2,
+      "selesai": 87.44
+    },
+    {
+      "kata": "itu,",
+      "mulai": 87.52,
+      "selesai": 88.0
+    },
+    {
+      "kata": "angka",
+      "mulai": 88.08,
+      "selesai": 88.32
+    },
+    {
+      "kata": "satu",
+      "mulai": 88.36,
+      "selesai": 88.64
+    },
+    {
+      "kata": "dikirim",
+      "mulai": 88.72,
+      "selesai": 89.12
+    },
+    {
+      "kata": "sebagai",
+      "mulai": 89.2,
+      "selesai": 89.52
+    },
+    {
+      "kata": "satu",
+      "mulai": 89.6,
+      "selesai": 89.84
+    },
+    {
+      "kata": "bunyi",
+      "mulai": 89.92,
+      "selesai": 90.16
+    },
+    {
+      "kata": "klik",
+      "mulai": 90.24,
+      "selesai": 90.48
+    },
+    {
+      "kata": "di",
+      "mulai": 90.56,
+      "selesai": 90.6
+    },
+    {
+      "kata": "kabel.",
+      "mulai": 90.64,
+      "selesai": 91.04
+    },
+    {
+      "kata": "Masalahnya,",
+      "mulai": 91.51,
+      "selesai": 92.31
+    },
+    {
+      "kata": "kabel",
+      "mulai": 92.35,
+      "selesai": 92.63
+    },
+    {
+      "kata": "yang",
+      "mulai": 92.67,
+      "selesai": 92.71
+    },
+    {
+      "kata": "bersenggolan",
+      "mulai": 92.79,
+      "selesai": 93.27
+    },
+    {
+      "kata": "tertiup",
+      "mulai": 93.35,
+      "selesai": 93.67
+    },
+    {
+      "kata": "angin",
+      "mulai": 93.79,
+      "selesai": 94.07
+    },
+    {
+      "kata": "juga",
+      "mulai": 94.15,
+      "selesai": 94.31
+    },
+    {
+      "kata": "bisa",
+      "mulai": 94.47,
+      "selesai": 94.71
+    },
+    {
+      "kata": "bikin",
+      "mulai": 94.75,
+      "selesai": 94.95
+    },
+    {
+      "kata": "klik",
+      "mulai": 95.11,
+      "selesai": 95.27
+    },
+    {
+      "kata": "yang",
+      "mulai": 95.35,
+      "selesai": 95.43
+    },
+    {
+      "kata": "sama.",
+      "mulai": 95.51,
+      "selesai": 95.91
+    },
+    {
+      "kata": "Kalau",
+      "mulai": 96.41,
+      "selesai": 96.61
+    },
+    {
+      "kata": "nomornya",
+      "mulai": 96.65,
+      "selesai": 97.13
+    },
+    {
+      "kata": "satu-satu-satu,",
+      "mulai": 97.17,
+      "selesai": 98.41
+    },
+    {
+      "kata": "angin",
+      "mulai": 98.49,
+      "selesai": 98.73
+    },
+    {
+      "kata": "saja",
+      "mulai": 98.77,
+      "selesai": 99.05
+    },
+    {
+      "kata": "bisa",
+      "mulai": 99.09,
+      "selesai": 99.29
+    },
+    {
+      "kata": "menelepon",
+      "mulai": 99.343,
+      "selesai": 99.61
+    },
+    {
+      "kata": "nomor",
+      "mulai": 99.69,
+      "selesai": 99.85
+    },
+    {
+      "kata": "darurat.",
+      "mulai": 99.93,
+      "selesai": 100.73
+    },
+    {
+      "kata": "Dan",
+      "mulai": 100.91,
+      "selesai": 100.99
+    },
+    {
+      "kata": "kebetulan,",
+      "mulai": 101.07,
+      "selesai": 101.79
+    },
+    {
+      "kata": "angka",
+      "mulai": 101.87,
+      "selesai": 102.03
+    },
+    {
+      "kata": "sembilan",
+      "mulai": 102.11,
+      "selesai": 102.51
+    },
+    {
+      "kata": "juga",
+      "mulai": 102.67,
+      "selesai": 102.83
+    },
+    {
+      "kata": "paling",
+      "mulai": 102.99,
+      "selesai": 103.31
+    },
+    {
+      "kata": "gampang",
+      "mulai": 103.35,
+      "selesai": 103.63
+    },
+    {
+      "kata": "diraba",
+      "mulai": 103.71,
+      "selesai": 104.03
+    },
+    {
+      "kata": "dalam",
+      "mulai": 104.07,
+      "selesai": 104.27
+    },
+    {
+      "kata": "gelap.",
+      "mulai": 104.35,
+      "selesai": 104.99
+    },
+    {
+      "kata": "Sekarang",
+      "mulai": 105.03,
+      "selesai": 105.47
+    },
+    {
+      "kata": "nomor",
+      "mulai": 105.55,
+      "selesai": 105.71
+    },
+    {
+      "kata": "pendek",
+      "mulai": 105.79,
+      "selesai": 106.11
+    },
+    {
+      "kata": "ada",
+      "mulai": 106.19,
+      "selesai": 106.27
+    },
+    {
+      "kata": "di",
+      "mulai": 106.31,
+      "selesai": 106.35
+    },
+    {
+      "kata": "mana-mana.",
+      "mulai": 106.43,
+      "selesai": 107.23
+    },
+    {
+      "kata": "Malaysia",
+      "mulai": 107.63,
+      "selesai": 108.03
+    },
+    {
+      "kata": "dan",
+      "mulai": 108.11,
+      "selesai": 108.19
+    },
+    {
+      "kata": "Singapura",
+      "mulai": 108.27,
+      "selesai": 108.83
+    },
+    {
+      "kata": "masih",
+      "mulai": 108.91,
+      "selesai": 109.15
+    },
+    {
+      "kata": "memakai",
+      "mulai": 109.23,
+      "selesai": 109.63
+    },
+    {
+      "kata": "sembilan-sembilan-sembilan.",
+      "mulai": 109.71,
+      "selesai": 111.15
+    },
+    {
+      "kata": "Eropa",
+      "mulai": 111.46,
+      "selesai": 111.94
+    },
+    {
+      "kata": "memilih",
+      "mulai": 112.06,
+      "selesai": 112.42
+    },
+    {
+      "kata": "satu-satu-dua.",
+      "mulai": 112.5,
+      "selesai": 113.86
+    },
+    {
+      "kata": "Dan",
+      "mulai": 114.08,
+      "selesai": 114.12
+    },
+    {
+      "kata": "sejak",
+      "mulai": 114.2,
+      "selesai": 114.44
+    },
+    {
+      "kata": "2016,",
+      "mulai": 114.52,
+      "selesai": 115.32
+    },
+    {
+      "kata": "Indonesia",
+      "mulai": 115.48,
+      "selesai": 116.04
+    },
+    {
+      "kata": "juga",
+      "mulai": 116.093,
+      "selesai": 116.2
+    },
+    {
+      "kata": "memakai",
+      "mulai": 116.28,
+      "selesai": 116.76
+    },
+    {
+      "kata": "satu-satu-dua,",
+      "mulai": 116.84,
+      "selesai": 117.88
+    },
+    {
+      "kata": "gratis,",
+      "mulai": 118.12,
+      "selesai": 118.52
+    },
+    {
+      "kata": "tanpa",
+      "mulai": 118.6,
+      "selesai": 118.84
+    },
+    {
+      "kata": "pulsa.",
+      "mulai": 118.88,
+      "selesai": 119.64
+    },
+    {
+      "kata": "Pesannya",
+      "mulai": 119.9,
+      "selesai": 120.22
+    },
+    {
+      "kata": "masih",
+      "mulai": 120.3,
+      "selesai": 120.54
+    },
+    {
+      "kata": "sama",
+      "mulai": 120.647,
+      "selesai": 120.86
+    },
+    {
+      "kata": "sejak",
+      "mulai": 120.94,
+      "selesai": 121.18
+    },
+    {
+      "kata": "1937.",
+      "mulai": 121.26,
+      "selesai": 123.42
+    },
+    {
+      "kata": "Pakai",
+      "mulai": 123.63,
+      "selesai": 123.99
+    },
+    {
+      "kata": "hanya",
+      "mulai": 124.07,
+      "selesai": 124.39
+    },
+    {
+      "kata": "kalau",
+      "mulai": 124.47,
+      "selesai": 124.71
+    },
+    {
+      "kata": "benar-benar",
+      "mulai": 124.83,
+      "selesai": 125.35
+    },
+    {
+      "kata": "darurat.",
+      "mulai": 125.43,
+      "selesai": 126.23
+    },
+    {
+      "kata": "Jadi",
+      "mulai": 126.31,
+      "selesai": 126.63
+    },
+    {
+      "kata": "nomor",
+      "mulai": 126.71,
+      "selesai": 126.95
+    },
+    {
+      "kata": "darurat",
+      "mulai": 127.03,
+      "selesai": 127.35
+    },
+    {
+      "kata": "dibuat",
+      "mulai": 127.403,
+      "selesai": 127.67
+    },
+    {
+      "kata": "pendek",
+      "mulai": 127.75,
+      "selesai": 128.23
+    },
+    {
+      "kata": "bukan",
+      "mulai": 128.337,
+      "selesai": 128.55
+    },
+    {
+      "kata": "cuma",
+      "mulai": 128.63,
+      "selesai": 128.79
+    },
+    {
+      "kata": "supaya",
+      "mulai": 128.87,
+      "selesai": 129.11
+    },
+    {
+      "kata": "gampang",
+      "mulai": 129.15,
+      "selesai": 129.43
+    },
+    {
+      "kata": "diingat.",
+      "mulai": 129.51,
+      "selesai": 130.23
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 130.409,
+      "selesai": 130.769
+    },
+    {
+      "kata": "supaya",
+      "mulai": 130.849,
+      "selesai": 131.169
+    },
+    {
+      "kata": "panggilanmu",
+      "mulai": 131.209,
+      "selesai": 131.809
+    },
+    {
+      "kata": "didahulukan.",
+      "mulai": 131.889,
+      "selesai": 132.849
+    },
+    {
+      "kata": "Dan",
+      "mulai": 133.23,
+      "selesai": 133.31
+    },
+    {
+      "kata": "tidak",
+      "mulai": 133.47,
+      "selesai": 133.79
+    },
+    {
+      "kata": "pernah",
+      "mulai": 133.83,
+      "selesai": 134.03
+    },
+    {
+      "kata": "lagi",
+      "mulai": 134.11,
+      "selesai": 134.51
+    },
+    {
+      "kata": "ikut",
+      "mulai": 134.67,
+      "selesai": 134.83
+    },
+    {
+      "kata": "antre.",
+      "mulai": 134.95,
+      "selesai": 135.55
+    }
+  ]
+}

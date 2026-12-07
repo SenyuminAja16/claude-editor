@@ -1,0 +1,69 @@
+{
+  "episode": "S01",
+  "pillar": "gara-gara",
+  "series": "shorts",
+  "default_voice": {
+    "id": "id-ardi"
+  },
+  "voices": {
+    "id-ardi": {
+      "voice": "id-ID-ArdiNeural",
+      "rate": "+18%"
+    }
+  },
+  "order": {
+    "id": [
+      "h00",
+      "g01",
+      "x01"
+    ]
+  },
+  "scenes": [
+    {
+      "id": "h00",
+      "lang": "id",
+      "type": "title",
+      "p": {
+        "sub": "..."
+      },
+      "vo": {
+        "id": "Hook ID (beda pola dengan EN)."
+      },
+      "text": {
+        "id": "Hook ID"
+      }
+    },
+    {
+      "id": "g01",
+      "type": "doc",
+      "vo": {
+        "id": "...",
+        "en": "..."
+      },
+      "text": {
+        "id": "Judul adegan",
+        "en": "Scene title",
+        "src_id": "Sumber",
+        "src_en": "Source"
+      }
+    },
+    {
+      "id": "x01",
+      "type": "outro",
+      "vo": {
+        "id": "CTA ID.",
+        "en": "EN CTA."
+      },
+      "text": {
+        "id": "Topik apa berikutnya?",
+        "en": "What should we cover next?"
+      }
+    }
+  ],
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "010"
+  }
+}

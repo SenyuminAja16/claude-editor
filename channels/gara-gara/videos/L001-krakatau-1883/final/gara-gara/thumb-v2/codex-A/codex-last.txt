@@ -1,0 +1,7 @@
+Selesai dengan imagegen. Ejaan sudah diperiksa; kedua tokoh dan cahaya cakrawala dipertahankan.
+
+- [A1.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/A1.png)
+- [A2.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/A2.png)
+- [teks-prompts.md](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/teks-prompts.md)
+
+Keduanya **3840 × 2160, 16:9**, hasil upscale dari resolusi sumber.

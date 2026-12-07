@@ -1,0 +1,3 @@
+Selesai: [short-1.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S011-stadion-duduk/final/gara-gara/codex-thumb/short-1.png), tanpa teks, 9:16, 2160 × 3840 piksel hasil pembesaran.
+
+Dibuat dengan imagegen bawaan. Prompt akhir tersimpan di [thumb-prompts.md](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/S011-stadion-duduk/final/gara-gara/codex-thumb/thumb-prompts.md).

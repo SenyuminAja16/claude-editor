@@ -76,3 +76,5 @@ QA seperti biasa (`gaya-visual.md` "QA visual"). Catat hasil di `feedback.md` vi
 Angka tempo/perpindahan = titik awal dari Krakatau v1, disimpan di `channels/gara-gara/suara.json` → `patokan_panjang` (bukan di kode).
 Bila pemilik memberi masukan tempo/transisi baru, atau setelah 3 video panjang (bersama data retensi), ubah angka di sana dan perbarui
 `gaya-tutur.md` / `gaya-visual.md` / skill ini. Contoh di dokumen (Loudon, Lindemann) hanya ilustrasi, bukan pola wajib.
+
+- **Visual (2026-11-21, Short & panjang):** prinsip gaya dari acuan pemilik, disesuaikan dengan tema & era tiap video (bukan meniru, bukan aturan baku): kedalaman berlapis, cahaya bersumber, suasana, kamera aktif, sesekali membingkai lewat celah/pintu, figuran di tempat umum; tokoh `halus=True`, 30 fps — `gaya-visual.md` → "Upgrade visual 2026-11-21".

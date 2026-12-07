@@ -7,6 +7,13 @@ Alur satu sesi (Colab dinyalakan SEKALI):
       → periksa lembar QA (DIR/qa-colab/<nama>/NN_<shot>.jpg + qa*.md); bila ada yang salah: perbaiki skrip di laptop, uji
         resolusi rendah di laptop, lalu
   python3 tools/colab/colab_b3d.py ulang  -s gg --video V --adegan ... --shot 5b,6a   # render ulang shot itu di VM yang sama
+  (mulai/ulang dengan --seg SEG menjalankan penjaga `tunggu` ini otomatis di latar — cara bawaan sejak 2026-11-20)
+  Penjaga mengunduh potongan PER BAGIAN tiap menit selagi render berjalan (sejak S008, 2026-11-20), dan galat/timeout apa pun
+  tidak menghentikannya sebelum VM mati. WAJIB juga: Claude memasang Monitor (terlihat di chat) pada jaga-<sesi>.log + jumlah seg
+  selama render (permintaan pemilik 2026-11-20).
+  python3 tools/colab/colab_b3d.py tunggu -s gg --ke SEG [--biarkan]  # WAJIB dipakai untuk menunggu (bukan loop buatan sendiri): selesai
+        = RENDER_SELESAI + jumlah ULANG_SELESAI = jumlah ULANG; tarik seg (seg shot ulang ditimpa), lalu colab stop + catat_cu selesai
+        otomatis. --biarkan hanya bila masih akan ada `ulang` (S007: loop sendiri salah baca → VM menganggur ±25 mnt)
   python3 tools/colab/colab_b3d.py rakit  -s gg                       # sesudah semua ✅ → video.mkv di VM
   python3 tools/colab/colab_b3d.py ambil  -s gg --ke DIR              # unduh video.mkv + shots.json
   colab stop -s gg
@@ -70,8 +77,18 @@ def env(**kv):
 def jalan_vm(o, tahap, **kv):
     skrip = os.path.join(o.video, o.adegan) if getattr(o, "adegan", None) else None
     sb = os.path.join(o.video, "storyboard.md") if getattr(o, "video", None) and os.path.exists(os.path.join(AKAR, o.video, "storyboard.md")) else ""
-    print(colab("exec", "-s", o.s, "-f", os.path.join(AKAR, SINI, "render_b3d.py"), "--timeout", "900",
-                *env(TAHAP=tahap, SKRIP=skrip, STORYBOARD=sb, **kv), timeout=1000))
+    # 2026-11-21 (S009): pasang Blender + apt di VM baru pernah >15 mnt → batas lama 900/1000 dtk memutus `mulai` sebelum penjaga hidup.
+    print(colab("exec", "-s", o.s, "-f", os.path.join(AKAR, SINI, "render_b3d.py"), "--timeout", "2700",
+                *env(TAHAP=tahap, SKRIP=skrip, STORYBOARD=sb, **kv), timeout=2800))
+
+
+def matikan_darurat(o, sebab):
+    """`mulai`/`ulang` gagal sebelum penjaga hidup → VM jangan dibiarkan menyala tanpa pengawas: stop + catat CU."""
+    print(f"GAGAL sebelum penjaga hidup ({sebab}) → VM {o.s} dimatikan", flush=True)
+    try:
+        print(colab("stop", "-s", o.s, timeout=300))
+    finally:
+        subprocess.run([sys.executable, os.path.join(AKAR, SINI, "catat_cu.py"), "selesai", "-s", o.s, "--video", o.video], cwd=AKAR)
 
 
 def ambil_qa(o):
@@ -107,13 +124,23 @@ def tarik(o):
     """Unduh potongan per shot (/content/hasil/seg/*.mp4) yang belum ada di --ke; cetak status job."""
     kode = ("import os,json\nH='/content/hasil'\nst=open(H+'/STATUS').read() if os.path.exists(H+'/STATUS') else ''\n"
             "sg=sorted(f for f in os.listdir(H+'/seg') if f.endswith('.mp4') and '.tmp' not in f) if os.path.isdir(H+'/seg') else []\n"
-            "print('SEGJSON', json.dumps({'seg': sg, 'status': st.splitlines()}))")
+            "mt={f: os.path.getmtime(H+'/seg/'+f) for f in sg}\n"
+            "print('SEGJSON', json.dumps({'seg': sg, 'mtime': mt, 'status': st.splitlines()}))")
     r = subprocess.run(["colab", "exec", "-s", o.s, "--timeout", "60"], input=kode, capture_output=True, text=True, timeout=180)
     baris = [l for l in r.stdout.splitlines() if l.startswith("SEGJSON ")]
     if not baris:
         raise SystemExit("tarik: sesi tidak menjawab\n" + (r.stdout + r.stderr)[-600:])
     d = json.loads(baris[-1][8:]); os.makedirs(o.ke, exist_ok=True)
-    baru = [f for f in d["seg"] if not os.path.exists(os.path.join(o.ke, f))]
+    # unduh bila belum ada ATAU berkas lokal lebih tua dari hasil di VM (S010 v2 2026-11-22: 13 shot render ulang lewat `mulai`
+    # tidak terunduh karena nama sama dengan versi lama → 4,5 CU terbuang). Versi lokal lama dipindah ke lama/ dulu.
+    def _perlu(f):
+        lp = os.path.join(o.ke, f)
+        return not os.path.exists(lp) or os.path.getmtime(lp) < d.get("mtime", {}).get(f, 0) - 5
+    baru = [f for f in d["seg"] if _perlu(f)]
+    for f in baru:
+        lp = os.path.join(o.ke, f)
+        if os.path.exists(lp):
+            os.makedirs(os.path.join(o.ke, "lama"), exist_ok=True); os.replace(lp, os.path.join(o.ke, "lama", f))
     for f in baru:
         colab("download", "-s", o.s, f"/content/hasil/seg/{f}", os.path.join(o.ke, f + ".part"), timeout=900)
         os.replace(os.path.join(o.ke, f + ".part"), os.path.join(o.ke, f))
@@ -123,6 +150,106 @@ def tarik(o):
     for l in st:
         if l.startswith("GAGAL"):
             print("  ", l)
+
+
+def baca_status(o):
+    kode = "import os\np='/content/hasil/STATUS'\nprint('STATUSJSON', repr(open(p).read().splitlines() if os.path.exists(p) else []))"
+    r = subprocess.run(["colab", "exec", "-s", o.s, "--timeout", "60"], input=kode, capture_output=True, text=True, timeout=180)
+    baris = [l for l in r.stdout.splitlines() if l.startswith("STATUSJSON ")]
+    if not baris:
+        raise SystemExit("tunggu: sesi tidak menjawab (VM mati/dipangkas?)\n" + (r.stdout + r.stderr)[-600:])
+    import ast
+    return ast.literal_eval(baris[-1][11:])
+
+
+def tunggu(o):
+    """Tunggu sampai SEMUA pekerjaan di VM selesai (render utama + setiap `ulang`), tarik potongan, lalu (bawaan) matikan VM
+    dan catat CU. Pelajaran S007 (2026-11-20): loop pantau buatan sendiri mencari `ULANG_SELESAI <shot>` per shot, padahal
+    VM menulis satu baris `ULANG_SELESAI 2b,4b,6b,7a` → loop tidak pernah selesai, VM menganggur ±25 mnt (CU terbuang).
+    Selesai = jumlah baris `ULANG_SELESAI` = jumlah baris `ULANG`, dan RENDER_SELESAI ada bila render utama dimulai."""
+    t0 = time.time(); t_gagal = None; diam = 0; ul_ok = []; gagal = []
+    while True:
+        try:
+            st = baca_status(o); diam = 0
+        except (SystemExit, Exception) as e:               # VM sesekali tidak menjawab / colab exec timeout (S008 2026-11-20): coba lagi, jangan tinggalkan VM menyala
+            diam += 1
+            print(f"{time.strftime('%H:%M')} VM tidak menjawab ({diam}/5): {str(e)[:120]}", flush=True)
+            if diam >= 5:
+                print("VM tidak menjawab 5× berturut-turut → matikan VM supaya CU tidak terbuang", flush=True)
+                break
+            time.sleep(o.jeda); continue
+        ul = [l.split()[1] for l in st if l.startswith("ULANG ")]
+        ul_ok = [l.split()[1] for l in st if l.startswith("ULANG_SELESAI ")]
+        render = any(l.startswith("MULAI") for l in st)
+        render_ok = any(l.startswith("RENDER_SELESAI") for l in st)
+        gagal = [l for l in st if l.startswith("GAGAL")]
+        siap = (not render or render_ok) and len(ul_ok) >= len(ul)
+        if siap and not render and not ul and time.time() - t0 < 20 * 60:
+            # VM baru: `ulang`/`mulai` baru menulis STATUS sesudah Blender terpasang → jangan anggap selesai (S010: VM dimatikan di cek pertama)
+            siap = False
+        print(f"{time.strftime('%H:%M')} render {'✔' if render_ok else ('…' if render else '-')} | ulang {len(ul_ok)}/{len(ul)}"
+              + (f" | GAGAL: {'; '.join(gagal)}" if gagal else ""), flush=True)
+        if siap:
+            break
+        if o.ke:                                           # unduh potongan yang sudah jadi selagi render berjalan (sisa di akhir sedikit → VM cepat mati)
+            try:
+                tarik(o)
+            except (SystemExit, Exception) as e:
+                print(f"{time.strftime('%H:%M')} tarik sela gagal: {str(e)[:120]}", flush=True)
+        # ada GAGAL dan tidak ada lagi yang berjalan → beri waktu `--tahan` mnt untuk `ulang`, lalu matikan VM
+        jalan_lagi = (render and not render_ok) or len(ul_ok) < len(ul)
+        if gagal and not jalan_lagi:
+            t_gagal = t_gagal or time.time()
+            if time.time() - t_gagal > o.tahan * 60:
+                print(f"GAGAL dan tidak ada `ulang` dalam {o.tahan} mnt → matikan VM", flush=True)
+                break
+        else:
+            t_gagal = None
+        if time.time() - t0 > o.batas * 60:
+            print(f"tunggu: belum selesai sesudah {o.batas} mnt → tarik yang ada lalu matikan VM", flush=True)
+            break
+        time.sleep(o.jeda)
+    if o.ke:
+        # potongan shot yang dirender ulang ditimpa (tarik biasa melewati berkas yang sudah ada)
+        for grp in ul_ok:
+            for s in grp.split(","):
+                p = os.path.join(o.ke, f"{s}.mp4")
+                if os.path.exists(p):
+                    os.makedirs(os.path.join(o.ke, "lama"), exist_ok=True); os.replace(p, os.path.join(o.ke, "lama", f"{s}.mp4"))
+        for k in range(3):                                  # unduhan sisa; timeout/galat apa pun tidak boleh menghentikan penjaga sebelum VM mati
+            try:
+                tarik(o); break
+            except (SystemExit, Exception) as e:
+                print(f"tarik gagal ({k + 1}/3): {str(e)[:200]}", flush=True); time.sleep(20)
+    if o.biarkan:
+        print("VM DIBIARKAN MENYALA (--biarkan): CU terus terpakai — matikan secepatnya: colab stop -s", o.s)
+        return
+    for k in range(3):                                      # pastikan VM benar-benar mati
+        try:
+            print(colab("stop", "-s", o.s, timeout=300)); break
+        except (SystemExit, Exception) as e:
+            print(f"colab stop gagal ({k + 1}/3): {str(e)[:200]}", flush=True); time.sleep(30)
+    subprocess.run([sys.executable, os.path.join(AKAR, SINI, "catat_cu.py"), "selesai", "-s", o.s])
+
+
+def jaga(o):
+    """Jalankan `tunggu` sebagai proses latar yang lepas (nohup), satu per sesi: unduh + matikan VM + catat CU begitu VM selesai,
+    tanpa menunggu Claude/pemilik memeriksa. `ulang` sesudah `mulai` cukup memakai penjaga yang sama (ia menghitung semua ULANG);
+    bila penjaga sudah berhenti (VM sudah dimatikan), `ulang` berarti VM baru — penjaga baru dijalankan."""
+    pidf = os.path.join(CACHE, f"jaga-{o.s}.pid"); log = os.path.join(CACHE, f"jaga-{o.s}.log")
+    if os.path.exists(pidf):
+        try:
+            os.kill(int(open(pidf).read()), 0)
+            print(f"penjaga sesi {o.s} sudah berjalan (log {os.path.relpath(log, AKAR)})"); return
+        except (OSError, ValueError):
+            pass
+    cmd = [sys.executable, os.path.abspath(__file__), "tunggu", "-s", o.s, "--ke", o.seg] + (["--biarkan"] if o.biarkan else [])
+    import shutil
+    if shutil.which("systemd-inhibit"):                     # laptop tidak boleh tidur selama penjaga berjalan (penjaga mati = VM terus menyala)
+        cmd = ["systemd-inhibit", "--what=sleep:idle", "--who=colab_b3d", "--why=Penjaga render Colab: unduh + matikan VM", "--mode=block"] + cmd
+    pr = subprocess.Popen(cmd, stdout=open(log, "a"), stderr=subprocess.STDOUT, stdin=subprocess.DEVNULL, start_new_session=True, cwd=AKAR)
+    open(pidf, "w").write(str(pr.pid))
+    print(f"penjaga berjalan (pid {pr.pid}): begitu VM selesai → seg diunduh ke {o.seg}, VM dimatikan, CU dicatat · log {os.path.relpath(log, AKAR)}")
 
 
 def lembar_kontak(folder, keluar, W=480, cols=4):
@@ -183,6 +310,9 @@ def main():
     for n in ("mulai", "ulang", "bundel", "cek"):
         p = sub.add_parser(n); p.add_argument("-s"); p.add_argument("--video", required=True); p.add_argument("--adegan", required=True)
         p.add_argument("--tambah", nargs="*", default=[])
+        if n in ("mulai", "ulang"):
+            p.add_argument("--seg", help="folder seg lokal → otomatis jalankan `tunggu` di latar (unduh + matikan VM + catat CU begitu selesai)")
+            p.add_argument("--biarkan", action="store_true", help="penjaga tidak mematikan VM")
         p.add_argument("--res", default="1080x1920"); p.add_argument("--samples", default="64")
         if n == "mulai":
             p.add_argument("--sets", required=True); p.add_argument("--pratinjau", default="270x480:8", help="res:sampel, '' = tanpa")
@@ -202,7 +332,14 @@ def main():
     p = sub.add_parser("rakit"); p.add_argument("-s", required=True); p.add_argument("--mutu", default="", help="crf12 = x264 crf 12 (video panjang)")
     p = sub.add_parser("ambil"); p.add_argument("-s", required=True); p.add_argument("--ke", required=True)
     p = sub.add_parser("tarik"); p.add_argument("-s", required=True); p.add_argument("--ke", required=True)
+    p = sub.add_parser("tunggu", help="tunggu render + semua ulang selesai, tarik seg, matikan VM + catat CU")
+    p.add_argument("-s", required=True); p.add_argument("--ke", help="folder seg lokal (seg shot ulang ditimpa)")
+    p.add_argument("--jeda", type=int, default=60, help="detik antar-cek"); p.add_argument("--batas", type=int, default=240, help="menit")
+    p.add_argument("--biarkan", action="store_true", help="jangan matikan VM sesudahnya (mis. masih akan ada ulang)")
+    p.add_argument("--tahan", type=int, default=20, help="menit menunggu `ulang` sesudah ada GAGAL sebelum VM dimatikan")
     o = ap.parse_args()
+    if o.cmd == "tunggu":
+        tunggu(o); return
 
     if o.cmd == "bundel":
         bundel(o.video, o.adegan, o.tambah); return
@@ -214,12 +351,19 @@ def main():
         if not o.s:
             raise SystemExit("-s NAMA wajib")
         z = bundel(o.video, o.adegan, o.tambah)
-        colab("upload", "-s", o.s, z, "/content/bundel.zip", timeout=900)
-        if o.cmd == "mulai":
-            jobs = json.dumps(json.load(open(o.jobs, encoding="utf-8"))) if o.jobs else None
-            jalan_vm(o, "render", SETS=o.sets, RES=o.res, SAMPLES=o.samples, PRATINJAU=o.pratinjau, JOBS=jobs, PAR=str(o.par))
-        else:
-            jalan_vm(o, "ulang", RES=o.res, SAMPLES=o.samples, SHOT=o.shot)
+        try:
+            colab("upload", "-s", o.s, z, "/content/bundel.zip", timeout=900)
+            if o.cmd == "mulai":
+                jobs = json.dumps(json.load(open(o.jobs, encoding="utf-8"))) if o.jobs else None
+                jalan_vm(o, "render", SETS=o.sets, RES=o.res, SAMPLES=o.samples, PRATINJAU=o.pratinjau, JOBS=jobs, PAR=str(o.par))
+            else:
+                jalan_vm(o, "ulang", RES=o.res, SAMPLES=o.samples, SHOT=o.shot)
+        except BaseException as e:                         # termasuk TimeoutExpired / Ctrl-C
+            if o.seg and not o.biarkan:
+                matikan_darurat(o, type(e).__name__)
+            raise
+        if o.seg:
+            jaga(o)
     elif o.cmd == "status":
         ambil_qa(o)
     elif o.cmd == "rakit":

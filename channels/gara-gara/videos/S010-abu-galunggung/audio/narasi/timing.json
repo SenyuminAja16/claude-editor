@@ -1,0 +1,1458 @@
+{
+  "suara": "Finn",
+  "model": "eleven_v4",
+  "jeda_dtk": {
+    "paragraf": 0.3,
+    "adegan": 0.4,
+    "bagian": 0.4,
+    "kalimat": 0.6,
+    "catatan_kalimat": "2026-11-16 (pemilik, S004 \"kok jadi makin cepat\"): jeda minimal antar-kalimat 0,6 dtk di dalam beat (sebelumnya tanpa; Finn kadang menyambung kalimat terlalu rapat). Dipasang sesudah TTS dari raw, tanpa kuota."
+  },
+  "durasi": 118.14,
+  "adegan": [
+    {
+      "bagian": "1",
+      "adegan": 1,
+      "visual": "**Detik 0 sudah bergerak.** SFX dengung mesin jet yang tersendat lalu meredup di dtk 0. Malam di langit tinggi, kamera dekat sayap 747 generik (tanpa logo): cahaya biru berpendar di bibir mesin, lalu pendar kipas mesin padam satu per satu; di bawah, awan gelap tipis berkabut abu. Teks besar: **1982**. Kata kunci jingga: *keempat mesin*, *mati*",
+      "teks": "Tahun 1982, keempat mesin sebuah jumbo jet mati di atas Jawa Barat.",
+      "mulai": 0.076,
+      "selesai": 5.201,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 2,
+      "visual": "Potong keras ke ruang tunggu terminal masa kini, tag **SOEKARNO-HATTA · 6 SEP 2026**: papan keberangkatan berderet *DIBATALKAN*, penumpang duduk di lantai dengan koper, langit jendela kelabu kecokelatan, pesawat diam di apron. (b) Dari jauh, laut Selat Sunda: Anak Krakatau mengepulkan kolom abu, angin menyeretnya ke arah daratan. Kata kunci jingga: *abu gunung*, *walau gunungnya jauh*, *tengah laut*",
+      "teks": "Gara-gara itu, sekarang bandara bisa ditutup begitu abu gunung mendekat. September lalu, abu Anak Krakatau menutup Soekarno-Hatta. Padahal gunungnya ada di tengah laut.",
+      "mulai": 5.441,
+      "selesai": 15.601,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 3,
+      "visual": "(a) Tag **DI ATAS JAWA · 24 JUN 1982**: kabin 747 era 1980-an, lampu baca kuning, penumpang makan malam di meja lipat, asap rokok tipis, pramugari mendorong troli. (b) Kokpit 1980-an berjendela bersekat, tiga kursi kru: kabut halus merembes dari ventilasi, kru mengendus. (c) Dari jendela kabin: kilatan cahaya biru-ungu menari di tepi mesin & sayap (St. Elmo), pendar oranye dari dalam corong mesin. (d) Close-up panel mesin: empat jarum turun satu per satu, lampu peringatan menyala; SFX dengung mesin menghilang. (e) Kapten memegang mikrofon PA, wajah tenang; kabin hening, masker oksigen jatuh. [hening satu detik] (f) Pesawat dari luar meluncur sunyi di atas lautan awan malam; diagram garis putih: titik pesawat ↔ Galunggung **±150 km**. Kata kunci jingga: *Galunggung sedang meletus*, *sedikit masalah*, *pesawat layang*, *150 km*",
+      "teks": "Tapi kenapa abu yang jauh berbahaya? Juni 1982, pesawat British Airways terbang tinggi di atas Jawa, menuju Australia. Tak ada yang memberi tahu kru, Gunung Galunggung sedang meletus. Sampai muncul bau listrik. Asap tipis masuk ke kokpit. Mesinnya berpendar dari dalam. Lalu mesinnya mati, satu per satu. Kaptennya mengumumkan ke kabin. Katanya, kita punya sedikit masalah. Keempat mesin mati. Pesawat raksasa itu meluncur turun seperti pesawat layang. Padahal gunungnya sekitar seratus lima puluh kilometer jauhnya.",
+      "mulai": 15.641,
+      "selesai": 51.541,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 4,
+      "visual": "(a) Layar radar cuaca kokpit hijau gelap: bersih, tanpa gema, padahal di luar kaca kabut abu tipis. (b) Potongan sederhana mesin jet (diagram garis putih di atas render mesin terbuka): butir abu terisap → masuk ruang bakar berpijar → menetes cair → mengeras di bilah turbin. Angka **1.100 °C** vs **1.400 °C**. (c) Pesawat menembus tepi bawah awan abu ke langit bersih bertabur lampu kota; pendar kipas mesin hidup lagi satu per satu. (d) Tag **JAKARTA**: dari dalam kokpit, kaca depan buram bergores; pilot memiringkan kepala, melihat landasan lewat celah kecil kaca samping; lampu landasan mendekat. Kata kunci jingga: *tidak terlihat*, *serpihan kaca*, *mencair*, *udara bersih*, *celah kecil*",
+      "teks": "Masalahnya, awan abu itu tak terlihat, bahkan oleh radar pesawat. Dan abu gunung sebenarnya serpihan kaca. Mesin jet lebih panas dari titik leleh kaca. Jadi di dalam mesin, abu itu meleleh, lalu menempel dan menyumbat. Mesinnya baru hidup lagi karena pesawat yang terus turun akhirnya keluar dari awan abu. Pesawatnya selamat mendarat di Jakarta.",
+      "mulai": 52.161,
+      "selesai": 74.711,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 5,
+      "visual": "(a) Tag **JULI 1982**: 747 lain (warna generik berbeda) di landasan Jakarta malam, petugas berlari dengan senter ke arah mesin. (b) Hanggar: teknisi membongkar mesin, menyorot bilah turbin berlapis kerak abu kelabu-kaca; mengusap kaca kokpit yang bergores. Kata kunci jingga: *tiga minggu kemudian*, *dua mesinnya mati*, *kecelakaan besar*",
+      "teks": "Tiga minggu kemudian, pesawat Singapore Airlines kena juga. Dua mesinnya mati. Sejak itu dunia tahu, abu bisa menyebabkan kecelakaan besar.",
+      "mulai": 75.111,
+      "selesai": 84.311,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 6,
+      "visual": "(a) Tag **MONTREAL · 1987**: ruang sidang badan penerbangan dunia (ICAO, tanpa logo persis), map tebal dibuka, stempel. (b) Peta dunia malam bergaya meja penyelidik: titik-titik pusat pengawas abu menyala satu per satu, garis jalur udara digambar memutar menghindari gumpalan abu. Kata kunci jingga: *1987*, *dilaporkan*, *diperingatkan*, *ditutup*",
+      "teks": "Karena itu, badan penerbangan dunia membuat aturan baru tahun 1987. Letusan harus dilaporkan, pilot diperingatkan, dan jalur udara yang kena abu ditutup.",
+      "mulai": 84.631,
+      "selesai": 95.451,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 7,
+      "visual": "(a) Tag **DARWIN**: ruang pengawas pagi, layar satelit memperlihatkan gumpalan abu cokelat bergerak di atas Selat Sunda. (b) Tag **PVMBG**: pos pengamatan gunung, petugas mengetik di depan seismograf, layar memperlihatkan pesan **VONA** berkode merah. (c) Ruang kendali bandara: layar peta abu, petugas menekan tombol; papan keberangkatan berganti *DIBATALKAN* (menyambung ke beat 2). Kata kunci jingga: *Darwin*, *VONA*, *ke mana abunya terbang*, *ditutup*",
+      "teks": "Makanya sekarang, setiap kali gunung di Indonesia meletus, PVMBG mengirim peringatan untuk penerbangan. Pusat pengawas abu di Darwin, Australia, menghitung ke mana abunya terbang. Lalu Kemenhub memutuskan, bandara mana yang ditutup.",
+      "mulai": 95.504,
+      "selesai": 109.491,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 8,
+      "visual": "Kembali ke ruang tunggu Soekarno-Hatta (beat 2): seorang penumpang menatap jendela ke langit kelabu; potong ke langit malam di atas awan, 747 tahun 1982 meluncur sunyi lalu mesinnya berpendar hidup lagi (menyambung ke frame pertama). Tahan. Kata kunci jingga: *bukan karena gunungnya dekat*, *tak terlihat radar*, *meleleh*, *Jawa Barat*",
+      "teks": "Jadi bandara ditutup bukan karena gunungnya dekat. Tapi karena abunya bisa terbang jauh, tak terlihat radar, dan meleleh di dalam mesin.",
+      "mulai": 109.591,
+      "selesai": 118.221,
+      "jeda_sesudah": "bagian"
+    }
+  ],
+  "kata": [
+    {
+      "kata": "Tahun",
+      "mulai": 0.076,
+      "selesai": 0.321
+    },
+    {
+      "kata": "sembilan",
+      "mulai": 0.401,
+      "selesai": 0.641
+    },
+    {
+      "kata": "belas",
+      "mulai": 0.681,
+      "selesai": 0.801
+    },
+    {
+      "kata": "delapan",
+      "mulai": 0.881,
+      "selesai": 1.041
+    },
+    {
+      "kata": "puluh",
+      "mulai": 1.121,
+      "selesai": 1.281
+    },
+    {
+      "kata": "dua,",
+      "mulai": 1.361,
+      "selesai": 1.761
+    },
+    {
+      "kata": "keempat",
+      "mulai": 2.001,
+      "selesai": 2.321
+    },
+    {
+      "kata": "mesin",
+      "mulai": 2.401,
+      "selesai": 2.641
+    },
+    {
+      "kata": "sebuah",
+      "mulai": 2.721,
+      "selesai": 2.961
+    },
+    {
+      "kata": "jambo",
+      "mulai": 3.041,
+      "selesai": 3.361
+    },
+    {
+      "kata": "jet",
+      "mulai": 3.481,
+      "selesai": 3.601
+    },
+    {
+      "kata": "mati",
+      "mulai": 3.681,
+      "selesai": 4.081
+    },
+    {
+      "kata": "di",
+      "mulai": 4.121,
+      "selesai": 4.161
+    },
+    {
+      "kata": "atas",
+      "mulai": 4.281,
+      "selesai": 4.401
+    },
+    {
+      "kata": "Jawa",
+      "mulai": 4.441,
+      "selesai": 4.561
+    },
+    {
+      "kata": "Barat.",
+      "mulai": 4.641,
+      "selesai": 5.201
+    },
+    {
+      "kata": "Gara-gara",
+      "mulai": 5.441,
+      "selesai": 5.841
+    },
+    {
+      "kata": "itu,",
+      "mulai": 6.001,
+      "selesai": 6.401
+    },
+    {
+      "kata": "sekarang",
+      "mulai": 6.481,
+      "selesai": 6.801
+    },
+    {
+      "kata": "bandara",
+      "mulai": 6.921,
+      "selesai": 7.201
+    },
+    {
+      "kata": "bisa",
+      "mulai": 7.241,
+      "selesai": 7.441
+    },
+    {
+      "kata": "ditutup",
+      "mulai": 7.561,
+      "selesai": 7.921
+    },
+    {
+      "kata": "begitu",
+      "mulai": 8.001,
+      "selesai": 8.241
+    },
+    {
+      "kata": "abu",
+      "mulai": 8.321,
+      "selesai": 8.441
+    },
+    {
+      "kata": "gunung",
+      "mulai": 8.481,
+      "selesai": 8.668
+    },
+    {
+      "kata": "mendekat.",
+      "mulai": 8.694,
+      "selesai": 9.601
+    },
+    {
+      "kata": "September",
+      "mulai": 9.861,
+      "selesai": 10.061
+    },
+    {
+      "kata": "lalu,",
+      "mulai": 10.101,
+      "selesai": 10.621
+    },
+    {
+      "kata": "abu",
+      "mulai": 10.741,
+      "selesai": 10.941
+    },
+    {
+      "kata": "Anak",
+      "mulai": 10.981,
+      "selesai": 11.101
+    },
+    {
+      "kata": "Krakatau",
+      "mulai": 11.181,
+      "selesai": 11.661
+    },
+    {
+      "kata": "menutup",
+      "mulai": 11.781,
+      "selesai": 12.141
+    },
+    {
+      "kata": "Sukarno-Hatta.",
+      "mulai": 12.221,
+      "selesai": 13.261
+    },
+    {
+      "kata": "Padahal",
+      "mulai": 13.521,
+      "selesai": 13.841
+    },
+    {
+      "kata": "gunungnya",
+      "mulai": 13.961,
+      "selesai": 14.321
+    },
+    {
+      "kata": "ada",
+      "mulai": 14.441,
+      "selesai": 14.561
+    },
+    {
+      "kata": "di",
+      "mulai": 14.641,
+      "selesai": 14.721
+    },
+    {
+      "kata": "tengah",
+      "mulai": 14.774,
+      "selesai": 14.921
+    },
+    {
+      "kata": "laut.",
+      "mulai": 14.961,
+      "selesai": 15.601
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 15.641,
+      "selesai": 15.841
+    },
+    {
+      "kata": "kenapa",
+      "mulai": 15.921,
+      "selesai": 16.161
+    },
+    {
+      "kata": "abu",
+      "mulai": 16.241,
+      "selesai": 16.401
+    },
+    {
+      "kata": "yang",
+      "mulai": 16.521,
+      "selesai": 16.641
+    },
+    {
+      "kata": "jauh",
+      "mulai": 16.721,
+      "selesai": 16.961
+    },
+    {
+      "kata": "berbahaya?",
+      "mulai": 17.041,
+      "selesai": 18.161
+    },
+    {
+      "kata": "Juni",
+      "mulai": 18.251,
+      "selesai": 18.451
+    },
+    {
+      "kata": "sembilan",
+      "mulai": 18.531,
+      "selesai": 18.851
+    },
+    {
+      "kata": "belas",
+      "mulai": 18.891,
+      "selesai": 19.011
+    },
+    {
+      "kata": "delapan",
+      "mulai": 19.091,
+      "selesai": 19.251
+    },
+    {
+      "kata": "puluh",
+      "mulai": 19.331,
+      "selesai": 19.491
+    },
+    {
+      "kata": "dua,",
+      "mulai": 19.571,
+      "selesai": 19.971
+    },
+    {
+      "kata": "pesawat",
+      "mulai": 20.131,
+      "selesai": 20.451
+    },
+    {
+      "kata": "Britis",
+      "mulai": 20.531,
+      "selesai": 20.851
+    },
+    {
+      "kata": "Erweis",
+      "mulai": 20.971,
+      "selesai": 21.331
+    },
+    {
+      "kata": "terbang",
+      "mulai": 21.411,
+      "selesai": 21.811
+    },
+    {
+      "kata": "tinggi",
+      "mulai": 21.931,
+      "selesai": 22.131
+    },
+    {
+      "kata": "di",
+      "mulai": 22.211,
+      "selesai": 22.291
+    },
+    {
+      "kata": "atas",
+      "mulai": 22.411,
+      "selesai": 22.531
+    },
+    {
+      "kata": "Jawa,",
+      "mulai": 22.611,
+      "selesai": 23.091
+    },
+    {
+      "kata": "menuju",
+      "mulai": 23.211,
+      "selesai": 23.491
+    },
+    {
+      "kata": "Australia.",
+      "mulai": 23.771,
+      "selesai": 24.451
+    },
+    {
+      "kata": "Tak",
+      "mulai": 24.644,
+      "selesai": 24.751
+    },
+    {
+      "kata": "ada",
+      "mulai": 24.831,
+      "selesai": 24.991
+    },
+    {
+      "kata": "yang",
+      "mulai": 25.071,
+      "selesai": 25.151
+    },
+    {
+      "kata": "memberi",
+      "mulai": 25.231,
+      "selesai": 25.391
+    },
+    {
+      "kata": "tahu",
+      "mulai": 25.471,
+      "selesai": 25.711
+    },
+    {
+      "kata": "kru,",
+      "mulai": 25.751,
+      "selesai": 26.191
+    },
+    {
+      "kata": "Gunung",
+      "mulai": 26.271,
+      "selesai": 26.431
+    },
+    {
+      "kata": "Galunggung",
+      "mulai": 26.511,
+      "selesai": 26.991
+    },
+    {
+      "kata": "sedang",
+      "mulai": 27.071,
+      "selesai": 27.471
+    },
+    {
+      "kata": "meletus.",
+      "mulai": 27.511,
+      "selesai": 28.351
+    },
+    {
+      "kata": "Sampai",
+      "mulai": 28.611,
+      "selesai": 28.891
+    },
+    {
+      "kata": "muncul",
+      "mulai": 28.931,
+      "selesai": 29.291
+    },
+    {
+      "kata": "bau",
+      "mulai": 29.371,
+      "selesai": 29.531
+    },
+    {
+      "kata": "listrik.",
+      "mulai": 29.611,
+      "selesai": 30.251
+    },
+    {
+      "kata": "Asap",
+      "mulai": 30.491,
+      "selesai": 30.731
+    },
+    {
+      "kata": "tipis",
+      "mulai": 30.811,
+      "selesai": 31.211
+    },
+    {
+      "kata": "masuk",
+      "mulai": 31.331,
+      "selesai": 31.531
+    },
+    {
+      "kata": "ke",
+      "mulai": 31.611,
+      "selesai": 31.691
+    },
+    {
+      "kata": "kokpit.",
+      "mulai": 31.771,
+      "selesai": 32.411
+    },
+    {
+      "kata": "Mesinnya",
+      "mulai": 32.701,
+      "selesai": 33.061
+    },
+    {
+      "kata": "berpendar",
+      "mulai": 33.181,
+      "selesai": 33.701
+    },
+    {
+      "kata": "dari",
+      "mulai": 33.754,
+      "selesai": 33.861
+    },
+    {
+      "kata": "dalam.",
+      "mulai": 33.941,
+      "selesai": 34.661
+    },
+    {
+      "kata": "Lalu",
+      "mulai": 34.874,
+      "selesai": 34.981
+    },
+    {
+      "kata": "mesinnya",
+      "mulai": 35.061,
+      "selesai": 35.381
+    },
+    {
+      "kata": "mati,",
+      "mulai": 35.501,
+      "selesai": 36.021
+    },
+    {
+      "kata": "satu",
+      "mulai": 36.101,
+      "selesai": 36.421
+    },
+    {
+      "kata": "per",
+      "mulai": 36.501,
+      "selesai": 36.581
+    },
+    {
+      "kata": "satu.",
+      "mulai": 36.661,
+      "selesai": 37.381
+    },
+    {
+      "kata": "Kaptennya",
+      "mulai": 37.554,
+      "selesai": 37.981
+    },
+    {
+      "kata": "mengumumkan",
+      "mulai": 38.021,
+      "selesai": 38.541
+    },
+    {
+      "kata": "ke",
+      "mulai": 38.621,
+      "selesai": 38.701
+    },
+    {
+      "kata": "kabin.",
+      "mulai": 38.808,
+      "selesai": 39.421
+    },
+    {
+      "kata": "Katanya,",
+      "mulai": 39.701,
+      "selesai": 40.341
+    },
+    {
+      "kata": "kita",
+      "mulai": 40.381,
+      "selesai": 40.581
+    },
+    {
+      "kata": "punya",
+      "mulai": 40.661,
+      "selesai": 40.821
+    },
+    {
+      "kata": "sedikit",
+      "mulai": 40.901,
+      "selesai": 41.141
+    },
+    {
+      "kata": "masalah.",
+      "mulai": 41.221,
+      "selesai": 42.021
+    },
+    {
+      "kata": "Keempat",
+      "mulai": 42.241,
+      "selesai": 42.561
+    },
+    {
+      "kata": "mesin",
+      "mulai": 42.681,
+      "selesai": 42.881
+    },
+    {
+      "kata": "mati.",
+      "mulai": 43.041,
+      "selesai": 43.521
+    },
+    {
+      "kata": "Pesawat",
+      "mulai": 44.041,
+      "selesai": 44.441
+    },
+    {
+      "kata": "raksasa",
+      "mulai": 44.481,
+      "selesai": 44.841
+    },
+    {
+      "kata": "itu",
+      "mulai": 44.961,
+      "selesai": 45.081
+    },
+    {
+      "kata": "meluncur",
+      "mulai": 45.201,
+      "selesai": 45.721
+    },
+    {
+      "kata": "turun",
+      "mulai": 45.801,
+      "selesai": 46.041
+    },
+    {
+      "kata": "seperti",
+      "mulai": 46.121,
+      "selesai": 46.521
+    },
+    {
+      "kata": "pesawat",
+      "mulai": 46.601,
+      "selesai": 46.921
+    },
+    {
+      "kata": "layang.",
+      "mulai": 47.001,
+      "selesai": 47.641
+    },
+    {
+      "kata": "Padahal",
+      "mulai": 47.941,
+      "selesai": 48.341
+    },
+    {
+      "kata": "gunungnya",
+      "mulai": 48.421,
+      "selesai": 48.741
+    },
+    {
+      "kata": "sekitar",
+      "mulai": 48.821,
+      "selesai": 49.141
+    },
+    {
+      "kata": "seratus",
+      "mulai": 49.221,
+      "selesai": 49.541
+    },
+    {
+      "kata": "lima",
+      "mulai": 49.621,
+      "selesai": 49.821
+    },
+    {
+      "kata": "puluh",
+      "mulai": 49.861,
+      "selesai": 50.021
+    },
+    {
+      "kata": "kilometer",
+      "mulai": 50.101,
+      "selesai": 50.661
+    },
+    {
+      "kata": "jauhnya.",
+      "mulai": 50.741,
+      "selesai": 51.541
+    },
+    {
+      "kata": "Masalahnya,",
+      "mulai": 52.161,
+      "selesai": 52.961
+    },
+    {
+      "kata": "awan",
+      "mulai": 53.081,
+      "selesai": 53.201
+    },
+    {
+      "kata": "abu",
+      "mulai": 53.281,
+      "selesai": 53.481
+    },
+    {
+      "kata": "itu",
+      "mulai": 53.521,
+      "selesai": 53.681
+    },
+    {
+      "kata": "tak",
+      "mulai": 53.761,
+      "selesai": 53.841
+    },
+    {
+      "kata": "terlihat,",
+      "mulai": 53.921,
+      "selesai": 54.641
+    },
+    {
+      "kata": "bahkan",
+      "mulai": 54.761,
+      "selesai": 55.041
+    },
+    {
+      "kata": "oleh",
+      "mulai": 55.121,
+      "selesai": 55.281
+    },
+    {
+      "kata": "radar",
+      "mulai": 55.361,
+      "selesai": 55.521
+    },
+    {
+      "kata": "pesawat.",
+      "mulai": 55.601,
+      "selesai": 56.321
+    },
+    {
+      "kata": "Dan",
+      "mulai": 56.631,
+      "selesai": 56.711
+    },
+    {
+      "kata": "abu",
+      "mulai": 56.791,
+      "selesai": 56.951
+    },
+    {
+      "kata": "gunung",
+      "mulai": 57.031,
+      "selesai": 57.431
+    },
+    {
+      "kata": "sebenarnya",
+      "mulai": 57.511,
+      "selesai": 58.071
+    },
+    {
+      "kata": "serpihan",
+      "mulai": 58.191,
+      "selesai": 58.631
+    },
+    {
+      "kata": "kaca.",
+      "mulai": 58.711,
+      "selesai": 59.191
+    },
+    {
+      "kata": "Mesin",
+      "mulai": 59.771,
+      "selesai": 60.091
+    },
+    {
+      "kata": "jet",
+      "mulai": 60.211,
+      "selesai": 60.331
+    },
+    {
+      "kata": "lebih",
+      "mulai": 60.371,
+      "selesai": 60.651
+    },
+    {
+      "kata": "panas",
+      "mulai": 60.771,
+      "selesai": 61.051
+    },
+    {
+      "kata": "dari",
+      "mulai": 61.104,
+      "selesai": 61.211
+    },
+    {
+      "kata": "titik",
+      "mulai": 61.291,
+      "selesai": 61.451
+    },
+    {
+      "kata": "leleh",
+      "mulai": 61.531,
+      "selesai": 61.691
+    },
+    {
+      "kata": "kaca.",
+      "mulai": 61.771,
+      "selesai": 62.171
+    },
+    {
+      "kata": "Jadi",
+      "mulai": 62.681,
+      "selesai": 63.001
+    },
+    {
+      "kata": "di",
+      "mulai": 63.041,
+      "selesai": 63.081
+    },
+    {
+      "kata": "dalam",
+      "mulai": 63.161,
+      "selesai": 63.321
+    },
+    {
+      "kata": "mesin,",
+      "mulai": 63.441,
+      "selesai": 63.881
+    },
+    {
+      "kata": "abu",
+      "mulai": 63.961,
+      "selesai": 64.121
+    },
+    {
+      "kata": "itu",
+      "mulai": 64.201,
+      "selesai": 64.361
+    },
+    {
+      "kata": "meleleh,",
+      "mulai": 64.441,
+      "selesai": 65.161
+    },
+    {
+      "kata": "lalu",
+      "mulai": 65.201,
+      "selesai": 65.401
+    },
+    {
+      "kata": "menempel",
+      "mulai": 65.481,
+      "selesai": 65.961
+    },
+    {
+      "kata": "dan",
+      "mulai": 66.041,
+      "selesai": 66.121
+    },
+    {
+      "kata": "menyumbat.",
+      "mulai": 66.201,
+      "selesai": 66.841
+    },
+    {
+      "kata": "Mesinnya",
+      "mulai": 67.241,
+      "selesai": 67.721
+    },
+    {
+      "kata": "baru",
+      "mulai": 67.801,
+      "selesai": 67.881
+    },
+    {
+      "kata": "hidup",
+      "mulai": 67.961,
+      "selesai": 68.121
+    },
+    {
+      "kata": "lagi",
+      "mulai": 68.201,
+      "selesai": 68.521
+    },
+    {
+      "kata": "karena",
+      "mulai": 68.681,
+      "selesai": 68.921
+    },
+    {
+      "kata": "pesawat",
+      "mulai": 69.041,
+      "selesai": 69.401
+    },
+    {
+      "kata": "yang",
+      "mulai": 69.481,
+      "selesai": 69.561
+    },
+    {
+      "kata": "terus",
+      "mulai": 69.641,
+      "selesai": 69.801
+    },
+    {
+      "kata": "turun",
+      "mulai": 69.881,
+      "selesai": 70.201
+    },
+    {
+      "kata": "akhirnya",
+      "mulai": 70.281,
+      "selesai": 70.681
+    },
+    {
+      "kata": "keluar",
+      "mulai": 70.761,
+      "selesai": 71.241
+    },
+    {
+      "kata": "dari",
+      "mulai": 71.321,
+      "selesai": 71.481
+    },
+    {
+      "kata": "awan",
+      "mulai": 71.601,
+      "selesai": 71.721
+    },
+    {
+      "kata": "abu.",
+      "mulai": 71.801,
+      "selesai": 72.121
+    },
+    {
+      "kata": "Pesawatnya",
+      "mulai": 72.631,
+      "selesai": 73.191
+    },
+    {
+      "kata": "selamat",
+      "mulai": 73.271,
+      "selesai": 73.671
+    },
+    {
+      "kata": "mendarat",
+      "mulai": 73.711,
+      "selesai": 74.071
+    },
+    {
+      "kata": "di",
+      "mulai": 74.111,
+      "selesai": 74.151
+    },
+    {
+      "kata": "Jakarta.",
+      "mulai": 74.231,
+      "selesai": 74.711
+    },
+    {
+      "kata": "Tiga",
+      "mulai": 75.111,
+      "selesai": 75.271
+    },
+    {
+      "kata": "minggu",
+      "mulai": 75.351,
+      "selesai": 75.551
+    },
+    {
+      "kata": "kemudian,",
+      "mulai": 75.591,
+      "selesai": 76.231
+    },
+    {
+      "kata": "pesawat",
+      "mulai": 76.311,
+      "selesai": 76.631
+    },
+    {
+      "kata": "Singapor",
+      "mulai": 76.711,
+      "selesai": 77.031
+    },
+    {
+      "kata": "Erlains",
+      "mulai": 77.111,
+      "selesai": 77.511
+    },
+    {
+      "kata": "kena",
+      "mulai": 77.591,
+      "selesai": 77.831
+    },
+    {
+      "kata": "juga.",
+      "mulai": 77.911,
+      "selesai": 78.431
+    },
+    {
+      "kata": "Dua",
+      "mulai": 78.911,
+      "selesai": 79.151
+    },
+    {
+      "kata": "mesinnya",
+      "mulai": 79.231,
+      "selesai": 79.551
+    },
+    {
+      "kata": "mati.",
+      "mulai": 79.671,
+      "selesai": 79.951
+    },
+    {
+      "kata": "Sejak",
+      "mulai": 80.471,
+      "selesai": 80.791
+    },
+    {
+      "kata": "itu",
+      "mulai": 80.911,
+      "selesai": 81.031
+    },
+    {
+      "kata": "dunia",
+      "mulai": 81.111,
+      "selesai": 81.431
+    },
+    {
+      "kata": "tahu,",
+      "mulai": 81.511,
+      "selesai": 82.071
+    },
+    {
+      "kata": "abu",
+      "mulai": 82.191,
+      "selesai": 82.471
+    },
+    {
+      "kata": "bisa",
+      "mulai": 82.524,
+      "selesai": 82.631
+    },
+    {
+      "kata": "menyebabkan",
+      "mulai": 82.711,
+      "selesai": 83.271
+    },
+    {
+      "kata": "kecelakaan",
+      "mulai": 83.351,
+      "selesai": 83.751
+    },
+    {
+      "kata": "besar.",
+      "mulai": 83.831,
+      "selesai": 84.311
+    },
+    {
+      "kata": "Karena",
+      "mulai": 84.631,
+      "selesai": 84.871
+    },
+    {
+      "kata": "itu,",
+      "mulai": 84.951,
+      "selesai": 85.431
+    },
+    {
+      "kata": "badan",
+      "mulai": 85.511,
+      "selesai": 85.671
+    },
+    {
+      "kata": "penerbangan",
+      "mulai": 85.751,
+      "selesai": 86.151
+    },
+    {
+      "kata": "dunia",
+      "mulai": 86.231,
+      "selesai": 86.551
+    },
+    {
+      "kata": "membuat",
+      "mulai": 86.631,
+      "selesai": 86.951
+    },
+    {
+      "kata": "aturan",
+      "mulai": 87.071,
+      "selesai": 87.271
+    },
+    {
+      "kata": "baru",
+      "mulai": 87.431,
+      "selesai": 87.671
+    },
+    {
+      "kata": "tahun",
+      "mulai": 87.751,
+      "selesai": 87.991
+    },
+    {
+      "kata": "sembilan",
+      "mulai": 88.071,
+      "selesai": 88.311
+    },
+    {
+      "kata": "belas",
+      "mulai": 88.351,
+      "selesai": 88.471
+    },
+    {
+      "kata": "delapan",
+      "mulai": 88.551,
+      "selesai": 88.791
+    },
+    {
+      "kata": "puluh",
+      "mulai": 88.871,
+      "selesai": 88.991
+    },
+    {
+      "kata": "tujuh.",
+      "mulai": 89.031,
+      "selesai": 89.591
+    },
+    {
+      "kata": "Letusan",
+      "mulai": 89.931,
+      "selesai": 90.411
+    },
+    {
+      "kata": "harus",
+      "mulai": 90.491,
+      "selesai": 90.731
+    },
+    {
+      "kata": "dilaporkan,",
+      "mulai": 90.811,
+      "selesai": 91.691
+    },
+    {
+      "kata": "pilot",
+      "mulai": 91.771,
+      "selesai": 92.011
+    },
+    {
+      "kata": "diperingatkan,",
+      "mulai": 92.091,
+      "selesai": 92.971
+    },
+    {
+      "kata": "dan",
+      "mulai": 93.051,
+      "selesai": 93.131
+    },
+    {
+      "kata": "jalur",
+      "mulai": 93.211,
+      "selesai": 93.451
+    },
+    {
+      "kata": "udara",
+      "mulai": 93.531,
+      "selesai": 93.771
+    },
+    {
+      "kata": "yang",
+      "mulai": 93.851,
+      "selesai": 93.931
+    },
+    {
+      "kata": "kena",
+      "mulai": 93.971,
+      "selesai": 94.091
+    },
+    {
+      "kata": "abu",
+      "mulai": 94.171,
+      "selesai": 94.411
+    },
+    {
+      "kata": "ditutup.",
+      "mulai": 94.571,
+      "selesai": 95.451
+    },
+    {
+      "kata": "Makanya",
+      "mulai": 95.504,
+      "selesai": 95.851
+    },
+    {
+      "kata": "sekarang,",
+      "mulai": 95.891,
+      "selesai": 96.411
+    },
+    {
+      "kata": "setiap",
+      "mulai": 96.531,
+      "selesai": 96.811
+    },
+    {
+      "kata": "kali",
+      "mulai": 96.851,
+      "selesai": 97.051
+    },
+    {
+      "kata": "gunung",
+      "mulai": 97.131,
+      "selesai": 97.291
+    },
+    {
+      "kata": "di",
+      "mulai": 97.371,
+      "selesai": 97.411
+    },
+    {
+      "kata": "Indonesia",
+      "mulai": 97.451,
+      "selesai": 97.851
+    },
+    {
+      "kata": "meletus,",
+      "mulai": 97.891,
+      "selesai": 98.571
+    },
+    {
+      "kata": "pe",
+      "mulai": 98.651,
+      "selesai": 98.731
+    },
+    {
+      "kata": "ve",
+      "mulai": 98.811,
+      "selesai": 98.891
+    },
+    {
+      "kata": "em",
+      "mulai": 98.971,
+      "selesai": 99.051
+    },
+    {
+      "kata": "be",
+      "mulai": 99.131,
+      "selesai": 99.211
+    },
+    {
+      "kata": "ge",
+      "mulai": 99.291,
+      "selesai": 99.371
+    },
+    {
+      "kata": "mengirim",
+      "mulai": 99.411,
+      "selesai": 99.851
+    },
+    {
+      "kata": "peringatan",
+      "mulai": 99.971,
+      "selesai": 100.331
+    },
+    {
+      "kata": "untuk",
+      "mulai": 100.491,
+      "selesai": 100.731
+    },
+    {
+      "kata": "penerbangan.",
+      "mulai": 100.811,
+      "selesai": 101.611
+    },
+    {
+      "kata": "Pusat",
+      "mulai": 101.851,
+      "selesai": 102.051
+    },
+    {
+      "kata": "pengawas",
+      "mulai": 102.131,
+      "selesai": 102.451
+    },
+    {
+      "kata": "abu",
+      "mulai": 102.531,
+      "selesai": 102.771
+    },
+    {
+      "kata": "di",
+      "mulai": 102.851,
+      "selesai": 102.931
+    },
+    {
+      "kata": "Darwin,",
+      "mulai": 103.051,
+      "selesai": 103.518
+    },
+    {
+      "kata": "Australia,",
+      "mulai": 103.704,
+      "selesai": 104.051
+    },
+    {
+      "kata": "menghitung",
+      "mulai": 104.091,
+      "selesai": 104.611
+    },
+    {
+      "kata": "ke",
+      "mulai": 104.691,
+      "selesai": 104.771
+    },
+    {
+      "kata": "mana",
+      "mulai": 104.851,
+      "selesai": 105.091
+    },
+    {
+      "kata": "abunya",
+      "mulai": 105.171,
+      "selesai": 105.491
+    },
+    {
+      "kata": "terbang.",
+      "mulai": 105.571,
+      "selesai": 106.131
+    },
+    {
+      "kata": "Lalu",
+      "mulai": 106.411,
+      "selesai": 106.611
+    },
+    {
+      "kata": "Kemenhub",
+      "mulai": 106.651,
+      "selesai": 107.011
+    },
+    {
+      "kata": "memutuskan,",
+      "mulai": 107.091,
+      "selesai": 107.891
+    },
+    {
+      "kata": "bandara",
+      "mulai": 107.971,
+      "selesai": 108.291
+    },
+    {
+      "kata": "mana",
+      "mulai": 108.371,
+      "selesai": 108.611
+    },
+    {
+      "kata": "yang",
+      "mulai": 108.691,
+      "selesai": 108.771
+    },
+    {
+      "kata": "ditutup.",
+      "mulai": 108.851,
+      "selesai": 109.491
+    },
+    {
+      "kata": "Jadi",
+      "mulai": 109.591,
+      "selesai": 109.751
+    },
+    {
+      "kata": "bandara",
+      "mulai": 109.871,
+      "selesai": 110.151
+    },
+    {
+      "kata": "ditutup",
+      "mulai": 110.231,
+      "selesai": 110.711
+    },
+    {
+      "kata": "bukan",
+      "mulai": 110.791,
+      "selesai": 111.111
+    },
+    {
+      "kata": "karena",
+      "mulai": 111.191,
+      "selesai": 111.431
+    },
+    {
+      "kata": "gunungnya",
+      "mulai": 111.511,
+      "selesai": 111.831
+    },
+    {
+      "kata": "dekat.",
+      "mulai": 111.911,
+      "selesai": 112.471
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 112.834,
+      "selesai": 113.101
+    },
+    {
+      "kata": "karena",
+      "mulai": 113.261,
+      "selesai": 113.501
+    },
+    {
+      "kata": "abunya",
+      "mulai": 113.621,
+      "selesai": 113.981
+    },
+    {
+      "kata": "bisa",
+      "mulai": 114.021,
+      "selesai": 114.221
+    },
+    {
+      "kata": "terbang",
+      "mulai": 114.301,
+      "selesai": 114.621
+    },
+    {
+      "kata": "jauh,",
+      "mulai": 114.661,
+      "selesai": 115.261
+    },
+    {
+      "kata": "tak",
+      "mulai": 115.301,
+      "selesai": 115.421
+    },
+    {
+      "kata": "terlihat",
+      "mulai": 115.501,
+      "selesai": 115.901
+    },
+    {
+      "kata": "radar,",
+      "mulai": 116.021,
+      "selesai": 116.461
+    },
+    {
+      "kata": "dan",
+      "mulai": 116.541,
+      "selesai": 116.621
+    },
+    {
+      "kata": "meleleh",
+      "mulai": 116.701,
+      "selesai": 117.181
+    },
+    {
+      "kata": "di",
+      "mulai": 117.221,
+      "selesai": 117.261
+    },
+    {
+      "kata": "dalam",
+      "mulai": 117.341,
+      "selesai": 117.501
+    },
+    {
+      "kata": "mesin.",
+      "mulai": 117.581,
+      "selesai": 118.221
+    }
+  ]
+}

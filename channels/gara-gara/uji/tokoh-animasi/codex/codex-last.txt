@@ -1,0 +1,3 @@
+Tersimpan: [depan.png](depan.png), [samping.png](samping.png), [tangan.png](tangan.png), [wajah.png](wajah.png), dan [prompts.md](prompts.md).
+
+Hasil generator masih **1672 × 941 px**, dengan hijau belum persis #00ff00. Finishing warna, ukuran, skala, dan jarak bagian menunggu jawaban Anda pada pertanyaan tadi karena aturan tool imagegen memerlukan izin eksplisit untuk penyuntingan lokal.

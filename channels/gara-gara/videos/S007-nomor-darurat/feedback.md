@@ -1,0 +1,13 @@
+# Feedback & temuan — Kenapa nomor darurat cuma tiga angka?
+
+Catat setiap permintaan revisi/temuan. Kolom "Dinaikkan ke" diisi bila aturan berlaku untuk video berikutnya
+(guidelines/… · channels/<pilar>/… · channels/<pilar>/<channel>/… · hanya video ini).
+
+| Tanggal | Dari | Permintaan / temuan | Tindakan | Dinaikkan ke |
+|---|---|---|---|---|
+| 2026-11-19 | pemilik | Hook "…padahal nomor lain belasan?" membingungkan: "orang lain akan bingung maksud nomor lain belasan" | Hook jadi "Kenapa nomor darurat cuma tiga angka, padahal nomor HP-mu belasan angka?" | channels/gara-gara/series/shorts.md (pembanding di hook harus konkret) |
+| 2026-11-19 | pemilik | "mengangkat telepon" lebih terdengar seperti menerima telepon | Beat 3 jadi "Tetangga di seberang jalan langsung menelepon minta tolong." | hanya video ini (pilih kata kerja yang tak bermakna ganda) |
+| 2026-11-19 | pemilik | "…datang karena ada yang menekan alarm…, sebelum operatornya sempat menjawab" ambigu: anak kalimat "sebelum operatornya menjawab" terpisah dari teleponnya oleh kejadian pemadam | Diurutkan ulang: "Teleponnya belum juga dijawab, saat mobil pemadam akhirnya datang. Ternyata, ada yang sudah menekan alarm kebakaran di pinggir jalan." Visual ikut: pemadam datang → sorot balik alarm | channels/gara-gara/gaya-tutur.md (keterangan waktu menempel ke kejadian yang diterangkannya) |
+| 2026-11-19 | pemilik | "Lima perempuan di rumah itu tewas." → "tewas kenapa?" (penonton butuh sebabnya) | Klaim 24 ditambahkan (terjebak di lantai atas, penyelamatan terhambat asap & api); narasi: "Lima perempuan terjebak di lantai atas. Mereka tewas sebelum sempat diselamatkan." Cara tewas tidak dirinci (versi terbakar vs sesak asap berbeda) | channels/gara-gara/series/shorts.md (korban disebut bersama keadaannya) |
+| 2026-11-19 | pemilik | "Kabel telepon yang saling bersentuhan… bisa \"memutar\" angka satu sendiri" terlalu teknis | Diganti: "Karena angka satu terlalu gampang terpanggil tanpa sengaja. Kabel telepon yang bergoyang tertiup angin saja bisa membuat telepon seolah menekan satu-satu-satu sendiri." | hanya video ini (prinsip pembanding akrab sudah ada di shorts.md) |
+| 2026-11-19 | pemilik | Versi "kabel bergoyang… seolah menekan satu-satu-satu" masih membingungkan ("ha maksudnya") | Dijelaskan lewat bunyi klik (pilihan A): "Di telepon zaman itu, angka satu dikirim sebagai satu bunyi klik di kabel. Masalahnya, kabel yang bersenggolan tertiup angin juga bisa bikin klik yang sama. Kalau nomornya satu-satu-satu, angin saja bisa menelepon nomor darurat." | channels/gara-gara/series/shorts.md (mekanisme teknis = satu benda/bunyi yang bisa dibayangkan) |

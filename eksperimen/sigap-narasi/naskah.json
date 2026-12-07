@@ -1,0 +1,79 @@
+{
+  "suara": {
+    "nama": "Finn",
+    "voice_id": "zmTMXWr9TzPTCLvo0Uqr",
+    "model": "eleven_v4",
+    "stability": 0.5,
+    "similarity": 0.75,
+    "speed": 1.0,
+    "seed": 2026
+  },
+  "adegan": [
+    {
+      "no": "01",
+      "judul": "Pembuka dan latar belakang masalah",
+      "nada": "[serious, measured]",
+      "teks": "Dalam setiap tender, panitia pengadaan harus menilai dokumen penawaran yang sangat tebal. Untuk satu peserta saja, dokumennya bisa lebih dari dua ribu halaman... dan sebagian berupa hasil pindaian. Bukti untuk setiap butir kriteria dicari secara manual, halaman demi halaman. Perhitungan Ha-E-A dan pemeriksaan harga timpang dikerjakan di lembar kerja terpisah. Berita Acara pun disusun ulang dari awal. Akibatnya, evaluasi memakan waktu... dan dasar setiap keputusan sulit ditelusuri kembali. [warm, confident] Karena itu, Tim Calon Komisaris mengembangkan SIGAP. Sistem Informasi Gabungan Automasi Pengadaan. SIGAP membantu panitia mengevaluasi penawaran, berbasis bukti. Di video ini, kita lihat alurnya pada sebuah tender demo, dengan peserta fiktif."
+    },
+    {
+      "no": "02",
+      "judul": "Ruang kerja tender",
+      "nada": "[clear, informative]",
+      "teks": "Setiap tender punya ruang kerjanya sendiri. Di dalamnya, langkah evaluasi tersusun berurutan, mengikuti urutan kerja panitia. Jadi, panitia selalu tahu, langkah mana yang sedang dikerjakan."
+    },
+    {
+      "no": "03",
+      "judul": "Kriteria Evaluasi",
+      "nada": "[clear, informative]",
+      "teks": "Langkah pertama: Kriteria Evaluasi. SIGAP membaca butir kriteria langsung dari form evaluasi tiap kategori, lengkap dengan rujukan dokumennya. Sebelum dipakai untuk menilai, kriteria ini diperiksa dan disahkan dulu oleh panitia."
+    },
+    {
+      "no": "04",
+      "judul": "Dokumen penawaran",
+      "nada": "[clear, informative]",
+      "teks": "Berikutnya, dokumen penawaran. Dokumen diunggah per folder peserta. SIGAP membaca setiap halamannya, termasuk hasil pindaian, lalu mengindeksnya. Hasilnya, bukti bisa dicari berdasarkan makna... bukan hanya kata kunci."
+    },
+    {
+      "no": "05",
+      "judul": "Temuan A-I dan kutipan",
+      "nada": "[engaged, clear]",
+      "teks": "Sekarang, kita masuk ke ruang penilaian. Untuk setiap butir kriteria, A-I mengusulkan temuan, lengkap dengan kutipan dan nomor halamannya. Klik kutipannya, dan dokumen langsung terbuka tepat di halaman sumber, dengan bagian yang dikutip sudah disorot."
+    },
+    {
+      "no": "06",
+      "judul": "Keputusan evaluator dan klarifikasi",
+      "nada": "[firm, reassuring]",
+      "teks": "Tapi, nilai tetap ditentukan oleh evaluator... bukan oleh A-I. Kalau ada yang kurang jelas, evaluator dapat mengajukan klarifikasi kepada peserta. Jawabannya pun ikut diperiksa, saat penilaian diperbarui."
+    },
+    {
+      "no": "07",
+      "judul": "Matriks evaluasi",
+      "nada": "[clear, informative]",
+      "teks": "Seluruh penilaian terpantau di satu tempat: matriks evaluasi. Di sini, panitia bisa melihat butir mana yang sudah final, dan mana yang masih perlu ditinjau, untuk semua peserta sekaligus."
+    },
+    {
+      "no": "08",
+      "judul": "Komersial",
+      "nada": "[confident, precise]",
+      "teks": "Lalu, langkah Komersial. Di sini, penawaran peserta yang lulus dibandingkan lewat Ha-E-A, untuk menentukan calon pemenang. Setelah itu, harga satuannya diperiksa terhadap O-E, untuk menemukan harga timpang. Semua perhitungan ini dilakukan oleh kode program... bukan oleh A-I."
+    },
+    {
+      "no": "09",
+      "judul": "Hasil evaluasi",
+      "nada": "[clear, informative]",
+      "teks": "Hasil evaluasi merangkum nilai setiap peserta per kategori, beserta peringkatnya. Lalu, hasil ini disimpan sebagai versi tetap."
+    },
+    {
+      "no": "10",
+      "judul": "Dokumen keluaran",
+      "nada": "[clear, informative]",
+      "teks": "Terakhir, langkah Dokumen Keluaran. Panitia mengunggah template Berita Acara, lalu SIGAP menyusun drafnya, lengkap dengan data tender, form evaluasi, dan data pelaksanaan. Isian yang belum tersedia ditandai, untuk dilengkapi panitia. Setelah itu, barulah draf difinalkan menjadi Pe-De-Ef."
+    },
+    {
+      "no": "11",
+      "judul": "Penutup dan hasil uji",
+      "nada": "[confident, engaged]",
+      "teks": "Lalu, seberapa jauh SIGAP bisa diandalkan? Sebagai uji awal, kami mencobanya pada satu tender sungguhan, dengan dua peserta. Lebih dari tujuh ribu halaman penawaran... semuanya berhasil dibaca. Pada hampir sembilan puluh tujuh persen poin penilaian, SIGAP menemukan halaman bukti yang sama dengan yang dipakai panitia. Nilai dan peringkat akhirnya pun sama dengan hasil kerja panitia. [honest, calm] Tentu, ini baru satu tender. Dan penilaian aspek Ha-Es-Es-E oleh A-I masih perlu kami perbaiki. Karena itu, langkah berikutnya adalah menguji SIGAP di lebih banyak tender, bersama para pengguna di Fungsi Procurement. [warm, confident, slightly slower] Dengan SIGAP... A-I mengusulkan. Manusia memutuskan. Dan setiap keputusan, punya bukti yang bisa ditelusuri. Tim Calon Komisaris. Pertamina Camp, dua ribu dua puluh enam. Terima kasih."
+    }
+  ]
+}

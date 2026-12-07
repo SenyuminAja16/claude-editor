@@ -1,0 +1,296 @@
+{
+  "fps": 30,
+  "durasi": 142.2,
+  "shots": [
+    {
+      "id": "1a",
+      "set": "A",
+      "mulai": 0.0,
+      "selesai": 3.4,
+      "tempat": "A-tribun-sore"
+    },
+    {
+      "id": "1b",
+      "set": "C",
+      "mulai": 3.4,
+      "selesai": 5.2,
+      "tempat": "C-teras-1989",
+      "transisi": {
+        "jenis": "larut",
+        "dtk": 0.27
+      }
+    },
+    {
+      "id": "2a",
+      "set": "N",
+      "mulai": 5.2,
+      "selesai": 9.8
+    },
+    {
+      "id": "2b",
+      "set": "B",
+      "mulai": 9.8,
+      "selesai": 13.0,
+      "tempat": "B-udara"
+    },
+    {
+      "id": "3a",
+      "set": "B",
+      "mulai": 13.0,
+      "selesai": 15.8,
+      "tempat": "B-jalan"
+    },
+    {
+      "id": "3b",
+      "set": "C",
+      "mulai": 15.8,
+      "selesai": 19.1,
+      "tempat": "C-teras-1989"
+    },
+    {
+      "id": "3c",
+      "set": "C",
+      "mulai": 19.1,
+      "selesai": 22.6,
+      "tempat": "C-atas-kandang"
+    },
+    {
+      "id": "3d",
+      "set": "B",
+      "mulai": 22.6,
+      "selesai": 26.2,
+      "tempat": "B-pintu-putar"
+    },
+    {
+      "id": "3e",
+      "set": "B",
+      "mulai": 26.2,
+      "selesai": 29.9,
+      "tempat": "B-gerbang-C"
+    },
+    {
+      "id": "3f",
+      "set": "C",
+      "mulai": 29.9,
+      "selesai": 32.9,
+      "tempat": "C-terowongan"
+    },
+    {
+      "id": "3g",
+      "set": "F",
+      "mulai": 32.9,
+      "selesai": 37.3,
+      "tempat": "F-atas"
+    },
+    {
+      "id": "3h",
+      "set": "C",
+      "mulai": 37.3,
+      "selesai": 39.5,
+      "tempat": "C-pagar"
+    },
+    {
+      "id": "3i",
+      "set": "C",
+      "mulai": 39.5,
+      "selesai": 43.1,
+      "tempat": "C-pagar"
+    },
+    {
+      "id": "3j",
+      "set": "C",
+      "mulai": 43.1,
+      "selesai": 46.6,
+      "tempat": "C-lapangan-sesudah"
+    },
+    {
+      "id": "4a",
+      "set": "D",
+      "mulai": 46.6,
+      "selesai": 49.6,
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 0.8
+      }
+    },
+    {
+      "id": "4b",
+      "set": "E",
+      "mulai": 49.6,
+      "selesai": 54.8,
+      "tempat": "E-sidang"
+    },
+    {
+      "id": "4c",
+      "set": "E",
+      "mulai": 54.8,
+      "selesai": 57.3,
+      "tempat": "E-luar-gedung"
+    },
+    {
+      "id": "4d",
+      "set": "F",
+      "mulai": 57.3,
+      "selesai": 60.3,
+      "tempat": "F-atas"
+    },
+    {
+      "id": "4e",
+      "set": "F",
+      "mulai": 60.3,
+      "selesai": 62.5,
+      "tempat": "F-atas"
+    },
+    {
+      "id": "5a",
+      "set": "G",
+      "mulai": 62.5,
+      "selesai": 67.9,
+      "tempat": "G-meja",
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 0.5
+      }
+    },
+    {
+      "id": "5b",
+      "set": "G",
+      "mulai": 67.9,
+      "selesai": 71.9,
+      "tempat": "G-halaman"
+    },
+    {
+      "id": "5c",
+      "set": "F",
+      "mulai": 71.9,
+      "selesai": 74.7,
+      "tempat": "F-samping"
+    },
+    {
+      "id": "5d",
+      "set": "F",
+      "mulai": 74.7,
+      "selesai": 77.7,
+      "tempat": "F-samping"
+    },
+    {
+      "id": "5e",
+      "set": "A",
+      "mulai": 77.7,
+      "selesai": 80.8,
+      "tempat": "A-pintu-putar"
+    },
+    {
+      "id": "5f",
+      "set": "H",
+      "mulai": 80.8,
+      "selesai": 84.4,
+      "tempat": "H-parlemen-1990"
+    },
+    {
+      "id": "5g",
+      "set": "H",
+      "mulai": 84.4,
+      "selesai": 89.7,
+      "tempat": "H-bongkar-teras"
+    },
+    {
+      "id": "6a",
+      "set": "A",
+      "mulai": 89.7,
+      "selesai": 94.5,
+      "tempat": "A-2022-berpagar",
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 0.5
+      }
+    },
+    {
+      "id": "6b",
+      "set": "A",
+      "mulai": 94.5,
+      "selesai": 98.1,
+      "tempat": "A-2022-berpagar"
+    },
+    {
+      "id": "6c",
+      "set": "A",
+      "mulai": 98.1,
+      "selesai": 100.2,
+      "tempat": "A-2022-berpagar"
+    },
+    {
+      "id": "7a",
+      "set": "J",
+      "mulai": 100.2,
+      "selesai": 103.2,
+      "tempat": "J-teras-beton",
+      "transisi": {
+        "jenis": "gelap",
+        "dtk": 0.5
+      }
+    },
+    {
+      "id": "7b",
+      "set": "J",
+      "mulai": 103.2,
+      "selesai": 105.3,
+      "tempat": "J-tribun-campuran"
+    },
+    {
+      "id": "7c",
+      "set": "K",
+      "mulai": 105.3,
+      "selesai": 109.6,
+      "tempat": "K-udara"
+    },
+    {
+      "id": "7d",
+      "set": "K",
+      "mulai": 109.6,
+      "selesai": 115.6,
+      "tempat": "K-tribun"
+    },
+    {
+      "id": "7e",
+      "set": "L",
+      "mulai": 115.6,
+      "selesai": 119.5
+    },
+    {
+      "id": "7f",
+      "set": "M",
+      "mulai": 119.5,
+      "selesai": 124.9,
+      "tempat": "M-fasad"
+    },
+    {
+      "id": "7g",
+      "set": "M",
+      "mulai": 124.9,
+      "selesai": 128.0,
+      "tempat": "M-tribun"
+    },
+    {
+      "id": "8a",
+      "set": "A",
+      "mulai": 128.0,
+      "selesai": 131.1,
+      "tempat": "A-tribun-sore"
+    },
+    {
+      "id": "8b",
+      "set": "A",
+      "mulai": 131.1,
+      "selesai": 134.4,
+      "tempat": "A-tribun-sore"
+    },
+    {
+      "id": "8c",
+      "set": "A",
+      "mulai": 134.4,
+      "selesai": 142.2,
+      "tempat": "A-tribun-sore"
+    }
+  ]
+}

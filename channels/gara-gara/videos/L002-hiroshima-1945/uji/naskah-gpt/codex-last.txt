@@ -1,0 +1,3 @@
+Selesai: [naskah-dongeng.md](naskah-dongeng.md).
+
+Berisi 2.294 kata narasi dengan 24 bagian, rujukan klaim tiap adegan, dan tabel ucapan TTS yang disalin utuh. File lain tidak diubah.

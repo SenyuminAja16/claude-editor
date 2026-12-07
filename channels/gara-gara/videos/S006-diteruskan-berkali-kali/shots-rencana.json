@@ -1,0 +1,173 @@
+{
+  "fps": 24,
+  "durasi": 110.8,
+  "shots": [
+    {
+      "id": "1a",
+      "set": "A",
+      "mulai": 0.0,
+      "selesai": 3.0
+    },
+    {
+      "id": "1b",
+      "set": "A",
+      "mulai": 3.0,
+      "selesai": 5.7
+    },
+    {
+      "id": "2a",
+      "set": "C",
+      "mulai": 5.7,
+      "selesai": 8.8,
+      "tempat": "C-globe"
+    },
+    {
+      "id": "2b",
+      "set": "C",
+      "mulai": 8.8,
+      "selesai": 12.5
+    },
+    {
+      "id": "3a",
+      "set": "B",
+      "mulai": 12.5,
+      "selesai": 16.8
+    },
+    {
+      "id": "3b",
+      "set": "B",
+      "mulai": 16.8,
+      "selesai": 19.4
+    },
+    {
+      "id": "3c",
+      "set": "B",
+      "mulai": 19.4,
+      "selesai": 22.9
+    },
+    {
+      "id": "3d",
+      "set": "B",
+      "mulai": 22.9,
+      "selesai": 30.0
+    },
+    {
+      "id": "3e",
+      "set": "B",
+      "mulai": 30.0,
+      "selesai": 31.8,
+      "tempat": "B-sesudah"
+    },
+    {
+      "id": "3f",
+      "set": "C",
+      "mulai": 31.8,
+      "selesai": 36.5
+    },
+    {
+      "id": "4a",
+      "set": "C",
+      "mulai": 36.5,
+      "selesai": 41.4
+    },
+    {
+      "id": "4b",
+      "set": "C",
+      "mulai": 41.4,
+      "selesai": 47.6
+    },
+    {
+      "id": "5a",
+      "set": "C",
+      "mulai": 47.6,
+      "selesai": 51.5
+    },
+    {
+      "id": "5b",
+      "set": "C",
+      "mulai": 51.5,
+      "selesai": 55.7
+    },
+    {
+      "id": "5c",
+      "set": "C",
+      "mulai": 55.7,
+      "selesai": 60.8,
+      "tempat": "C-globe"
+    },
+    {
+      "id": "5d",
+      "set": "C",
+      "mulai": 60.8,
+      "selesai": 65.6
+    },
+    {
+      "id": "5e",
+      "set": "C",
+      "mulai": 65.6,
+      "selesai": 72.2
+    },
+    {
+      "id": "6a",
+      "set": "A",
+      "mulai": 72.2,
+      "selesai": 76.3
+    },
+    {
+      "id": "6b",
+      "set": "A",
+      "mulai": 76.3,
+      "selesai": 79.1
+    },
+    {
+      "id": "6c",
+      "set": "C",
+      "mulai": 79.1,
+      "selesai": 82.0,
+      "tempat": "C-corong"
+    },
+    {
+      "id": "7a",
+      "set": "C",
+      "mulai": 82.0,
+      "selesai": 88.3
+    },
+    {
+      "id": "7b",
+      "set": "C",
+      "mulai": 88.3,
+      "selesai": 91.8,
+      "tempat": "C-globe"
+    },
+    {
+      "id": "7c",
+      "set": "D",
+      "mulai": 91.8,
+      "selesai": 97.1
+    },
+    {
+      "id": "8a",
+      "set": "A",
+      "mulai": 97.1,
+      "selesai": 100.2
+    },
+    {
+      "id": "8b",
+      "set": "A",
+      "mulai": 100.2,
+      "selesai": 106.0
+    },
+    {
+      "id": "8c",
+      "set": "A",
+      "mulai": 106.0,
+      "selesai": 108.8
+    },
+    {
+      "id": "akhir",
+      "set": "A",
+      "mulai": 108.8,
+      "selesai": 110.8
+    }
+  ]
+}

@@ -1,0 +1,1533 @@
+{
+  "suara": "Finn",
+  "model": "eleven_v4",
+  "jeda_dtk": {
+    "paragraf": 0.3,
+    "adegan": 0.4,
+    "bagian": 0.4,
+    "kalimat": 0.6,
+    "catatan_kalimat": "2026-11-16 (pemilik, S004 \"kok jadi makin cepat\"): jeda minimal antar-kalimat 0,6 dtk di dalam beat (sebelumnya tanpa; Finn kadang menyambung kalimat terlalu rapat). Dipasang sesudah TTS dari raw, tanpa kuota."
+  },
+  "durasi": 140.12,
+  "adegan": [
+    {
+      "bagian": "1",
+      "adegan": 1,
+      "visual": "Stadion sepak bola Inggris modern, sore cerah, tribun belakang gawang penuh suporter berkaus merah generik (tanpa logo) duduk di kursi merah bernomor; kamera rendah dari pinggir lapangan menyapu barisan kursi. Saat kata *dulu berdiri*: larut cepat ke tribun yang sama tahun 1980-an, beton bertingkat tanpa kursi, penonton berdiri berdempetan, pagar besi di depan. Teks besar jingga di atas: *kok duduk semua?*",
+      "teks": "Pernah mikir nggak, kenapa penonton Liga Inggris duduk semua, padahal dulu berdiri?",
+      "mulai": 0.076,
+      "selesai": 4.921,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 2,
+      "visual": "Tag **SHEFFIELD · 15 APR 1989**. Peta kecil Inggris, titik Sheffield menyala, turun ke stadion Hillsborough dari udara: tribun tua beratap seng, jalanan sekitar dipenuhi suporter. Kata kunci jingga: *1989*, *Hillsborough*",
+      "teks": "Jawabannya ada di satu sore tahun 1989. Gara-gara tragedi di stadion Hillsborough, Sheffield.",
+      "mulai": 5.201,
+      "selesai": 12.981,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 3,
+      "visual": "(a) Tribun Leppings Lane dari atas lapangan, sebelum kick-off: teras beton berdiri, pagar radial membagi jadi kandang, kandang tengah tampak paling padat. (b) Di luar: antrean suporter berdesakan di depan pintu putar, polisi berkuda, langit sore. (c) Gerbang besi lebar terbuka, arus orang mengalir masuk (dari belakang, tanpa wajah jelas). (d) Mulut terowongan gelap di bawah tribun, kamera dari belakang arus orang yang masuk; label kecil **KANDANG 3 · 4** di ujungnya. (e) Dari lapangan: pagar besi tinggi di depan tribun, kerumunan tertekan ke kawat (jauh, tanpa wajah/tubuh terjepit), pemain berhenti di lapangan. (f) Lapangan kosong sesudahnya, syal merah tergeletak di rumput dekat pagar. [hening satu detik] **Tanpa korban terlihat.** Kata kunci jingga: *kandang-kandang*, *satu terowongan*, *sudah penuh*, *97*",
+      "teks": "Hari itu ada semifinal Piala FA. Tribun di belakang satu gawang adalah tribun berdiri. Tribunnya dibagi pagar besi, jadi seperti kandang-kandang. Menjelang pertandingan, antrean di luar gerbang makin padat. Supaya tidak ada yang terhimpit di luar, sebuah gerbang dibuka. Ribuan orang masuk, lewat satu terowongan. Dan terowongan itu langsung menuju dua kandang di tengah, yang sudah penuh. Yang di depan terdorong ke pagar. Pagar yang dipasang supaya penonton tidak masuk lapangan. Sembilan puluh tujuh suporter tewas terhimpit.",
+      "mulai": 13.061,
+      "selesai": 46.031,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 4,
+      "visual": "(a) Tumpukan koran lama di meja (judul buram, tanpa nama media asli). (b) Tag **PENGADILAN · 2016**: ruang sidang Inggris, juri berdiri, kertas putusan; di luar gedung, keluarga mengangkat syal dan foto (tanpa wajah dikenali). (c) Diagram tribun dari atas: dua kandang tengah memerah penuh, kandang samping masih longgar, terowongan dengan tanda silang yang tak pernah dipasang. Kata kunci jingga: *tidak bersalah*, *melebihi kapasitas*, *tidak ditutup*",
+      "teks": "Bertahun-tahun, suporternya yang disalahkan. Tapi pengadilan ulang tahun 2016 memutuskan, suporter tidak bersalah. Masalahnya ada di tribun itu. Kandangnya diisi melebihi kapasitas. Dan terowongannya tidak ditutup.",
+      "mulai": 46.691,
+      "selesai": 62.431,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 5,
+      "visual": "(a) Tag **LONDON · JAN 1990**: meja kerja hakim, laporan tebal bersampul biru, tangan menandai halaman. (b) Diagram sisi tribun: barisan orang berdiri, satu dorongan dari belakang merambat seperti gelombang sampai ke pagar depan → berganti barisan kursi, dorongan berhenti di satu kursi. (c) Penghitung angka di gerbang berputar pas berhenti di jumlah kursi. (d) Pekerja membongkar teras beton, kursi plastik dipasang baris demi baris, kalender **AGUSTUS 1994**. Kata kunci jingga: *satu orang, satu tempat*, *tidak merambat*, *bisa dihitung*, *kursi semua*",
+      "teks": "Karena itu, hakim Peter Taylor menulis laporan, Januari 1990. Isinya, kursi lebih ampuh daripada langkah apa pun. Kalau duduk, satu orang punya satu tempat. Dorongan dari belakang tidak merambat ke depan. Dan jumlah penonton bisa dihitung dengan pasti. Pemerintah Inggris lalu memaksa klub membuang tribun berdiri. Agustus 1994, stadion-stadion besar Inggris sudah kursi semua.",
+      "mulai": 62.511,
+      "selesai": 89.561,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 6,
+      "visual": "Tag **INGGRIS · 2022**. Tribun modern: barisan kursi dengan pagar besi setinggi pinggang di tiap baris, suporter berdiri bernyanyi, masing-masing di depan kursinya sendiri; kamera samping memperlihatkan pagar per baris. Kata kunci jingga: *malah boleh berdiri*, *kursi berpagar*, *satu orang, satu tempat*",
+      "teks": "Tapi sejak 2022, penonton Liga Inggris malah boleh berdiri lagi. Bedanya, mereka berdiri di barisan kursi berpagar. Tetap satu orang, satu tempat.",
+      "mulai": 89.668,
+      "selesai": 100.141,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 7,
+      "visual": "(a) Tribun stadion lama Indonesia: teras beton bertingkat, suporter berdiri bernyanyi (generik, tanpa logo klub). (b) Tag **JAKARTA · 2018**: GBK, bangku kayu panjang dibongkar, kursi lipat merah-putih dipasang satu per satu; lalu tribun GBK penuh kursi dari atas. (c) Tag **JAKARTA · JIS**: tribun JIS bertingkat curam di bawah atap, barisan kursi rapat. (d) Tag **MALANG · 2025**: Stadion Kanjuruhan sesudah renovasi, siang, tribun berkursi tunggal kosong dan bersih; kamera dari pintu tribun ke lapangan. **Tanpa adegan tragedi 2022, tanpa gas, tanpa aparat; tanpa logo/nama sponsor asli.** Kata kunci jingga: *masih campuran*, *standar FIFA*, *GBK*, *JIS*, *Kanjuruhan*, *seluruh tribunnya menggunakan kursi*",
+      "teks": "Di Indonesia sendiri, stadionnya masih campuran. Ada yang duduk, ada yang berdiri. Tapi stadion-stadion besar mulai dibenahi mengikuti standar FIFA. GBK direnovasi tahun 2018, bangku panjangnya diganti kursi satu per satu. JIS di Jakarta dibangun dengan kursi untuk semua penonton. Dan Stadion Kanjuruhan di Malang dibangun ulang sesudah tragedi tahun 2022. Sekarang, seluruh tribunnya menggunakan kursi.",
+      "mulai": 100.181,
+      "selesai": 127.851,
+      "jeda_sesudah": "adegan"
+    },
+    {
+      "bagian": "1",
+      "adegan": 8,
+      "visual": "Kembali ke stadion Inggris beat 1 (frame yang sama dengan pembuka): kamera rendah menyapu kursi merah bernomor, satu kursi kosong di tengah barisan, lalu tahan. Akhir menyambung ke frame pertama (loop). Kata kunci jingga: *tempatnya sendiri*, *duduk… atau berdiri?*, *kolom komentar*",
+      "teks": "Jadi kursi di stadion bukan soal nyaman. Tapi supaya setiap orang punya tempatnya sendiri. Kamu pernah nonton langsung di stadion? Kamu duduk… atau berdiri? Tulis di kolom komentar.",
+      "mulai": 127.951,
+      "selesai": 140.201,
+      "jeda_sesudah": "bagian"
+    }
+  ],
+  "kata": [
+    {
+      "kata": "Pernah",
+      "mulai": 0.076,
+      "selesai": 0.241
+    },
+    {
+      "kata": "mikir",
+      "mulai": 0.321,
+      "selesai": 0.641
+    },
+    {
+      "kata": "nggak,",
+      "mulai": 0.681,
+      "selesai": 1.121
+    },
+    {
+      "kata": "kenapa",
+      "mulai": 1.241,
+      "selesai": 1.601
+    },
+    {
+      "kata": "penonton",
+      "mulai": 1.681,
+      "selesai": 2.001
+    },
+    {
+      "kata": "Liga",
+      "mulai": 2.041,
+      "selesai": 2.241
+    },
+    {
+      "kata": "Inggris",
+      "mulai": 2.321,
+      "selesai": 2.561
+    },
+    {
+      "kata": "duduk",
+      "mulai": 2.641,
+      "selesai": 2.881
+    },
+    {
+      "kata": "semua,",
+      "mulai": 2.961,
+      "selesai": 3.601
+    },
+    {
+      "kata": "padahal",
+      "mulai": 3.681,
+      "selesai": 3.921
+    },
+    {
+      "kata": "dulu",
+      "mulai": 4.001,
+      "selesai": 4.161
+    },
+    {
+      "kata": "berdiri?",
+      "mulai": 4.241,
+      "selesai": 4.921
+    },
+    {
+      "kata": "Jawabannya",
+      "mulai": 5.201,
+      "selesai": 5.921
+    },
+    {
+      "kata": "ada",
+      "mulai": 6.041,
+      "selesai": 6.161
+    },
+    {
+      "kata": "di",
+      "mulai": 6.241,
+      "selesai": 6.321
+    },
+    {
+      "kata": "satu",
+      "mulai": 6.361,
+      "selesai": 6.561
+    },
+    {
+      "kata": "sore",
+      "mulai": 6.641,
+      "selesai": 6.961
+    },
+    {
+      "kata": "tahun",
+      "mulai": 7.081,
+      "selesai": 7.201
+    },
+    {
+      "kata": "1989.",
+      "mulai": 7.281,
+      "selesai": 9.761
+    },
+    {
+      "kata": "Gara-gara",
+      "mulai": 9.861,
+      "selesai": 10.261
+    },
+    {
+      "kata": "tragedi",
+      "mulai": 10.341,
+      "selesai": 10.701
+    },
+    {
+      "kata": "di",
+      "mulai": 10.741,
+      "selesai": 10.821
+    },
+    {
+      "kata": "stadion",
+      "mulai": 10.941,
+      "selesai": 11.221
+    },
+    {
+      "kata": "Hilsbro",
+      "mulai": 11.301,
+      "selesai": 11.781
+    },
+    {
+      "kata": ",",
+      "mulai": 11.861,
+      "selesai": 11.941
+    },
+    {
+      "kata": "Sheffield.",
+      "mulai": 12.021,
+      "selesai": 12.981
+    },
+    {
+      "kata": "Hari",
+      "mulai": 13.061,
+      "selesai": 13.221
+    },
+    {
+      "kata": "itu",
+      "mulai": 13.301,
+      "selesai": 13.621
+    },
+    {
+      "kata": "ada",
+      "mulai": 13.701,
+      "selesai": 13.781
+    },
+    {
+      "kata": "semifinal",
+      "mulai": 13.861,
+      "selesai": 14.341
+    },
+    {
+      "kata": "Piala",
+      "mulai": 14.501,
+      "selesai": 14.741
+    },
+    {
+      "kata": "FA.",
+      "mulai": 14.821,
+      "selesai": 15.541
+    },
+    {
+      "kata": "Tribun",
+      "mulai": 15.781,
+      "selesai": 16.061
+    },
+    {
+      "kata": "di",
+      "mulai": 16.101,
+      "selesai": 16.141
+    },
+    {
+      "kata": "belakang",
+      "mulai": 16.221,
+      "selesai": 16.461
+    },
+    {
+      "kata": "satu",
+      "mulai": 16.541,
+      "selesai": 16.701
+    },
+    {
+      "kata": "gawang",
+      "mulai": 16.781,
+      "selesai": 17.261
+    },
+    {
+      "kata": "adalah",
+      "mulai": 17.341,
+      "selesai": 17.661
+    },
+    {
+      "kata": "tribun",
+      "mulai": 17.781,
+      "selesai": 17.941
+    },
+    {
+      "kata": "berdiri.",
+      "mulai": 17.981,
+      "selesai": 18.861
+    },
+    {
+      "kata": "Tribunnya",
+      "mulai": 19.051,
+      "selesai": 19.491
+    },
+    {
+      "kata": "dibagi",
+      "mulai": 19.531,
+      "selesai": 19.891
+    },
+    {
+      "kata": "pagar",
+      "mulai": 19.971,
+      "selesai": 20.131
+    },
+    {
+      "kata": "besi,",
+      "mulai": 20.211,
+      "selesai": 20.691
+    },
+    {
+      "kata": "jadi",
+      "mulai": 20.851,
+      "selesai": 21.011
+    },
+    {
+      "kata": "seperti",
+      "mulai": 21.091,
+      "selesai": 21.331
+    },
+    {
+      "kata": "kandang-kandang.",
+      "mulai": 21.384,
+      "selesai": 22.451
+    },
+    {
+      "kata": "Menjelang",
+      "mulai": 22.671,
+      "selesai": 22.991
+    },
+    {
+      "kata": "pertandingan,",
+      "mulai": 23.071,
+      "selesai": 23.791
+    },
+    {
+      "kata": "antrean",
+      "mulai": 23.911,
+      "selesai": 24.191
+    },
+    {
+      "kata": "di",
+      "mulai": 24.271,
+      "selesai": 24.351
+    },
+    {
+      "kata": "luar",
+      "mulai": 24.391,
+      "selesai": 24.511
+    },
+    {
+      "kata": "gerbang",
+      "mulai": 24.591,
+      "selesai": 24.991
+    },
+    {
+      "kata": "makin",
+      "mulai": 25.031,
+      "selesai": 25.391
+    },
+    {
+      "kata": "padat.",
+      "mulai": 25.471,
+      "selesai": 26.111
+    },
+    {
+      "kata": "Supaya",
+      "mulai": 26.381,
+      "selesai": 26.541
+    },
+    {
+      "kata": "tidak",
+      "mulai": 26.621,
+      "selesai": 26.834
+    },
+    {
+      "kata": "ada",
+      "mulai": 26.888,
+      "selesai": 26.941
+    },
+    {
+      "kata": "yang",
+      "mulai": 26.981,
+      "selesai": 27.021
+    },
+    {
+      "kata": "terhimpit",
+      "mulai": 27.101,
+      "selesai": 27.501
+    },
+    {
+      "kata": "di",
+      "mulai": 27.541,
+      "selesai": 27.581
+    },
+    {
+      "kata": "luar,",
+      "mulai": 27.661,
+      "selesai": 28.141
+    },
+    {
+      "kata": "sebuah",
+      "mulai": 28.221,
+      "selesai": 28.461
+    },
+    {
+      "kata": "gerbang",
+      "mulai": 28.541,
+      "selesai": 28.861
+    },
+    {
+      "kata": "dibuka.",
+      "mulai": 28.901,
+      "selesai": 29.661
+    },
+    {
+      "kata": "Ribuan",
+      "mulai": 30.011,
+      "selesai": 30.371
+    },
+    {
+      "kata": "orang",
+      "mulai": 30.451,
+      "selesai": 30.611
+    },
+    {
+      "kata": "masuk,",
+      "mulai": 30.691,
+      "selesai": 31.171
+    },
+    {
+      "kata": "lewat",
+      "mulai": 31.251,
+      "selesai": 31.491
+    },
+    {
+      "kata": "satu",
+      "mulai": 31.571,
+      "selesai": 31.731
+    },
+    {
+      "kata": "terowongan.",
+      "mulai": 31.811,
+      "selesai": 32.611
+    },
+    {
+      "kata": "Dan",
+      "mulai": 32.951,
+      "selesai": 33.031
+    },
+    {
+      "kata": "terowongan",
+      "mulai": 33.111,
+      "selesai": 33.431
+    },
+    {
+      "kata": "itu",
+      "mulai": 33.511,
+      "selesai": 33.911
+    },
+    {
+      "kata": "langsung",
+      "mulai": 33.991,
+      "selesai": 34.311
+    },
+    {
+      "kata": "menuju",
+      "mulai": 34.391,
+      "selesai": 34.711
+    },
+    {
+      "kata": "dua",
+      "mulai": 34.791,
+      "selesai": 34.951
+    },
+    {
+      "kata": "kandang",
+      "mulai": 35.031,
+      "selesai": 35.271
+    },
+    {
+      "kata": "di",
+      "mulai": 35.351,
+      "selesai": 35.431
+    },
+    {
+      "kata": "tengah,",
+      "mulai": 35.484,
+      "selesai": 35.831
+    },
+    {
+      "kata": "yang",
+      "mulai": 35.911,
+      "selesai": 35.991
+    },
+    {
+      "kata": "sudah",
+      "mulai": 36.151,
+      "selesai": 36.391
+    },
+    {
+      "kata": "penuh.",
+      "mulai": 36.471,
+      "selesai": 37.031
+    },
+    {
+      "kata": "Yang",
+      "mulai": 37.331,
+      "selesai": 37.411
+    },
+    {
+      "kata": "di",
+      "mulai": 37.451,
+      "selesai": 37.491
+    },
+    {
+      "kata": "depan",
+      "mulai": 37.571,
+      "selesai": 37.891
+    },
+    {
+      "kata": "terdorong",
+      "mulai": 37.971,
+      "selesai": 38.451
+    },
+    {
+      "kata": "ke",
+      "mulai": 38.531,
+      "selesai": 38.611
+    },
+    {
+      "kata": "pagar.",
+      "mulai": 38.691,
+      "selesai": 39.331
+    },
+    {
+      "kata": "Pagar",
+      "mulai": 39.618,
+      "selesai": 39.831
+    },
+    {
+      "kata": "yang",
+      "mulai": 39.871,
+      "selesai": 39.911
+    },
+    {
+      "kata": "dipasang",
+      "mulai": 39.951,
+      "selesai": 40.471
+    },
+    {
+      "kata": "supaya",
+      "mulai": 40.551,
+      "selesai": 40.871
+    },
+    {
+      "kata": "penonton",
+      "mulai": 40.951,
+      "selesai": 41.351
+    },
+    {
+      "kata": "tidak",
+      "mulai": 41.431,
+      "selesai": 41.671
+    },
+    {
+      "kata": "masuk",
+      "mulai": 41.751,
+      "selesai": 41.911
+    },
+    {
+      "kata": "lapangan.",
+      "mulai": 41.991,
+      "selesai": 42.871
+    },
+    {
+      "kata": "Sembilan",
+      "mulai": 43.111,
+      "selesai": 43.551
+    },
+    {
+      "kata": "puluh",
+      "mulai": 43.631,
+      "selesai": 43.791
+    },
+    {
+      "kata": "tujuh",
+      "mulai": 43.871,
+      "selesai": 44.004
+    },
+    {
+      "kata": "suporter",
+      "mulai": 44.031,
+      "selesai": 44.591
+    },
+    {
+      "kata": "tewas",
+      "mulai": 44.751,
+      "selesai": 45.151
+    },
+    {
+      "kata": "terhimpit.",
+      "mulai": 45.231,
+      "selesai": 46.031
+    },
+    {
+      "kata": "Bertahun-tahun,",
+      "mulai": 46.691,
+      "selesai": 47.651
+    },
+    {
+      "kata": "suporternya",
+      "mulai": 47.731,
+      "selesai": 48.291
+    },
+    {
+      "kata": "yang",
+      "mulai": 48.331,
+      "selesai": 48.371
+    },
+    {
+      "kata": "disalahkan.",
+      "mulai": 48.451,
+      "selesai": 49.331
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 49.571,
+      "selesai": 49.851
+    },
+    {
+      "kata": "pengadilan",
+      "mulai": 49.931,
+      "selesai": 50.331
+    },
+    {
+      "kata": "ulang",
+      "mulai": 50.411,
+      "selesai": 50.571
+    },
+    {
+      "kata": "tahun",
+      "mulai": 50.651,
+      "selesai": 50.811
+    },
+    {
+      "kata": "2016",
+      "mulai": 50.891,
+      "selesai": 51.171
+    },
+    {
+      "kata": "memutuskan,",
+      "mulai": 51.211,
+      "selesai": 52.651
+    },
+    {
+      "kata": "suporter",
+      "mulai": 52.771,
+      "selesai": 53.291
+    },
+    {
+      "kata": "tidak",
+      "mulai": 53.451,
+      "selesai": 53.691
+    },
+    {
+      "kata": "bersalah.",
+      "mulai": 53.771,
+      "selesai": 54.491
+    },
+    {
+      "kata": "Masalahnya",
+      "mulai": 54.851,
+      "selesai": 55.531
+    },
+    {
+      "kata": "ada",
+      "mulai": 55.691,
+      "selesai": 55.851
+    },
+    {
+      "kata": "di",
+      "mulai": 55.931,
+      "selesai": 56.011
+    },
+    {
+      "kata": "tribun",
+      "mulai": 56.131,
+      "selesai": 56.331
+    },
+    {
+      "kata": "itu.",
+      "mulai": 56.411,
+      "selesai": 56.891
+    },
+    {
+      "kata": "Kandangnya",
+      "mulai": 57.341,
+      "selesai": 57.981
+    },
+    {
+      "kata": "diisi",
+      "mulai": 58.101,
+      "selesai": 58.461
+    },
+    {
+      "kata": "melebihi",
+      "mulai": 58.501,
+      "selesai": 58.941
+    },
+    {
+      "kata": "kapasitas.",
+      "mulai": 59.021,
+      "selesai": 59.901
+    },
+    {
+      "kata": "Dan",
+      "mulai": 60.351,
+      "selesai": 60.431
+    },
+    {
+      "kata": "terowongannya",
+      "mulai": 60.511,
+      "selesai": 61.151
+    },
+    {
+      "kata": "tidak",
+      "mulai": 61.311,
+      "selesai": 61.551
+    },
+    {
+      "kata": "ditutup.",
+      "mulai": 61.631,
+      "selesai": 62.431
+    },
+    {
+      "kata": "Karena",
+      "mulai": 62.511,
+      "selesai": 62.671
+    },
+    {
+      "kata": "itu,",
+      "mulai": 62.831,
+      "selesai": 63.151
+    },
+    {
+      "kata": "hakim",
+      "mulai": 63.191,
+      "selesai": 63.471
+    },
+    {
+      "kata": "Peter",
+      "mulai": 63.551,
+      "selesai": 63.711
+    },
+    {
+      "kata": "Taylor",
+      "mulai": 63.791,
+      "selesai": 64.111
+    },
+    {
+      "kata": "menulis",
+      "mulai": 64.191,
+      "selesai": 64.511
+    },
+    {
+      "kata": "laporan,",
+      "mulai": 64.591,
+      "selesai": 65.151
+    },
+    {
+      "kata": "Januari",
+      "mulai": 65.271,
+      "selesai": 65.631
+    },
+    {
+      "kata": "1990.",
+      "mulai": 65.711,
+      "selesai": 67.711
+    },
+    {
+      "kata": "Isinya,",
+      "mulai": 67.971,
+      "selesai": 68.611
+    },
+    {
+      "kata": "kursi",
+      "mulai": 68.771,
+      "selesai": 69.171
+    },
+    {
+      "kata": "lebih",
+      "mulai": 69.251,
+      "selesai": 69.411
+    },
+    {
+      "kata": "ampuh",
+      "mulai": 69.571,
+      "selesai": 69.891
+    },
+    {
+      "kata": "daripada",
+      "mulai": 69.971,
+      "selesai": 70.371
+    },
+    {
+      "kata": "langkah",
+      "mulai": 70.451,
+      "selesai": 70.771
+    },
+    {
+      "kata": "apa",
+      "mulai": 70.851,
+      "selesai": 71.011
+    },
+    {
+      "kata": "pun.",
+      "mulai": 71.091,
+      "selesai": 71.491
+    },
+    {
+      "kata": "Kalau",
+      "mulai": 71.811,
+      "selesai": 72.051
+    },
+    {
+      "kata": "duduk,",
+      "mulai": 72.131,
+      "selesai": 72.611
+    },
+    {
+      "kata": "satu",
+      "mulai": 72.651,
+      "selesai": 72.851
+    },
+    {
+      "kata": "orang",
+      "mulai": 72.931,
+      "selesai": 73.251
+    },
+    {
+      "kata": "punya",
+      "mulai": 73.331,
+      "selesai": 73.491
+    },
+    {
+      "kata": "satu",
+      "mulai": 73.571,
+      "selesai": 73.811
+    },
+    {
+      "kata": "tempat.",
+      "mulai": 73.891,
+      "selesai": 74.451
+    },
+    {
+      "kata": "Dorongan",
+      "mulai": 74.781,
+      "selesai": 75.141
+    },
+    {
+      "kata": "dari",
+      "mulai": 75.194,
+      "selesai": 75.301
+    },
+    {
+      "kata": "belakang",
+      "mulai": 75.381,
+      "selesai": 75.781
+    },
+    {
+      "kata": "tidak",
+      "mulai": 75.861,
+      "selesai": 76.181
+    },
+    {
+      "kata": "merambat",
+      "mulai": 76.261,
+      "selesai": 76.581
+    },
+    {
+      "kata": "ke",
+      "mulai": 76.621,
+      "selesai": 76.661
+    },
+    {
+      "kata": "depan.",
+      "mulai": 76.741,
+      "selesai": 77.301
+    },
+    {
+      "kata": "Dan",
+      "mulai": 77.741,
+      "selesai": 77.821
+    },
+    {
+      "kata": "jumlah",
+      "mulai": 77.901,
+      "selesai": 78.141
+    },
+    {
+      "kata": "penonton",
+      "mulai": 78.221,
+      "selesai": 78.621
+    },
+    {
+      "kata": "bisa",
+      "mulai": 78.781,
+      "selesai": 79.021
+    },
+    {
+      "kata": "dihitung",
+      "mulai": 79.101,
+      "selesai": 79.421
+    },
+    {
+      "kata": "dengan",
+      "mulai": 79.501,
+      "selesai": 79.661
+    },
+    {
+      "kata": "pasti.",
+      "mulai": 79.821,
+      "selesai": 80.541
+    },
+    {
+      "kata": "Pemerintah",
+      "mulai": 80.741,
+      "selesai": 81.101
+    },
+    {
+      "kata": "Inggris",
+      "mulai": 81.181,
+      "selesai": 81.581
+    },
+    {
+      "kata": "lalu",
+      "mulai": 81.621,
+      "selesai": 81.821
+    },
+    {
+      "kata": "memaksa",
+      "mulai": 81.901,
+      "selesai": 82.221
+    },
+    {
+      "kata": "klub",
+      "mulai": 82.301,
+      "selesai": 82.541
+    },
+    {
+      "kata": "membuang",
+      "mulai": 82.581,
+      "selesai": 83.021
+    },
+    {
+      "kata": "tribun",
+      "mulai": 83.101,
+      "selesai": 83.341
+    },
+    {
+      "kata": "berdiri.",
+      "mulai": 83.421,
+      "selesai": 84.141
+    },
+    {
+      "kata": "Agustus",
+      "mulai": 84.481,
+      "selesai": 84.841
+    },
+    {
+      "kata": "1994,",
+      "mulai": 84.921,
+      "selesai": 86.574
+    },
+    {
+      "kata": "stadion-stadion",
+      "mulai": 86.681,
+      "selesai": 87.401
+    },
+    {
+      "kata": "besar",
+      "mulai": 87.481,
+      "selesai": 87.641
+    },
+    {
+      "kata": "Inggris",
+      "mulai": 87.801,
+      "selesai": 88.121
+    },
+    {
+      "kata": "sudah",
+      "mulai": 88.161,
+      "selesai": 88.361
+    },
+    {
+      "kata": "kursi",
+      "mulai": 88.521,
+      "selesai": 88.801
+    },
+    {
+      "kata": "semua.",
+      "mulai": 88.841,
+      "selesai": 89.561
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 89.668,
+      "selesai": 89.881
+    },
+    {
+      "kata": "sejak",
+      "mulai": 89.961,
+      "selesai": 90.201
+    },
+    {
+      "kata": "2022,",
+      "mulai": 90.281,
+      "selesai": 91.374
+    },
+    {
+      "kata": "penonton",
+      "mulai": 91.481,
+      "selesai": 91.881
+    },
+    {
+      "kata": "Liga",
+      "mulai": 91.921,
+      "selesai": 92.121
+    },
+    {
+      "kata": "Inggris",
+      "mulai": 92.201,
+      "selesai": 92.521
+    },
+    {
+      "kata": "malah",
+      "mulai": 92.601,
+      "selesai": 92.841
+    },
+    {
+      "kata": "boleh",
+      "mulai": 92.921,
+      "selesai": 93.161
+    },
+    {
+      "kata": "berdiri",
+      "mulai": 93.241,
+      "selesai": 93.521
+    },
+    {
+      "kata": "lagi.",
+      "mulai": 93.561,
+      "selesai": 94.281
+    },
+    {
+      "kata": "Bedanya,",
+      "mulai": 94.621,
+      "selesai": 95.261
+    },
+    {
+      "kata": "mereka",
+      "mulai": 95.381,
+      "selesai": 95.581
+    },
+    {
+      "kata": "berdiri",
+      "mulai": 95.661,
+      "selesai": 96.061
+    },
+    {
+      "kata": "di",
+      "mulai": 96.101,
+      "selesai": 96.141
+    },
+    {
+      "kata": "barisan",
+      "mulai": 96.221,
+      "selesai": 96.541
+    },
+    {
+      "kata": "kursi",
+      "mulai": 96.621,
+      "selesai": 96.861
+    },
+    {
+      "kata": "berpagar.",
+      "mulai": 96.941,
+      "selesai": 97.741
+    },
+    {
+      "kata": "Tetap",
+      "mulai": 98.141,
+      "selesai": 98.381
+    },
+    {
+      "kata": "satu",
+      "mulai": 98.461,
+      "selesai": 98.621
+    },
+    {
+      "kata": "orang,",
+      "mulai": 98.701,
+      "selesai": 99.181
+    },
+    {
+      "kata": "satu",
+      "mulai": 99.234,
+      "selesai": 99.341
+    },
+    {
+      "kata": "tempat.",
+      "mulai": 99.421,
+      "selesai": 100.141
+    },
+    {
+      "kata": "Di",
+      "mulai": 100.181,
+      "selesai": 100.221
+    },
+    {
+      "kata": "Indonesia",
+      "mulai": 100.301,
+      "selesai": 100.621
+    },
+    {
+      "kata": "sendiri,",
+      "mulai": 100.701,
+      "selesai": 101.261
+    },
+    {
+      "kata": "stadionnya",
+      "mulai": 101.381,
+      "selesai": 101.821
+    },
+    {
+      "kata": "masih",
+      "mulai": 101.901,
+      "selesai": 102.061
+    },
+    {
+      "kata": "campuran.",
+      "mulai": 102.181,
+      "selesai": 102.781
+    },
+    {
+      "kata": "Ada",
+      "mulai": 103.221,
+      "selesai": 103.341
+    },
+    {
+      "kata": "yang",
+      "mulai": 103.381,
+      "selesai": 103.421
+    },
+    {
+      "kata": "duduk,",
+      "mulai": 103.501,
+      "selesai": 103.981
+    },
+    {
+      "kata": "ada",
+      "mulai": 104.061,
+      "selesai": 104.141
+    },
+    {
+      "kata": "yang",
+      "mulai": 104.181,
+      "selesai": 104.221
+    },
+    {
+      "kata": "berdiri.",
+      "mulai": 104.301,
+      "selesai": 105.021
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 105.428,
+      "selesai": 105.641
+    },
+    {
+      "kata": "stadion-stadion",
+      "mulai": 105.721,
+      "selesai": 106.441
+    },
+    {
+      "kata": "besar",
+      "mulai": 106.561,
+      "selesai": 106.841
+    },
+    {
+      "kata": "mulai",
+      "mulai": 106.921,
+      "selesai": 107.241
+    },
+    {
+      "kata": "dibenahi",
+      "mulai": 107.281,
+      "selesai": 107.721
+    },
+    {
+      "kata": "mengikuti",
+      "mulai": 107.801,
+      "selesai": 108.281
+    },
+    {
+      "kata": "standar",
+      "mulai": 108.361,
+      "selesai": 108.601
+    },
+    {
+      "kata": "FIFA.",
+      "mulai": 108.681,
+      "selesai": 109.401
+    },
+    {
+      "kata": "GBK",
+      "mulai": 109.681,
+      "selesai": 110.161
+    },
+    {
+      "kata": "direnovasi",
+      "mulai": 110.281,
+      "selesai": 110.801
+    },
+    {
+      "kata": "tahun",
+      "mulai": 110.961,
+      "selesai": 111.121
+    },
+    {
+      "kata": "2018,",
+      "mulai": 111.201,
+      "selesai": 112.281
+    },
+    {
+      "kata": "bangku",
+      "mulai": 112.481,
+      "selesai": 112.721
+    },
+    {
+      "kata": "panjangnya",
+      "mulai": 112.841,
+      "selesai": 113.281
+    },
+    {
+      "kata": "diganti",
+      "mulai": 113.361,
+      "selesai": 113.761
+    },
+    {
+      "kata": "kursi",
+      "mulai": 113.841,
+      "selesai": 114.161
+    },
+    {
+      "kata": "satu",
+      "mulai": 114.241,
+      "selesai": 114.481
+    },
+    {
+      "kata": "per",
+      "mulai": 114.561,
+      "selesai": 114.641
+    },
+    {
+      "kata": "satu.",
+      "mulai": 114.681,
+      "selesai": 115.361
+    },
+    {
+      "kata": "JIS",
+      "mulai": 115.671,
+      "selesai": 115.831
+    },
+    {
+      "kata": "di",
+      "mulai": 115.911,
+      "selesai": 115.991
+    },
+    {
+      "kata": "Jakarta",
+      "mulai": 116.111,
+      "selesai": 116.631
+    },
+    {
+      "kata": "dibangun",
+      "mulai": 116.671,
+      "selesai": 117.111
+    },
+    {
+      "kata": "dengan",
+      "mulai": 117.191,
+      "selesai": 117.351
+    },
+    {
+      "kata": "kursi",
+      "mulai": 117.431,
+      "selesai": 117.751
+    },
+    {
+      "kata": "untuk",
+      "mulai": 117.911,
+      "selesai": 118.151
+    },
+    {
+      "kata": "semua",
+      "mulai": 118.231,
+      "selesai": 118.471
+    },
+    {
+      "kata": "penonton.",
+      "mulai": 118.551,
+      "selesai": 119.271
+    },
+    {
+      "kata": "Dan",
+      "mulai": 119.641,
+      "selesai": 119.721
+    },
+    {
+      "kata": "Stadion",
+      "mulai": 119.801,
+      "selesai": 120.121
+    },
+    {
+      "kata": "Kanjuruhan",
+      "mulai": 120.201,
+      "selesai": 120.681
+    },
+    {
+      "kata": "di",
+      "mulai": 120.721,
+      "selesai": 120.761
+    },
+    {
+      "kata": "Malang",
+      "mulai": 120.841,
+      "selesai": 121.161
+    },
+    {
+      "kata": "dibangun",
+      "mulai": 121.241,
+      "selesai": 121.641
+    },
+    {
+      "kata": "ulang",
+      "mulai": 121.721,
+      "selesai": 121.961
+    },
+    {
+      "kata": "sesudah",
+      "mulai": 122.041,
+      "selesai": 122.481
+    },
+    {
+      "kata": "tragedi",
+      "mulai": 122.521,
+      "selesai": 122.921
+    },
+    {
+      "kata": "tahun",
+      "mulai": 123.001,
+      "selesai": 123.241
+    },
+    {
+      "kata": "2022.",
+      "mulai": 123.321,
+      "selesai": 124.521
+    },
+    {
+      "kata": "Sekarang,",
+      "mulai": 124.891,
+      "selesai": 125.531
+    },
+    {
+      "kata": "seluruh",
+      "mulai": 125.651,
+      "selesai": 125.931
+    },
+    {
+      "kata": "tribunnya",
+      "mulai": 126.011,
+      "selesai": 126.491
+    },
+    {
+      "kata": "menggunakan",
+      "mulai": 126.531,
+      "selesai": 127.051
+    },
+    {
+      "kata": "kursi.",
+      "mulai": 127.131,
+      "selesai": 127.851
+    },
+    {
+      "kata": "Jadi",
+      "mulai": 127.951,
+      "selesai": 128.271
+    },
+    {
+      "kata": "kursi",
+      "mulai": 128.431,
+      "selesai": 128.711
+    },
+    {
+      "kata": "di",
+      "mulai": 128.751,
+      "selesai": 128.831
+    },
+    {
+      "kata": "stadion",
+      "mulai": 128.991,
+      "selesai": 129.391
+    },
+    {
+      "kata": "bukan",
+      "mulai": 129.431,
+      "selesai": 129.711
+    },
+    {
+      "kata": "soal",
+      "mulai": 129.791,
+      "selesai": 129.951
+    },
+    {
+      "kata": "nyaman.",
+      "mulai": 130.031,
+      "selesai": 130.671
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 131.184,
+      "selesai": 131.451
+    },
+    {
+      "kata": "supaya",
+      "mulai": 131.531,
+      "selesai": 131.931
+    },
+    {
+      "kata": "setiap",
+      "mulai": 132.011,
+      "selesai": 132.251
+    },
+    {
+      "kata": "orang",
+      "mulai": 132.331,
+      "selesai": 132.571
+    },
+    {
+      "kata": "punya",
+      "mulai": 132.731,
+      "selesai": 132.971
+    },
+    {
+      "kata": "tempatnya",
+      "mulai": 133.051,
+      "selesai": 133.371
+    },
+    {
+      "kata": "sendiri.",
+      "mulai": 133.451,
+      "selesai": 134.171
+    },
+    {
+      "kata": "Kamu",
+      "mulai": 134.381,
+      "selesai": 134.581
+    },
+    {
+      "kata": "pernah",
+      "mulai": 134.661,
+      "selesai": 134.901
+    },
+    {
+      "kata": "nonton",
+      "mulai": 134.981,
+      "selesai": 135.221
+    },
+    {
+      "kata": "langsung",
+      "mulai": 135.341,
+      "selesai": 135.541
+    },
+    {
+      "kata": "di",
+      "mulai": 135.581,
+      "selesai": 135.621
+    },
+    {
+      "kata": "stadion?",
+      "mulai": 135.741,
+      "selesai": 136.421
+    },
+    {
+      "kata": "Kamu",
+      "mulai": 136.721,
+      "selesai": 136.921
+    },
+    {
+      "kata": "duduk…",
+      "mulai": 137.001,
+      "selesai": 137.641
+    },
+    {
+      "kata": "atau",
+      "mulai": 137.721,
+      "selesai": 137.854
+    },
+    {
+      "kata": "berdiri?",
+      "mulai": 137.908,
+      "selesai": 138.601
+    },
+    {
+      "kata": "Tulis",
+      "mulai": 138.921,
+      "selesai": 139.081
+    },
+    {
+      "kata": "di",
+      "mulai": 139.161,
+      "selesai": 139.201
+    },
+    {
+      "kata": "kolom",
+      "mulai": 139.241,
+      "selesai": 139.401
+    },
+    {
+      "kata": "komentar.",
+      "mulai": 139.481,
+      "selesai": 140.201
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Efek suara bersama (CC0 1.0, boleh komersial tanpa atribusi)
 
-Sumber: Freesound, dicari lewat Openverse (filter `license=cc0`), diunduh 2026-11-11, 2026-11-12, 2026-11-13 (set Krakatau), 2026-11-15 (set Short 002: mobil, kota, kaca, lobi), dan 2026-11-15 (set Short 003: kipas, TV tabung, saklar, bioskop, rapat, papan tulis) (preview HQ mp3). Suasana panjang dinormalisasi ke −18 LUFS; efek sekali bunyi (botol, paku payung, zip, langkah, dll.) ke puncak −3 dB. Simpan halaman sumber sebagai bukti bila ada klaim.
+Sumber: Freesound, dicari lewat Openverse (filter `license=cc0`), diunduh 2026-11-11, 2026-11-19 (set Short 007: piringan telepon, klakson sentral, lonceng, colokan, pemilih sentral, sepeda, mobil tua), 2026-11-12, 2026-11-13 (set Krakatau), 2026-11-15 (set Short 002: mobil, kota, kaca, lobi), dan 2026-11-15 (set Short 003: kipas, TV tabung, saklar, bioskop, rapat, papan tulis), dan 2026-11-24 (set Short 011: stadion, sorak, nyanyian, tepuk tangan, drum, peluit, pintu putar, rana kamera, parlemen) (preview HQ mp3). Suasana panjang dinormalisasi ke −18 LUFS; efek sekali bunyi (botol, paku payung, zip, langkah, dll.) ke puncak −3 dB. Simpan halaman sumber sebagai bukti bila ada klaim.
 Pakai di video: salin ke `composition/assets/sfx/` lalu daftarkan di `composition/sfx.json` (`scene`, `at`/`atD`, `dur`, `from`, `vol`, `fade`).
 Efek antarmuka (whoosh, pop, chime, impact…) ada di `library/hf-base/assets/sfx/` dan skill `media-use`.
 
@@ -137,3 +137,26 @@ Efek antarmuka (whoosh, pop, chime, impact…) ada di `library/hf-base/assets/sf
 | `chicken-cluck-fs155145.mp3` | chicken-clucking-shortened.mp3 | sampa.sp.br | https://freesound.org/people/sampa.sp.br/sounds/155145 |
 | `beep-warning-fs467882.mp3` | Beep warning | SamsterBirdies | https://freesound.org/people/SamsterBirdies/sounds/467882 |
 | `server-room-fs536529.mp3` | Server Room ATMOS.wav | Smice_6 | https://freesound.org/people/Smice_6/sounds/536529 |
+| `plug-in-fs170379.mp3` | Plug IN | unfa | https://freesound.org/people/unfa/sounds/170379 |
+| `vintage-car-idle-fs505816.mp3` | Car idle and turn off vintage MG convertable.wav | jedg | https://freesound.org/people/jedg/sounds/505816 |
+| `bicycle-bell-fs536554.mp3` | Bicycle Bell C6.wav | gis_sweden | https://freesound.org/people/gis_sweden/sounds/536554 |
+| `selector-500-fs352275.mp3` | Old telephone switch(500 selector).wav | slackwareslacker | https://freesound.org/people/slackwareslacker/sounds/352275 |
+| `fire-alarm-bell-fs678345.mp3` | fire alarm bell | msx2plus | https://freesound.org/people/msx2plus/sounds/678345 |
+| `hand-bell-fs323239.mp3` | Bell better mic off axis.wav | jameswrowles | https://freesound.org/people/jameswrowles/sounds/323239 |
+| `klaxon-short-fs514980.mp3` | Klaxon on axis short.wav | jameswrowles | https://freesound.org/people/jameswrowles/sounds/514980 |
+| `rotary-dial-fs486954.mp3` | rotary phone dial | nathanmanaker | https://freesound.org/people/nathanmanaker/sounds/486954 |
+| `stadium-ambience-fs704764.mp3` | Football Stadium | ctribolet | https://freesound.org/people/ctribolet/sounds/704764 |
+| `football-match-ambience-fs206003.mp3` | Norwegian football match/soccer game ambience.WAV | habbis92 | https://freesound.org/people/habbis92/sounds/206003 |
+| `crowd-goal-reaction-fs528799.mp3` | 19 Football Crowd - Reaction To Goal.flac | D.jones | https://freesound.org/people/D.jones/sounds/528799 |
+| `stadium-chant-derby-fs424354.mp3` | Milan Derby (Milan vs Inter) at San Siro Stadium (48khz/24Bit) | neilraouf | https://freesound.org/people/neilraouf/sounds/424354 |
+| `soccer-stadium-fs494360.mp3` | Soccer Stadium 10.wav | Sandermotions | https://freesound.org/people/Sandermotions/sounds/494360 |
+| `parliament-murmur-fs178247.mp3` | parliament noises.wav | Eneasz | https://freesound.org/people/Eneasz/sounds/178247 |
+| `footsteps-echo-fs773286.mp3` | Walking inside - echoing steps | Urkki69 | https://freesound.org/people/Urkki69/sounds/773286 |
+| `camera-shutter-fs155385.mp3` | 3 Analog Camera Shutters | jgrzinich | https://freesound.org/people/jgrzinich/sounds/155385 |
+| `turnstile-beep-fs461153.mp3` | 3 Turnstile beep.wav | 15FPanska_Hecl_Filip | https://freesound.org/people/15FPanska_Hecl_Filip/sounds/461153 |
+| `turnstile-turn-fs419380.mp3` | 04 - Turnstile | 14GSionJ | https://freesound.org/people/14GSionJ/sounds/419380 |
+| `crowd-oooh-fs324890.mp3` | Crowd Oooh.wav | deleted_user_2104797 | https://freesound.org/people/deleted_user_2104797/sounds/324890 |
+| `drums-parade-fs340936.mp3` | Marching band drumming in parade | SoundsAreGr8 | https://freesound.org/people/SoundsAreGr8/sounds/340936 |
+| `referee-whistle-fs538422.mp3` | Referee whistle sound.wav | Rosa-Orenes256 | https://freesound.org/people/Rosa-Orenes256/sounds/538422 |
+| `crowd-applause-fs707871.mp3` | ~100 People Crowd Applause | SykerOfficial | https://freesound.org/people/SykerOfficial/sounds/707871 |
+| `stadium-crowd-sing-fs733614.mp3` | stadium crowd sing | AxelTheCocker02 | https://freesound.org/people/AxelTheCocker02/sounds/733614 |

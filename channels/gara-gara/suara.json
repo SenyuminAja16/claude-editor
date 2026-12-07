@@ -7,16 +7,16 @@
   "similarity": 0.75,
   "speed": 1.1,
   "jeda_dtk": {
-    "kalimat": 0.6,
-    "paragraf": 1.0,
-    "adegan": 1.3,
-    "pindah": 2.0,
-    "bagian": 2.0
+    "kalimat": 0.5,
+    "paragraf": 0.9,
+    "adegan": 1.15,
+    "pindah": 1.8,
+    "bagian": 1.8
   },
   "tempo_profil": {
     "rapat": 0.85,
     "sedang": 1.0,
-    "lega": 1.3
+    "lega": 1.2
   },
   "ucapan": {
     "Telukbetung": "Teluk Betung"

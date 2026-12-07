@@ -31,8 +31,9 @@ CEK = [
     "2 Aksi storyboard benar-benar terjadi & terbaca (benda dipegang/jatuh/masuk tempatnya)",
     "3 Arah jalan & arah hadap benar; kepala/tangan tidak terbalik",
     "4 Tangan menyentuh benda yang dipegang; benda tidak menembus/melayang",
-    "5 Tepi bingkai bersih: tanpa potongan benda/wajah raksasa, tanpa bidang kosong besar",
+    "5 Tepi bingkai bersih: tanpa potongan benda/wajah raksasa, tanpa bidang kosong besar; potret (kamera +10% lebar): ujung set, lantai/dinding habis, atau latar polos TIDAK boleh terlihat — tepi harus terisi",
     "6 Kamera sesuai storyboard (ukuran shot, sudut, sisi tokoh); subjek utama jelas di ukuran ponsel",
+    "7 Potret: wajah, tangan, benda inti & tulisan di dalam garis putus jingga (di luar itu terpotong di HP panjang seperti iPhone)",
 ]
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 FONT_B = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
@@ -243,6 +244,11 @@ def lembar(sid, a, b, fr, flag, sb_row, folder, out, fps, w, h):
         x = 12 + (i % kol) * (tw + 12); y = kepala + (i // kol) * (th + 34)
         im = Image.open(os.path.join(folder, f"f_{f:04d}.jpg")).convert("RGB").resize((tw, th), Image.LANCZOS)
         img.paste(im, (x, y))
+        if potret:                                    # pinggir yang terpotong di HP panjang (±100 px dari 1080 tiap sisi)
+            gx = round(100 * tw / w)
+            for xx in (x + gx, x + tw - gx):
+                for yy in range(y, y + th, 14):
+                    dr.line([(xx, yy), (xx, min(yy + 8, y + th))], fill="#ffa028", width=2)
         merah = f in flag or f in pasangan
         if merah:
             dr.rectangle((x - 3, y - 3, x + tw + 2, y + th + 2), outline="#ff4d4d", width=4)

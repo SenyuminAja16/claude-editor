@@ -1,0 +1,694 @@
+Reading additional input from stdin...
+OpenAI Codex v0.163.0
+--------
+workdir: /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A
+model: gpt-6.1-sol
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR, /home/ahmad-mafaza-afnani/.codex/generated_images]
+reasoning effort: high
+reasoning summaries: none
+session id: 01a20655-24bb-7c03-94a2-1b831f907306
+--------
+user
+Tambahkan TULISAN THUMBNAIL YouTube ke gambar src-A.png di folder ini. Ilustrasi 3D kartunnya JANGAN diubah
+(dua tokoh, komposisi, warna tetap); hanya tambahkan tulisan di area langit kosong KANAN-ATAS.
+
+contoh-gaya.png = gaya tulisan yang harus ditiru PERSIS (lettering dari seri yang sama):
+- Huruf kapital sangat tebal, 3D extrude dalam, sedikit miring/condong dinamis, ukuran kata tidak seragam (kata kunci 1,5–2× lebih besar).
+- KATA KUNCI: putih-panas → kuning menyala dengan inti jingga-merah (#C8322A di tepi), retakan halus di permukaan huruf,
+  gelombang kejut/garis getaran melingkar pecah di belakangnya, sedikit serpihan.
+- Kata lain kuning-jingga (#FFD43B → #FF8A2A) dengan garis tepi gelap tebal (#17181C), bayangan jatuh tegas.
+- Boleh burst bergerigi jingga gelap transparan di belakang kata kunci agar terpisah dari langit.
+- WAJIB sangat mudah dibaca di layar HP kecil; JANGAN menutupi wajah atau tangan kedua tokoh; pojok kanan-bawah kosong
+  (cahaya tipis di cakrawala tetap terlihat).
+- EJAAN PERSIS (bahasa Indonesia). Periksa setiap huruf dan angka; bila meleset, buat ulang. Tanpa tulisan lain, logo, tanda air.
+
+src-A.png → A1.png (16:9): kanan-atas, dua baris: "TERDENGAR" / "4.800 KM!" — kata kunci "4.800 KM!" (paling besar, retak).
+  Titik ribuan di antara 4 dan 800 harus jelas terlihat dan rapat (bukan koma, bukan spasi).
+src-A.png → A2.png (16:9): variasi kedua dengan tulisan sama, tata letak sedikit berbeda (mis. lebih miring/lebih besar).
+
+Resolusi setinggi mungkin. Catat prompt akhir di teks-prompts.md.
+codex
+Saya akan memakai skill imagegen untuk menambahkan lettering sesuai referensi, lalu memeriksa ejaan dan memastikan ilustrasi kedua tokoh tetap utuh.
+exec
+/bin/bash -lc "pwd && rg --files -g 'AGENTS.md' -g 'src-A.png' -g 'contoh-gaya.png' -g 'SKILL.md' . /home/ahmad-mafaza-afnani/.codex/skills/.system/imagegen" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A
+ succeeded in 0ms:
+/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A
+/home/ahmad-mafaza-afnani/.codex/skills/.system/imagegen/SKILL.md
+./src-A.png
+./contoh-gaya.png
+
+exec
+/bin/bash -lc 'cat /home/ahmad-mafaza-afnani/.codex/skills/.system/imagegen/SKILL.md' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A
+ succeeded in 0ms:
+---
+name: "imagegen"
+description: "Generate or edit raster images when the task benefits from AI-created bitmap visuals such as photos, illustrations, textures, sprites, mockups, or transparent-background cutouts. Use when Codex should create a brand-new image, transform an existing image, or derive visual variants from references, and the output should be a bitmap asset rather than repo-native code or vector. Do not use when the task is better handled by editing existing SVG/vector/code-native assets, extending an established icon or logo system, or building the visual directly in HTML/CSS/canvas."
+---
+
+# Image Generation Skill
+
+Generates or edits images for the current project (for example website assets, game assets, UI mockups, product mockups, wireframes, logo design, photorealistic images, or infographics).
+
+## Top-level modes and rules
+
+This skill has exactly two top-level modes:
+
+- **Default built-in tool mode (preferred):** built-in `image_gen` tool for image generation, editing, and transparent-image requests. Does not require `OPENAI_API_KEY`.
+- **Fallback CLI mode:** `scripts/image_gen.py` CLI. Use when the user explicitly asks for or confirms the CLI/API/model path. Requires `OPENAI_API_KEY`.
+
+Within CLI fallback, the CLI exposes three subcommands:
+
+- `generate`
+- `edit`
+- `generate-batch`
+
+Rules:
+- Use the built-in `image_gen` tool by default for normal image generation and editing requests.
+- Do not switch to CLI fallback for ordinary quality, size, or file-path control.
+- For transparent images, ask built-in `image_gen` for a transparent background and preserve the generated alpha.
+- Never silently switch from built-in `image_gen` or CLI `gpt-image-2` to CLI `gpt-image-1.5`; ask the user first unless they explicitly requested `gpt-image-1.5`.
+- The word `batch` by itself does not mean CLI fallback. If the user asks for many assets or says to batch-generate assets without explicitly asking for CLI/API/model controls, stay on the built-in path and issue one built-in call per requested asset or variant.
+- If the built-in tool fails or is unavailable, tell the user the CLI fallback exists and that it requires `OPENAI_API_KEY`. Proceed only if the user explicitly asks for that fallback.
+- If the user explicitly asks for CLI mode, use the bundled `scripts/image_gen.py` workflow. Do not create one-off SDK runners.
+- Never modify `scripts/image_gen.py`. If something is missing, ask the user before doing anything else.
+
+Built-in save-path policy:
+- In built-in tool mode, Codex saves generated images under `$CODEX_HOME/*` by default.
+- Do not describe or rely on OS temp as the default built-in destination.
+- Do not describe or rely on a destination-path argument (if any) on the built-in `image_gen` tool. If a specific location is needed, generate first and then move or copy the selected output from `$CODEX_HOME/generated_images/...`.
+- Save-path precedence in built-in mode:
+  1. If the user names a destination, move or copy the selected output there.
+  2. If the image is meant for the current project, move or copy the final selected image into the workspace before finishing.
+  3. If the image is only for preview or brainstorming, render it inline; the underlying file can remain at the default `$CODEX_HOME/*` path.
+- Never leave a project-referenced asset only at the default `$CODEX_HOME/*` path.
+- Do not overwrite an existing asset unless the user explicitly asked for replacement; otherwise create a sibling versioned filename such as `hero-v2.png` or `item-icon-edited.png`.
+
+Shared prompt guidance for both modes lives in `references/prompting.md` and `references/sample-prompts.md`.
+
+Fallback-only docs/resources for CLI mode:
+- `references/cli.md`
+- `references/image-api.md`
+- `references/codex-network.md`
+- `scripts/image_gen.py`
+
+## When to use
+- Generate a new image (concept art, product shot, cover, website hero)
+- Generate a new image using one or more reference images for style, composition, or mood
+- Edit an existing image (inpainting, lighting or weather transformations, background replacement, object removal, compositing, transparent background)
+- Produce many assets or variants for one task
+
+## When not to use
+- Extending or matching an existing SVG/vector icon set, logo system, or illustration library inside the repo
+- Creating simple shapes, diagrams, wireframes, or icons that are better produced directly in SVG, HTML/CSS, or canvas
+- Making a small project-local asset edit when the source file already exists in an editable native format
+- Any task where the user clearly wants deterministic code-native output instead of a generated bitmap
+
+## Decision tree
+
+Think about two separate questions:
+
+1. **Intent:** is this a new image or an edit of an existing image?
+2. **Execution strategy:** is this one asset or many assets/variants?
+
+Intent:
+- If the user wants to modify an existing image while preserving parts of it, treat the request as **edit**.
+- If the user provides images only as references for style, composition, mood, or subject guidance, treat the request as **generate**.
+- If the user provides no images, treat the request as **generate**.
+
+Built-in edit semantics:
+- Built-in edit mode is for images already visible in the conversation context, such as attached images or images generated earlier in the thread.
+- If the user wants to edit a local image file with the built-in tool, first load it with built-in `view_image` tool so the image is visible in the conversation context, then proceed with the built-in edit flow.
+- Do not promise arbitrary filesystem-path editing through the built-in tool.
+- If a local file still needs direct file-path control, masks, or other explicit CLI-only parameters, use the explicit CLI fallback only when the user asks for it.
+- For edits, preserve invariants aggressively and save non-destructively by default.
+
+Execution strategy:
+- In the built-in default path, produce many assets or variants by issuing one `image_gen` call per requested asset or variant.
+- In the CLI fallback path, use the CLI `generate-batch` subcommand only when the user explicitly chose CLI mode and needs many prompts/assets.
+- For many distinct assets, do not use `n` as a substitute for separate prompts. `n` is for variants of one prompt; distinct assets need distinct built-in calls or distinct CLI `generate-batch` jobs.
+
+Assume the user wants a new image unless they clearly ask to change an existing one.
+
+## Workflow
+1. Decide the top-level mode: built-in by default, including transparent-output requests; fallback CLI only if explicitly requested or confirmed.
+2. Decide the intent: `generate` or `edit`.
+3. Decide whether the output is preview-only or meant to be consumed by the current project.
+4. Decide the execution strategy: single asset vs repeated built-in calls vs CLI `generate-batch`.
+5. Collect inputs up front: prompt(s), exact text (verbatim), constraints/avoid list, and any input images.
+6. For every input image, label its role explicitly:
+   - reference image
+   - edit target
+   - supporting insert/style/compositing input
+7. If the edit target is only on the local filesystem and you are staying on the built-in path, inspect it with `view_image` first so the image is available in conversation context.
+8. If the user asked for a photo, illustration, sprite, product image, banner, or other explicitly raster-style asset, use `image_gen` rather than substituting SVG/HTML/CSS placeholders. If the request is for an icon, logo, or UI graphic that should match existing repo-native SVG/vector/code assets, prefer editing those directly instead.
+9. Augment the prompt based on specificity:
+   - If the user's prompt is already specific and detailed, normalize it into a clear spec without adding creative requirements.
+   - If the user's prompt is generic, add tasteful augmentation only when it materially improves output quality.
+10. Use the built-in `image_gen` tool by default.
+11. For transparent-output requests, ask built-in `image_gen` for a transparent background and preserve the generated alpha channel.
+12. Inspect outputs and validate: subject, style, composition, text accuracy, and invariants/avoid items.
+13. Iterate with a single targeted change, then re-check.
+14. For preview-only work, render the image inline; the underlying file may remain at the default `$CODEX_HOME/generated_images/...` path.
+15. For project-bound work, move or copy the selected artifact into the workspace and update any consuming code or references. Never leave a project-referenced asset only at the default `$CODEX_HOME/generated_images/...` path.
+16. For batches or multi-asset requests, persist every requested deliverable final in the workspace unless the user explicitly asked to keep outputs preview-only. Discarded variants do not need to be kept unless requested.
+17. If the user explicitly chooses or confirms the CLI fallback, then use the fallback-only docs for model, quality, size, `input_fidelity`, masks, output format, output paths, and network setup.
+18. Always report the final saved path(s) for any workspace-bound asset(s), plus the final prompt or prompt set and whether the built-in tool or fallback CLI mode was used.
+
+## Transparent image requests
+
+Ask built-in `image_gen` for a genuinely transparent background and preserve its alpha.
+
+## Prompt augmentation
+
+Reformat user prompts into a structured, production-oriented spec. Make the user's goal clearer and more actionable, but do not blindly add detail.
+
+Treat this as prompt-shaping guidance, not a closed schema. Use only the lines that help, and add a short extra labeled line when it materially improves clarity.
+
+### Specificity policy
+
+Use the user's prompt specificity to decide how much augmentation is appropriate:
+
+- If the prompt is already specific and detailed, preserve that specificity and only normalize/structure it.
+- If the prompt is generic, you may add tasteful augmentation when it will materially improve the result.
+
+Allowed augmentations:
+- composition or framing hints
+- polish level or intended-use hints
+- practical layout guidance
+- reasonable scene concreteness that supports the stated request
+
+Not allowed augmentations:
+- extra characters or objects that are not implied by the request
+- brand names, slogans, palettes, or narrative beats that are not implied
+- arbitrary side-specific placement unless the surrounding layout supports it
+
+## Use-case taxonomy (exact slugs)
+
+Classify each request into one of these buckets and keep the slug consistent across prompts and references.
+
+Generate:
+- photorealistic-natural — candid/editorial lifestyle scenes with real texture and natural lighting.
+- product-mockup — product/packaging shots, catalog imagery, merch concepts.
+- ui-mockup — app/web interface mockups and wireframes; specify the desired fidelity.
+- infographic-diagram — diagrams/infographics with structured layout and text.
+- scientific-educational — classroom explainers, scientific diagrams, and learning visuals with required labels and accuracy constraints.
+- ads-marketing — campaign concepts and ad creatives with audience, brand position, scene, and exact tagline/copy.
+- productivity-visual — slide, chart, workflow, and data-heavy business visuals.
+- logo-brand — logo/mark exploration, vector-friendly.
+- illustration-story — comics, children’s book art, narrative scenes.
+- stylized-concept — style-driven concept art, 3D/stylized renders.
+- historical-scene — period-accurate/world-knowledge scenes.
+
+Edit:
+- text-localization — translate/replace in-image text, preserve layout.
+- identity-preserve — try-on, person-in-scene; lock face/body/pose.
+- precise-object-edit — remove/replace a specific element (including interior swaps).
+- lighting-weather — time-of-day/season/atmosphere changes only.
+- background-extraction — transparent background / clean cutout. Ask built-in `image_gen` for actual transparency.
+- style-transfer — apply reference style while changing subject/scene.
+- compositing — multi-image insert/merge with matched lighting/perspective.
+- sketch-to-render — drawing/line art to photoreal render.
+
+## Shared prompt schema
+
+Use the following labeled spec as shared prompt scaffolding for both top-level modes:
+
+```text
+Use case: <taxonomy slug>
+Asset type: <where the asset will be used>
+Primary request: <user's main prompt>
+Input images: <Image 1: role; Image 2: role> (optional)
+Scene/backdrop: <environment>
+Subject: <main subject>
+Style/medium: <photo/illustration/3D/etc>
+Composition/framing: <wide/close/top-down; placement>
+Lighting/mood: <lighting + mood>
+Color palette: <palette notes>
+Materials/textures: <surface details>
+Text (verbatim): "<exact text>"
+Constraints: <must keep/must avoid>
+Avoid: <negative constraints>
+```
+
+Notes:
+- `Asset type` and `Input images` are prompt scaffolding, not dedicated CLI flags.
+- `Scene/backdrop` refers to the visual setting. It is not the same as the fallback CLI `background` parameter, which controls output transparency behavior.
+- Fallback-only execution notes such as `Quality:`, `Input fidelity:`, masks, output format, and output paths belong in the CLI path only. Do not treat them as built-in `image_gen` tool arguments.
+
+Augmentation rules:
+- Keep it short.
+- Add only the details needed to improve the prompt materially.
+- For edits, explicitly list invariants (`change only X; keep Y unchanged`).
+- If any critical detail is missing and blocks success, ask a question; otherwise proceed.
+
+## Examples
+
+### Generation example (hero image)
+```text
+Use case: product-mockup
+Asset type: landing page hero
+Primary request: a minimal hero image of a ceramic coffee mug
+Style/medium: clean product photography
+Composition/framing: wide composition with usable negative space for page copy if needed
+Lighting/mood: soft studio lighting
+Constraints: no logos, no text, no watermark
+```
+
+### Edit example (invariants)
+```text
+Use case: precise-object-edit
+Asset type: product photo background replacement
+Primary request: replace only the background with a warm sunset gradient
+Constraints: change only the background; keep the product and its edges unchanged; no text; no watermark
+```
+
+## Prompting best practices
+- Structure prompt as scene/backdrop -> subject -> details -> constraints.
+- Include intended use (ad, UI mock, infographic) to set the mode and polish level.
+- Use camera/composition language for photorealism.
+- Only use SVG/vector stand-ins when the user explicitly asked for vector output or a non-image placeholder.
+- Quote exact text and specify typography + placement.
+- For tricky words, spell them letter-by-letter and require verbatim rendering.
+- For multi-image inputs, reference images by index and describe how they should be used.
+- For edits, repeat invariants every iteration to reduce drift.
+- Iterate with single-change follow-ups.
+- If the prompt is generic, add only the extra detail that will materially help.
+- If the prompt is already detailed, normalize it instead of expanding it.
+- For CLI fallback only, see `references/cli.md` and `references/image-api.md` for model, `quality`, `input_fidelity`, masks, output format, and output-path guidance.
+- For transparent images, ask built-in `image_gen` for actual transparency and preserve its alpha.
+
+More principles shared by both modes: `references/prompting.md`.
+Copy/paste specs shared by both modes: `references/sample-prompts.md`.
+
+## Guidance by asset type
+Asset-type templates (website assets, game assets, wireframes, logo) are consolidated in `references/sample-prompts.md`.
+
+## gpt-image-2 guidance for CLI fallback
+
+The fallback CLI defaults to `gpt-image-2`.
+
+- Use `gpt-image-2` for new CLI/API workflows unless the user confirms a different model.
+- CLI `gpt-image-2` does not support `background=transparent`; ask before using `gpt-image-1.5` unless the user explicitly requested that model.
+- `gpt-image-2` always uses high fidelity for image inputs; do not set `input_fidelity` with this model.
+- `gpt-image-2` supports `quality` values `low`, `medium`, `high`, and `auto`.
+- Use `quality low` for fast drafts, thumbnails, and quick iterations. Use `medium`, `high`, or `auto` for final assets, dense text, diagrams, identity-sensitive edits, or high-resolution outputs.
+- Square images are typically fastest to generate. Use `1024x1024` for fast square drafts.
+- If the user asks for 4K-style output, use `3840x2160` for landscape or `2160x3840` for portrait.
+- `gpt-image-2` size may be `auto` or `WIDTHxHEIGHT` if all constraints hold: max edge `<= 3840px`, both edges multiples of `16px`, long-to-short ratio `<= 3:1`, total pixels between `655,360` and `8,294,400`.
+
+Popular `gpt-image-2` sizes:
+- `1024x1024` square
+- `1536x1024` landscape
+- `1024x1536` portrait
+- `2048x2048` 2K square
+- `2048x1152` 2K landscape
+- `3840x2160` 4K landscape
+- `2160x3840` 4K portrait
+- `auto`
+
+## Fallback CLI mode only
+
+### Temp and output conventions
+These conventions apply only to the CLI fallback. They do not describe built-in `image_gen` output behavior.
+- Use `tmp/imagegen/` for intermediate files (for example JSONL batches); delete them when done.
+- Write final artifacts under `output/imagegen/`.
+- Use `--out` or `--out-dir` to control output paths; keep filenames stable and descriptive.
+
+### Dependencies
+Prefer `uv` for dependency management in this repo.
+
+Required Python package:
+```bash
+uv pip install openai
+```
+
+Optional for image inspection and downscaling:
+```bash
+uv pip install pillow
+```
+
+Portability note:
+- If you are using the installed skill outside this repo, install dependencies into that environment with its package manager.
+- In uv-managed environments, `uv pip install ...` remains the preferred path.
+
+### Environment
+- `OPENAI_API_KEY` must be set for live API calls.
+- Do not ask the user for `OPENAI_API_KEY` when using the built-in `image_gen` tool.
+- Never ask the user to paste the full key in chat. Ask them to set it locally and confirm when ready.
+
+If the key is missing, give the user these steps:
+1. Create an API key in the OpenAI platform UI: https://platform.openai.com/api-keys
+2. Set `OPENAI_API_KEY` as an environment variable in their system.
+3. Offer to guide them through setting the environment variable for their OS/shell if needed.
+
+If installation is not possible in this environment, tell the user which dependency is missing and how to install it into their active environment.
+
+### Script-mode notes
+- CLI commands + examples: `references/cli.md`
+- API parameter quick reference: `references/image-api.md`
+- Network approvals / sandbox settings for CLI mode: `references/codex-network.md`
+
+## Reference map
+- `references/prompting.md`: shared prompting principles for both modes.
+- `references/sample-prompts.md`: shared copy/paste prompt recipes for both modes.
+- `references/cli.md`: fallback-only CLI usage via `scripts/image_gen.py`.
+- `references/image-api.md`: fallback-only API/CLI parameter reference.
+- `references/codex-network.md`: fallback-only network/sandbox troubleshooting for CLI mode.
+- `scripts/image_gen.py`: fallback-only CLI implementation. Use only when the user explicitly chooses or confirms CLI mode.
+
+exec
+/bin/bash -lc 'ls -la && for d in /home /home/ahmad-mafaza-afnani /home/ahmad-mafaza-afnani/Documents /home/ahmad-mafaza-afnani/Documents/claude-editor /home/ahmad-mafaza-afnani/Documents/claude-editor/channels /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883 /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2; do if [ -f "$d/AGENTS.md" ]; then cat "$d/AGENTS.md"; fi; done' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A
+ succeeded in 0ms:
+total 7076
+drwxrwxr-x 6 ahmad-mafaza-afnani ahmad-mafaza-afnani    4096 Nov 23 09:56 .
+drwxrwxr-x 3 ahmad-mafaza-afnani ahmad-mafaza-afnani    4096 Nov 23 09:56 ..
+dr-xr-xr-x 2 ahmad-mafaza-afnani ahmad-mafaza-afnani      40 Nov 23 09:56 .agents
+dr-xr-xr-x 2 ahmad-mafaza-afnani ahmad-mafaza-afnani      40 Nov 23 09:56 .aws
+dr-xr-xr-x 2 ahmad-mafaza-afnani ahmad-mafaza-afnani      40 Nov 23 09:56 .codex
+dr-xr-xr-x 2 ahmad-mafaza-afnani ahmad-mafaza-afnani      40 Nov 23 09:56 .git
+-rw-rw-r-- 1 ahmad-mafaza-afnani ahmad-mafaza-afnani   22165 Nov 23 09:56 codex.log
+-rw-rw-r-- 1 ahmad-mafaza-afnani ahmad-mafaza-afnani 5736064 Nov 23 09:56 contoh-gaya.png
+-rw-rw-r-- 1 ahmad-mafaza-afnani ahmad-mafaza-afnani    1557 Nov 23 09:56 prompt.md
+-rw-rw-r-- 1 ahmad-mafaza-afnani ahmad-mafaza-afnani 1468300 Nov 23 09:56 src-A.png
+
+apply patch
+patch: completed
+/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/teks-prompts.md
+diff --git a/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/teks-prompts.md b/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/teks-prompts.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b6aa8da8426628fc6034164b27caf04434be3140
+--- /dev/null
++++ b/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/teks-prompts.md
+@@ -0,0 +1,39 @@
++# Prompt akhir thumbnail
++
++Metode: imagegen bawaan; edit `src-A.png` dengan `contoh-gaya.png` sebagai referensi lettering saja.
++
++## A1.png
++
++```text
++Use case: compositing.
++Asset type: Indonesian YouTube thumbnail, 16:9, highest available resolution, ideally 3840x2160.
++Input image 1 (src-A.png) is the EDIT TARGET. Input image 2 (contoh-gaya.png) is TYPOGRAPHY STYLE REFERENCE ONLY; copy its exact lettering art direction, not its illustration or its words.
++Edit image 1 by ADDING ONLY a compact two-line typographic graphic in the empty UPPER RIGHT SKY. Preserve the entire existing image: both cartoon characters, their faces, eyes, mouths, hats, hands, clothes, all lighting, composition, colors, ocean, sky, shockwave arcs and tiny orange horizon light must remain identical. No repainting, moving, cropping, relighting, or redesigning anything. Keep the lower right empty and the subtle light at the horizon fully visible.
++Exact text, exactly two lines:
++TERDENGAR
++4.800 KM!
++Spell the first line T E R D E N G A R. The second line is digit FOUR, PERIOD, EIGHT ZERO ZERO, SPACE, K M, EXCLAMATION MARK: "4.800 KM!". The thousands separator is a bold visible round PERIOD immediately after 4, tight to the 800, never a comma or an extra space. Render each glyph exactly once. No other text.
++Lettering must match image 2 precisely: very heavy condensed uppercase, chunky deep 3D extrusion, dynamic italic forward lean, thick almost-black outlines #17181C and hard deep drop shadow. Upper line TERDENGAR in rich yellow to orange #FFD43B to #FF8A2A, smaller. Lower line "4.800 KM!" is the KEYWORD and is 1.5–2 times the upper line's letter height, dominating the text block. Its front faces transition white-hot at the top through brilliant yellow to orange-red cores/edges #C8322A near the bottom, beveled, with fine readable lava-like surface cracks like PECAH! in the reference. Make the decimal-point glyph unambiguously visible, with a hot bright front face and dark outline. Dark red deep extrusion.
++Behind only the keyword add the reference's broken glowing circular/elliptical shockwave strokes, restrained vibration arcs, a few tiny fragments and a translucent dark orange jagged burst for separation. Keep effects compact and do not overlap any character or hand.
++Text with effects must fit wholly in the empty sky right of the second character, approximately x=54%–97%, y=5%–51% of the canvas. Preserve generous clear distance from heads and hands. All letters including exclamation mark fully inside the canvas. Mobile-first readability at 320px thumbnail width, clear word hierarchy, no excessive fine detail that weakens the lettering. No logos, signatures or watermark.
++
++A1 layout: two clean stacked lines, centered within the upper-right text area, moderately forward-leaning like the reference, subtle rising baseline. "TERDENGAR" spans slightly less width than "4.800 KM!". Make the lower line large, dense and visually forceful while keeping the entire text block confined to the empty upper-right sky.
++```
++
++## A2.png
++
++```text
++Use case: compositing.
++Asset type: Indonesian YouTube thumbnail, 16:9, highest available resolution, ideally 3840x2160.
++Input image 1 (src-A.png) is the EDIT TARGET. Input image 2 (contoh-gaya.png) is TYPOGRAPHY STYLE REFERENCE ONLY; copy its exact lettering art direction, not its illustration or its words.
++Edit image 1 by ADDING ONLY a compact two-line typographic graphic in the empty UPPER RIGHT SKY. Preserve the entire existing image: both cartoon characters, their faces, eyes, mouths, hats, hands, clothes, all lighting, composition, colors, ocean, sky, shockwave arcs and tiny orange horizon light must remain identical. No repainting, moving, cropping, relighting, or redesigning anything. Keep the lower right empty and the subtle light at the horizon fully visible.
++Exact text, exactly two lines:
++TERDENGAR
++4.800 KM!
++Spell the first line T E R D E N G A R. The second line is digit FOUR, PERIOD, EIGHT ZERO ZERO, SPACE, K M, EXCLAMATION MARK: "4.800 KM!". The thousands separator is a bold visible round PERIOD immediately after 4, tight to the 800, never a comma or an extra space. Render each glyph exactly once. No other text.
++Lettering must match image 2 precisely: very heavy condensed uppercase, chunky deep 3D extrusion, dynamic italic forward lean, thick almost-black outlines #17181C and hard deep drop shadow. Upper line TERDENGAR in rich yellow to orange #FFD43B to #FF8A2A, smaller. Lower line "4.800 KM!" is the KEYWORD and is 1.5–2 times the upper line's letter height, dominating the text block. Its front faces transition white-hot at the top through brilliant yellow to orange-red cores/edges #C8322A near the bottom, beveled, with fine readable lava-like surface cracks like PECAH! in the reference. Make the decimal-point glyph unambiguously visible, with a hot bright front face and dark outline. Dark red deep extrusion.
++Behind only the keyword add the reference's broken glowing circular/elliptical shockwave strokes, restrained vibration arcs, a few tiny fragments and a translucent dark orange jagged burst for separation. Keep effects compact and do not overlap any character or hand.
++Text with effects must fit wholly in the empty sky right of the second character, approximately x=54%–97%, y=5%–51% of the canvas. Preserve generous clear distance from heads and hands. All letters including exclamation mark fully inside the canvas. Mobile-first readability at 320px thumbnail width, clear word hierarchy, no excessive fine detail that weakens the lettering. No logos, signatures or watermark.
++
++A2 alternative layout: same exact two lines and identical typography style, but more energetic: a slightly stronger rising diagonal of about 7 degrees, a slightly larger keyword line, and "TERDENGAR" offset slightly toward the upper right of the keyword. Keep every effect in the empty upper-right sky, the text fully legible, faces/hands unobscured, and the lower-right horizon unchanged. This must be a distinct layout from A1, still faithful to the same series reference.
++```
+
+codex
+Area langit kanan-atas cukup untuk dua baris besar tanpa menutupi wajah atau tangan. Saya membuat A1 dengan susunan lebih rapat dan A2 dengan kemiringan lebih kuat, mengikuti warna, retakan, dan efek 3D pada contoh.
+codex
+Ejaan kedua varian sudah sesuai: “TERDENGAR” dan “4.800 KM!”, dengan titik ribuan yang jelas. Saya sedang menyiapkan berkas final dan memastikan bagian di luar area lettering memakai gambar sumber, agar kedua tokoh serta cahaya cakrawala tetap persis.
+exec
+/bin/bash -lc 'command -v magick || command -v convert; command -v identify; identify src-A.png /home/ahmad-mafaza-afnani/.codex/generated_images/01a20655-24bb-7c03-94a2-1b831f907306/*.png' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A
+ exited 127 in 0ms:
+/bin/bash: line 1: identify: command not found
+
+exec
+/bin/bash -lc 'command -v ffmpeg; command -v node; command -v vips; command -v gm; command -v pngtopnm; command -v python3; ls /usr/bin/*magick* /usr/bin/*convert* 2>/dev/null; file src-A.png /home/ahmad-mafaza-afnani/.codex/generated_images/01a20655-24bb-7c03-94a2-1b831f907306/*.png' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A
+ succeeded in 0ms:
+/usr/bin/ffmpeg
+/usr/bin/node
+/home/ahmad-mafaza-afnani/Documents/claude-editor/tools/.venv/bin/python3
+/usr/bin/sensors-conf-convert
+src-A.png:                                                                                                                            PNG image data, 1664 x 936, 8-bit/color RGB, non-interlaced
+/home/ahmad-mafaza-afnani/.codex/generated_images/01a20655-24bb-7c03-94a2-1b831f907306/exec-02389fd9-6c7b-4c26-adb3-4389e95665d7.png: PNG image data, 1672 x 941, 8-bit/color RGB, non-interlaced
+/home/ahmad-mafaza-afnani/.codex/generated_images/01a20655-24bb-7c03-94a2-1b831f907306/exec-1fcfd9af-fe22-4dff-8c8f-d3161349bc8f.png: PNG image data, 1672 x 941, 8-bit/color RGB, non-interlaced
+
+exec
+/bin/bash -lc "mkdir -p .thumbnail-work
+ffmpeg -hide_banner -loglevel error -i src-A.png -i /home/ahmad-mafaza-afnani/.codex/generated_images/01a20655-24bb-7c03-94a2-1b831f907306/exec-1fcfd9af-fe22-4dff-8c8f-d3161349bc8f.png -filter_complex \"[0:v]format=gbrp[base];[1:v]scale=1664:936:flags=lanczos,format=gbrp[edit];[base][edit]blend=all_expr='A*(1-min(1,max(0,(X-if(lt(Y,280),790,if(lt(Y,360),790+(Y-280)*0.5625,if(lt(Y,420),835+(Y-360)*0.4166667,860+(Y-420)*1.5))))/8))*min(1,max(0,(470-Y)/15)))+B*min(1,max(0,(X-if(lt(Y,280),790,if(lt(Y,360),790+(Y-280)*0.5625,if(lt(Y,420),835+(Y-360)*0.4166667,860+(Y-420)*1.5))))/8))*min(1,max(0,(470-Y)/15))',format=rgb24[out]\" -map '[out]' -frames:v 1 -update 1 .thumbnail-work/A1-native.png" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A
+ succeeded in 616ms:
+exec
+/bin/bash -lc "ffmpeg -hide_banner -loglevel error -i src-A.png -i .thumbnail-work/A1-native.png -filter_complex '[0:v]crop=780:936:0:0,format=rgb24[a];[1:v]crop=780:936:0:0,format=rgb24[b];[a][b]blend=all_mode=difference' -frames:v 1 -f rawvideo - | sha256sum" in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A
+ succeeded in 97ms:
+0feb031af49a060685274c5c828b80e755bb6f15a7c74c4a7bdfa43e36dca784  -
+
+apply patch
+patch: completed
+/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/.thumbnail-work/finalize.mjs
+diff --git a/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/.thumbnail-work/finalize.mjs b/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/.thumbnail-work/finalize.mjs
+new file mode 100644
+index 0000000000000000000000000000000000000000..9bd837a7898f1277d29213d56faf69607f8eab14
+--- /dev/null
++++ b/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/.thumbnail-work/finalize.mjs
+@@ -0,0 +1,36 @@
++import { spawnSync } from 'node:child_process';
++import { writeFileSync } from 'node:fs';
++
++function ff(args, raw = false) {
++  const r = spawnSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', ...args], { maxBuffer: 64 * 1024 * 1024 });
++  if (r.status !== 0) throw new Error(r.stderr.toString());
++  return raw ? r.stdout : undefined;
++}
++const w = 1664, h = 936;
++const boundary = 'if(lt(Y,280),790,if(lt(Y,360),790+(Y-280)*0.5625,if(lt(Y,420),835+(Y-360)*0.4166667,860+(Y-420)*1.5)))';
++const mask = `min(1,max(0,(X-${boundary})/8))*min(1,max(0,(470-Y)/15))`;
++const generated = '/home/ahmad-mafaza-afnani/.codex/generated_images/01a20655-24bb-7c03-94a2-1b831f907306/';
++const inputs = ['exec-1fcfd9af-fe22-4dff-8c8f-d3161349bc8f.png', 'exec-02389fd9-6c7b-4c26-adb3-4389e95665d7.png'];
++const source = ff(['-i', 'src-A.png', '-frames:v', '1', '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-'], true);
++const report = [];
++for (let i = 0; i < inputs.length; i++) {
++  const name = `A${i + 1}`;
++  const native = `.thumbnail-work/${name}-native.png`;
++  ff(['-y', '-i', 'src-A.png', '-i', generated + inputs[i], '-filter_complex', `[0:v]format=gbrp[base];[1:v]scale=${w}:${h}:flags=lanczos,format=gbrp[edit];[base][edit]blend=all_expr='A*(1-${mask})+B*${mask}',format=rgb24[out]`, '-map', '[out]', '-frames:v', '1', '-update', '1', native]);
++  const composite = ff(['-i', native, '-frames:v', '1', '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-'], true);
++  let protectedDifferences = 0, warmForegroundDifferences = 0, changedPixels = 0;
++  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
++    const k = (y * w + x) * 3;
++    const changed = source[k] !== composite[k] || source[k + 1] !== composite[k + 1] || source[k + 2] !== composite[k + 2];
++    if (!changed) continue;
++    changedPixels++;
++    if (x <= 790 || y >= 470) protectedDifferences++;
++    if (source[k] > source[k + 2]) warmForegroundDifferences++;
++  }
++  if (protectedDifferences || warmForegroundDifferences) throw new Error(`${name}: preserved illustration verification failed`);
++  ff(['-y', '-i', native, '-vf', 'scale=3840:2160:flags=lanczos,format=rgb24', '-frames:v', '1', '-update', '1', `${name}.png`]);
++  ff(['-y', '-i', `${name}.png`, '-vf', 'scale=320:180:flags=lanczos', '-frames:v', '1', '-update', '1', `.thumbnail-work/${name}-mobile.png`]);
++  report.push({ file: `${name}.png`, size: '3840x2160', aspect: '16:9', nativeComposite: '1664x936', export: 'Lanczos upscale, no crop', changedPixels, protectedDifferences, warmForegroundDifferences });
++}
++writeFileSync('.thumbnail-work/verification.json', JSON.stringify(report, null, 2) + '\n');
++console.log(JSON.stringify(report, null, 2));
+diff --git a/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/teks-prompts.md b/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/teks-prompts.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..b6aa8da8426628fc6034164b27caf04434be3140
+--- /dev/null
++++ b/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/teks-prompts.md
+@@ -0,0 +1,39 @@
++# Prompt akhir thumbnail
++
++Metode: imagegen bawaan; edit `src-A.png` dengan `contoh-gaya.png` sebagai referensi lettering saja.
++
++## A1.png
++
++```text
++Use case: compositing.
++Asset type: Indonesian YouTube thumbnail, 16:9, highest available resolution, ideally 3840x2160.
++Input image 1 (src-A.png) is the EDIT TARGET. Input image 2 (contoh-gaya.png) is TYPOGRAPHY STYLE REFERENCE ONLY; copy its exact lettering art direction, not its illustration or its words.
++Edit image 1 by ADDING ONLY a compact two-line typographic graphic in the empty UPPER RIGHT SKY. Preserve the entire existing image: both cartoon characters, their faces, eyes, mouths, hats, hands, clothes, all lighting, composition, colors, ocean, sky, shockwave arcs and tiny orange horizon light must remain identical. No repainting, moving, cropping, relighting, or redesigning anything. Keep the lower right empty and the subtle light at the horizon fully visible.
++Exact text, exactly two lines:
++TERDENGAR
++4.800 KM!
++Spell the first line T E R D E N G A R. The second line is digit FOUR, PERIOD, EIGHT ZERO ZERO, SPACE, K M, EXCLAMATION MARK: "4.800 KM!". The thousands separator is a bold visible round PERIOD immediately after 4, tight to the 800, never a comma or an extra space. Render each glyph exactly once. No other text.
++Lettering must match image 2 precisely: very heavy condensed uppercase, chunky deep 3D extrusion, dynamic italic forward lean, thick almost-black outlines #17181C and hard deep drop shadow. Upper line TERDENGAR in rich yellow to orange #FFD43B to #FF8A2A, smaller. Lower line "4.800 KM!" is the KEYWORD and is 1.5–2 times the upper line's letter height, dominating the text block. Its front faces transition white-hot at the top through brilliant yellow to orange-red cores/edges #C8322A near the bottom, beveled, with fine readable lava-like surface cracks like PECAH! in the reference. Make the decimal-point glyph unambiguously visible, with a hot bright front face and dark outline. Dark red deep extrusion.
++Behind only the keyword add the reference's broken glowing circular/elliptical shockwave strokes, restrained vibration arcs, a few tiny fragments and a translucent dark orange jagged burst for separation. Keep effects compact and do not overlap any character or hand.
++Text with effects must fit wholly in the empty sky right of the second character, approximately x=54%–97%, y=5%–51% of the canvas. Preserve generous clear distance from heads and hands. All letters including exclamation mark fully inside the canvas. Mobile-first readability at 320px thumbnail width, clear word hierarchy, no excessive fine detail that weakens the lettering. No logos, signatures or watermark.
++
++A1 layout: two clean stacked lines, centered within the upper-right text area, moderately forward-leaning like the reference, subtle rising baseline. "TERDENGAR" spans slightly less width than "4.800 KM!". Make the lower line large, dense and visually forceful while keeping the entire text block confined to the empty upper-right sky.
++```
++
++## A2.png
++
++```text
++Use case: compositing.
++Asset type: Indonesian YouTube thumbnail, 16:9, highest available resolution, ideally 3840x2160.
++Input image 1 (src-A.png) is the EDIT TARGET. Input image 2 (contoh-gaya.png) is TYPOGRAPHY STYLE REFERENCE ONLY; copy its exact lettering art direction, not its illustration or its words.
++Edit image 1 by ADDING ONLY a compact two-line typographic graphic in the empty UPPER RIGHT SKY. Preserve the entire existing image: both cartoon characters, their faces, eyes, mouths, hats, hands, clothes, all lighting, composition, colors, ocean, sky, shockwave arcs and tiny orange horizon light must remain identical. No repainting, moving, cropping, relighting, or redesigning anything. Keep the lower right empty and the subtle light at the horizon fully visible.
++Exact text, exactly two lines:
++TERDENGAR
++4.800 KM!
++Spell the first line T E R D E N G A R. The second line is digit FOUR, PERIOD, EIGHT ZERO ZERO, SPACE, K M, EXCLAMATION MARK: "4.800 KM!". The thousands separator is a bold visible round PERIOD immediately after 4, tight to the 800, never a comma or an extra space. Render each glyph exactly once. No other text.
++Lettering must match image 2 precisely: very heavy condensed uppercase, chunky deep 3D extrusion, dynamic italic forward lean, thick almost-black outlines #17181C and hard deep drop shadow. Upper line TERDENGAR in rich yellow to orange #FFD43B to #FF8A2A, smaller. Lower line "4.800 KM!" is the KEYWORD and is 1.5–2 times the upper line's letter height, dominating the text block. Its front faces transition white-hot at the top through brilliant yellow to orange-red cores/edges #C8322A near the bottom, beveled, with fine readable lava-like surface cracks like PECAH! in the reference. Make the decimal-point glyph unambiguously visible, with a hot bright front face and dark outline. Dark red deep extrusion.
++Behind only the keyword add the reference's broken glowing circular/elliptical shockwave strokes, restrained vibration arcs, a few tiny fragments and a translucent dark orange jagged burst for separation. Keep effects compact and do not overlap any character or hand.
++Text with effects must fit wholly in the empty sky right of the second character, approximately x=54%–97%, y=5%–51% of the canvas. Preserve generous clear distance from heads and hands. All letters including exclamation mark fully inside the canvas. Mobile-first readability at 320px thumbnail width, clear word hierarchy, no excessive fine detail that weakens the lettering. No logos, signatures or watermark.
++
++A2 alternative layout: same exact two lines and identical typography style, but more energetic: a slightly stronger rising diagonal of about 7 degrees, a slightly larger keyword line, and "TERDENGAR" offset slightly toward the upper right of the keyword. Keep every effect in the empty upper-right sky, the text fully legible, faces/hands unobscured, and the lower-right horizon unchanged. This must be a distinct layout from A1, still faithful to the same series reference.
++```
+
+exec
+/bin/bash -lc 'node .thumbnail-work/finalize.mjs' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A
+ succeeded in 5835ms:
+[
+  {
+    "file": "A1.png",
+    "size": "3840x2160",
+    "aspect": "16:9",
+    "nativeComposite": "1664x936",
+    "export": "Lanczos upscale, no crop",
+    "changedPixels": 395906,
+    "protectedDifferences": 0,
+    "warmForegroundDifferences": 0
+  },
+  {
+    "file": "A2.png",
+    "size": "3840x2160",
+    "aspect": "16:9",
+    "nativeComposite": "1664x936",
+    "export": "Lanczos upscale, no crop",
+    "changedPixels": 396793,
+    "protectedDifferences": 0,
+    "warmForegroundDifferences": 0
+  }
+]
+
+exec
+/bin/bash -lc 'file A1.png A2.png && ls -lh A1.png A2.png teks-prompts.md' in /home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A
+ succeeded in 0ms:
+A1.png: PNG image data, 3840 x 2160, 8-bit/color RGB, non-interlaced
+A2.png: PNG image data, 3840 x 2160, 8-bit/color RGB, non-interlaced
+-rw-rw-r-- 1 ahmad-mafaza-afnani ahmad-mafaza-afnani 5.8M Nov 23 10:01 A1.png
+-rw-rw-r-- 1 ahmad-mafaza-afnani ahmad-mafaza-afnani 5.8M Nov 23 10:01 A2.png
+-rw-rw-r-- 1 ahmad-mafaza-afnani ahmad-mafaza-afnani 6.0K Nov 23 09:57 teks-prompts.md
+
+apply patch
+patch: completed
+/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/teks-prompts.md
+diff --git a/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/.thumbnail-work/finalize.mjs b/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/.thumbnail-work/finalize.mjs
+new file mode 100644
+index 0000000000000000000000000000000000000000..9bd837a7898f1277d29213d56faf69607f8eab14
+--- /dev/null
++++ b/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/.thumbnail-work/finalize.mjs
+@@ -0,0 +1,36 @@
++import { spawnSync } from 'node:child_process';
++import { writeFileSync } from 'node:fs';
++
++function ff(args, raw = false) {
++  const r = spawnSync('ffmpeg', ['-hide_banner', '-loglevel', 'error', ...args], { maxBuffer: 64 * 1024 * 1024 });
++  if (r.status !== 0) throw new Error(r.stderr.toString());
++  return raw ? r.stdout : undefined;
++}
++const w = 1664, h = 936;
++const boundary = 'if(lt(Y,280),790,if(lt(Y,360),790+(Y-280)*0.5625,if(lt(Y,420),835+(Y-360)*0.4166667,860+(Y-420)*1.5)))';
++const mask = `min(1,max(0,(X-${boundary})/8))*min(1,max(0,(470-Y)/15))`;
++const generated = '/home/ahmad-mafaza-afnani/.codex/generated_images/01a20655-24bb-7c03-94a2-1b831f907306/';
++const inputs = ['exec-1fcfd9af-fe22-4dff-8c8f-d3161349bc8f.png', 'exec-02389fd9-6c7b-4c26-adb3-4389e95665d7.png'];
++const source = ff(['-i', 'src-A.png', '-frames:v', '1', '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-'], true);
++const report = [];
++for (let i = 0; i < inputs.length; i++) {
++  const name = `A${i + 1}`;
++  const native = `.thumbnail-work/${name}-native.png`;
++  ff(['-y', '-i', 'src-A.png', '-i', generated + inputs[i], '-filter_complex', `[0:v]format=gbrp[base];[1:v]scale=${w}:${h}:flags=lanczos,format=gbrp[edit];[base][edit]blend=all_expr='A*(1-${mask})+B*${mask}',format=rgb24[out]`, '-map', '[out]', '-frames:v', '1', '-update', '1', native]);
++  const composite = ff(['-i', native, '-frames:v', '1', '-pix_fmt', 'rgb24', '-f', 'rawvideo', '-'], true);
++  let protectedDifferences = 0, warmForegroundDifferences = 0, changedPixels = 0;
++  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
++    const k = (y * w + x) * 3;
++    const changed = source[k] !== composite[k] || source[k + 1] !== composite[k + 1] || source[k + 2] !== composite[k + 2];
++    if (!changed) continue;
++    changedPixels++;
++    if (x <= 790 || y >= 470) protectedDifferences++;
++    if (source[k] > source[k + 2]) warmForegroundDifferences++;
++  }
++  if (protectedDifferences || warmForegroundDifferences) throw new Error(`${name}: preserved illustration verification failed`);
++  ff(['-y', '-i', native, '-vf', 'scale=3840:2160:flags=lanczos,format=rgb24', '-frames:v', '1', '-update', '1', `${name}.png`]);
++  ff(['-y', '-i', `${name}.png`, '-vf', 'scale=320:180:flags=lanczos', '-frames:v', '1', '-update', '1', `.thumbnail-work/${name}-mobile.png`]);
++  report.push({ file: `${name}.png`, size: '3840x2160', aspect: '16:9', nativeComposite: '1664x936', export: 'Lanczos upscale, no crop', changedPixels, protectedDifferences, warmForegroundDifferences });
++}
++writeFileSync('.thumbnail-work/verification.json', JSON.stringify(report, null, 2) + '\n');
++console.log(JSON.stringify(report, null, 2));
+diff --git a/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/teks-prompts.md b/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/teks-prompts.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..186d3b831d9cb8569719efce41d6907705c915c4
+--- /dev/null
++++ b/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/teks-prompts.md
+@@ -0,0 +1,45 @@
++# Prompt akhir thumbnail
++
++Metode: imagegen bawaan; edit `src-A.png` dengan `contoh-gaya.png` sebagai referensi lettering saja.
++
++Hasil akhir: `A1.png` dan `A2.png`, PNG RGB 3840 × 2160, rasio tepat 16:9. Resolusi ekspor ini merupakan upscale Lanczos dari komposit 1664 × 936 (resolusi gambar sumber), bukan generasi native 4K.
++
++Untuk mempertahankan ilustrasi, hanya area langit kanan-atas dari hasil imagegen yang dikompositkan dengan FFmpeg ke gambar sumber. Batas komposit mengikuti ruang kosong di samping kepala/tangan; tepinya dihaluskan di area langit. Kedua tokoh, area bawah, dan cahaya cakrawala memakai piksel sumber pada komposit resolusi asli. Tidak ada crop atau perubahan warna global. Komposit resolusi asli tersimpan di `.thumbnail-work/A1-native.png` dan `.thumbnail-work/A2-native.png`.
++
++Pemeriksaan: ejaan visual tepat `TERDENGAR` / `4.800 KM!` pada kedua varian, termasuk titik setelah angka 4; pemeriksaan pratinjau 320 × 180; rasio dan resolusi PNG final; tidak ada selisih piksel pada area sumber yang dilindungi sebelum upscale. Skrip proses dan hasil verifikasi tersimpan di `.thumbnail-work/finalize.mjs` dan `.thumbnail-work/verification.json`.
++
++## A1.png
++
++```text
++Use case: compositing.
++Asset type: Indonesian YouTube thumbnail, 16:9, highest available resolution, ideally 3840x2160.
++Input image 1 (src-A.png) is the EDIT TARGET. Input image 2 (contoh-gaya.png) is TYPOGRAPHY STYLE REFERENCE ONLY; copy its exact lettering art direction, not its illustration or its words.
++Edit image 1 by ADDING ONLY a compact two-line typographic graphic in the empty UPPER RIGHT SKY. Preserve the entire existing image: both cartoon characters, their faces, eyes, mouths, hats, hands, clothes, all lighting, composition, colors, ocean, sky, shockwave arcs and tiny orange horizon light must remain identical. No repainting, moving, cropping, relighting, or redesigning anything. Keep the lower right empty and the subtle light at the horizon fully visible.
++Exact text, exactly two lines:
++TERDENGAR
++4.800 KM!
++Spell the first line T E R D E N G A R. The second line is digit FOUR, PERIOD, EIGHT ZERO ZERO, SPACE, K M, EXCLAMATION MARK: "4.800 KM!". The thousands separator is a bold visible round PERIOD immediately after 4, tight to the 800, never a comma or an extra space. Render each glyph exactly once. No other text.
++Lettering must match image 2 precisely: very heavy condensed uppercase, chunky deep 3D extrusion, dynamic italic forward lean, thick almost-black outlines #17181C and hard deep drop shadow. Upper line TERDENGAR in rich yellow to orange #FFD43B to #FF8A2A, smaller. Lower line "4.800 KM!" is the KEYWORD and is 1.5–2 times the upper line's letter height, dominating the text block. Its front faces transition white-hot at the top through brilliant yellow to orange-red cores/edges #C8322A near the bottom, beveled, with fine readable lava-like surface cracks like PECAH! in the reference. Make the decimal-point glyph unambiguously visible, with a hot bright front face and dark outline. Dark red deep extrusion.
++Behind only the keyword add the reference's broken glowing circular/elliptical shockwave strokes, restrained vibration arcs, a few tiny fragments and a translucent dark orange jagged burst for separation. Keep effects compact and do not overlap any character or hand.
++Text with effects must fit wholly in the empty sky right of the second character, approximately x=54%–97%, y=5%–51% of the canvas. Preserve generous clear distance from heads and hands. All letters including exclamation mark fully inside the canvas. Mobile-first readability at 320px thumbnail width, clear word hierarchy, no excessive fine detail that weakens the lettering. No logos, signatures or watermark.
++
++A1 layout: two clean stacked lines, centered within the upper-right text area, moderately forward-leaning like the reference, subtle rising baseline. "TERDENGAR" spans slightly less width than "4.800 KM!". Make the lower line large, dense and visually forceful while keeping the entire text block confined to the empty upper-right sky.
++```
++
++## A2.png
++
++```text
++Use case: compositing.
++Asset type: Indonesian YouTube thumbnail, 16:9, highest available resolution, ideally 3840x2160.
++Input image 1 (src-A.png) is the EDIT TARGET. Input image 2 (contoh-gaya.png) is TYPOGRAPHY STYLE REFERENCE ONLY; copy its exact lettering art direction, not its illustration or its words.
++Edit image 1 by ADDING ONLY a compact two-line typographic graphic in the empty UPPER RIGHT SKY. Preserve the entire existing image: both cartoon characters, their faces, eyes, mouths, hats, hands, clothes, all lighting, composition, colors, ocean, sky, shockwave arcs and tiny orange horizon light must remain identical. No repainting, moving, cropping, relighting, or redesigning anything. Keep the lower right empty and the subtle light at the horizon fully visible.
++Exact text, exactly two lines:
++TERDENGAR
++4.800 KM!
++Spell the first line T E R D E N G A R. The second line is digit FOUR, PERIOD, EIGHT ZERO ZERO, SPACE, K M, EXCLAMATION MARK: "4.800 KM!". The thousands separator is a bold visible round PERIOD immediately after 4, tight to the 800, never a comma or an extra space. Render each glyph exactly once. No other text.
++Lettering must match image 2 precisely: very heavy condensed uppercase, chunky deep 3D extrusion, dynamic italic forward lean, thick almost-black outlines #17181C and hard deep drop shadow. Upper line TERDENGAR in rich yellow to orange #FFD43B to #FF8A2A, smaller. Lower line "4.800 KM!" is the KEYWORD and is 1.5–2 times the upper line's letter height, dominating the text block. Its front faces transition white-hot at the top through brilliant yellow to orange-red cores/edges #C8322A near the bottom, beveled, with fine readable lava-like surface cracks like PECAH! in the reference. Make the decimal-point glyph unambiguously visible, with a hot bright front face and dark outline. Dark red deep extrusion.
++Behind only the keyword add the reference's broken glowing circular/elliptical shockwave strokes, restrained vibration arcs, a few tiny fragments and a translucent dark orange jagged burst for separation. Keep effects compact and do not overlap any character or hand.
++Text with effects must fit wholly in the empty sky right of the second character, approximately x=54%–97%, y=5%–51% of the canvas. Preserve generous clear distance from heads and hands. All letters including exclamation mark fully inside the canvas. Mobile-first readability at 320px thumbnail width, clear word hierarchy, no excessive fine detail that weakens the lettering. No logos, signatures or watermark.
++
++A2 alternative layout: same exact two lines and identical typography style, but more energetic: a slightly stronger rising diagonal of about 7 degrees, a slightly larger keyword line, and "TERDENGAR" offset slightly toward the upper right of the keyword. Keep every effect in the empty upper-right sky, the text fully legible, faces/hands unobscured, and the lower-right horizon unchanged. This must be a distinct layout from A1, still faithful to the same series reference.
++```
+
+codex
+Selesai dengan imagegen. Ejaan sudah diperiksa; kedua tokoh dan cahaya cakrawala dipertahankan.
+
+- [A1.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/A1.png)
+- [A2.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/A2.png)
+- [teks-prompts.md](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/teks-prompts.md)
+
+Keduanya **3840 × 2160, 16:9**, hasil upscale dari resolusi sumber.
+tokens used
+33,774
+Selesai dengan imagegen. Ejaan sudah diperiksa; kedua tokoh dan cahaya cakrawala dipertahankan.
+
+- [A1.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/A1.png)
+- [A2.png](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/A2.png)
+- [teks-prompts.md](/home/ahmad-mafaza-afnani/Documents/claude-editor/channels/gara-gara/videos/L001-krakatau-1883/final/gara-gara/thumb-v2/codex-A/teks-prompts.md)
+
+Keduanya **3840 × 2160, 16:9**, hasil upscale dari resolusi sumber.
+exit 0

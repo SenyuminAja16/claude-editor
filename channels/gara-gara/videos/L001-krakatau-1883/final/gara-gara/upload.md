@@ -4,7 +4,10 @@ File: `video.mp4` (hard link ke `renders/krakatau-v2.mp4`, 10:35, 1080p24, −14
 Status: disetujui pemilik 2026-11-14. **Belum diunggah** — channel YouTube @JarumSejarah sudah siap (2026-11-14); Facebook belum dibuat.
 
 ## YouTube
-Judul: Krakatau 1883: Hari Ketika Dunia Mendengar Indonesia
+Judul: Krakatau 1883: Suara Terkeras yang Pernah Tercatat
+
+Judul lama (tayang 20–23 Nov 2026, CTR 2,2% dari 460 impresi): Krakatau 1883: Hari Ketika Dunia Mendengar Indonesia
+Thumbnail diganti 2026-11-23: varian A Rodrigues "TERDENGAR 4.800 KM!" (`thumb-v2/codex-A/A1.png`); lama di `thumbnail-1280-lama.jpg`.
 
 Judul cadangan (uji A/B YouTube bila fitur tersedia; riset 2026-11-14):
 - Krakatau 1883: Suara Terkeras yang Pernah Tercatat

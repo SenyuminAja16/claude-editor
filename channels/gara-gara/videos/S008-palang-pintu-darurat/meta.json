@@ -1,0 +1,73 @@
+{
+  "id": "S008-palang-pintu-darurat",
+  "pillar": "gara-gara",
+  "series": "shorts",
+  "status": "siap-upload",
+  "bahasa": [
+    "id"
+  ],
+  "nomor": {
+    "id": "008"
+  },
+  "title": {
+    "id": "Kenapa pintu darurat pakai palang dorong, bukan gagang?"
+  },
+  "created": "2026-11-20",
+  "channels": {
+    "gara-gara": {
+      "language": "id",
+      "uploads": {
+        "youtube": {
+          "url": "https://youtube.com/shorts/IQN8mTDssGo",
+          "date": "2026-11-21",
+          "id": "IQN8mTDssGo",
+          "uploaded": "2026-11-20 14:15 WIB",
+          "scheduled_wib": "2026-11-21 15:00",
+          "privacy": "private"
+        },
+        "facebook": {
+          "url": null,
+          "date": null
+        }
+      },
+      "metrics": {
+        "48h": {},
+        "7d": {}
+      }
+    }
+  },
+  "history": [
+    {
+      "date": "2026-11-20",
+      "status": "riset",
+      "note": "dibuat"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "naskah",
+      "note": "riset selesai (15 klaim); sudut palang dorong ← Iroquois 1903; Tes A uji-hook"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "storyboard",
+      "note": "naskah v3 disetujui; TTS Finn 129,9 dtk, 138 kata/mnt; storyboard 28 shot, 13 latar (terbesar 20,1 %)"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "review",
+      "note": "render produksi Colab G4 (s64 1080x1920, 15 kelompok paralel) 37 mnt, 5,31 CU (saldo 344,96); QA pratinjau menemukan pintu 2/7a/7b & maket 5f patah-patah (kunci CONSTANT menular ke kunci sesudahnya — diperbaiki di kunci/gerak/buka/_key) dan koran 5d z-fighting; skrip perbaikan terunggah sebelum set A/E/H dirender. Frame 1 diganti salinan frame 2, frame akhir ditahan 1 dtk. Komposisi rakit.py (frasa 298 kata, 7 tag, kartu maket/paten/Permen PU/ukur, teks akhir 'Panik? Cukup dorong.', efek suara + J-cut, tanpa musik); −14,0 LUFS; renders/cukup-didorong-v1.mp4 133,1 dtk; qa_render 0 gagal, qa_teks 0 peringatan; menunggu tinjauan pemilik"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "siap-upload",
+      "note": "v1 disetujui pemilik (\"okee approved\"); sampul tegak Codex + teks 'CUKUP DIDORONG? / kok pintu darurat'; upload.md, captions.srt (66 baris); dry-run upload_yt OK; jadwal rencana Minggu 22 Nov 2026 17.00 WIB — menunggu perintah upload"
+    },
+    {
+      "date": "2026-11-20",
+      "status": "siap-upload",
+      "note": "YouTube upload API IQN8mTDssGo, jadwal 2026-11-21 15:00 WIB"
+    }
+  ],
+  "topik": "Kenapa pintu darurat pakai palang dorong, bukan gagang?",
+  "kode_topik": "GG01"
+}
